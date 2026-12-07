@@ -1,0 +1,150 @@
+0581	EXPLICACIÓN tras responder	хороший + песня → ___ песня  →  хорошая	песня femenino.	песня مؤنث.
+0582	EXPLICACIÓN tras responder	хороший + люди → ___ люди  →  хорошие	люди plural.	люди جمع.
+0583	EXPLICACIÓN tras responder	дорогой + шапка → ___ шапка  →  дорогая	шапка femenino, ой→ая con acento desplazado.	шапка مؤنث، ой→ая مع انتقال التشديد.
+0584	EXPLICACIÓN tras responder	дорогой + вино → ___ вино  →  дорогое	вино neutro.	вино محايد.
+0585	EXPLICACIÓN tras responder	дорогой + сапоги → ___ сапоги  →  дорогие	сапоги plural.	сапоги جمع.
+0586	EXPLICACIÓN tras responder	маленький + окно → ___ окно  →  маленькое	окно neutro.	окно محايد.
+0587	EXPLICACIÓN tras responder	маленький + кошка → ___ кошка  →  маленькая	кошка femenino.	кошка مؤنث.
+0588	EXPLICACIÓN tras responder	маленький + дети → ___ дети  →  маленькие	дети plural.	дети جمع.
+0589	EXPLICACIÓN tras responder	плохой + парк → ___ парк  →  плохой	парк masculino.	парк مذكر.
+0590	EXPLICACIÓN tras responder	плохой + дни → ___ дни  →  плохие	дни plural.	дни جمع.
+0591	EXPLICACIÓN tras responder	короткий + урок → ___ урок  →  короткий	урок masculino.	урок مذكر.
+0592	EXPLICACIÓN tras responder	короткий + ночь → ___ ночь  →  короткая	ночь FEMENINO en -ь.	ночь مؤنث منتهي بـ -ь.
+0593	EXPLICACIÓN tras responder	короткий + слова → ___ слова  →  короткие	слова plural.	слова جمع.
+0594	EXPLICACIÓN tras responder	бедный + страна → ___ страна  →  бедная	страна femenino.	страна مؤنث.
+0595	EXPLICACIÓN tras responder	бедный + студенты → ___ студенты  →  бедные	студенты plural.	студенты جمع.
+0596	EXPLICACIÓN tras responder	бедный + сын → ___ сын  →  бедный	сын masculino.	сын مذكر.
+0597	EXPLICACIÓN tras responder	вкусный + салаты → ___ салаты  →  вкусные	салаты plural.	салаты جمع.
+0598	EXPLICACIÓN tras responder	вкусный + еда → ___ еда  →  вкусная	еда femenino.	еда مؤنث.
+0599	EXPLICACIÓN tras responder	вкусный + печенье → ___ печенье  →  вкусное	печенье neutro.	печенье محايد.
+0600	EXPLICACIÓN tras responder	красивый + юбка → ___ юбка  →  красивая	юбка femenino.	юбка مؤنث.
+0601	EXPLICACIÓN tras responder	красивый + улицы → ___ улицы  →  красивые	улицы plural.	улицы جمع.
+0602	EXPLICACIÓN tras responder	красивый + лицо → ___ лицо  →  красивое	лицо neutro.	лицо محايد.
+0603	EXPLICACIÓN tras responder	умный + мальчик → ___ мальчик  →  умный	мальчик masculino.	мальчик مذكر.
+0604	EXPLICACIÓN tras responder	умный + братья → ___ братья  →  умные	братья plural.	братья جمع.
+0605	EXPLICACIÓN tras responder	старый + дом → ___ дом  →  старый	дом masculino.	дом مذكر.
+0606	EXPLICACIÓN tras responder	старый + магазины → ___ магазины  →  старые	магазины plural.	магазины جمع.
+0607	EXPLICACIÓN tras responder	старый + скрипка → ___ скрипка  →  старая	скрипка femenino.	скрипка مؤنث.
+0608	EXPLICACIÓN tras responder	мой + родной + деревня → ___  →  моя родная деревня	деревня femenino → todo en femenino.	деревня مؤنث → مؤنث بالكامل.
+0609	EXPLICACIÓN tras responder	твой + скучный + друг → ___  →  твой скучный друг	друг masculino → todo en masculino.	друг مذكر → مذكر بالكامل.
+0610	EXPLICACIÓN tras responder	наш + богатый + театр → ___  →  наш богатый театр	театр masculino.	театр مذكر.
+0611	EXPLICACIÓN tras responder	ваш + большой + упражнение → ___  →  ваше большое упражнение	упражнение neutro.	упражнение محايد.
+0612	EXPLICACIÓN tras responder	его + интересный + история → ___  →  его интересная история	его es invariable, pero el adjetivo concuerda con история (f).	его ثابت لا يتغير، لكن الصفة تطابق история (مؤنث).
+0613	EXPLICACIÓN tras responder	её + русский + песня → ___  →  её русская песня	её invariable; песня femenino → русская.	её ثابت لا يتغير; песня مؤنث → русская.
+0614	EXPLICACIÓN tras responder	их + длинный + урок → ___  →  их длинный урок	их invariable; урок masculino → длинный.	их ثابت لا يتغير; урок مذكر → длинный.
+0615	EXPLICACIÓN tras responder	Я живу в ___ (город).  →  городе	Lugar (Где?) con в → consonante + е.	المكان (Где?) مع в → حرف ساكن + е.
+0616	EXPLICACIÓN tras responder	Мы гуляем в ___ (парк).  →  парке	Lugar → -е. "парку" es dativo.	المكان → -е. "парку" في الإهدائي.
+0617	EXPLICACIÓN tras responder	Гид работает в ___ (музей).  →  музее	-й → -е (музе-е, doble е).	-й → -е (музе-е، е مزدوجة).
+0618	EXPLICACIÓN tras responder	Ты живёшь в ___ (Лондон)?  →  Лондоне	Ciudad masculina → -е.	المدينة مذكر → -е.
+0619	EXPLICACIÓN tras responder	Моя подруга учится в ___ (университет).  →  университете  ‖  Официант работает в ___ (ресторан).  →  ресторане	Lugar → -е.	المكان → -е.
+0620	EXPLICACIÓN tras responder	Люди отдыхают на ___ (пляж).  →  пляже	⚠️ Tras ж se escribe е, nunca о átona.	⚠️ بعد ж تُكتب е، وأبدًا о غير مشدّدة.
+0621	EXPLICACIÓN tras responder	Я смотрю слово в ___ (словарь).  →  словаре	Masculino -ь → -е acentuado.	مذكر -ь → -е مشدّدة.
+0622	EXPLICACIÓN tras responder	Кошка спит на ___ (диван).  →  диване	Superficie con на → -е.	السطح مع на → -е.
+0623	EXPLICACIÓN tras responder	Мы работаем в ___ (фирма).  →  фирме  ‖  Вчера я был в ___ (библиотека).  →  библиотеке	-а → -е.	-а → -е.
+0624	EXPLICACIÓN tras responder	Врач работает в ___ (больница).  →  больнице	⚠️ Tras ц se escribe е, no ы.	⚠️ بعد ц تُكتب е، لا ы.
+0625	EXPLICACIÓN tras responder	Они живут в ___ (Россия).  →  России	⚠️ -ия → -ии (¡no -ие!). Trampa nº1.	⚠️ -ия → -ии (لا -ие!). الفخ رقم 1.
+0626	EXPLICACIÓN tras responder	В ___ (море) есть рыба.  →  море	Neutro -е → -е (no cambia).	محايد -е → -е (لا يتغير).
+0627	EXPLICACIÓN tras responder	Я завтракаю на ___ (кухня).  →  кухне  ‖  Моя бабушка живёт в ___ (деревня).  →  деревне	-я → -е.	-я → -е.
+0628	EXPLICACIÓN tras responder	Твой брат живёт в ___ (Москва)?  →  Москве	-а → -е con acento desplazado.	-а → -е مع انتقال التشديد.
+0629	EXPLICACIÓN tras responder	В ___ (упражнение) есть новое слово.  →  упражнении	⚠️ -ие → -ии.	⚠️ -ие → -ии.
+0630	EXPLICACIÓN tras responder	Я покупаю хлеб ___ рынке.  →  на	рынок siempre con на: на рынке.	рынок دائمًا مع на: на рынке.
+0631	EXPLICACIÓN tras responder	Повар работает ___ ресторане.  →  в	ресторан = espacio cerrado → в.	ресторан = مكان مغلق → в.
+0632	EXPLICACIÓN tras responder	Нож лежит ___ столе.  →  на	Superficie → на.	السطح → на.
+0633	EXPLICACIÓN tras responder	Инженер работает ___ заводе.  →  на	⚠️ Excepción fija: SIEMPRE на заводе.	⚠️ استثناء ثابت: دائمًا на заводе.
+0634	EXPLICACIÓN tras responder	Мои родители живут ___ деревне.  →  в	деревня → в.	деревня → в.
+0635	EXPLICACIÓN tras responder	Люди гуляют ___ парке.  →  в	парк → в.	парк → в.
+0636	EXPLICACIÓN tras responder	Дети играют ___ улице.  →  на	⚠️ Excepción fija: SIEMPRE на улице.	⚠️ استثناء ثابت: دائمًا на улице.
+0637	EXPLICACIÓN tras responder	___ площади есть театр.  →  На	⚠️ Excepción fija: SIEMPRE на площади.	⚠️ استثناء ثابت: دائمًا на площади.
+0638	EXPLICACIÓN tras responder	Посол работает ___ посольстве.  →  в	посольство → в.	посольство → в.
+0639	EXPLICACIÓN tras responder	Почтальон работает ___ почте.  →  на	⚠️ Excepción fija: SIEMPRE на почте.	⚠️ استثناء ثابت: دائمًا на почте.
+0640	EXPLICACIÓN tras responder	Она была в России в ___ (апрель).  →  апреле	Mes con в → preposicional -е (masculino -ь).	الشهر مع в → الجاري -е (مذكر -ь).
+0641	EXPLICACIÓN tras responder	Я не работал в ___ (январь).  →  январе	-ь → -е acentuado.	-ь → -е مشدّدة.
+0642	EXPLICACIÓN tras responder	В ___ (июль) всегда хорошая погода.  →  июле  ‖  Мы были в Москве в ___ (декабрь).  →  декабре	-ь → -е.	-ь → -е.
+0643	EXPLICACIÓN tras responder	Ты работаешь в ___ (август)?  →  августе  ‖  Он думает об ___ (отпуск).  →  отпуске	Consonante + е.	حرف ساكن + е.
+0644	EXPLICACIÓN tras responder	В ___ (май) я отдыхаю.  →  мае	⚠️ -й → -е con acento en la raíz: мае.	⚠️ -й → -е مع التشديد في الجذر: мае.
+0645	EXPLICACIÓN tras responder	Они были в Германии в ___ (март).  →  марте	Consonante + е, acento марте.	حرف ساكن + е، التشديد على марте.
+0646	EXPLICACIÓN tras responder	Я думаю об ___ (экзамен).  →  экзамене	Consonante + е. "об" porque empieza por vocal.	حرف ساكن + е. "об" لأنها تبدأ بحرف متحرك.
+0647	EXPLICACIÓN tras responder	Студент спрашивает об ___ (упражнение).  →  упражнении	-ие → -ии.	-ие → -ии.
+0648	EXPLICACIÓN tras responder	Дедушка думает о ___ (жизнь).  →  жизни	⚠️ Femenino en -ь → -и (no -е).	⚠️ مؤنث منتهي بـ -ь → -и (لا -е).
+0649	EXPLICACIÓN tras responder	Девушка спрашивает о ___ (друг).  →  друге	⚠️ г→з en la raíz: друге.	⚠️ г→з في الجذر: друге.
+0650	EXPLICACIÓN tras responder	Мы говорим о ___ (книга).  →  книге	⚠️ г→з: книге.	⚠️ г→з: книге.
+0651	EXPLICACIÓN tras responder	Мы гуляем в ___ (лес).  →  лесу	⚠️ в + lugar (Где?) → 2º preposicional en -у. "о лесе" sí sería -е.	⚠️ в + المكان (Где?) → الجاري الثاني بـ -у. "о лесе" سيكون -е بالفعل.
+0652	EXPLICACIÓN tras responder	Футболка лежит в ___ (шкаф).  →  шкафу	в + lugar → шкафу. Pero: о шкафе.	в + المكان → шкафу. لكن: о шкафе.
+0653	EXPLICACIÓN tras responder	Отец спрашивает о ___ (дочь).  →  дочери	дочь es irregular: дочери en prep/dat/gen.	дочь شاذة: дочери في الجاري/الإهدائي/الإضافي.
+0654	EXPLICACIÓN tras responder	Туристы гуляют на ___ (площадь).  →  площади	площадь es FEMENINO en -ь → -и.	площадь مؤنث منتهي بـ -ь → -и.
+0655	EXPLICACIÓN tras responder	Телевизор стоит в ___ (угол).  →  углу	в + lugar → углу. Pero: об угле.	в + المكان → углу. لكن: об угле.
+0656	EXPLICACIÓN tras responder	Мы смотрим слова в ___ (словарь).  →  словаре	словарь es MASCULINO → -е (no -и).	словарь مذكر → -е (لا -и).
+0657	EXPLICACIÓN tras responder	Сын часто думает о ___ (мать).  →  матери	мать es irregular: матери.	мать شاذة: матери.
+0658	EXPLICACIÓN tras responder	Собака спит на ___ (пол).  →  полу	на + superficie → полу. Pero: о поле (sobre el campo).	на + السطح → полу. لكن: о поле (عن الحقل).
+0659	EXPLICACIÓN tras responder	Дядя отдыхает в ___ (сад).  →  саду	в + lugar → саду. Pero: о саде.	в + المكان → саду. لكن: о саде.
+0660	EXPLICACIÓN tras responder	Девушка едет на ___ (машина).  →  машине	Transporte (На чём?) → preposicional -е.	وسيلة النقل (На чём?) → الجاري -е.
+0661	EXPLICACIÓN tras responder	Мы едем на ___ (трамвай).  →  трамвае	-й → -е.	-й → -е.
+0662	EXPLICACIÓN tras responder	Мой сын хорошо играет на ___ (гитара).  →  гитаре	Instrumento musical → PREPOSICIONAL con на.	آلة موسيقية → الجاري مع на.
+0663	EXPLICACIÓN tras responder	Вы едете на ___ (автобус)?  →  автобусе  ‖  Мальчик едет на ___ (велосипед).  →  велосипеде	Transporte → -е.	وسيلة النقل → -е.
+0664	EXPLICACIÓN tras responder	Музыкант играет на ___ (скрипка).  →  скрипке	Instrumento → -е.	الآلة → -е.
+0665	EXPLICACIÓN tras responder	Они едут на ___ (метро).  →  метро	⚠️ метро es INVARIABLE.	⚠️ метро ثابت لا يتغير.
+0666	EXPLICACIÓN tras responder	Наш отец играет на ___ (пианино).  →  пианино  ‖  Мой дядя хорошо играет на ___ (пианино).  →  пианино	⚠️ пианино es INVARIABLE.	⚠️ пианино ثابت لا يتغير.
+0667	EXPLICACIÓN tras responder	Я еду на ___ (поезд).  →  поезде	⚠️ Acento fijo: поезде (no поезде).	⚠️ تشديد ثابت: поезде (لا поезде).
+0668	EXPLICACIÓN tras responder	Это моя жена. Я часто думаю о ___ (она).  →  ней	Preposicional de она = ней (con о ya hay preposición).	الجاري لـ она = ней (مع о يوجد حرف جر بالفعل).
+0669	EXPLICACIÓN tras responder	Что ты думаешь обо ___ (я)?  →  мне	Preposicional de я = мне. "обо" es obligatorio ante мне.	الجاري لـ я = мне. "обо" إلزامي قبل мне.
+0670	EXPLICACIÓN tras responder	Этот мужчина спрашивал о ___ (ты).  →  тебе	Preposicional de ты = тебе.	الجاري لـ ты = тебе.
+0671	EXPLICACIÓN tras responder	Это умные собаки. Я читала о ___ (они).  →  них	Preposicional de они = них (tras preposición).	الجاري لـ они = них (بعد حرف الجر).
+0672	EXPLICACIÓN tras responder	Я ничего не знаю о ___ (он).  →  нём	Preposicional de он = нём (con н- tras preposición).	الجاري لـ он = нём (مع н- بعد حرف الجر).
+0673	EXPLICACIÓN tras responder	Вы говорите о ___ (мы)?  →  нас	Preposicional de мы = нас.	الجاري لـ мы = нас.
+0674	EXPLICACIÓN tras responder	Я часто думаю о ___ (ты)!  →  тебе	Preposicional = тебе.	الجاري = тебе.
+0675	EXPLICACIÓN tras responder	Мы всё знаем о ___ (вы).  →  вас	Preposicional de вы = вас.	الجاري لـ вы = вас.
+0676	EXPLICACIÓN tras responder	Это его подруга. Он всегда говорит о ___ (она).  →  ней	ней tras preposición.	ней بعد حرف الجر.
+0677	EXPLICACIÓN tras responder	Что ты знаешь о ___ (они)?  →  них	них tras preposición.	них بعد حرف الجر.
+0678	EXPLICACIÓN tras responder	город → в ___  →  городах	Plural desde nominativo SINGULAR: город + ах.	جمع من الاسمي المفرد: город + ах.
+0679	EXPLICACIÓN tras responder	страна → в ___  →  странах	страна + ах, acento se desplaza: странах.	страна + ах، ينتقل التشديد: странах.
+0680	EXPLICACIÓN tras responder	деревня → в ___  →  деревнях	-я → -ях, acento al final.	-я → -ях، تشديد على آخر الكلمة.
+0681	EXPLICACIÓN tras responder	школа → в ___  →  школах	Consonante base + ах.	حرف ساكن أساسي + ах.
+0682	EXPLICACIÓN tras responder	концерт → на ___  →  концертах  ‖  магазин → в ___  →  магазинах	+ ах.	+ ах.
+0683	EXPLICACIÓN tras responder	словарь → в ___  →  словарях	Masculino -ь → -ях.	مذكر -ь → -ях.
+0684	EXPLICACIÓN tras responder	сын → о ___  →  сыновьях	⚠️ Irregular: mantiene el -овь- del plural.	⚠️ شاذ: يحتفظ بـ -овь- الخاصة بالجمع.
+0685	EXPLICACIÓN tras responder	мужчина → о ___  →  мужчинах  ‖  на скрипках → ___  →  скрипка	-а → -ах.	-а → -ах.
+0686	EXPLICACIÓN tras responder	тетрадь → в ___  →  тетрадях	Femenino -ь → -ях.	مؤنث -ь → -ях.
+0687	EXPLICACIÓN tras responder	друг → о ___  →  друзьях	⚠️ Irregular: друзья → друзьях.	⚠️ شاذ: друзья → друзьях.
+0688	EXPLICACIÓN tras responder	окно → в ___  →  окнах	+ ах, acento окнах.	+ ах، التشديد على окнах.
+0689	EXPLICACIÓN tras responder	зима → о ___  →  зимах	+ ах, acento зимах.	+ ах، التشديد على зимах.
+0690	EXPLICACIÓN tras responder	зеркало → в ___  →  зеркалах	+ ах, acento al final.	+ ах، تشديد على آخر الكلمة.
+0691	EXPLICACIÓN tras responder	лес → в ___  →  лесах	⚠️ En PLURAL es regular: лесах (el -у solo es singular).	⚠️ في الجمع منتظم: лесах (-у للمفرد فقط).
+0692	EXPLICACIÓN tras responder	тётя → о ___  →  тётях	-я → -ях.	-я → -ях.
+0693	EXPLICACIÓN tras responder	Люди живут в ___ (города).  →  городах	Lugar plural → -ах.	المكان جمع → -ах.
+0694	EXPLICACIÓN tras responder	Ветеринар читает о ___ (кошки).  →  кошках	Tema plural → -ах.	الموضوع جمع → -ах.
+0695	EXPLICACIÓN tras responder	Учитель рассказывает о ___ (писатели).  →  писателях	⚠️ -ь → -ях: писателях.	⚠️ -ь → -ях: писателях.
+0696	EXPLICACIÓN tras responder	Мы говорим о ___ (братья).  →  братьях	⚠️ Irregular: братья → братьях.	⚠️ شاذ: братья → братьях.
+0697	EXPLICACIÓN tras responder	Бабушка спрашивает о ___ (внуки).  →  внуках	⚠️ Tras к → ах, y acento внуках.	⚠️ بعد к → ах، والتشديد على внуках.
+0698	EXPLICACIÓN tras responder	в спальнях → ___  →  спальня	-ях → -я (femenino).	-ях → -я (مؤنث).
+0699	EXPLICACIÓN tras responder	на спектаклях → ___  →  спектакль	-ях → -ь (masculino).	-ях → -ь (مذكر).
+0700	EXPLICACIÓN tras responder	в шкафах → ___  →  шкаф  ‖  в журналах → ___  →  журнал	Quitas -ах.	احذف -ах.
+0701	EXPLICACIÓN tras responder	на улицах → ___  →  улица	Quitas -ах → -а.	احذف -ах → -а.
+0702	EXPLICACIÓN tras responder	на кроватях → ___  →  кровать	Femenino en -ь → -ях.	مؤنث منتهي بـ -ь → -ях.
+0703	EXPLICACIÓN tras responder	в креслах → ___  →  кресло  ‖  о блюдах → ___  →  блюдо	Neutro -о → -ах.	محايد -о → -ах.
+0704	EXPLICACIÓN tras responder	в песнях → ___  →  песня	-ях → -я.	-ях → -я.
+0705	EXPLICACIÓN tras responder	о матерях → ___  →  мать	⚠️ Irregular: матерях viene de мать.	⚠️ شاذ: матерях مصدرها мать.
+0706	EXPLICACIÓN tras responder	о людях → ___  →  человек	⚠️ людях es el plural de ЧЕЛОВЕК, no de "люди".	⚠️ людях هي جمع ЧЕЛОВЕК، وليس من "люди".
+0707	EXPLICACIÓN tras responder	о дочерях → ___  →  дочь	⚠️ Irregular: дочерях viene de дочь.	⚠️ شاذ: дочерях مصدرها дочь.
+0708	EXPLICACIÓN tras responder	о ночах → ___  →  ночь	Femenino -ь → -ах (no -ях).	مؤنث -ь → -ах (لا -ях).
+0709	EXPLICACIÓN tras responder	о сёстрах → ___  →  сестра	⚠️ Irregular: сёстры → сёстрах, de сестра.	⚠️ شاذ: сёстры → сёстрах، من сестра.
+0710	EXPLICACIÓN tras responder	о морях → ___  →  море	Neutro -е → -ях.	محايد -е → -ях.
+0711	EXPLICACIÓN tras responder	о зданиях → ___  →  здание	⚠️ -ие → -иях en plural.	⚠️ -ие → -иях في الجمع.
+0712	EXPLICACIÓN tras responder	Я читаю книгу об экономике.  →  О чём ты читаешь книгу?	Tema con о → О чём?	الموضوع مع о → О чём?
+0713	EXPLICACIÓN tras responder	Девочка едет на велосипеде.  →  На чём едет девочка?  ‖  Мы едем в театр на метро.  →  На чём мы едем в театр?	Transporte → На чём?	وسيلة النقل → На чём?
+0714	EXPLICACIÓN tras responder	Мы работаем в посольстве.  →  Где вы работаете?	Lugar con в → Где?	المكان مع в → Где?
+0715	EXPLICACIÓN tras responder	Музыкант играет на пианино.  →  На чём играет музыкант?  ‖  Я хочу играть на гитаре.  →  На чём ты хочешь играть?	Instrumento musical → На чём?	آلة موسيقية → На чём?
+0716	EXPLICACIÓN tras responder	Я был в России в октябре.  →  Когда ты был в России?  ‖  В январе они не работают.  →  Когда они не работают?	Mes → Когда?	الشهر → Когда?
+0717	EXPLICACIÓN tras responder	Дети говорят о родителях.  →  О ком говорят дети?	⚠️ родители son PERSONAS → О ком? (no О чём?)	⚠️ родители أشخاص → О ком? (لا О чём?)
+0718	EXPLICACIÓN tras responder	Директор думает о работе.  →  О чём думает директор?	Tema (aunque "работа" también sea lugar, aquí о → tema).	الموضوع (رغم أن "работа" مكان أيضًا، هنا о → موضوع).
+0719	EXPLICACIÓN tras responder	я → ___  →  мне	Preposicional de я.	الجاري لـ я.
+0720	EXPLICACIÓN tras responder	мой → ___  →  моём	Masculino/neutro → моём.	مذكر/محايد → моём.
+0721	EXPLICACIÓN tras responder	наш → ___  →  нашем	Masculino → нашем.	مذكر → нашем.
+0722	EXPLICACIÓN tras responder	его → ___  →  его	⚠️ его es SIEMPRE invariable.	⚠️ его دائمًا ثابت لا يتغير.
+0723	EXPLICACIÓN tras responder	он → ___  →  нём	Tras preposición → нём.	بعد حرف الجر → нём.
+0724	EXPLICACIÓN tras responder	ваша → ___  →  вашей  ‖  На ___ (ваша улица) есть новая аптека.  →  вашей улице	Femenino → вашей.	مؤنث → вашей.
+0725	EXPLICACIÓN tras responder	её → ___  →  её	⚠️ её posesivo es SIEMPRE invariable.	⚠️ ضمير الملكية её دائمًا ثابت لا يتغير.
+0726	EXPLICACIÓN tras responder	наши → ___  →  наших	Plural → наших.	جمع → наших.
+0727	EXPLICACIÓN tras responder	моя → ___  →  моей	Femenino → моей.	مؤنث → моей.
+0728	EXPLICACIÓN tras responder	ты → ___  →  тебе	Preposicional de ты.	الجاري لـ ты.
+0729	EXPLICACIÓN tras responder	их → ___  →  их	⚠️ их es SIEMPRE invariable.	⚠️ их دائمًا ثابت لا يتغير.
+0730	EXPLICACIÓN tras responder	моё → ___  →  моём	Neutro → моём (igual que masculino).	محايد → моём (كالمذكر).

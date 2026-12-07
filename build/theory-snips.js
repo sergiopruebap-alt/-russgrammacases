@@ -1,0 +1,4 @@
+const fs=require('fs');
+const files={es:'build/i18n/theory/es',en:'build/i18n/theory/en',ru:'build/i18n/theory/ru',ar:'build/i18n/theory/ar'};
+const pats={acc:[/3 reglas críticas|3 critical rules|3 критическ|3 قواعد|3/g,'crític'],acc2:[/а→∅|a→∅|→∅/g],acc3:[/тёть/g],gen:[/apesar|a pesar de acabar|acabar en 1-4|ending in 1-4|заканчивающ|تنتهي/g],ins:[/за \+ Acus|за \+ Instr|Acus<\/b>|Instr<\/b>/g]};
+for(const l in files){for(const f of ['acc','gen','ins']){const h=fs.readFileSync(files[l]+'/'+f+'.html','utf8');const re=f==='acc'?/reglas críticas|critical rules|критическ|قواعد|√|∅|тёть|тётей/g:f==='gen'?/apesar|a pesar|ending in 1-4|end in 1-4|заканчи|1-4|تنتهي|تنتهي/g:/за \+ Acus|за \+ Instr|Acus<\/b>|Instr<\/b>|za \+|за \+|زА \+/g;let m;const seen=new Set();while((m=re.exec(h))){const k=Math.floor(m.index/200);if(seen.has(k))continue;seen.add(k);console.log('['+l+' '+f+'] …'+h.slice(Math.max(0,m.index-170),m.index+260).replace(/\s+/g,' ')+'…');}}}

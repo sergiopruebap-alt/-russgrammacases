@@ -1,0 +1,48 @@
+APP: function setMode(m){ S.mode=m; save(); render(); }
+
+APP: document.querySelectorAll('#modeSeg button').forEach(b=>{ b.classList.toggle('on',b.dataset.m===S.mode); b.textContent=t(b.dataset.m==='easy'?'mode_easy':'mode_hard'); });
+
+APP: document.querySelectorAll('#langSeg button').forEach(b=>b.classList.toggle('on',b.dataset.lg===S.lang));
+
+APP: $('#themeBtn').textContent=S.theme==='dark'?'🌙':'☀️';
+
+APP: $('#themeBtn').title=U('setTheme'); $('#gear').title=U('set');
+
+APP: $('#modeSeg').innerHTML='<button data-m="easy" onclick="setMode(\'easy\')"></button><button data-m="hard" onclick="setMode(\'hard\')"></button>';
+
+APP: $('#langSeg').innerHTML=LANGS.map(l=>'<button data-lg="'+l+'" onclick="setLang(\''+l+'\')">'+l.toUpperCase()+'</button>').join('');
+
+APP: $('#themeSeg').innerHTML='<button id="themeBtn" onclick="toggleTheme()"></button>';
+
+APP: $('#gear').onclick=e=>{ e.stopPropagation(); $('#pop').classList.toggle('open'); };
+
+APP: document.addEventListener('click',e=>{ const p=$('#pop'); if(!p.contains(e.target)&&e.target!==$('#gear')) p.classList.remove('open'); });
+
+--- CSS de la barra (v5 + extra) ---
+/* ── TOPBAR ── */ .top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top-in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:17px;letter-spacing:-.3px;display:flex;align-items:center;gap:8px;cursor:pointer}
+.logo b{color:var(--ac2)}
+.spacer{flex:1}
+.icon-btn{width:36px;height:36px;border-radius:10px;background:var(--bg3);display:grid;place-items:center;font-size:15px;transition:.15s}
+.icon-btn:hover{background:var(--line)}
+.icon-btn.on{background:var(--ac);color:#fff}
+.top-in{gap:7px}
+/* ── v6: cabecera con navegación y ajustes ── */ .top-in{flex-wrap:nowrap}
+.pop{position:absolute;top:100%;inset-inline-end:16px;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--sh);display:none;z-index:60;min-width:270px;margin-top:6px}
+.pop.open{display:block}
+.pop label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--tx3);margin:14px 0 6px}
+.pop label:first-child{margin-top:0}
+.pop .tip{font-size:12px;color:var(--tx2);margin-top:6px}
+.pop .danger{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+.pop .danger button{font-size:12px;color:var(--no);font-weight:600;padding:4px 0}
+.logo span{font-size:15px}
+/* ── v6: cabecera con navegación y ajustes ── */ .top-in{flex-wrap:nowrap}
+.pop{position:absolute;top:100%;inset-inline-end:16px;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--sh);display:none;z-index:60;min-width:270px;margin-top:6px}
+.pop.open{display:block}
+.pop label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--tx3);margin:14px 0 6px}
+.pop label:first-child{margin-top:0}
+.pop .tip{font-size:12px;color:var(--tx2);margin-top:6px}
+.pop .danger{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+.pop .danger button{font-size:12px;color:var(--no);font-weight:600;padding:4px 0}
+.logo span{font-size:15px}

@@ -1,0 +1,23 @@
+0215	مراجعة مختلطة 1	coherencia: cifras occidentales, como el resto de la interfaz
+0216	مراجعة مختلطة 2	coherencia: cifras occidentales, como el resto de la interfaz
+0217	مراجعة مختلطة 3	coherencia: cifras occidentales, como el resto de la interfaz
+0218	مراجعة مختلطة 4	coherencia: cifras occidentales, como el resto de la interfaz
+0628	-а → -е (Москве: التشديد على المقطع الأخير).	original corregido: el acento no se desplaza (sigue en la última sílaba)
+0649	⚠️ حرف г يبقى دون تغيير: друге.	original corregido: no hay alternancia г→з en друге
+0650	⚠️ -а → -е، حرف г يبقى دون تغيير: книге.	original corregido: no hay alternancia г→з en книге
+0667	⚠️ تشديد ثابت: по́езде (وليس поезде́).	original corregido: se habían perdido las marcas de acento
+0680	-я → -ях، التشديد في الجذر.	original corregido: деревнях lleva el acento en la raíz
+0752	مؤنث → -е (сумке).	original corregido: nota falsa eliminada
+0772	مذكر حيّ: حرف ساكن+а. ⚠️ حرف г يبقى دون تغيير: друга.	original corregido: no hay alternancia en друга
+0787	⚠️ во + مجموعة حروف ساكنة. المفعولي = الاسمي.	original corregido: во va ante grupo de consonantes, no ante vocal
+0825	مؤنث حيّ: احذف -а → أدخل -о- (أو -е- بعد ш/ж/ч/щ).	original corregido: vocal de apoyo -е- tras ш/ж/ч/щ (девочек)
+0902	مذكر: حرف ساكن+у. ⚠️ حرف г يبقى دون تغيير: другу.	original corregido: no hay alternancia en другу
+0925	مؤنث -я → -ям، التشديد في الجذر.	original corregido: деревням lleva el acento en la raíz
+1479	بعد "про": она → её → неё.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1482	بعد "за": он → его → него.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1485	بعد "на" (الحركة): она → её → неё.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1486	بعد "в": она → её → неё.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1490	بعد "на": он → его → него.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1491	بعد "про": он → его → него.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1508	مؤنث ينتهي بـ -я → -ей: тётей (مثل ь → -ей).	original corregido: тётя → тётей (no existe «тёть» ni la regla «я → ь»)
+1997	العدد 3 → الصفة في الإضافي الجمع + الاسم في الإضافي المفرد: ые→их + сестры.	original corregido: tras 3 el sustantivo va en genitivo singular (сестры, sin ё)

@@ -1,0 +1,6 @@
+A1INS[7].4	B	мною	«Работать со мною»: «мною» es instrumental de «я» igual de estándar que «мной» (ambas formas normativas); en modo teclado la app marcaría mal una respuesta correcta.	Aceptar también: мною
+A1INS[7].7	B	ею	«Я ею ем»: «ею» es instrumental de «она» igual de válido que «ей»; la app solo acepta «ей».	Aceptar también: ею
+A1GEN[2].2	A	чаю	«Пьёт чашку чаю»: el partitivo en -у (чай, род. -я и -у) es forma plenamente válida y habitual tras «чашка»; «чаю» es tan correcta como «чая».	Aceptar también: чаю
+A1GEN[2].8	A	супу	«Ем тарелку супу»: partitivo en -у (суп, род. -а и -у), tan correcto como «супа» tras la medida «тарелка».	Aceptar también: супу
+A1GEN[8].7	A	Кого нет у дяди?	«Сыновья» es animado: la pregunta conforme a la animacidad, «Кого нет у дяди?», es tan correcta como «Чего нет у дяди?», pero el ítem la califica de errónea.	Aceptar también: «Кого нет у дяди?» (o cambiar el enunciado a un inanimado, p. ej. «У дяди нет денег.», para que solo «Чего…» sea correcta)
+A1REVIEW[0].4	B	мною	«Работать со мною»: variante instrumental de «я» igual de correcta que «мной»; solo se acepta «мной» (ítem duplicado de A1INS[7].4).	Aceptar también: мною

@@ -1,0 +1,286 @@
+   ru ¿nominativo? #226 | El sujeto siempre va en nominativo: es la forma del diccionario.
+        ⇒ Подлежащее всегда стоит в именительном: это словарная форма.
+   ru ¿nominativo? #319 | Меня es acusativo (objeto directo), pero el nombre va en NOMINATIVO.
+        ⇒ Меня — винительный (прямое дополнение), но имя стоит в ИМЕНИТЕЛЬНОМ.
+   ru ¿nominativo? #678 | Plural desde nominativo SINGULAR: город + ах.
+        ⇒ Множественное число от именительного ЕД. Ч.: город + ах.
+== ru «nominativo»: fuentes 22 · con término esperado 19 · sin él 3
+   ar ¿nominativo? #23 | Ej 11 · Ingeniería inversa → nominativo singular
+        ⇒ تمرين 11 · العملية العكسية → الاسمي المفرد
+   ar ¿nominativo? #220 | Nominativo, genitivo, dativo, acusativo, instrumental y preposicional.
+        ⇒ الاسمي، الإضافي، الإهدائي، المفعولي، الأدواتي والجاري.
+   ar ¿nominativo? #222 | Nominativo
+        ⇒ الاسمي
+   ar ¿nominativo? #226 | El sujeto siempre va en nominativo: es la forma del diccionario.
+        ⇒ الفاعل يأتي دائمًا في الاسمي: وهي صيغة القاموس.
+   ar ¿nominativo? #230 | El nominativo es la forma base de toda palabra.
+        ⇒ الاسمي هو الصيغة الأساسية لكل كلمة.
+   ar ¿nominativo? #283 | Nominativo SINGULAR
+        ⇒ الاسمي المفرد
+== ar «nominativo»: fuentes 22 · con término esperado 0 · sin él 22
+   ru ¿genitivo? #307 | Añade -а (como el genitivo)
+        ⇒ Добавьте -а (как в родительном)
+   ru ¿genitivo? #373 | Я им пишу (sin prep) vs Я с ним говорю (con prep). Igual en genitivo, dativo y acusativo.
+        ⇒ Я им пишу (без предлога) vs Я с ним говорю (с предлогом). Так же в родительном, дательном и винительном.
+   ru ¿genitivo? #385 | У меня нет карандаша. La ausencia siempre en genitivo.
+        ⇒ У меня нет карандаша. Отсутствие всегда в родительном.
+   ru ¿genitivo? #395 | два новых стола — el adjetivo va en genitivo plural aunque el sustantivo sea singular.
+        ⇒ два новых стола — прилагательное стоит в родительном мн. ч., хотя существительное — ед. ч.
+   ru ¿genitivo? #401 | Los números 11, 12, 13, 14 llevan siempre genitivo plural.
+        ⇒ Числительные 11, 12, 13, 14 всегда требуют родительного мн. ч.
+   ru ¿genitivo? #770 | Masc. animado: cons.+а (como genitivo).
+        ⇒ М.р. одушевл.: согл.+а (как в родительном).
+== ru «genitivo»: fuentes 62 · con término esperado 55 · sin él 7
+   ar ¿genitivo? #78 | Ej 10 · Сколько + genitivo
+        ⇒ تمرين 10 · Сколько + الإضافي
+   ar ¿genitivo? #220 | Nominativo, genitivo, dativo, acusativo, instrumental y preposicional.
+        ⇒ الاسمي، الإضافي، الإهدائي، المفعولي، الأدواتي والجاري.
+   ar ¿genitivo? #228 | Genitivo
+        ⇒ الإضافي
+   ar ¿genitivo? #285 | Genitivo singular
+        ⇒ الإضافي المفرد
+   ar ¿genitivo? #307 | Añade -а (como el genitivo)
+        ⇒ أضف -а (كما في الإضافي)
+   ar ¿genitivo? #312 | ¿Cómo se forma el acusativo/genitivo plural femenino de "девушка"?
+        ⇒ كيف يتكوّن المفعولي/الإضافي الجمع المؤنث لـ "девушка"؟
+== ar «genitivo»: fuentes 62 · con término esperado 2 · sin él 60
+   ru ¿dativo? #53 | Ej 10 · Forma dativa de pronombres
+        ⇒ Упр. 10 · Дательная форма местоимений
+   ru ¿dativo? #331 | Я дарю подарок брату — el destinatario va en dativo.
+        ⇒ Я дарю подарок брату — адресат стоит в дательном.
+   ru ¿dativo? #333 | Моему сыну 12 лет. La persona en dativo.
+        ⇒ Моему сыну 12 лет. Человек стоит в дательном.
+   ru ¿dativo? #351 | ¿Qué preposición de dativo se usa para ir a ver a una PERSONA?
+        ⇒ Какой предлог дательного падежа используется, чтобы навестить ЧЕЛОВЕКА?
+   ru ¿dativo? #373 | Я им пишу (sin prep) vs Я с ним говорю (con prep). Igual en genitivo, dativo y acusativo.
+        ⇒ Я им пишу (без предлога) vs Я с ним говорю (с предлогом). Так же в родительном, дательном и винительном.
+   ru ¿dativo? #904 | Masc.: +у. La persona que gusta va en dativo.
+        ⇒ М.р.: +у. Человек, который нравится, стоит в дательном.
+== ru «dativo»: fuentes 73 · con término esperado 66 · sin él 7
+   ar ¿dativo? #53 | Ej 10 · Forma dativa de pronombres
+        ⇒ تمرين 10 · صيغة الضمائر في الإهدائي
+   ar ¿dativo? #114 | Ej 3 · к / по + dativo singular
+        ⇒ تمرين 3 · к / по + الإهدائي المفرد
+   ar ¿dativo? #220 | Nominativo, genitivo, dativo, acusativo, instrumental y preposicional.
+        ⇒ الاسمي، الإضافي، الإهدائي، المفعولي، الأدواتي والجاري.
+   ar ¿dativo? #225 | Dativo
+        ⇒ الإهدائي
+   ar ¿dativo? #331 | Я дарю подарок брату — el destinatario va en dativo.
+        ⇒ Я дарю подарок брату — المتلقّي يأتي في الإهدائي.
+   ar ¿dativo? #333 | Моему сыну 12 лет. La persona en dativo.
+        ⇒ Моему сыну 12 лет. الشخص في الإهدائي.
+== ar «dativo»: fuentes 73 · con término esperado 4 · sin él 69
+   ru ¿acusativo? #100 | Ej 1 · Sustantivos en acusativo
+        ⇒ Упр. 1 · Существительные в винительном
+   ru ¿acusativo? #300 | En acusativo, ¿qué le pasa a un masculino INANIMADO?
+        ⇒ Что происходит с существительным мужского рода НЕОДУШЕВЛ. в винительном падеже?
+   ru ¿acusativo? #306 | En acusativo, ¿qué le pasa a un masculino ANIMADO?
+        ⇒ Что происходит с существительным мужского рода ОДУШЕВЛ. в винительном падеже?
+   ru ¿acusativo? #316 | ¿Qué terminación de plural acusativo lleva "врач"?
+        ⇒ Какое окончание мн. ч. винительного падежа у "врач"?
+   ru ¿acusativo? #373 | Я им пишу (sin prep) vs Я с ним говорю (con prep). Igual en genitivo, dativo y acusativo.
+        ⇒ Я им пишу (без предлога) vs Я с ним говорю (с предлогом). Так же в родительном, дательном и винительном.
+== ru «acusativo»: fuentes 55 · con término esperado 50 · sin él 5
+   ar ¿acusativo? #100 | Ej 1 · Sustantivos en acusativo
+        ⇒ تمرين 1 · الأسماء في المفعولي
+   ar ¿acusativo? #168 | Dirección: в/на + acusativo (Куда?)
+        ⇒ الاتجاه: в/на + المفعولي (Куда?)
+   ar ¿acusativo? #220 | Nominativo, genitivo, dativo, acusativo, instrumental y preposicional.
+        ⇒ الاسمي، الإضافي، الإهدائي، المفعولي، الأدواتي والجاري.
+   ar ¿acusativo? #223 | Acusativo
+        ⇒ المفعولي
+   ar ¿acusativo? #234 | Куда? = movimiento → acusativo con в/на.
+        ⇒ Куда? = حركة → المفعولي مع в/на.
+   ar ¿acusativo? #236 | Hay movimiento (иду) → acusativo. Compáralo con "Я работаю на заводе" (preposicional).
+        ⇒ هناك حركة (иду) → المفعولي. قارن مع "Я работаю на заводе" (الجاري).
+== ar «acusativo»: fuentes 55 · con término esperado 1 · sin él 54
+   ru ¿instrumental? #180 | Profesiones y verbos con instrumental
+        ⇒ Профессии и глаголы с творительным
+   ru ¿instrumental? #369 | ¿Qué verbos rigen instrumental además de быть?
+        ⇒ Какие глаголы требуют творительного падежа, кроме быть?
+   ru ¿instrumental? #370 | Los 7 verbos clave del instrumental.
+        ⇒ 7 ключевых глаголов творительного падежа.
+   ru ¿instrumental? #1129 | Tiempo: ambos en instrumental. день → днём, ночь → ночью.
+        ⇒ Время: оба в творительном. день → днём, ночь → ночью.
+   ru ¿instrumental? #1132 | Tiempo: ambos en instrumental.
+        ⇒ Время: оба в творительном.
+== ru «instrumental»: fuentes 36 · con término esperado 31 · sin él 5
+   ar ¿instrumental? #125 | Ej 4 · с + instrumental (en lugar de adverbio)
+        ⇒ تمرين 4 · с + الأدواتي (بدل الظرف)
+   ar ¿instrumental? #178 | Compañía: с + instrumental
+        ⇒ المرافقة: с + الأدواتي
+   ar ¿instrumental? #180 | Profesiones y verbos con instrumental
+        ⇒ المهن والأفعال مع الأدواتي
+   ar ¿instrumental? #220 | Nominativo, genitivo, dativo, acusativo, instrumental y preposicional.
+        ⇒ الاسمي، الإضافي، الإهدائي، المفعولي، الأدواتي والجاري.
+   ar ¿instrumental? #229 | Instrumental
+        ⇒ الأدواتي
+   ar ¿instrumental? #244 | зимой, летом, утром, ночью → instrumental (Когда?).
+        ⇒ зимой, летом, утром, ночью → الأدواتي (Когда?).
+== ar «instrumental»: fuentes 36 · con término esperado 3 · sin él 33
+   ru ¿preposicional? #86 | Ej 1 · Sustantivos en preposicional
+        ⇒ Упр. 1 · Существительные в предложном
+   ru ¿preposicional? #245 | "Я говорю о фильме" — ¿qué función del preposicional es?
+        ⇒ "Я говорю о фильме" — какое это значение предложного?
+   ru ¿preposicional? #250 | El tema sobre el que se habla/piensa/pregunta va en preposicional con о.
+        ⇒ Тема, о которой говорят/думают/спрашивают, стоит в предложном с о.
+   ru ¿preposicional? #263 | "Я играю на гитаре" — ¿qué función del preposicional?
+        ⇒ "Я играю на гитаре" — какое это значение предложного?
+   ru ¿preposicional? #268 | Los instrumentos musicales van en PREPOSICIONAL con на, no en instrumental.
+        ⇒ Музыкальные инструменты стоят в ПРЕДЛОЖНОМ с на, а не в творительном.
+   ru ¿preposicional? #269 | ¿Qué palabra musical es INVARIABLE en preposicional?
+        ⇒ Какое музыкальное слово НЕИЗМЕНЯЕМО в предложном?
+== ru «preposicional»: fuentes 51 · con término esperado 44 · sin él 7
+   ar ¿preposicional? #86 | Ej 1 · Sustantivos en preposicional
+        ⇒ تمرين 1 · الأسماء في الجاري
+   ar ¿preposicional? #220 | Nominativo, genitivo, dativo, acusativo, instrumental y preposicional.
+        ⇒ الاسمي، الإضافي، الإهدائي، المفعولي، الأدواتي والجاري.
+   ar ¿preposicional? #224 | Preposicional
+        ⇒ الجاري
+   ar ¿preposicional? #232 | Где? = ubicación estática → preposicional con в/на.
+        ⇒ Где? = موقع ثابت → الجاري مع в/на.
+   ar ¿preposicional? #236 | Hay movimiento (иду) → acusativo. Compáralo con "Я работаю на заводе" (preposicional).
+        ⇒ هناك حركة (иду) → المفعولي. قارن مع "Я работаю на заводе" (الجاري).
+   ar ¿preposicional? #240 | в январе, в мае, в декабре → preposicional (Когда?).
+        ⇒ в январе, в мае, в декабре → الجاري (Когда?).
+== ar «preposicional»: fuentes 51 · con término esperado 3 · sin él 48
+   ru ¿sustantivo? #12 | Ej 12 · Combina posesivo + adjetivo + sustantivo
+        ⇒ Упр. 12 · Сочетай притяжательное + прилагательное + сущ.
+   ru ¿sustantivo? #26 | Ej 14 · Posesivo + sustantivo (masc./neutro)
+        ⇒ Упр. 14 · Притяжательное + сущ. (м.р./ср.р.)
+   ru ¿sustantivo? #27 | Ej 15 · Posesivo + sustantivo (femenino)
+        ⇒ Упр. 15 · Притяжательное + сущ. (ж.р.)
+   ru ¿sustantivo? #28 | Ej 16 · Posesivo + sustantivo (plural)
+        ⇒ Упр. 16 · Притяжательное + сущ. (мн. ч.)
+   ru ¿sustantivo? #38 | Ej 10 · Posesivo + sustantivo (1)
+        ⇒ Упр. 10 · Притяжательное + сущ. (1)
+   ru ¿sustantivo? #39 | Ej 11 · Posesivo + sustantivo (2)
+        ⇒ Упр. 11 · Притяжательное + сущ. (2)
+== ru «sustantivo»: fuentes 49 · con término esperado 14 · sin él 35
+   ar ¿sustantivo? #77 | Ej 8 · У + sustantivo + нет + sustantivo
+        ⇒ تمرين 8 · У + اسم + нет + اسم
+   ar ¿sustantivo? #96 | Ej 12 · Этот + sustantivo
+        ⇒ تمرين 12 · Этот + اسم
+   ar ¿sustantivo? #108 | Ej 10 · Posesivo + sustantivo plural
+        ⇒ تمرين 10 · ضمير الملكية + اسم جمع
+   ar ¿sustantivo? #109 | Ej 11 · Этот + sustantivo
+        ⇒ تمرين 11 · Этот + اسم
+   ar ¿sustantivo? #118 | Ej 9 · Posesivo + sustantivo plural
+        ⇒ تمرين 9 · ضمير الملكية + اسم جمع
+   ar ¿sustantivo? #135 | Ej 4 · У + sustantivo + нет/много + sustantivo
+        ⇒ تمرين 4 · У + اسم + нет/много + اسم
+== ar «sustantivo»: fuentes 49 · con término esperado 37 · sin él 12
+== ru «adjetivo»: fuentes 19 · con término esperado 19 · sin él 0
+   ar ¿adjetivo? #111 | Ej 13 · Plural con adjetivos
+        ⇒ تمرين 13 · الجمع مع الصفات
+   ar ¿adjetivo? #130 | Ej 11 · Tiempo con adjetivos
+        ⇒ تمرين 11 · الزمن مع الصفات
+   ar ¿adjetivo? #141 | Ej 11 · Plural con adjetivos
+        ⇒ تمرين 11 · الجمع مع الصفات
+   ar ¿adjetivo? #154 | Adjetivos y concordancia
+        ⇒ الصفات والمطابقة
+   ar ¿adjetivo? #200 | Adjetivos
+        ⇒ الصفات
+   ar ¿adjetivo? #208 | Adjetivos y tiempo
+        ⇒ الصفات والزمن
+== ar «adjetivo»: fuentes 19 · con término esperado 11 · sin él 8
+== ru «pronombre»: fuentes 23 · con término esperado 23 · sin él 0
+   ar ¿pronombre? #75 | Ej 6 · У + pronombre
+        ⇒ تمرين 6 · У + ضمير
+   ar ¿pronombre? #189 | У + pronombre / sustantivo
+        ⇒ У + ضمير / اسم
+   ar ¿pronombre? #1800 | Masc. pronombre con prep.: ним. Masc.: моим + домом.
+        ⇒ ضمير مذكر مع حرف جر: ним. مذكر: моим + домом.
+== ar «pronombre»: fuentes 23 · con término esperado 20 · sin él 3
+== ru «animado»: fuentes 142 · con término esperado 142 · sin él 0
+   ar ¿animado? #3 | Ej 3 · ¿Animado o inanimado?
+        ⇒ تمرين 3 · حيّ أم غير حي؟
+   ar ¿animado? #29 | Ej 1 · Objeto directo (femenino e inanimado)
+        ⇒ تمرين 1 · المفعول به المباشر (مؤنث وغير حي)
+   ar ¿animado? #30 | Ej 2 · Animado (persona o animal)
+        ⇒ تمرين 2 · حيّ (شخص أو حيوان)
+   ar ¿animado? #35 | Ej 7 · Plural animado
+        ⇒ تمرين 7 · جمع الحي
+   ar ¿animado? #106 | Ej 8 · Femenino plural animado
+        ⇒ تمرين 8 · جمع المؤنث الحي
+   ar ¿animado? #150 | Animado e inanimado
+        ⇒ الحي وغير الحي
+== ar «animado»: fuentes 142 · con término esperado 0 · sin él 142
+== ru «posesivo»: fuentes 35 · con término esperado 35 · sin él 0
+   ar ¿posesivo? #165 | Posesivo + sustantivo
+        ⇒ ملكية + اسم
+   ar ¿posesivo? #195 | Repaso: posesivo + sustantivo
+        ⇒ مراجعة: ملكية + اسم
+   ar ¿posesivo? #1756 | Masc. posesivo invariable + Fem. -а → -ой.
+        ⇒ ضمير ملكية مذكر ثابت لا يتغير + مؤنث -а → -ой.
+   ar ¿posesivo? #1978 | Dat. (edad). ой→ому + е. ⚠️ Masc. en -а: posesivo masc.
+        ⇒ الإهدائي (العمر). ой→ому + е. ⚠️ مذكر في -а: ضمير ملكية مذكر.
+== ar «posesivo»: fuentes 35 · con término esperado 31 · sin él 4
+== ru «plural»: fuentes 366 · con término esperado 366 · sin él 0
+   ar ¿plural? #28 | Ej 16 · Posesivo + sustantivo (plural)
+        ⇒ تمرين 16 · ضمير الملكية + الاسم (جمع)
+   ar ¿plural? #35 | Ej 7 · Plural animado
+        ⇒ تمرين 7 · جمع الحي
+   ar ¿plural? #37 | Ej 9 · Mixto (singular y plural)
+        ⇒ تمرين 9 · مختلط (مفرد وجمع)
+   ar ¿plural? #95 | Ej 11 · Posesivo + sustantivo (plural)
+        ⇒ تمرين 11 · ضمير الملكية + الاسم (جمع)
+   ar ¿plural? #106 | Ej 8 · Femenino plural animado
+        ⇒ تمرين 8 · جمع المؤنث الحي
+   ar ¿plural? #108 | Ej 10 · Posesivo + sustantivo plural
+        ⇒ تمرين 10 · ضمير الملكية + اسم جمع
+== ar «plural»: fuentes 366 · con término esperado 75 · sin él 291
+== ru «acento»: fuentes 45 · con término esperado 45 · sin él 0
+   ar ¿acento? #473 | Tras к → и. Acento al final.
+        ⇒ بعد к → и. تشديد على آخر الكلمة.
+   ar ¿acento? #489 | -мя → -мена, acento final.
+        ⇒ -мя → -мена، تشديد على آخر الكلمة.
+   ar ¿acento? #534 | трамвай masculino → наш (sin acento).
+        ⇒ трамвай مذكر → наш (بدون تشديد).
+   ar ¿acento? #667 | ⚠️ Acento fijo: поезде (no поезде).
+        ⇒ ⚠️ تشديد ثابت: поезде (لا поезде).
+   ar ¿acento? #680 | -я → -ях, acento al final.
+        ⇒ -я → -ях، تشديد على آخر الكلمة.
+   ar ¿acento? #690 | + ах, acento al final.
+        ⇒ + ах، تشديد على آخر الكلمة.
+== ar «acento»: fuentes 45 · con término esperado 19 · sin él 26
+   ru ¿preposición? #21 | Ej 9 · Preposicional plural
+        ⇒ Упр. 9 · Предложный мн. ч.
+   ru ¿preposición? #86 | Ej 1 · Sustantivos en preposicional
+        ⇒ Упр. 1 · Существительные в предложном
+   ru ¿preposición? #92 | Ej 8 · Preposicional plural
+        ⇒ Упр. 8 · Предложный мн. ч.
+   ru ¿preposición? #164 | Plural preposicional
+        ⇒ Предложный мн. ч.
+   ru ¿preposición? #220 | Nominativo, genitivo, dativo, acusativo, instrumental y preposicional.
+        ⇒ Именительный, родительный, дательный, винительный, творительный и предложный.
+   ru ¿preposición? #224 | Preposicional
+        ⇒ Предложный
+== ru «preposición»: fuentes 131 · con término esperado 84 · sin él 47
+   ar ¿preposición? #21 | Ej 9 · Preposicional plural
+        ⇒ تمرين 9 · الجمع في الحالة الجارّة
+   ar ¿preposición? #45 | Ej 2 · Preposiciones по / к
+        ⇒ تمرين 2 · حرفا الجر по / к
+   ar ¿preposición? #52 | Ej 9 · Preposiciones по / к
+        ⇒ تمرين 9 · حرفا الجر по / к
+   ar ¿preposición? #86 | Ej 1 · Sustantivos en preposicional
+        ⇒ تمرين 1 · الأسماء في الجاري
+   ar ¿preposición? #92 | Ej 8 · Preposicional plural
+        ⇒ تمرين 8 · الجمع في الحالة الجارّة
+   ar ¿preposición? #164 | Plural preposicional
+        ⇒ الجمع في الحالة الجارّة
+== ar «preposición»: fuentes 131 · con término esperado 20 · sin él 111
+   ru ¿género? #1 | Ej 1 · Clasifica por género
+        ⇒ Упр. 1 · Распредели по роду
+   ru ¿género? #148 | Género: masculino, femenino y neutro
+        ⇒ Род: мужской, женский и средний
+   ru ¿género? #524 | его invariable, no cambia con el género.
+        ⇒ его неизменяемое, не меняется по родам.
+== ru «género»: fuentes 3 · con término esperado 0 · sin él 3
+== ar «género»: fuentes 3 · con término esperado 3 · sin él 0
+-- ru formas de «casos»: дательный×51 · родительный×48 · предложный×42 · винительный×39 · творительный×23 · именительный×18 · родительный падеж×1 · дательный падеж×1
+-- ru formas de «падеж»: 
+-- ar formas de «الحالة»: الحالة التي×20 · الحالة الجارّة×3 · الحالة الإهدائية×3 · الحالة الجسدية×2 · الحالة الأدواتية×1 · حالة إعرابية×1 · حالة هي×1 · حالة تقع×1 · الحالة النفسية×1 · حالة خاصة×1
+-- ar formas de «stress»: تشديد×26 · التشديد×17 · والتشديد×2
+-- ru formas de «stress»: ударение×37 · ударением×9 · ударения×4
+fin

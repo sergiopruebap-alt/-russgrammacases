@@ -1,0 +1,65 @@
+guide:
+  es · Guía
+  en · Guide
+  ru · Справка
+  ar · الدليل
+lvlN:
+  es · Nivel {0}
+  en · Level {0}
+  ru · Уровень {0}
+  ar · المستوى {0}
+nextUp:
+  es · Siguiente
+  en · Next
+  ru · Далее
+  ar · التالي
+goOn:
+  es · ¡Continuar!
+  en · Continue!
+  ru · Продолжить!
+  ar · تابع!
+starsL:
+  es · Estrellas
+  en · Stars
+  ru · Звёзды
+  ar · نجوم
+streakL:
+  es · Racha
+  en · Streak
+  ru · Серия
+  ar · سلسلة
+failsL:
+  es · Fallos por corregir
+  en · Misses to fix
+  ru · Ошибки к исправлению
+  ar · أخطاء للتصحيح
+levels:
+  es · Niveles
+  en · Levels
+  ru · Уровни
+  ar · المستويات
+howT:
+  es · El camino tiene tronco (fundamentos), ramas (un caso cada una) y copa (repaso mixto). Para superar una lección: ≥80 % de los ítems aprendidos y ≥80 % de aciertos; un ítem queda aprendido en cuanto lo aciertas una vez. Un ítem sube de caja cuando lo aciertas después de dejar pasar tiempo (7 min → 1 día → 3 días → 7 días); un fallo lo baja. La caja 4 (consolidado) exige escribir. El icono de cada lección indica el tipo de ejercicio; los mismos tipos se repiten en todos los casos: esa es la espiral. Los repasos entran solos en tus sesiones. Al completar un nivel se desbloquea el siguiente: no hace falta elegirlo.
+  en · The path has a trunk (fundamentals), branches (one case each) and a crown (mixed review). To pass a lesson: ≥80 % of its items learned and ≥80 % accuracy; an item counts as learned as soon as you get it right once. An item moves up a box when you get it right after letting time pass (7 min → 1 day → 3 days → 7 days); a miss moves it down. Box 4 (consolidated) requires typing. Each lesson’s icon shows the exercise type; the same types repeat in every case: that is the spiral. Reviews join your sessions on their own. Completing a level unlocks the next one; there is nothing to choose.
+  ru · У пути есть ствол (основы), ветви (по одному падежу) и крона (смешанное повторение). Чтобы пройти урок: ≥80 % заданий выучено и ≥80 % верных; задание считается выученным после первого верного ответа. Задание поднимается на ящик выше, если ответ верен после паузы (7 мин → 1 день → 3 дня → 7 дней); ошибка опускает его. Ящик 4 (закреплено) требует ввода. Значок урока показывает тип задания; одни и те же типы повторяются в каждом падеже — это и есть спираль. Повторения сами входят в ваши занятия. Пройдя уровень, вы открываете следующий: выбирать ничего не нужно.
+  ar · للمسار جذع (الأساسات) وفروع (حالة في كل فرع) وتاج (مراجعة مختلطة). لاجتياز درس: ≥80 % من عناصره متعلَّمة و≥80 % دقة؛ ويُعدّ العنصر متعلَّمًا من أول إجابة صحيحة. يرتقي العنصر صندوقًا إذا أجبت صحيحًا بعد مرور الوقت (7 دقائق ← يوم ← 3 أيام ← 7 أيام)، والخطأ ينزله. الصندوق 4 (مثبَّت) يتطلب الكتابة. يبيّن رمز كل درس نوع التدريب؛ وتتكرر الأنواع نفسها في كل حالة: هذه هي اللولبية. تدخل المراجعات تلقائيًا في جلساتك. بإكمال المستوى يُفتح الذي يليه؛ لا حاجة لاختياره.
+hTitle:
+  es · Camino del nivel
+  en · Level path
+  ru · Путь уровня
+  ar · مسار المستوى
+brkHowT:
+  es · Cómo vas
+  en · How you are doing
+  ru · Как идёт прогресс
+  ar · كيف يسير تقدّمك
+dueT:
+  es · Repasos hoy
+  en · Reviews due
+  ru · Повторов
+  ar · مراجعات اليوم
+brkLessons:
+  es · {0} de {1} lecciones superadas
+  en · {0} of {1} lessons passed
+  ru · Пройдено уроков: {0} из {1}
+  ar · الدروس المجتازة {0} من {1}

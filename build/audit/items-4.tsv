@@ -1,0 +1,280 @@
+A1INS[7].0	ESCRIBIR	Я люблю играть с ___ (ты).	тобой	ты  ✗  тебе  ✗  тебя	ты → тобой (instrumental).	A1INS[7] «Ej 8 · Pronombres personales»
+A1INS[7].1	ESCRIBIR	Наш сын не хочет жить с ___ (мы).	нами	мы  ✗  нам  ✗  нас	мы → нами.	A1INS[7] «Ej 8 · Pronombres personales»
+A1INS[7].2	ESCRIBIR	Это театр. Перед ___ (он) есть музей.	ним	он  ✗  его  ✗  нему	он → им → ним (tras preposición).	A1INS[7] «Ej 8 · Pronombres personales»
+A1INS[7].3	ESCRIBIR	Это моя подруга. Я учусь с ___ (она) в школе.	ней	она  ✗  её  ✗  ей	она → ей → ней (tras preposición).	A1INS[7] «Ej 8 · Pronombres personales»
+A1INS[7].4	ESCRIBIR	Ты хочешь работать со ___ (я)?	мной	я  ✗  мне  ✗  меня	я → мной → мной (tras "со"). ⚠️ Acento.	A1INS[7] «Ej 8 · Pronombres personales»
+A1INS[7].5	ESCRIBIR	Мы идём на выставку с ___ (вы).	вами	вы  ✗  вам  ✗  вас	вы → вами.	A1INS[7] «Ej 8 · Pronombres personales»
+A1INS[7].6	ESCRIBIR	Вот мои друзья. Я часто ужинаю с ___ (они).	ними	они  ✗  их  ✗  им	они → ими → ними (tras preposición).	A1INS[7] «Ej 8 · Pronombres personales»
+A1INS[7].7	ESCRIBIR	Это моя ложка. Я ___ (она) ем.	ей	она  ✗  её  ✗  ней	она → ей (sin preposición).	A1INS[7] «Ej 8 · Pronombres personales»
+A1INS[7].8	ESCRIBIR	Это его карандаш. Он ___ (он) рисует.	им	он  ✗  его  ✗  ним	он → им (sin preposición).	A1INS[7] «Ej 8 · Pronombres personales»
+A1INS[7].9	ESCRIBIR	Это наши ручки. Мы ___ (они) пишем.	ими	они  ✗  их  ✗  им	они → ими (sin preposición).	A1INS[7] «Ej 8 · Pronombres personales»
+A1INS[8].0	OPCIONES	Он рисует ___ карандашом.	(sin с)	с  ✗  со  ✗  за	Instrumento (uso el lápiz): SIN preposición.	A1INS[8] «Ej 9 · ¿Lleva "с" o no?»
+A1INS[8].1	OPCIONES	Отец играет ___ сыном.	с	со  ✗  за  ✗  по	Compañía (juega con el hijo): CON с.	A1INS[8] «Ej 9 · ¿Lleva "с" o no?»
+A1INS[8].2	OPCIONES	Мы переводим текст ___ словарём.	(sin с)	с  ✗  со  ✗  со с	Instrumento (uso el diccionario): SIN preposición.	A1INS[8] «Ej 9 · ¿Lleva "с" o no?»
+A1INS[8].3	OPCIONES	Я редко разговариваю ___ сестрой.	с	со  ✗  за  ✗  (sin с)	Compañía: CON с.	A1INS[8] «Ej 9 · ¿Lleva "с" o no?»
+A1INS[8].4	OPCIONES	Рядом ___ аптекой есть магазин.	с	со  ✗  за  ✗  (sin с)	"рядом с" = locución fija.	A1INS[8] «Ej 9 · ¿Lleva "с" o no?»
+A1INS[8].5	OPCIONES	Мальчик пишет упражнение ___ ручкой.	(sin с)	с  ✗  со  ✗  за	Instrumento: SIN preposición.	A1INS[8] «Ej 9 · ¿Lleva "с" o no?»
+A1INS[8].6	OPCIONES	Она очень любит кофе ___ молоком.	с	со  ✗  за  ✗  (sin с)	"con leche" = compañía/ingredientes: CON с.	A1INS[8] «Ej 9 · ¿Lleva "с" o no?»
+A1INS[8].7	OPCIONES	Они едут в Москву ___ осенью.	(sin с)	с  ✗  со  ✗  за	"en otoño" = tiempo: SIN preposición.	A1INS[8] «Ej 9 · ¿Lleva "с" o no?»
+A1INS[8].8	OPCIONES	Наша дочь хочет быть ___ врачом.	(sin с)	с  ✗  со  ✗  за	Profesión: SIN preposición.	A1INS[8] «Ej 9 · ¿Lleva "с" o no?»
+A1INS[8].9	OPCIONES	Мы едим рис ___ вилкой.	(sin с)	с  ✗  со  ✗  за	Instrumento: SIN preposición.	A1INS[8] «Ej 9 · ¿Lleva "с" o no?»
+A1INS[9].0	CONSTRUIR PREGUNTA	Мы едим суп ложкой. (con qué)	Чем вы едите суп?	С чем вы едите?  ✗  Что вы едите?  ✗  Как вы едите?	Instrumento → Чем?	A1INS[9] «Ej 10 · Construye la pregunta»
+A1INS[9].1	CONSTRUIR PREGUNTA	Она была в России зимой. (cuándo)	Когда она была в России?	Где она была?  ✗  Что она была?  ✗  Как она была?	Tiempo → Когда?	A1INS[9] «Ej 10 · Construye la pregunta»
+A1INS[9].2	CONSTRUIR PREGUNTA	Я иду в кино с другом. (con quién)	С кем ты идёшь в кино?	Кто идёт?  ✗  Где идёт?  ✗  Что идёт?	Compañía → С кем?	A1INS[9] «Ej 10 · Construye la pregunta»
+A1INS[9].3	CONSTRUIR PREGUNTA	Сумка лежит за шкафом. (dónde)	Где лежит сумка?	Что лежит?  ✗  Как лежит?  ✗  Когда лежит?	Lugar → Где?	A1INS[9] «Ej 10 · Construye la pregunta»
+A1INS[9].4	CONSTRUIR PREGUNTA	Он пьёт чай с печеньем. (con qué)	С чем он пьёт чай?	Чем он пьёт?  ✗  Что он пьёт?  ✗  Как он пьёт?	Compañía → С чем?	A1INS[9] «Ej 10 · Construye la pregunta»
+A1INS[9].5	CONSTRUIR PREGUNTA	Я хочу быть инженером. (qué profesión)	Кем ты хочешь быть?	Что ты хочешь быть?  ✗  Где ты хочешь быть?  ✗  Как ты хочешь быть?	Profesión → Кем?	A1INS[9] «Ej 10 · Construye la pregunta»
+A1INS[9].6	CONSTRUIR PREGUNTA	Стул стоит под столом. (dónde)	Где стоит стул?	Что стоит?  ✗  Как стоит?  ✗  Когда стоит?	Lugar → Где?	A1INS[9] «Ej 10 · Construye la pregunta»
+A1INS[9].7	CONSTRUIR PREGUNTA	Он бегает в парке утром. (cuándo)	Когда он бегает в парке?	Где он бегает?  ✗  Что он бегает?  ✗  Как он бегает?	Tiempo → Когда?	A1INS[9] «Ej 10 · Construye la pregunta»
+A1INS[9].8	CONSTRUIR PREGUNTA	Я чищу зубы щёткой. (con qué)	Чем ты чистишь зубы?	С чем ты чистишь?  ✗  Что ты чистишь?  ✗  Как ты чистишь?	Instrumento → Чем?	A1INS[9] «Ej 10 · Construye la pregunta»
+A1INS[10].0	ESCRIBIR	Я смотрю телевизор с ___ (моя подруга).	моей подругой	мою подругу  ✗  моего подругу	Fem.: моя → моей + подругой.	A1INS[10] «Ej 11 · Posesivo + sustantivo (1)»
+A1INS[10].1	ESCRIBIR	Почему ты пишешь ___ (моя ручка).	моей ручкой	мою ручку  ✗  моего ручку	Fem.: моя → моей + ручкой. ⚠️ Instrumento SIN с.	A1INS[10] «Ej 11 · Posesivo + sustantivo (1)»
+A1INS[10].2	ESCRIBIR	Ваши дети играют с ___ (мои дочери).	моими дочерьми	моих дочерей  ✗  моим дочерям  ✗  мои дочери	Fem. plural irregular: мои → моими + дочерьми.	A1INS[10] «Ej 11 · Posesivo + sustantivo (1)»
+A1INS[10].3	ESCRIBIR	Под ___ (моя кровать) лежит чемодан.	моей кроватью	мою кровать  ✗  моего кровать	Fem. -ь: моя → моей + кроватью.	A1INS[10] «Ej 11 · Posesivo + sustantivo (1)»
+A1INS[10].4	ESCRIBIR	Я часто разговариваю с ___ (мой отец).	моим отцом	мой отцом  ✗  моего отца  ✗  моём отце	Masc. irregular: мой → моим + отцом.	A1INS[10] «Ej 11 · Posesivo + sustantivo (1)»
+A1INS[10].5	ESCRIBIR	За ___ (мой дом) есть гараж.	моим домом	мой домом  ✗  моего дома  ✗  моём доме	Masc.: мой → моим + домом.	A1INS[10] «Ej 11 · Posesivo + sustantivo (1)»
+A1INS[10].6	ESCRIBIR	Художник рисует ___ (мои карандаши).	моими карандашами	моих карандашей  ✗  моим карандашам  ✗  мои карандаши	Plural: мои → моими + карандашами. ⚠️ SIN с (instrumento).	A1INS[10] «Ej 11 · Posesivo + sustantivo (1)»
+A1INS[10].7	ESCRIBIR	Она идёт в театр с ___ (мой брат).	моим братом	мой братом  ✗  моего брата  ✗  моём брате	Masc.: мой → моим + братом.	A1INS[10] «Ej 11 · Posesivo + sustantivo (1)»
+A1INS[10].8	ESCRIBIR	Рядом с ___ (моя фирма) есть станция метро.	моей фирмой	мою фирму  ✗  моего фирму	Fem.: моя → моей + фирмой.	A1INS[10] «Ej 11 · Posesivo + sustantivo (1)»
+A1INS[10].9	ESCRIBIR	Перед ___ (мой концерт) будет конференция.	моим концертом	мой концертом  ✗  моего концерта  ✗  моём концерте	Masc.: мой → моим + концертом.	A1INS[10] «Ej 11 · Posesivo + sustantivo (1)»
+A1INS[11].0	ESCRIBIR	Ты часто говоришь с ___ (твоя мать)?	твоей матерью	твою матерь  ✗  твоего матерь	Fem. irregular: твоя → твоей + матерью.	A1INS[11] «Ej 12 · Posesivo + sustantivo (2)»
+A1INS[11].1	ESCRIBIR	Я не могу есть ___ (твоя вилка).	твоей вилкой	твою вилку  ✗  твоего вилку	Fem.: твоя → твоей + вилкой. ⚠️ SIN с (instrumento).	A1INS[11] «Ej 12 · Posesivo + sustantivo (2)»
+A1INS[11].2	ESCRIBIR	Рядом с ___ (твой магазин) будет киоск.	твоим магазином	твой магазином  ✗  твоего магазина  ✗  твоём магазине	Masc.: твой → твоим + магазином.	A1INS[11] «Ej 12 · Posesivo + sustantivo (2)»
+A1INS[11].3	ESCRIBIR	Мы хотим быть ___ (твои друзья).	твоими друзьями	твоих друзей  ✗  твоим друзьям  ✗  твои друзья	Plural irregular: твои → твоими + друзьями.	A1INS[11] «Ej 12 · Posesivo + sustantivo (2)»
+A1INS[11].4	ESCRIBIR	За ___ (твоё кресло) лежит рюкзак.	твоим креслом	твоё креслом  ✗  твоего кресла  ✗  твоём кресле	Neutro: твоё → твоим + креслом.	A1INS[11] «Ej 12 · Posesivo + sustantivo (2)»
+A1INS[11].5	ESCRIBIR	Перед ___ (твой спектакль) мы были в ресторане.	твоим спектаклем	твой спектаклем  ✗  твоего спектакля  ✗  твоём спектакле	Masc. -ь: твой → твоим + спектаклем.	A1INS[11] «Ej 12 · Posesivo + sustantivo (2)»
+A1INS[11].6	ESCRIBIR	Вчера я обедал с ___ (твои сыновья).	твоими сыновьями	твоих сыновей  ✗  твоим сыновьям  ✗  твои сыновья	Plural irregular: твои → твоими + сыновьями.	A1INS[11] «Ej 12 · Posesivo + sustantivo (2)»
+A1INS[11].7	ESCRIBIR	Можно играть с ___ (твоя собака)?	твоей собакой	твою собаку  ✗  твоего собаку	Fem.: твоя → твоей + собакой.	A1INS[11] «Ej 12 · Posesivo + sustantivo (2)»
+A1INS[11].8	ESCRIBIR	Он не хочет быть ___ (твой сосед).	твоим соседом	твой соседом  ✗  твоего соседа  ✗  твоём соседе	Masc.: твой → твоим + соседом.	A1INS[11] «Ej 12 · Posesivo + sustantivo (2)»
+A1INS[11].9	ESCRIBIR	Я бегаю в парке с ___ (твоя сестра).	твоей сестрой	твою сестру  ✗  твоего сестру	Fem. -а: твоя → твоей + сестрой.	A1INS[11] «Ej 12 · Posesivo + sustantivo (2)»
+A1INS[12].0	ESCRIBIR	Рядом с ___ (наш город) есть большое озеро.	нашим городом	наш городом  ✗  нашего города  ✗  нашем городе	Masc.: наш → нашим + городом.	A1INS[12] «Ej 13 · Posesivo + sustantivo (3)»
+A1INS[12].1	ESCRIBIR	Они хотят быть ___ (наши партнёры).	нашими партнёрами	наших партнёров  ✗  нашим партнёрам  ✗  наши партнёры	Plural: наши → нашими + партнёрами.	A1INS[12] «Ej 13 · Posesivo + sustantivo (3)»
+A1INS[12].2	ESCRIBIR	Ты говорил с ___ (наш преподаватель)?	нашим преподавателем	наш преподавателем  ✗  нашего преподавателя  ✗  нашем преподавателе	Masc. -ь: наш → нашим + преподавателем.	A1INS[12] «Ej 13 · Posesivo + sustantivo (3)»
+A1INS[12].3	ESCRIBIR	Вы любите макароны с ___ (наш соус)?	нашим соусом	наш соусом  ✗  нашего соуса  ✗  нашем соусе	Masc.: наш → нашим + соусом.	A1INS[12] «Ej 13 · Posesivo + sustantivo (3)»
+A1INS[12].4	ESCRIBIR	Под ___ (наш холодильник) очень грязно.	нашим холодильником	наш холодильником  ✗  нашего холодильника  ✗  нашем холодильнике	Masc.: наш → нашим + холодильником.	A1INS[12] «Ej 13 · Posesivo + sustantivo (3)»
+A1INS[12].5	ESCRIBIR	Мы гуляем в парке с ___ (наши дети).	нашими детьми	наших детей  ✗  нашим детям  ✗  наши дети	Plural irregular: наши → нашими + детьми.	A1INS[12] «Ej 13 · Posesivo + sustantivo (3)»
+A1INS[12].6	ESCRIBIR	Перед ___ (наша выставка) будет концерт.	нашей выставкой	нашу выставку  ✗  нашего выставку	Fem.: наша → нашей + выставкой.	A1INS[12] «Ej 13 · Posesivo + sustantivo (3)»
+A1INS[12].7	ESCRIBIR	За ___ (наше зеркало) есть сейф.	нашим зеркалом	наше зеркалом  ✗  нашего зеркала  ✗  нашем зеркале	Neutro: наше → нашим + зеркалом.	A1INS[12] «Ej 13 · Posesivo + sustantivo (3)»
+A1INS[12].8	ESCRIBIR	Ты можешь делать это ___ (наши инструменты).	нашими инструментами	наших инструментов  ✗  нашим инструментам  ✗  наши инструменты	Plural: наши → нашими + инструментами. ⚠️ SIN с (instrumento).	A1INS[12] «Ej 13 · Posesivo + sustantivo (3)»
+A1INS[12].9	ESCRIBIR	Он работает с ___ (наш дядя).	нашим дядей	наш дядей  ✗  нашего дядю  ✗  нашем дяде	Masc. en -я: наш → нашим + дядей.	A1INS[12] «Ej 13 · Posesivo + sustantivo (3)»
+A1INS[13].0	ESCRIBIR	Я давно не ужинал с ___ (ваш дедушка).	вашим дедушкой	ваш дедушкой  ✗  вашего дедушку  ✗  вашем дедушке	Masc. en -а: ваш → вашим + дедушкой.	A1INS[13] «Ej 14 · Posesivo + sustantivo (4)»
+A1INS[13].1	ESCRIBIR	Этот мужчина будет ___ (ваш гид).	вашим гидом	ваш гидом  ✗  вашего гида  ✗  вашем гиде	Masc.: ваш → вашим + гидом.	A1INS[13] «Ej 14 · Posesivo + sustantivo (4)»
+A1INS[13].2	ESCRIBIR	За ___ (ваша картина) белая стена.	вашей картиной	вашу картину  ✗  вашего картину	Fem.: ваша → вашей + картиной.	A1INS[13] «Ej 14 · Posesivo + sustantivo (4)»
+A1INS[13].3	ESCRIBIR	Мы уже говорили с ___ (ваш секретарь).	вашим секретарём	ваш секретарём  ✗  вашего секретаря  ✗  вашем секретаре	Masc. -ь: ваш → вашим + секретарём.	A1INS[13] «Ej 14 · Posesivo + sustantivo (4)»
+A1INS[13].4	ESCRIBIR	Моя машина стоит рядом с ___ (ваши мотоциклы).	вашими мотоциклами	ваших мотоциклов  ✗  вашим мотоциклам  ✗  ваши мотоциклы	Plural: ваши → вашими + мотоциклами.	A1INS[13] «Ej 14 · Posesivo + sustantivo (4)»
+A1INS[13].5	ESCRIBIR	Я люблю играть с ___ (ваша дочь).	вашей дочерью	вашу дочерю  ✗  вашего дочерю	Fem. irregular: ваша → вашей + дочерью.	A1INS[13] «Ej 14 · Posesivo + sustantivo (4)»
+A1INS[13].6	ESCRIBIR	Под ___ (ваша газета) лежит моя тетрадь.	вашей газетой	вашу газету  ✗  вашего газету	Fem.: ваша → вашей + газетой.	A1INS[13] «Ej 14 · Posesivo + sustantivo (4)»
+A1INS[13].7	ESCRIBIR	Они пишут ___ (ваши ручки).	вашими ручками	ваших ручек  ✗  вашим ручкам  ✗  ваши ручки	Fem. plural: ваши → вашими + ручками. ⚠️ SIN с (instrumento).	A1INS[13] «Ej 14 · Posesivo + sustantivo (4)»
+A1INS[13].8	ESCRIBIR	Я учусь в университете с ___ (ваш племянник).	вашим племянником	ваш племянником  ✗  вашего племянника  ✗  вашем племяннике	Masc.: ваш → вашим + племянником.	A1INS[13] «Ej 14 · Posesivo + sustantivo (4)»
+A1INS[13].9	ESCRIBIR	Эти люди были ___ (ваши переводчики).	вашими переводчиками	ваших переводчиков  ✗  вашим переводчикам  ✗  ваши переводчики	Plural: ваши → вашими + переводчиками.	A1INS[13] «Ej 14 · Posesivo + sustantivo (4)»
+A1INS[14].0	ESCRIBIR	Вы уже говорили с ___ (его врач)?	его врачом	её врачом  ✗  ему врачом  ✗  нем врачом	его invariable + Masc. -ч: врачом.	A1INS[14] «Ej 15 · Posesivo + sustantivo (5)»
+A1INS[14].1	ESCRIBIR	Она работает ___ (день и ночь).	днём и ночью	день и ночь  ✗  дня и ночи  ✗  дню и ночи	Tiempo: ambos en instrumental. день → днём, ночь → ночью.	A1INS[14] «Ej 15 · Posesivo + sustantivo (5)»
+A1INS[14].2	ESCRIBIR	Рядом с ___ (её школа) есть библиотека.	её школой	ей школой  ✗  неё школой  ✗  её школу	её invariable + Fem. -а → -ой.	A1INS[14] «Ej 15 · Posesivo + sustantivo (5)»
+A1INS[14].3	ESCRIBIR	В пятницу мы обедали с ___ (их юристы).	их юристами	их юристов  ✗  их юристам  ✗  их юристы	их invariable + plural +ами.	A1INS[14] «Ej 15 · Posesivo + sustantivo (5)»
+A1INS[14].4	ESCRIBIR	Он чистит зубы ___ (утро и вечер).	утром и вечером	утро и вечер  ✗  утра и вечера  ✗  утру и вечеру	Tiempo: ambos en instrumental.	A1INS[14] «Ej 15 · Posesivo + sustantivo (5)»
+A1INS[14].5	ESCRIBIR	Я не хочу разговаривать с ___ (вы).	вами	вы  ✗  вам  ✗  вас	вы → вами (instrumental).	A1INS[14] «Ej 15 · Posesivo + sustantivo (5)»
+A1INS[14].6	ESCRIBIR	Этот человек был ___ (её отец).	её отцом	ей отцом  ✗  неё отцом  ✗  её отца	её invariable + Masc. irregular: отцом.	A1INS[14] «Ej 15 · Posesivo + sustantivo (5)»
+A1INS[14].7	ESCRIBIR	Что ты хочешь делать с ___ (твой велосипед)?	твоим велосипедом	твой велосипедом  ✗  твоего велосипеда  ✗  твоём велосипеде	Masc.: твой → твоим + велосипедом.	A1INS[14] «Ej 15 · Posesivo + sustantivo (5)»
+A1INS[14].8	ESCRIBIR	Вы будете работать с ___ (мы).	нами	мы  ✗  нам  ✗  нас	мы → нами.	A1INS[14] «Ej 15 · Posesivo + sustantivo (5)»
+A1INS[14].9	ESCRIBIR	Это дети. Учитель говорит с ___ (их матери).	их матерями	их матерей  ✗  их матерях	их invariable + fem. plural irregular: матерями.	A1INS[14] «Ej 15 · Posesivo + sustantivo (5)»
+A1GEN[0].0	ESCRIBIR	Это машина ___ (брат).	брата	брат  ✗  брату  ✗  брате	Posesión: masc. cons.+а. Pregunta: Чья это машина?	A1GEN[0] «Ej 1 · Posesión (Чей? Чья? Чьё? Чьи?)»
+A1GEN[0].1	ESCRIBIR	Это ручка ___ (преподаватель).	преподавателя	преподаватель  ✗  преподавателю  ✗  преподавателе	Masc. -ь → я. Pregunta: Чья это ручка?	A1GEN[0] «Ej 1 · Posesión (Чей? Чья? Чьё? Чьи?)»
+A1GEN[0].2	ESCRIBIR	Это дом ___ (сестра).	сестры	сестра  ✗  сестру  ✗  сестре	Fem. -а → ы (acento final). Pregunta: Чей это дом?	A1GEN[0] «Ej 1 · Posesión (Чей? Чья? Чьё? Чьи?)»
+A1GEN[0].3	ESCRIBIR	Это велосипед ___ (мальчик).	мальчика	мальчик  ✗  мальчику  ✗  мальчике	Masc.: +а. Pregunta: Чей это велосипед?	A1GEN[0] «Ej 1 · Posesión (Чей? Чья? Чьё? Чьи?)»
+A1GEN[0].4	ESCRIBIR	Это документы ___ (секретарь).	секретаря	секретарь  ✗  секретарю  ✗  секретаре	Masc. -ь → я. Pregunta: Чьи это документы?	A1GEN[0] «Ej 1 · Posesión (Чей? Чья? Чьё? Чьи?)»
+A1GEN[0].5	ESCRIBIR	Это ресторан ___ (дядя).	дяди	дядя  ✗  дядю  ✗  дяде	Masc. en -я → и. Pregunta: Чей это ресторан?	A1GEN[0] «Ej 1 · Posesión (Чей? Чья? Чьё? Чьи?)»
+A1GEN[0].6	ESCRIBIR	Это часы ___ (дедушка).	дедушки	дедушка  ✗  дедушку  ✗  дедушке	Masc. en -а → и. Pregunta: Чьи это часы?	A1GEN[0] «Ej 1 · Posesión (Чей? Чья? Чьё? Чьи?)»
+A1GEN[0].7	ESCRIBIR	Это платье ___ (мать).	матери	мать  ✗  матерью	Irregular: мать → матери. Pregunta: Чьё это платье?	A1GEN[0] «Ej 1 · Posesión (Чей? Чья? Чьё? Чьи?)»
+A1GEN[0].8	ESCRIBIR	Это картина ___ (художник).	художника	художник  ✗  художнику  ✗  художнике	Masc.: +а. Pregunta: Чья это картина?	A1GEN[0] «Ej 1 · Posesión (Чей? Чья? Чьё? Чьи?)»
+A1GEN[0].9	ESCRIBIR	Это библиотека ___ (университет).	университета	университет  ✗  университету  ✗  университете	Masc.: +а. Pregunta: Чья это библиотека?	A1GEN[0] «Ej 1 · Posesión (Чей? Чья? Чьё? Чьи?)»
+A1GEN[0].10	ESCRIBIR	Это зеркало ___ (актриса).	актрисы	актриса  ✗  актрису  ✗  актрисе	Fem. -а → ы. Pregunta: Чьё это зеркало?	A1GEN[0] «Ej 1 · Posesión (Чей? Чья? Чьё? Чьи?)»
+A1GEN[0].11	ESCRIBIR	Это сапоги ___ (дочь).	дочери	дочь  ✗  дочерью	Irregular: дочь → дочери. Pregunta: Чьи это сапоги?	A1GEN[0] «Ej 1 · Posesión (Чей? Чья? Чьё? Чьи?)»
+A1GEN[1].0	ESCRIBIR	У меня нет ___ (ручка).	ручки	ручка  ✗  ручку  ✗  ручке	Fem. -а → и. Tras ч → и.	A1GEN[1] «Ej 2 · Ausencia (нет / не было / не будет)»
+A1GEN[1].1	ESCRIBIR	У него нет ___ (переводчик).	переводчика	переводчик  ✗  переводчику  ✗  переводчике	Masc.: +а.	A1GEN[1] «Ej 2 · Ausencia (нет / не было / не будет)»
+A1GEN[1].2	ESCRIBIR	У них не было ___ (лампа).	лампы	лампа  ✗  лампу  ✗  лампе	Fem. -а → ы.	A1GEN[1] «Ej 2 · Ausencia (нет / не было / не будет)»
+A1GEN[1].3	ESCRIBIR	У неё нет ___ (машина).	машины	машина  ✗  машину  ✗  машине	Fem. -а → ы.	A1GEN[1] «Ej 2 · Ausencia (нет / не было / не будет)»
+A1GEN[1].4	ESCRIBIR	В городе нет ___ (музей).	музея	музей  ✗  музею  ✗  музее	Masc. -й → я.	A1GEN[1] «Ej 2 · Ausencia (нет / не было / не будет)»
+A1GEN[1].5	ESCRIBIR	У вас не будет ___ (экзамен).	экзамена	экзамен  ✗  экзамену  ✗  экзамене	Masc.: +а.	A1GEN[1] «Ej 2 · Ausencia (нет / не было / не будет)»
+A1GEN[1].6	ESCRIBIR	У тебя нет ___ (словарь)?	словаря	словарь  ✗  словарю  ✗  словаре	Masc. -ь → я.	A1GEN[1] «Ej 2 · Ausencia (нет / не было / не будет)»
+A1GEN[1].7	ESCRIBIR	У них не было ___ (печенье).	печенья	печенье  ✗  печенью  ✗  печеньем	Neutro -е → я.	A1GEN[1] «Ej 2 · Ausencia (нет / не было / не будет)»
+A1GEN[1].8	ESCRIBIR	У неё не будет ___ (отпуск).	отпуска	отпуск  ✗  отпуску  ✗  отпуске	Masc.: +а.	A1GEN[1] «Ej 2 · Ausencia (нет / не было / не будет)»
+A1GEN[1].9	ESCRIBIR	У нас нет ___ (соль).	соли	соль  ✗  солью	Fem. -ь → и.	A1GEN[1] «Ej 2 · Ausencia (нет / не было / не будет)»
+A1GEN[2].0	ESCRIBIR	На столе стоит бутылка ___ (вино).	вина	вино  ✗  вину  ✗  вине	Neutro -о → а (acento final).	A1GEN[2] «Ej 3 · Cantidad (много / мало / сколько...)»
+A1GEN[2].1	ESCRIBIR	Я покупаю килограмм ___ (картошка).	картошки	картошка  ✗  картошку  ✗  картошке	Fem. -а → и. Tras ш → и.	A1GEN[2] «Ej 3 · Cantidad (много / мало / сколько...)»
+A1GEN[2].2	ESCRIBIR	Утром она пьёт чашку ___ (чай).	чая	чай  ✗  чаю  ✗  чае	Masc. -й → я.	A1GEN[2] «Ej 3 · Cantidad (много / мало / сколько...)»
+A1GEN[2].3	ESCRIBIR	Я ем много ___ (шоколад).	шоколада	шоколад  ✗  шоколаду  ✗  шоколаде	Masc.: +а.	A1GEN[2] «Ej 3 · Cantidad (много / мало / сколько...)»
+A1GEN[2].4	ESCRIBIR	У нас было немного ___ (лук).	лука	лук  ✗  луку  ✗  луке	Masc.: +а.	A1GEN[2] «Ej 3 · Cantidad (много / мало / сколько...)»
+A1GEN[2].5	ESCRIBIR	Я хочу килограмм ___ (сыр).	сыра	сыр  ✗  сыру  ✗  сыре	Masc.: +а.	A1GEN[2] «Ej 3 · Cantidad (много / мало / сколько...)»
+A1GEN[2].6	ESCRIBIR	У нас очень мало ___ (вода).	воды	вода  ✗  воду  ✗  воде	Fem. -а → ы (acento final).	A1GEN[2] «Ej 3 · Cantidad (много / мало / сколько...)»
+A1GEN[2].7	ESCRIBIR	Он пьёт стакан ___ (молоко) каждый день.	молока	молоко  ✗  молоку  ✗  молоке	Neutro -о → а.	A1GEN[2] «Ej 3 · Cantidad (много / мало / сколько...)»
+A1GEN[2].8	ESCRIBIR	На ужин я всегда ем тарелку ___ (суп).	супа	суп  ✗  супу  ✗  супе	Masc.: +а.	A1GEN[2] «Ej 3 · Cantidad (много / мало / сколько...)»
+A1GEN[2].9	ESCRIBIR	Сколько ___ (сахар) ты ешь?	сахара	сахар  ✗  сахару  ✗  сахаре	Masc.: +а.	A1GEN[2] «Ej 3 · Cantidad (много / мало / сколько...)»
+A1GEN[3].0	ESCRIBIR	В комнате есть 2 ___ (стол).	стола	стол  ✗  столов  ✗  столу	Num. en 2,3,4 → gen. SINGULAR.	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].1	ESCRIBIR	В комнате есть 3 ___ (стул).	стула	стул  ✗  стульев  ✗  стулу	Masc.: cons.+а.	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].2	ESCRIBIR	В комнате есть 7 ___ (диван).	диванов	диван  ✗  дивана  ✗  дивану	Num. en 5-9,0 → gen. PLURAL.	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].3	ESCRIBIR	У дедушки есть 3 ___ (внучка).	внучки	внучка  ✗  внучек  ✗  внучке	Fem. -а → и.	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].4	ESCRIBIR	У дедушки есть 5 ___ (внук).	внуков	внук  ✗  внука  ✗  внуку	Masc. plural: +ов.	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].5	ESCRIBIR	Мы работаем 2 ___ (час).	часа	час  ✗  часов  ✗  часу	Num. en 2 → gen. singular.	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].6	ESCRIBIR	Мы работаем 35 ___ (минута).	минут	минута  ✗  минуты  ✗  минуте	Fem. -а → ∅ (gen. plural).	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].7	ESCRIBIR	Она готовит 3 ___ (суп).	супа	суп  ✗  супов  ✗  супу	Masc.: +а (gen. sing. tras 3).	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].8	ESCRIBIR	Она готовит 2 ___ (салат).	салата	салат  ✗  салатов  ✗  салату	Masc.: +а (gen. sing. tras 2).	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].9	ESCRIBIR	Он отдыхает 2 ___ (год).	года	год  ✗  лет  ✗  году	Num. en 2 → gen. sing. ⚠️ Irregular acento.	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].10	ESCRIBIR	Он отдыхает 4 ___ (неделя).	недели	неделя  ✗  недель  ✗  неделе	Fem. -я → и (gen. sing. tras 4).	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].11	ESCRIBIR	В доме 5 ___ (квартира).	квартир	квартира  ✗  квартиры  ✗  квартире	Fem. -а → ∅ (gen. plural tras 5).	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].12	ESCRIBIR	В доме 1 ___ (спортзал).	спортзал	спортзала  ✗  спортзалу  ✗  спортзале	Num. en 1 → NOMINATIVO.	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].13	ESCRIBIR	В книге 14 ___ (рассказ).	рассказов	рассказ  ✗  рассказа  ✗  рассказу	Masc. plural: +ов.	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].14	ESCRIBIR	В книге 1 ___ (сказка).	сказка	сказки  ✗  сказке  ✗  сказку	Num. en 1 → NOMINATIVO.	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].15	ESCRIBIR	На полке 7 ___ (газета).	газет	газета  ✗  газеты  ✗  газете	Fem. -а → ∅ (gen. plural).	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].16	ESCRIBIR	На полке 3 ___ (книга).	книги	книга  ✗  книг  ✗  книге	Fem. -а → и (gen. sing. tras 3).	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].17	ESCRIBIR	В квартире 3 ___ (спальня).	спальни	спальня  ✗  спален  ✗  спальне	Fem. -я → и.	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].18	ESCRIBIR	В квартире 1 ___ (кухня).	кухня	кухни  ✗  кухне  ✗  кухню	Num. en 1 → NOMINATIVO.	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].19	ESCRIBIR	На улице 2 ___ (автобус).	автобуса	автобус  ✗  автобусов  ✗  автобусу	Masc.: +а (gen. sing.).	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].20	ESCRIBIR	На улице 5 ___ (машина).	машин	машина  ✗  машины  ✗  машине	Fem. -а → ∅ (gen. plural).	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].21	ESCRIBIR	В городе 7 ___ (магазин).	магазинов	магазин  ✗  магазина  ✗  магазину	Masc. plural: +ов.	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[3].22	ESCRIBIR	В городе 5 ___ (аптека).	аптек	аптека  ✗  аптеки  ✗  аптеке	Fem. -а → ∅ (gen. plural).	A1GEN[3] «Ej 4 · Después de números (1)»
+A1GEN[4].0	ESCRIBIR	В спальне 2 ___ (кровать).	кровати	кровать  ✗  кроватей  ✗  кроватью	Fem. -ь → и (gen. sing. tras 2).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].1	ESCRIBIR	В спальне 3 ___ (кресло).	кресла	кресло  ✗  кресел  ✗  креслу	Neutro -о → а (gen. sing.).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].2	ESCRIBIR	На столе 2 ___ (яблоко).	яблока	яблоко  ✗  яблок  ✗  яблоку	Neutro -о → а (gen. sing.).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].3	ESCRIBIR	На столе 5 ___ (конфета).	конфет	конфета  ✗  конфеты  ✗  конфете	Fem. -а → ∅ (gen. plural).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].4	ESCRIBIR	Я покупаю 3 ___ (помидор).	помидора	помидор  ✗  помидоров  ✗  помидору	Masc.: +а (gen. sing.).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].5	ESCRIBIR	Я покупаю 5 ___ (яйцо).	яиц	яйцо  ✗  яйца  ✗  яйцу	Neutro -о → ∅ (gen. plural irregular).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].6	ESCRIBIR	Мы хотим 3 ___ (нож).	ножа	нож  ✗  ножей  ✗  ножу	Masc. -ж: +а (gen. sing.).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].7	ESCRIBIR	Мы хотим 5 ___ (стакан).	стаканов	стакан  ✗  стакана  ✗  стакану	Masc. plural: +ов.	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].8	ESCRIBIR	На кровати 3 ___ (подушка).	подушки	подушка  ✗  подушек  ✗  подушке	Fem. -а → и (gen. sing.).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].9	ESCRIBIR	На кровати 2 ___ (одеяло).	одеяла	одеяло  ✗  одеял  ✗  одеялу	Neutro -о → а (gen. sing.).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].10	ESCRIBIR	В парке 5 ___ (мальчик).	мальчиков	мальчик  ✗  мальчика  ✗  мальчику	Masc. plural: +ов.	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].11	ESCRIBIR	В парке 2 ___ (девочка).	девочки	девочка  ✗  девочек  ✗  девочке	Fem. -а → и (gen. sing.).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].12	ESCRIBIR	Он берет 3 ___ (карандаш).	карандаша	карандаш  ✗  карандашей  ✗  карандашу	Masc. -ш: +а (gen. sing.).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].13	ESCRIBIR	Он берет 2 ___ (тетрадь).	тетради	тетрадь  ✗  тетрадей  ✗  тетрадью	Fem. -ь → и (gen. sing.).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].14	ESCRIBIR	В музее 17 ___ (турист).	туристов	турист  ✗  туриста  ✗  туристу	Masc. plural: +ов.	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].15	ESCRIBIR	В музее 3 ___ (гид).	гида	гид  ✗  гидов  ✗  гиду	Masc.: +а (gen. sing.).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].16	ESCRIBIR	На фабрике 7 ___ (инженер).	инженеров	инженер  ✗  инженера  ✗  инженеру	Masc. plural: +ов.	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].17	ESCRIBIR	На фабрике 2 ___ (секретарь).	секретаря	секретарь  ✗  секретарей  ✗  секретарю	Masc. -ь → я (gen. sing.).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].18	ESCRIBIR	Он смотрел 3 ___ (фильм).	фильма	фильм  ✗  фильмов  ✗  фильму	Masc.: +а (gen. sing.).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].19	ESCRIBIR	Он смотрел 5 ___ (программа).	программ	программа  ✗  программы  ✗  программе	Fem. -а → ∅ (gen. plural). ⚠️ Doble мм.	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].20	ESCRIBIR	В деревне 1 ___ (больница).	больница	больницы  ✗  больнице  ✗  больницу	Num. en 1 → NOMINATIVO.	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].21	ESCRIBIR	В деревне 2 ___ (школа).	школы	школа  ✗  школ  ✗  школе	Fem. -а → ы (gen. sing.).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].22	ESCRIBIR	В шкафу 3 ___ (рубашка).	рубашки	рубашка  ✗  рубашек  ✗  рубашке	Fem. -а → и (gen. sing.).	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[4].23	ESCRIBIR	В шкафу 5 ___ (костюм).	костюмов	костюм  ✗  костюма  ✗  костюму	Masc. plural: +ов.	A1GEN[4] «Ej 5 · Después de números (2)»
+A1GEN[5].0	ESCRIBIR	Это мой друг. У ___ (он) есть велосипед.	него	его  ✗  он  ✗  нему	3ª persona + preposición: его → него.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].1	ESCRIBIR	У ___ (я) есть семья и дети.	меня	я  ✗  мне  ✗  мной	я → меня.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].2	ESCRIBIR	Сейчас в театре опера. После ___ (она) будет концерт.	неё	её  ✗  она  ✗  ней	3ª persona + preposición: её → неё.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].3	ESCRIBIR	В лесу есть волки? Да, ___ (они) там очень много.	их	они  ✗  им  ✗  ними	3ª persona + preposición: их → них. ⚠️ Pero aquí sin "у".	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].4	ESCRIBIR	У ___ (ты) есть деньги?	тебя	ты  ✗  тебе  ✗  тобой	ты → тебя.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].5	ESCRIBIR	Где моя футболка? Я смотрел в шкафу. ___ (Она) там нет.	Её	Она  ✗  ней	Tras нет: ella → её (genitivo).	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].6	ESCRIBIR	Мы инженеры. У ___ (мы) есть интересные проекты.	нас	мы  ✗  нам  ✗  нами	мы → нас.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].7	ESCRIBIR	Это странное животное. У ___ (оно) есть большие уши.	него	его  ✗  оно  ✗  нему	3ª persona + preposición: его → него.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].8	ESCRIBIR	Мы можем начинать без ___ (вы)?	вас	вы  ✗  вам  ✗  вами	вы → вас.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].9	ESCRIBIR	Там аптека. Около ___ (она) есть ресторан.	неё	её  ✗  она  ✗  ней	3ª persona + preposición: её → неё.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].10	ESCRIBIR	Я не могу жить без ___ (ты)!	тебя	ты  ✗  тебе  ✗  тобой	ты → тебя.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].11	ESCRIBIR	У ___ (я) есть хорошие новости.	меня	я  ✗  мне  ✗  мной	я → меня.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].12	ESCRIBIR	У тебя есть карандаш? Нет, у меня ___ (он) нет.	его	он  ✗  нему  ✗  им	Tras нет: él → его.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].13	ESCRIBIR	Почему вы ужинаете без ___ (мы)?	нас	мы  ✗  нам  ✗  нами	мы → нас.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].14	ESCRIBIR	Это мои студенты. У ___ (они) сегодня экзамен.	них	они  ✗  им  ✗  ними	3ª persona + preposición: их → них.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].15	ESCRIBIR	Там озеро. Недалеко от ___ (оно) есть деревня.	него	его  ✗  оно  ✗  нему	3ª persona + preposición: его → него.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].16	ESCRIBIR	Я не хочу смотреть этот фильм без ___ (вы).	вас	вы  ✗  вам  ✗  вами	вы → вас.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].17	ESCRIBIR	У меня есть дочь. Я покупаю подарок для ___ (она).	неё	её  ✗  она  ✗  ней	3ª persona + preposición: её → неё.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].18	ESCRIBIR	В центре стоит стол. Вокруг ___ (он) стоят стулья.	него	его  ✗  он  ✗  нему	3ª persona + preposición: его → него.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].19	ESCRIBIR	Ты получала письма от ___ (я)?	меня	я  ✗  мне  ✗  мной	я → меня.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].20	ESCRIBIR	Это большое дерево. Я могу сделать стол из ___ (оно).	него	его  ✗  оно  ✗  нему	3ª persona + preposición: его → него.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].21	ESCRIBIR	Почему ___ (ты) не было на работе сегодня?	тебя	ты  ✗  тебе  ✗  тобой	Tras не было: ты → тебя.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[5].22	ESCRIBIR	У нас есть суп? Да, у нас ___ (он) очень много.	его	он  ✗  нему  ✗  им	Tras "много": él → его.	A1GEN[5] «Ej 6 · У + pronombre»
+A1GEN[6].0	ESCRIBIR	Мои студенты из ___ (Италия).	Италии	Италия  ✗  Италию  ✗  Италие	Fem. -ия → -ии (trampa: no -ие).	A1GEN[6] «Ej 7 · Preposiciones (без/для/из/до/после/у/около/от/вокруг)»
+A1GEN[6].1	ESCRIBIR	Я не могу переводить без ___ (словарь).	словаря	словарь  ✗  словарю  ✗  словаре	Masc. -ь → я.	A1GEN[6] «Ej 7 · Preposiciones (без/для/из/до/после/у/около/от/вокруг)»
+A1GEN[6].2	ESCRIBIR	Он покупает подарок для ___ (родители).	родителей	родители  ✗  родителям  ✗  родителях	Masc. plural -ь → -ей.	A1GEN[6] «Ej 7 · Preposiciones (без/для/из/до/после/у/около/от/вокруг)»
+A1GEN[6].3	ESCRIBIR	Наша школа около ___ (станция метро).	станции метро	станция метро  ✗  станцию метро  ✗  станцией метро	Fem. -ия → -ии.	A1GEN[6] «Ej 7 · Preposiciones (без/для/из/до/после/у/около/от/вокруг)»
+A1GEN[6].4	ESCRIBIR	У ___ (журналисты) есть вопросы.	журналистов	журналисты  ✗  журналистам  ✗  журналистах	Masc. plural: +ов.	A1GEN[6] «Ej 7 · Preposiciones (без/для/из/до/после/у/около/от/вокруг)»
+A1GEN[6].5	ESCRIBIR	Я еду в отпуск после ___ (экзамены).	экзаменов	экзамены  ✗  экзаменам  ✗  экзаменах	Masc. plural: +ов.	A1GEN[6] «Ej 7 · Preposiciones (без/для/из/до/после/у/около/от/вокруг)»
+A1GEN[6].6	ESCRIBIR	Люди не могут жить без ___ (интернет).	интернета	интернет  ✗  интернету  ✗  интернете	Masc.: +а.	A1GEN[6] «Ej 7 · Preposiciones (без/для/из/до/после/у/около/от/вокруг)»
+A1GEN[6].7	ESCRIBIR	У ___ (учитель) есть книги.	учителя	учитель  ✗  учителю  ✗  учителе	Masc. -ь → я.	A1GEN[6] «Ej 7 · Preposiciones (без/для/из/до/после/у/около/от/вокруг)»
+A1GEN[6].8	ESCRIBIR	Мой муж делает мебель из ___ (дерево).	дерева	дерево  ✗  дереву  ✗  дереве	Neutro -о → а.	A1GEN[6] «Ej 7 · Preposiciones (без/для/из/до/после/у/около/от/вокруг)»
+A1GEN[6].9	ESCRIBIR	Я готовлю торт для ___ (дочь).	дочери	дочь  ✗  дочерью	Irregular: дочь → дочери.	A1GEN[6] «Ej 7 · Preposiciones (без/для/из/до/после/у/около/от/вокруг)»
+A1GEN[7].0	ESCRIBIR	У ___ (девушка) есть много ___ (обувь).	девушки;обуви	девушка  ✗  обувь	Fem. -а → и (gen. sing.) + Fem. -ь → и.	A1GEN[7] «Ej 8 · У + sustantivo + нет + sustantivo»
+A1GEN[7].1	ESCRIBIR	У ___ (студентка) есть много ___ (учебники).	студентки;учебников	студентка  ✗  учебники	Fem. -а → и + Masc. plural +ов.	A1GEN[7] «Ej 8 · У + sustantivo + нет + sustantivo»
+A1GEN[7].2	ESCRIBIR	У ___ (официантка) есть много ___ (клиенты).	официантки;клиентов	официантка  ✗  клиенты	Fem. -а → и + Masc. plural +ов.	A1GEN[7] «Ej 8 · У + sustantivo + нет + sustantivo»
+A1GEN[7].3	ESCRIBIR	У ___ (бабушка) есть много ___ (внуки).	бабушки;внуков	бабушка  ✗  внуки	Fem. -а → и + Masc. plural +ов.	A1GEN[7] «Ej 8 · У + sustantivo + нет + sustantivo»
+A1GEN[7].4	ESCRIBIR	У ___ (внучка) есть много ___ (подарки).	внучки;подарков	внучка  ✗  подарки	Fem. -а → и + Masc. plural +ов.	A1GEN[7] «Ej 8 · У + sustantivo + нет + sustantivo»
+A1GEN[7].5	ESCRIBIR	У ___ (кошка) есть много ___ (рыба).	кошки;рыбы	кошка  ✗  рыба	Fem. -а → и (ambas).	A1GEN[7] «Ej 8 · У + sustantivo + нет + sustantivo»
+A1GEN[7].6	ESCRIBIR	У ___ (дедушка) есть много ___ (время).	дедушки;времени	дедушка  ✗  время	Masc. en -а → и + Irregular: время → времени.	A1GEN[7] «Ej 8 · У + sustantivo + нет + sustantivo»
+A1GEN[7].7	ESCRIBIR	У ___ (девочка) есть много ___ (игрушки).	девочки;игрушек	девочка  ✗  игрушки	Fem. -а → и + Fem. plural: inserta -е- tras ш.	A1GEN[7] «Ej 8 · У + sustantivo + нет + sustantivo»
+A1GEN[7].8	ESCRIBIR	У ___ (соседка) есть много ___ (новости).	соседки;новостей	соседка  ✗  новости	Fem. -а → и + Fem. plural -ь → -ей.	A1GEN[7] «Ej 8 · У + sustantivo + нет + sustantivo»
+A1GEN[7].9	ESCRIBIR	У ___ (мужчина) есть много ___ (машины).	мужчины;машин	мужчина  ✗  машины	Masc. en -а → и + Fem. plural: ∅.	A1GEN[7] «Ej 8 · У + sustantivo + нет + sustantivo»
+A1GEN[8].0	CONSTRUIR PREGUNTA	Это собака брата. (de quién)	Чья это собака?	Чей это собака?  ✗  Чьё это собака?  ✗  Кто это собака?	Concuerda con "собака" (f) → Чья?	A1GEN[8] «Ej 9 · Construye la pregunta»
+A1GEN[8].1	CONSTRUIR PREGUNTA	Я готовлю суп для сына. (para quién)	Для кого ты готовишь суп?	Что ты готовишь?  ✗  Где ты готовишь?  ✗  Когда ты готовишь?	Para quién → Для кого?	A1GEN[8] «Ej 9 · Construye la pregunta»
+A1GEN[8].2	CONSTRUIR PREGUNTA	В городе есть 5 театров. (cuántos)	Сколько театров есть в городе?	Что есть в городе?  ✗  Где есть театры?  ✗  Как есть театры?	Cantidad → Сколько?	A1GEN[8] «Ej 9 · Construye la pregunta»
+A1GEN[8].3	CONSTRUIR PREGUNTA	Это компьютер инженера. (de quién)	Чей это компьютер?	Чья это компьютер?  ✗  Чьё это компьютер?  ✗  Кто это компьютер?	Concuerda con "компьютер" (m) → Чей?	A1GEN[8] «Ej 9 · Construye la pregunta»
+A1GEN[8].4	CONSTRUIR PREGUNTA	У меня нет кошки. (qué cosa)	Чего у тебя нет?	Что у тебя нет?  ✗  Кого у тебя нет?  ✗  Где у тебя нет?	Ausencia → Чего?	A1GEN[8] «Ej 9 · Construye la pregunta»
+A1GEN[8].5	CONSTRUIR PREGUNTA	Это зеркало дочери. (de quién)	Чьё это зеркало?	Чей это зеркало?  ✗  Чья это зеркало?  ✗  Кто это зеркало?	Concuerda con "зеркало" (n) → Чьё?	A1GEN[8] «Ej 9 · Construye la pregunta»
+A1GEN[8].6	CONSTRUIR PREGUNTA	В деревне нет больницы. (qué cosa)	Чего нет в деревне?	Что нет в деревне?  ✗  Где нет больницы?  ✗  Как нет в деревне?	Ausencia → Чего?	A1GEN[8] «Ej 9 · Construye la pregunta»
+A1GEN[8].7	CONSTRUIR PREGUNTA	У дяди нет сыновей. (qué cosa)	Чего нет у дяди?	Что нет у дяди?  ✗  Кого нет у дяди?  ✗  Где нет у дяди?	Ausencia (animado plural masculino) → Чего?	A1GEN[8] «Ej 9 · Construye la pregunta»
+A1GEN[8].8	CONSTRUIR PREGUNTA	Это туфли моей сестры. (de quién)	Чьи это туфли?	Чей это туфли?  ✗  Чья это туфли?  ✗  Чьё это туфли?	Concuerda con "туфли" (pl) → Чьи?	A1GEN[8] «Ej 9 · Construye la pregunta»
+A1GEN[9].0	ESCRIBIR	Сколько ___ (картошка) вы хотите?	картошки	картошка  ✗  картошку  ✗  картошке	Fem. -а → и. Сколько + gen.	A1GEN[9] «Ej 10 · Сколько + genitivo»
+A1GEN[9].1	ESCRIBIR	Сколько ___ (газеты) ты читал?	газет	газеты  ✗  газета  ✗  газете	Fem. plural -ы → ∅ (gen. plural).	A1GEN[9] «Ej 10 · Сколько + genitivo»
+A1GEN[9].2	ESCRIBIR	Сколько ___ (чай) он пьёт каждый день?	чая	чай  ✗  чаю  ✗  чае	Masc. -й → я.	A1GEN[9] «Ej 10 · Сколько + genitivo»
+A1GEN[9].3	ESCRIBIR	Сколько ___ (деньги) ты хочешь?	денег	деньги  ✗  деньга  ✗  деньгам	Irregular: деньги → денег.	A1GEN[9] «Ej 10 · Сколько + genitivo»
+A1GEN[9].4	ESCRIBIR	Сколько ___ (шоколад) она ест?	шоколада	шоколад  ✗  шоколаду  ✗  шоколаде	Masc.: +а.	A1GEN[9] «Ej 10 · Сколько + genitivo»
+A1GEN[9].5	ESCRIBIR	Сколько ___ (больницы) есть в городе?	больниц	больница  ✗  больницы  ✗  больнице	Fem. plural -ы → ∅ (gen. plural). Tras ц.	A1GEN[9] «Ej 10 · Сколько + genitivo»
+A1GEN[9].6	ESCRIBIR	Сколько ___ (фрукты) ты покупаешь?	фруктов	фрукты  ✗  фрукта  ✗  фрукту	Masc. plural: +ов.	A1GEN[9] «Ej 10 · Сколько + genitivo»
+A1GEN[9].7	ESCRIBIR	Сколько ___ (люди) вы знаете?	людей	люди  ✗  людя  ✗  людям	Irregular: люди → людей.	A1GEN[9] «Ej 10 · Сколько + genitivo»
+A1GEN[9].8	ESCRIBIR	Сколько ___ (братья) у него есть?	братьев	братья  ✗  братов  ✗  братев	Irregular: братья → братьев.	A1GEN[9] «Ej 10 · Сколько + genitivo»
+A1GEN[9].9	ESCRIBIR	Сколько ___ (врачи) здесь работает?	врачей	врачи  ✗  врачиов  ✗  врач	Masc. -ч: plural -ей.	A1GEN[9] «Ej 10 · Сколько + genitivo»
+A1GEN[10].0	ESCRIBIR	У ___ (твои студенты) будет экзамен?	твоих студентов	твои студенты  ✗  твоим студентам  ✗  твоими студентами	Plural: твои → твоих + Masc. plural +ов.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].1	ESCRIBIR	Эта девушка из ___ (наш город)!	нашего города	наш города  ✗  нашему городу  ✗  нашем городе	Masc.: наш → нашего + города.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].2	ESCRIBIR	Около ___ (моё дерево) гуляет собака.	моего дерева	моё дерева  ✗  моему дереву  ✗  моём дереве	Neutro: моё → моего + дерева.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].3	ESCRIBIR	Мы идём в кино без ___ (твой муж).	твоего мужа	твой мужа  ✗  твоему мужу  ✗  твоём муже	Masc. irregular: твой → твоего + мужа.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].4	ESCRIBIR	Я готовлю обед для ___ (его друзья).	его друзей	его друзья  ✗  ему друзей  ✗  ним друзей	его invariable + plural irregular: друзей.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].5	ESCRIBIR	У ___ (наши соседки) есть кошки.	наших соседок	наши соседки  ✗  нашим соседкам  ✗  нашими соседками	Fem. plural: наши → наших + соседок.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].6	ESCRIBIR	У нас нет ___ (ваш адрес).	вашего адреса	ваш адреса  ✗  вашему адресу  ✗  вашем адресе	Masc.: ваш → вашего + адреса.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].7	ESCRIBIR	Я беру машину ___ (моя жена).	моей жены	мою жену  ✗  моего жену	Fem.: моя → моей + жены.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].8	ESCRIBIR	Повар готовит блюдо из ___ (наши продукты).	наших продуктов	наши продукты  ✗  нашим продуктам  ✗  нашими продуктами	Plural: наши → наших + +ов.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].9	ESCRIBIR	У ___ (ваш преподаватель) есть вопросы.	вашего преподавателя	ваш преподавателя  ✗  вашему преподавателю  ✗  вашем преподавателе	Masc. -ь: ваш → вашего + -я.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].10	ESCRIBIR	Около ___ (его деревня) есть река и озеро.	его деревни	его деревню  ✗  ему деревни  ✗  нем деревни	его invariable + Fem. -я → и.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].11	ESCRIBIR	Это столы ___ (наши секретари).	наших секретарей	наши секретари  ✗  нашим секретарям  ✗  нашими секретарями	Masc. plural -ь: наши → наших + секретарей.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].12	ESCRIBIR	У ___ (мои дети) есть велосипед.	моих детей	мои дети  ✗  моим детям  ✗  моими детьми	Plural irregular: мои → моих + детей.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].13	ESCRIBIR	После ___ (его спектакль) мы идём домой.	его спектакля	его спектакль  ✗  ему спектакля  ✗  нем спектакля	его invariable + Masc. -ь → я.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].14	ESCRIBIR	Бабушка покупает часы для ___ (наш отец).	нашего отца	наш отца  ✗  нашему отцу  ✗  нашем отце	Masc. irregular: наш → нашего + отца.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].15	ESCRIBIR	Я могу переводить текст без ___ (ваш словарь).	вашего словаря	ваш словаря  ✗  вашему словарю  ✗  вашем словаре	Masc. -ь: ваш → вашего + словаря.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].16	ESCRIBIR	Здесь много ___ (мои книги).	моих книг	мои книги  ✗  моим книгам  ✗  моими книгами	Fem. plural: мои → моих + книг.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].17	ESCRIBIR	Я делаю салат из ___ (твои помидоры).	твоих помидоров	твои помидоры  ✗  твоим помидорам  ✗  твоими помидорами	Masc. plural: твои → твоих + +ов.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].18	ESCRIBIR	У меня нет ___ (твой телефон).	твоего телефона	твой телефона  ✗  твоему телефону  ✗  твоём телефоне	Masc.: твой → твоего + телефона.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].19	ESCRIBIR	Около ___ (их гараж) есть парк.	их гаража	их гараж  ✗  их гаражу  ✗  их гараже	их invariable + Masc.: +а.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].20	ESCRIBIR	Мы читали несколько ___ (его рассказы).	его рассказов	его рассказы  ✗  ему рассказов  ✗  нем рассказов	его invariable + Masc. plural +ов.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].21	ESCRIBIR	У ___ (наш врач) есть много пациентов.	нашего врача	наш врача  ✗  нашему врачу  ✗  нашем враче	Masc. -ч: наш → нашего + врача.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[10].22	ESCRIBIR	У нас нет ___ (ваши документы).	ваших документов	ваши документы  ✗  вашим документам  ✗  вашими документами	Masc. plural: ваши → ваших + +ов.	A1GEN[10] «Ej 11 · Posesivo + sustantivo (genitivo plural)»
+A1GEN[11].0	CONSTRUIR PREGUNTA	У / твой друг / нет / моя ручка	У твоего друга нет моей ручки?	У твой друг нет моя ручка  ✗  У твоего друга нет мою ручку  ✗  У твоему другу нет моей ручки	"У" + gen + "нет" + gen.	A1GEN[11] «Ej 12 · Construye frases»
+A1GEN[11].1	CONSTRUIR PREGUNTA	Сколько / словари / есть / у / ваш переводчик?	Сколько словарей есть у вашего переводчика?	Сколько словари есть у ваш переводчик  ✗  Сколько словарей есть у вашему переводчику  ✗  Сколько словаря есть у вашего переводчика	Сколько + gen.pl + у + gen.	A1GEN[11] «Ej 12 · Construye frases»
+A1GEN[11].2	CONSTRUIR PREGUNTA	У / мои родители / есть / много / друзья и подруги	У моих родителей есть много друзей и подруг.	У мои родители есть много друзья и подруги  ✗  У моих родителей есть много другов и подруг  ✗  У моих родителей есть много друзей и подругой	"У" + gen.pl + "есть" + "много" + gen.pl.	A1GEN[11] «Ej 12 · Construye frases»
+A1GEN[11].3	CONSTRUIR PREGUNTA	Сколько / бутылки / вино / ты / обычно / покупать?	Сколько бутылок вина ты обычно покупаешь?	Сколько бутылки вино ты покупаешь  ✗  Сколько бутылок вино ты покупаешь  ✗  Сколько бутылка вина ты покупаешь	Сколько + gen.pl + gen.sg (sustancia).	A1GEN[11] «Ej 12 · Construye frases»
+A1GEN[11].4	CONSTRUIR PREGUNTA	Это деревня / наш бабушка и наш дедушка	Это деревня нашей бабушки и нашего дедушки.	Это деревня наш бабушка и наш дедушка  ✗  Это деревня нашу бабушку и нашего дедушку  ✗  Это деревня нашей бабушке и нашем дедушке	Posesión: "de" = genitivo.	A1GEN[11] «Ej 12 · Construye frases»
+A1GEN[12].0	CAZAR EL ERROR	У неё есть 2 сыновей и 5 дочерей.	сына	сыновей  ✗  сынов  ✗  сыновья	Tras 2 → gen. SINGULAR: сына (no plural).	A1GEN[12] «Ej 13 · Caza el error»
+A1GEN[12].1	CAZAR EL ERROR	У их есть много детей.	них	их  ✗  они  ✗  им	Tras preposición "у": их → них.	A1GEN[12] «Ej 13 · Caza el error»
+A1GEN[12].2	CAZAR EL ERROR	Я не ем мясо без соля.	соли	соля  ✗  соль  ✗  солью	Fem. -ь → -и (genitivo). "соля" no existe.	A1GEN[12] «Ej 13 · Caza el error»
+A1GEN[12].3	CAZAR EL ERROR	Чей это часы?	Чьи	Чей  ✗  Чья  ✗  Чьё	"часы" es solo plural → Чьи? (no Чей).	A1GEN[12] «Ej 13 · Caza el error»
+A1GEN[12].4	CAZAR EL ERROR	У него есть много кошк.	кошек	кошк  ✗  кошки	Fem. animado plural: quita -а → inserta -е- tras ш.	A1GEN[12] «Ej 13 · Caza el error»
+A1GEN[12].5	CAZAR EL ERROR	Это дом моей дедушки.	моего	моей  ✗  мою  ✗  моё	"дедушка" es MASCULINO → моего (no моей).	A1GEN[12] «Ej 13 · Caza el error»
+A1GEN[12].6	CAZAR EL ERROR	Сколько врачов ты знаешь?	врачей	врачиов  ✗  врачов  ✗  врач	Masc. -ч: plural -ей (no -ов).	A1GEN[12] «Ej 13 · Caza el error»
+A1GEN[12].7	CAZAR EL ERROR	У меня есть подруг.	подруга	подруги  ✗  подруг  ✗  подругу	Tras 1 (implícito) → nominativo. Si es "una amiga" → подруга.	A1GEN[12] «Ej 13 · Caza el error»
+A1GEN[12].8	CAZAR EL ERROR	У нас нет собакы.	собаки	собакы  ✗  собака  ✗  собаку	Fem. -а → -и (genitivo). Tras к → и (no ы).	A1GEN[12] «Ej 13 · Caza el error»
+A1GEN[12].9	CAZAR EL ERROR	В городе есть 7 аптеки.	аптек	аптеки  ✗  аптека  ✗  аптеку	Tras 7 → gen. PLURAL: аптек (no singular аптеки).	A1GEN[12] «Ej 13 · Caza el error»
+A1REVIEW[0].0	ESCRIBIR	Это мой друг. Я разговариваю с ___ (он).	ним	он  ✗  его  ✗  им	Instrumental con preposición: он → им → ним.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].1	ESCRIBIR	Вы помните ___ (мы)?	нас	мы  ✗  нам  ✗  нами	Acusativo: мы → нас.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].2	ESCRIBIR	Это наши дети. ___ (Они) зовут Антон и Катя.	Их	Они  ✗  Им  ✗  Ними	Acusativo: они → их (sin preposición).	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].3	ESCRIBIR	Моя бабушка - пенсионерка. ___ (Она) 75 лет.	Ей	Она  ✗  Её  ✗  Неё	Dativo (edad): она → ей.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].4	ESCRIBIR	Ты хочешь работать со ___ (я)?	мной	я  ✗  мне  ✗  меня	Instrumental con preposición: я → мной → мной (acento).	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].5	ESCRIBIR	Как ___ (вы) зовут?	вас	вы  ✗  вам  ✗  вами	Acusativo (зовут): вы → вас.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].6	ESCRIBIR	Сколько ___ (ты) лет?	тебе	ты  ✗  тебя  ✗  тобой	Dativo (edad): ты → тебе.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].7	ESCRIBIR	Это известный актёр. Я читал о ___ (он).	нём	он  ✗  его  ✗  им	Preposicional con preposición: он → нём.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].8	ESCRIBIR	Извините, я не знаю ___ (вы).	вас	вы  ✗  вам  ✗  вами	Acusativo: вы → вас.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].9	ESCRIBIR	У ___ (он) есть новая машина.	него	его  ✗  он  ✗  нему	Genitivo con preposición: его → него.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].10	ESCRIBIR	Это мои внуки. ___ (Они) 5 лет.	Им	Они  ✗  Их  ✗  Ними	Dativo (edad): они → им.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].11	ESCRIBIR	Я готовлю обед для ___ (вы).	вас	вы  ✗  вам  ✗  вами	Genitivo con preposición: вы → вас.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].12	ESCRIBIR	Бабушка дарит ___ (я) красивый шарф.	мне	я  ✗  меня  ✗  мной	Dativo: я → мне.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].13	ESCRIBIR	Это твоя собака? Как ___ (она) зовут?	её	она  ✗  ей  ✗  неё	Acusativo (зовут): она → её.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].14	ESCRIBIR	Они хотят играть с ___ (мы)?	нами	мы  ✗  нам  ✗  нас	Instrumental con preposición: мы → нами.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].15	ESCRIBIR	Я часто думаю о ___ (ты).	тебе	ты  ✗  тебя  ✗  тобой	Preposicional: ты → тебе.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].16	ESCRIBIR	Это мой карандаш. Я ___ (он) рисую.	им	он  ✗  его  ✗  ним	Instrumental SIN preposición: он → им.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].17	ESCRIBIR	У ___ (мы) есть большой дом.	нас	мы  ✗  нам  ✗  нами	Genitivo con preposición: мы → нас.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].18	ESCRIBIR	Мы ужинаем с ___ (вы).	вами	вы  ✗  вам  ✗  вас	Instrumental con preposición: вы → вами.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].19	ESCRIBIR	___ (Ты) нравится танцевать?	Тебе	Ты  ✗  Тебя  ✗  Тобой	Dativo (нравится): ты → тебе.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].20	ESCRIBIR	Это мой сын. ___ (Он) нужен новый велосипед.	Ему	Он  ✗  Его  ✗  Нему	Dativo (нужен): он → ему.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»
+A1REVIEW[0].21	ESCRIBIR	Что ты знаешь обо ___ (я)?	мне	я  ✗  меня  ✗  мной	Preposicional con "обо": я → мне.	A1REVIEW[0] «Repaso 1 · Pronombres (todos los casos)»

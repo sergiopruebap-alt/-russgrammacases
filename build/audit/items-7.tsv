@@ -1,0 +1,274 @@
+B1INS[0].0	ESCRIBIR	Студенты пишут ___ (ручка).	ручкой	ручка  ✗  ручку  ✗  ручке	Fem. -а → -ой. SIN preposición.	B1INS[0] «Ej 1 · Instrumento de la acción (Чем?)»
+B1INS[0].1	ESCRIBIR	Журналист разговаривает с ___ (писатель).	писателем	писатель  ✗  писателя  ✗  писателю	Masc. -ь → -ем. CON с (compañía).	B1INS[0] «Ej 1 · Instrumento de la acción (Чем?)»
+B1INS[0].2	ESCRIBIR	Дедушка ест суп ___ (ложка).	ложкой	ложка  ✗  ложку  ✗  ложке	Fem. -а → -ой. ⚠️ Instrumento SIN с.	B1INS[0] «Ej 1 · Instrumento de la acción (Чем?)»
+B1INS[0].3	ESCRIBIR	Вечером мы всегда пьём чай с ___ (печенье).	печеньем	печенье  ✗  печенья  ✗  печенью	Neutro -е → -ем. CON с (ingrediente).	B1INS[0] «Ej 1 · Instrumento de la acción (Чем?)»
+B1INS[0].4	ESCRIBIR	Повар режет овощи ___ (нож).	ножом	нож  ✗  ножей  ✗  ножу	Masc. -ж: +ом. SIN preposición.	B1INS[0] «Ej 1 · Instrumento de la acción (Чем?)»
+B1INS[0].5	ESCRIBIR	Он готовит блюдо с ___ (мясо).	мясом	мясо  ✗  мяса  ✗  мясу	Neutro -о → -ом. CON с.	B1INS[0] «Ej 1 · Instrumento de la acción (Чем?)»
+B1INS[0].6	ESCRIBIR	Я делаю бутерброды с ___ (ветчина).	ветчиной	ветчина  ✗  ветчину  ✗  ветчине	Fem. -а → -ой. CON с.	B1INS[0] «Ej 1 · Instrumento de la acción (Чем?)»
+B1INS[0].7	ESCRIBIR	Ребёнок чистит зубы ___ (щётка).	щёткой	щётка  ✗  щётку  ✗  щётке	Fem. -а → -ой. SIN preposición.	B1INS[0] «Ej 1 · Instrumento de la acción (Чем?)»
+B1INS[0].8	ESCRIBIR	Ученики идут в музей с ___ (учитель).	учителем	учитель  ✗  учителя  ✗  учителю	Masc. -ь → -ем. CON с.	B1INS[0] «Ej 1 · Instrumento de la acción (Чем?)»
+B1INS[1].0	ESCRIBIR	___ (Осень) часто идёт дождь.	Осенью	Осень  ✗  Осени	Fem. -ь → +ью. Estación.	B1INS[1] «Ej 2 · Tiempo (Когда?)»
+B1INS[1].1	ESCRIBIR	Мы смотрим телевизор ___ (вечер).	вечером	вечер  ✗  вечера  ✗  вечеру	Masc.: +ом. Tiempo.	B1INS[1] «Ej 2 · Tiempo (Когда?)»
+B1INS[1].2	ESCRIBIR	Что ты обычно делаешь ___ (день)?	днём	день  ✗  дня  ✗  дню	Masc. -ь → +ём (acento). Irregular.	B1INS[1] «Ej 2 · Tiempo (Когда?)»
+B1INS[1].3	ESCRIBIR	___ (Весна) всегда светит солнце.	Весной	Весна  ✗  Весну  ✗  Весне	Fem. -а → -ой (acento desplazado).	B1INS[1] «Ej 2 · Tiempo (Когда?)»
+B1INS[1].4	ESCRIBIR	Они любят кататься на лыжах ___ (зима).	зимой	зима  ✗  зиму  ✗  зиме	Fem. -а → -ой.	B1INS[1] «Ej 2 · Tiempo (Когда?)»
+B1INS[1].5	ESCRIBIR	___ (Утро) я встаю рано и принимаю душ.	Утром	Утро  ✗  Утру  ✗  Утре	Neutro -о → -ом.	B1INS[1] «Ej 2 · Tiempo (Когда?)»
+B1INS[1].6	ESCRIBIR	Директор идёт в отпуск ___ (лето).	летом	лето  ✗  лета  ✗  лету	Neutro -о → -ом.	B1INS[1] «Ej 2 · Tiempo (Когда?)»
+B1INS[1].7	ESCRIBIR	___ (Ночь) мы всегда спим.	Ночью	Ночь  ✗  Ночи	Fem. -ь → +ью. ⚠️ Irregular acento.	B1INS[1] «Ej 2 · Tiempo (Когда?)»
+B1INS[1].8	ESCRIBIR	Отец идёт в зоопарк с ___ (дочь).	дочерью	дочь  ✗  дочери	Irregular: дочь → дочерью + ью.	B1INS[1] «Ej 2 · Tiempo (Когда?)»
+B1INS[1].9	ESCRIBIR	Сын давно не разговаривал с ___ (мать).	матерью	мать  ✗  матери	Irregular: мать → матерью + ью.	B1INS[1] «Ej 2 · Tiempo (Когда?)»
+B1INS[2].0	ESCRIBIR	Под ___ (дерево) растут грибы.	деревом	дерево  ✗  дерева  ✗  дереву	Neutro -о → -ом. под = debajo.	B1INS[2] «Ej 3 · Preposiciones (под/над/перед/за/рядом)»
+B1INS[2].1	ESCRIBIR	Кто стоит за ___ (дверь)?	дверью	дверь  ✗  двери  ✗  дверю	Fem. -ь → +ью. за = detrás.	B1INS[2] «Ej 3 · Preposiciones (под/над/перед/за/рядом)»
+B1INS[2].2	ESCRIBIR	Кошка сидит под ___ (стол).	столом	стол  ✗  стола  ✗  столу	Masc.: +ом. под.	B1INS[2] «Ej 3 · Preposiciones (под/над/перед/за/рядом)»
+B1INS[2].3	ESCRIBIR	Над ___ (здание) висит русский флаг.	зданием	здание  ✗  здания  ✗  зданию	Neutro -ие → -ием. над.	B1INS[2] «Ej 3 · Preposiciones (под/над/перед/за/рядом)»
+B1INS[2].4	ESCRIBIR	Перед ___ (фабрика) есть новый торговый центр.	фабрикой	фабрика  ✗  фабрику  ✗  фабрике	Fem. -а → -ой. перед.	B1INS[2] «Ej 3 · Preposiciones (под/над/перед/за/рядом)»
+B1INS[2].5	ESCRIBIR	Он хочет работать вместе с ___ (брат).	братом	брат  ✗  брата  ✗  брату	Masc.: +ом. вместе с.	B1INS[2] «Ej 3 · Preposiciones (под/над/перед/за/рядом)»
+B1INS[2].6	ESCRIBIR	Моя подруга живёт рядом со ___ (стадион).	стадионом	стадион  ✗  стадиона  ✗  стадиону	Masc.: +ом. рядом со.	B1INS[2] «Ej 3 · Preposiciones (под/над/перед/за/рядом)»
+B1INS[2].7	ESCRIBIR	Между ___ (магазин) и аптекой есть ресторан.	магазином	магазин  ✗  магазина  ✗  магазину	Masc.: +ом. между.	B1INS[2] «Ej 3 · Preposiciones (под/над/перед/за/рядом)»
+B1INS[2].8	ESCRIBIR	Я люблю гулять под ___ (дождь).	дождём	дождь  ✗  дождя  ✗  дождю	Masc. -ь → +ём. под.	B1INS[2] «Ej 3 · Preposiciones (под/над/перед/за/рядом)»
+B1INS[2].9	ESCRIBIR	Я всегда плохо сплю перед ___ (путешествие).	путешествием	путешествие  ✗  путешествия  ✗  путешествию	Neutro -ие → -ием. перед.	B1INS[2] «Ej 3 · Preposiciones (под/над/перед/за/рядом)»
+B1INS[3].0	ESCRIBIR	Девушка гуляет по городу с ___ (грусть).	грустью	грусть  ✗  грусти	Fem. -ь → +ью. "con tristeza".	B1INS[3] «Ej 4 · с + instrumental (en lugar de adverbio)»
+B1INS[3].1	ESCRIBIR	Мы с ___ (ужас) смотрим на большой пожар.	ужасом	ужас  ✗  ужаса  ✗  ужасу	Masc.: +ом. "con horror".	B1INS[3] «Ej 4 · с + instrumental (en lugar de adverbio)»
+B1INS[3].2	ESCRIBIR	Этот человек делает всё с ___ (раздражение).	раздражением	раздражение  ✗  раздражения  ✗  раздражению	Neutro -ие → -ием.	B1INS[3] «Ej 4 · с + instrumental (en lugar de adverbio)»
+B1INS[3].3	ESCRIBIR	Бабушка провожает нас со ___ (слёзы).	слезами	слёзы  ✗  слёз  ✗  слезам	Fem. plural -ы → +ами. "con lágrimas".	B1INS[3] «Ej 4 · с + instrumental (en lugar de adverbio)»
+B1INS[3].4	ESCRIBIR	Мы встречаем гостей с ___ (радость).	радостью	радость  ✗  радости	Fem. -ь → +ью.	B1INS[3] «Ej 4 · с + instrumental (en lugar de adverbio)»
+B1INS[3].5	ESCRIBIR	Дети открывают подарки с ___ (нетерпение).	нетерпением	нетерпение  ✗  нетерпения  ✗  нетерпению	Neutro -ие → -ием.	B1INS[3] «Ej 4 · с + instrumental (en lugar de adverbio)»
+B1INS[3].6	ESCRIBIR	Он сдаёт экзамены с ___ (труд).	трудом	труд  ✗  труда  ✗  труду	Masc.: +ом. "con dificultad".	B1INS[3] «Ej 4 · с + instrumental (en lugar de adverbio)»
+B1INS[3].7	ESCRIBIR	Водитель ведёт машину с ___ (осторожность).	осторожностью	осторожность  ✗  осторожности	Fem. -ь → +ью.	B1INS[3] «Ej 4 · с + instrumental (en lugar de adverbio)»
+B1INS[3].8	ESCRIBIR	Мы читаем письмо с ___ (удивление).	удивлением	удивление  ✗  удивления  ✗  удивлению	Neutro -ие → -ием.	B1INS[3] «Ej 4 · с + instrumental (en lugar de adverbio)»
+B1INS[3].9	ESCRIBIR	Она смотрит фотографии с ___ (улыбка).	улыбкой	улыбка  ✗  улыбку  ✗  улыбке	Fem. -а → -ой.	B1INS[3] «Ej 4 · с + instrumental (en lugar de adverbio)»
+B1INS[4].0	ESCRIBIR	Мои сыновья хотят стать ___ (пилоты).	пилотами	пилоты  ✗  пилотов  ✗  пилотам	Masc. plural: +ами. стать + instr.	B1INS[4] «Ej 5 · Verbos (быть/стать/заниматься/гордиться/...)»
+B1INS[4].1	ESCRIBIR	Повару нравится салат с ___ (овощи).	овощами	овощи  ✗  овощей  ✗  овощах	Masc. -щ: +ами.	B1INS[4] «Ej 5 · Verbos (быть/стать/заниматься/гордиться/...)»
+B1INS[4].2	ESCRIBIR	Отец гордится ___ (дети).	детьми	дети  ✗  детей  ✗  детям	Irregular: дети → детьми.	B1INS[4] «Ej 5 · Verbos (быть/стать/заниматься/гордиться/...)»
+B1INS[4].3	ESCRIBIR	Мальчик не умеет пользоваться ___ (ножницы).	ножницами	ножницы  ✗  ножниц  ✗  ножницам	Solo plural: +ами.	B1INS[4] «Ej 5 · Verbos (быть/стать/заниматься/гордиться/...)»
+B1INS[4].4	ESCRIBIR	Их племянник занимается ___ (шахматы).	шахматами	шахматы  ✗  шахмат  ✗  шахматам	Solo plural: +ами.	B1INS[4] «Ej 5 · Verbos (быть/стать/заниматься/гордиться/...)»
+B1INS[4].5	ESCRIBIR	Раньше эти люди были ___ (друзья).	друзьями	другами  ✗  друзей  ✗  друзьях	Irregular: друзья → друзьями.	B1INS[4] «Ej 5 · Verbos (быть/стать/заниматься/гордиться/...)»
+B1INS[4].6	ESCRIBIR	Эти студенты хотят работать ___ (врачи).	врачами	врачи  ✗  врачей  ✗  врачах	Masc. -ч: +ами.	B1INS[4] «Ej 5 · Verbos (быть/стать/заниматься/гордиться/...)»
+B1INS[4].7	ESCRIBIR	Девушка идёт в театр с ___ (подруги).	подругами	подруги  ✗  подруг  ✗  подругам	Fem. plural: +ами.	B1INS[4] «Ej 5 · Verbos (быть/стать/заниматься/гордиться/...)»
+B1INS[4].8	ESCRIBIR	Этот ученик не интересуется ___ (науки).	науками	науки  ✗  наук  ✗  наукам	Fem. plural: +ами.	B1INS[4] «Ej 5 · Verbos (быть/стать/заниматься/гордиться/...)»
+B1INS[4].9	ESCRIBIR	Художник рисует пейзаж ___ (краски).	красками	краски  ✗  красок  ✗  краскам	Fem. plural: +ами.	B1INS[4] «Ej 5 · Verbos (быть/стать/заниматься/гордиться/...)»
+B1INS[5].0	OPCIONES	Мы едим суп ___ ложкой, а режем хлеб ___ ножом.	(sin с) / (sin с)	с / с  ✗  с / (sin с)  ✗  (sin с) / с	Ambos son instrumentos: SIN с.	B1INS[5] «Ej 6 · ¿Lleva "с" o no?»
+B1INS[5].1	OPCIONES	Максим занимается ___ физикой ___ учителем.	(sin с) / с	с / с  ✗  с / (sin с)	заниматься = instrumento (SIN с). учителем = compañía (CON с).	B1INS[5] «Ej 6 · ¿Lleva "с" o no?»
+B1INS[5].2	OPCIONES	Он любит путешествовать ___ самолётом.	(sin с)	с  ✗  со  ✗  за	"en avión" = transporte (caso especial, SIN с). NOTA: en ruso "viajar en avión" no lleva с.	B1INS[5] «Ej 6 · ¿Lleva "с" o no?»
+B1INS[5].3	OPCIONES	Сегодня я обедаю ___ директором.	с	(sin с)  ✗  со  ✗  за	Compañía (como acompañante): CON с.	B1INS[5] «Ej 6 · ¿Lleva "с" o no?»
+B1INS[5].4	OPCIONES	Бабушка плохо слышит ___ левым ухом.	(sin с)	с  ✗  со  ✗  за	Instrumento (parte del cuerpo): SIN с.	B1INS[5] «Ej 6 · ¿Lleva "с" o no?»
+B1INS[5].5	OPCIONES	Ты хочешь бутерброд ___ сыром и ___ колбасой?	с / с	(sin с) / (sin с)  ✗  с / (sin с)  ✗  (sin с) / с	Ingredientes: CON с.	B1INS[5] «Ej 6 · ¿Lleva "с" o no?»
+B1INS[5].6	OPCIONES	Дедушка любит играть ___ внуком.	с	(sin с)  ✗  со  ✗  за	Compañía: CON с.	B1INS[5] «Ej 6 · ¿Lleva "с" o no?»
+B1INS[5].7	OPCIONES	Это мальчик не хочет быть ___ моим другом.	(sin с)	с  ✗  со  ✗  за	Profesión/identidad (быть): SIN с.	B1INS[5] «Ej 6 · ¿Lleva "с" o no?»
+B1INS[5].8	OPCIONES	Утром она учится, а вечером работает ___ официанткой.	(sin с)	с  ✗  со  ✗  за	Profesión (работать): SIN с.	B1INS[5] «Ej 6 · ¿Lleva "с" o no?»
+B1INS[5].9	OPCIONES	Завтра Антон идёт ___ бабушкой к врачу.	с	(sin с)  ✗  со  ✗  за	Compañía: CON с.	B1INS[5] «Ej 6 · ¿Lleva "с" o no?»
+B1INS[6].0	ESCRIBIR	Что думает твой юрист? Ты уже говорил с ___ (он)?	ним	он  ✗  его  ✗  им	Instr. con prep.: он → им → ним.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].1	ESCRIBIR	Это новая фабрика. За ___ (она) есть стадион.	ней	она  ✗  её  ✗  ей	Instr. con prep.: она → ней.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].2	ESCRIBIR	Можно играть с ___ (вы)?	вами	вы  ✗  вам  ✗  вас	Instr. con prep.: вы → вами.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].3	ESCRIBIR	Мой дедушка очень гордится ___ (я).	мной	я  ✗  мне  ✗  меня	Instr. SIN prep.: я → мной → мной (acento).	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].4	ESCRIBIR	Я хочу работать с ___ (ты).	тобой	ты  ✗  тебе  ✗  тебя	Instr. con prep.: ты → тобой.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].5	ESCRIBIR	Ты купила свежее молоко? Я пью с ___ (оно) кофе.	ним	оно  ✗  его  ✗  им	Instr. con prep.: оно → им → ним.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].6	ESCRIBIR	Завтра экзамены. Перед ___ (они) я плохо сплю.	ними	они  ✗  их  ✗  им	Instr. con prep.: они → ими → ними.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].7	ESCRIBIR	Это наша ручка. Мы ___ (она) пишем.	ей	она  ✗  её  ✗  ней	Instr. SIN prep.: она → ей.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].8	ESCRIBIR	Этот человек интересуется ___ (вы).	вами	вы  ✗  вам  ✗  вас	Instr. SIN prep.: вы → вами.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].9	ESCRIBIR	Вы хотите ужинать со ___ (я)?	мной	я  ✗  мне  ✗  меня	Instr. con "со": я → мной.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].10	ESCRIBIR	В комнате стоит кресло. Под ___ (оно) лежит кот.	ним	оно  ✗  его  ✗  им	Instr. con prep.: оно → ним.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].11	ESCRIBIR	Сейчас я не могу разговаривать с ___ (ты).	тобой	ты  ✗  тебе  ✗  тебя	Instr. con prep.: ты → тобой.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].12	ESCRIBIR	Там есть театр и аптека. Между ___ (они) мой дом.	ними	они  ✗  их  ✗  им	Instr. con prep.: они → ними.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].13	ESCRIBIR	Собака любит спать рядом со ___ (я).	мной	я  ✗  мне  ✗  меня	Instr. con "со": я → мной.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].14	ESCRIBIR	Моя дочь работает медсестрой. Я горжусь ___ (она).	ей	она  ✗  её  ✗  ней	Instr. SIN prep.: она → ей.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].15	ESCRIBIR	Эта студентка учится с ___ (мы).	нами	мы  ✗  нам  ✗  нас	Instr. con prep.: мы → нами.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].16	ESCRIBIR	Он певец. Журналисты интересуются ___ (он).	им	он  ✗  его  ✗  ним	Instr. SIN prep.: он → им.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].17	ESCRIBIR	На столе лежит пирожное. Над ___ (оно) летает муха.	ним	оно  ✗  его  ✗  им	Instr. con prep.: оно → ним.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].18	ESCRIBIR	Вы хотите кататься на лыжах вместе с ___ (мы)?	нами	мы  ✗  нам  ✗  нас	Instr. con prep.: мы → нами.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].19	ESCRIBIR	Почему ты не встречаешься с ___ (они)?	ними	они  ✗  их  ✗  им	Instr. con prep.: они → ними.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].20	ESCRIBIR	Ты герой! Я горжусь ___ (ты)!	тобой	ты  ✗  тебе  ✗  тебя	Instr. SIN prep.: ты → тобой.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[6].21	ESCRIBIR	Это мои часы. Я пользуюсь ___ (они) каждый день.	ими	они  ✗  их  ✗  им	Instr. SIN prep.: они → ими.	B1INS[6] «Ej 7 · Pronombres personales»
+B1INS[7].0	CONSTRUIR PREGUNTA	Их дочь работает учителем. (qué profesión)	Кем работает их дочь?	Что работает  ✗  Где работает  ✗  Как работает	Profesión → Кем?	B1INS[7] «Ej 8 · Construye la pregunta»
+B1INS[7].1	CONSTRUIR PREGUNTA	Мы готовим суп с капустой. (con qué)	С чем вы готовите суп?	Чем вы готовите  ✗  Что вы готовите  ✗  Где вы готовите	Ingrediente → С чем?	B1INS[7] «Ej 8 · Construye la pregunta»
+B1INS[7].2	CONSTRUIR PREGUNTA	Наш сын хочет стать юристом. (qué profesión)	Кем хочет стать ваш сын?	Что хочет стать  ✗  Где хочет стать  ✗  Как хочет стать	Profesión → Кем?	B1INS[7] «Ej 8 · Construye la pregunta»
+B1INS[7].3	CONSTRUIR PREGUNTA	Мы идём в кино с друзьями. (con quién)	С кем вы идёте в кино?	Кто идёт  ✗  Где идёт  ✗  Что идёт	Compañía → С кем?	B1INS[7] «Ej 8 · Construye la pregunta»
+B1INS[7].4	CONSTRUIR PREGUNTA	Они гуляют в парке осенью. (cuándo)	Когда они гуляют в парке?	Где они гуляют  ✗  Что они гуляют  ✗  Как они гуляют	Tiempo → Когда?	B1INS[7] «Ej 8 · Construye la pregunta»
+B1INS[7].5	CONSTRUIR PREGUNTA	Я интересуюсь историей. (de qué)	Чем ты интересуешься?	С чем ты интересуешься  ✗  Что ты интересуешься  ✗  Где ты интересуешься	Interés → Чем (SIN preposición).	B1INS[7] «Ej 8 · Construye la pregunta»
+B1INS[7].6	CONSTRUIR PREGUNTA	За лесом есть деревня. (dónde)	Где есть деревня?	Что есть  ✗  Как есть  ✗  Когда есть	Lugar → Где?	B1INS[7] «Ej 8 · Construye la pregunta»
+B1INS[7].7	CONSTRUIR PREGUNTA	Она пользуется интернетом. (qué cosa)	Чем она пользуется?	С чем она пользуется  ✗  Что она пользуется  ✗  Где она пользуется	Instrumento → Чем (SIN preposición).	B1INS[7] «Ej 8 · Construye la pregunta»
+B1INS[7].8	CONSTRUIR PREGUNTA	Очки лежат под столом. (dónde)	Где лежат очки?	Что лежат  ✗  Как лежат  ✗  Когда лежат	Lugar → Где?	B1INS[7] «Ej 8 · Construye la pregunta»
+B1INS[7].9	CONSTRUIR PREGUNTA	Я пишу по-русски с трудом. (cómo)	Как ты пишешь по-русски?	Что ты пишешь  ✗  Где ты пишешь  ✗  Когда ты пишешь	Modo (con dificultad) → Как?	B1INS[7] «Ej 8 · Construye la pregunta»
+B1INS[8].0	ESCRIBIR	Я учился вместе с ___ (твоя сестра).	твоей сестрой	твою сестру  ✗  твоего сестру	Fem.: твоя → твоей + сестрой.	B1INS[8] «Ej 9 · Posesivo + sustantivo»
+B1INS[8].1	ESCRIBIR	Патриоты гордятся ___ (их страна).	их страной	их страну	их invariable + Fem. -а → -ой.	B1INS[8] «Ej 9 · Posesivo + sustantivo»
+B1INS[8].2	ESCRIBIR	Ты пользовался ___ (мой компьютер)?	моим компьютером	мой компьютером  ✗  моего компьютера  ✗  моём компьютере	Masc.: мой → моим + компьютером.	B1INS[8] «Ej 9 · Posesivo + sustantivo»
+B1INS[8].3	ESCRIBIR	Я часто встречаюсь с ___ (её родители).	её родителями	её родители  ✗  её родителей	Plural: её invariable + родителями.	B1INS[8] «Ej 9 · Posesivo + sustantivo»
+B1INS[8].4	ESCRIBIR	Перед ___ (его школа) есть большой магазин.	его школой	его школу  ✗  ему школой	Masc. posesivo invariable + Fem. -а → -ой.	B1INS[8] «Ej 9 · Posesivo + sustantivo»
+B1INS[8].5	ESCRIBIR	Мой брат работает с ___ (твой отец).	твоим отцом	твой отцом  ✗  твоего отца  ✗  твоём отце	Masc. irregular: твой → твоим + отцом.	B1INS[8] «Ej 9 · Posesivo + sustantivo»
+B1INS[8].6	ESCRIBIR	Её сын не играет с ___ (наши дочери).	нашими дочерьми	наших дочерей  ✗  нашим дочерям  ✗  наши дочери	Fem. plural irregular: нашими + дочерьми.	B1INS[8] «Ej 9 · Posesivo + sustantivo»
+B1INS[8].7	ESCRIBIR	Можно рисовать ___ (ваш карандаш)?	вашим карандашом	ваш карандашом  ✗  вашего карандаша  ✗  вашем карандаше	Masc. -ш: ваш → вашим + карандашом.	B1INS[8] «Ej 9 · Posesivo + sustantivo»
+B1INS[8].8	ESCRIBIR	Над ___ (их деревня) летает вертолёт.	их деревней	их деревню	их invariable + Fem. -я → -ей.	B1INS[8] «Ej 9 · Posesivo + sustantivo»
+B1INS[8].9	ESCRIBIR	Между ___ (наши дома) есть широкая улица.	нашими домами	наших домов  ✗  нашим домам  ✗  наши дома	Plural: нашими + домами.	B1INS[8] «Ej 9 · Posesivo + sustantivo»
+B1INS[9].0	CONSTRUIR PREGUNTA	Чем вы гордитесь? (наша большая страна)	Мы гордимся нашей большой страной.	Мы гордимся нашу большую страну  ✗  Мы гордимся нашей большой страны  ✗  Мы гордимся нашего большую страну	гордиться + instr. Fem.: ая→ой.	B1INS[9] «Ej 10 · Responde con las palabras»
+B1INS[9].1	CONSTRUIR PREGUNTA	С кем ты разговаривала? (моя младшая сестра)	Я разговаривала с моей младшей сестрой.	Я разговаривала с мою младшую сестру  ✗  Я разговаривала с моей младшей сестры  ✗  Я разговаривала моей младшей сестрой	с + instr. Fem.: ая→ой.	B1INS[9] «Ej 10 · Responde con las palabras»
+B1INS[9].2	CONSTRUIR PREGUNTA	Кем работает твой друг? (главный инженер)	Мой друг работает главным инженером.	Мой друг работает главный инженер  ✗  Мой друг работает главного инженера  ✗  Мой друг работает главном инженере	работать + instr. Masc.: ый→ым.	B1INS[9] «Ej 10 · Responde con las palabras»
+B1INS[9].3	CONSTRUIR PREGUNTA	Чем он режет мясо? (его острый нож)	Он режет мясо его острым ножном.	Он режет мясо его острый нож  ✗  Он режет мясо его острого ножа  ✗  Он режет мясо его остром ноже	Instr. (instrumento). Masc. -ж: ый→ым + ножом.	B1INS[9] «Ej 10 · Responde con las palabras»
+B1INS[9].4	CONSTRUIR PREGUNTA	Чем ты пользуешься на кухне? (моя новая плита)	Я пользуюсь моей новой плитой.	Я пользуюсь мою новую плиту  ✗  Я пользуюсь моей новой плиты	пользоваться + instr. Fem.: ая→ой.	B1INS[9] «Ej 10 · Responde con las palabras»
+B1INS[9].5	CONSTRUIR PREGUNTA	С чем она готовит салат? (наши свежие овощи)	Она готовит салат с нашими свежими овощами.	Она готовит салат с наши свежие овощи  ✗  Она готовит салат с наших свежих овощей  ✗  Она готовит салат нашими свежими овощами	с + instr. plural: ые→ыми + ами.	B1INS[9] «Ej 10 · Responde con las palabras»
+B1INS[10].0	ESCRIBIR	___ (Прошлая весна) мы были в отпуске.	Прошлой весной	Прошлую весну  ✗  Прошлого весну	Fem.: ая→ой + весной.	B1INS[10] «Ej 11 · Tiempo con adjetivos»
+B1INS[10].1	ESCRIBIR	Я еду в Москву ___ (следующее лето).	следующим летом	следующее лето  ✗  следующего лета	Neutro: ое→ым + летом.	B1INS[10] «Ej 11 · Tiempo con adjetivos»
+B1INS[10].2	ESCRIBIR	___ (Прошлая ночь) они слышали шум на улице.	Прошлой ночью	Прошлую ночь  ✗  Прошлого ночь	Fem. irregular: ая→ой + ночью.	B1INS[10] «Ej 11 · Tiempo con adjetivos»
+B1INS[10].3	ESCRIBIR	Ей страшно идти домой ___ (поздний вечер).	поздним вечером	поздний вечер  ✗  позднего вечера	Masc.: ий→им + вечером.	B1INS[10] «Ej 11 · Tiempo con adjetivos»
+B1INS[10].4	ESCRIBIR	___ (Эта зима) была очень холодная погода.	Этой зимой	Эту зиму  ✗  Этого зиму	Fem.: эта → этой + зимой.	B1INS[10] «Ej 11 · Tiempo con adjetivos»
+B1INS[10].5	ESCRIBIR	Он идёт на работу ___ (раннее утро).	ранним утром	раннее утро  ✗  раннего утра	Neutro: ее→им + утром.	B1INS[10] «Ej 11 · Tiempo con adjetivos»
+B1INS[10].6	ESCRIBIR	Она начинает учиться ___ (следующая осень).	следующей осенью	следующую осень  ✗  следующего осень	Fem. irregular: ая→ой + осенью.	B1INS[10] «Ej 11 · Tiempo con adjetivos»
+B1INS[10].7	ESCRIBIR	Мы работаем ___ (дни и ночи)!	днями и ночами	дни и ночи  ✗  дней и ночей  ✗  дням и ночам	Plural: +ами (ambos irregulares).	B1INS[10] «Ej 11 · Tiempo con adjetivos»
+B1INS[11].0	ESCRIBIR	Под ___ (это дерево) растут грибы.	этим деревом	это дерево  ✗  этого дерева  ✗  этом дереве	Neutro: это → этим + деревом.	B1INS[11] «Ej 12 · Этот + sustantivo»
+B1INS[11].1	ESCRIBIR	Он редко разговаривает с ___ (эта женщина).	этой женщиной	эту женщину  ✗  этого женщину	Fem.: эта → этой + женщиной.	B1INS[11] «Ej 12 · Этот + sustantivo»
+B1INS[11].2	ESCRIBIR	Ты хочешь ужинать с ___ (эти люди)?	этими людьми	эти люди  ✗  этих людей  ✗  этим людям	Plural irregular: эти → этими + людьми.	B1INS[11] «Ej 12 · Этот + sustantivo»
+B1INS[11].3	ESCRIBIR	Над ___ (это море) летают чайки.	этим морем	это море  ✗  этого моря  ✗  этом море	Neutro: это → этим + морем.	B1INS[11] «Ej 12 · Этот + sustantivo»
+B1INS[11].4	ESCRIBIR	Спортсмены гордятся ___ (эта победа).	этой победой	эту победу  ✗  этого победу	Fem.: эта → этой + победой.	B1INS[11] «Ej 12 · Этот + sustantivo»
+B1INS[11].5	ESCRIBIR	Ты всегда готовишь суп с ___ (этот ингредиент)?	этим ингредиентом	этот ингредиент  ✗  этого ингредиента  ✗  этом ингредиенте	Masc.: этот → этим + ингредиентом.	B1INS[11] «Ej 12 · Этот + sustantivo»
+B1INS[11].6	ESCRIBIR	___ (Эта зима) мы будем отдыхать на острове.	Этой зимой	Эту зиму  ✗  Этого зиму	Fem.: эта → этой + зимой.	B1INS[11] «Ej 12 · Этот + sustantivo»
+B1INS[11].7	ESCRIBIR	Студент интересуется ___ (эти книги).	этими книгами	эти книги  ✗  этих книг  ✗  этим книгам	Fem. plural: эти → этими + книгами.	B1INS[11] «Ej 12 · Этот + sustantivo»
+B1INS[11].8	ESCRIBIR	Перед ___ (этот театр) есть ресторан.	этим театром	этот театр  ✗  этого театра  ✗  этом театре	Masc.: этот → этим + театром.	B1INS[11] «Ej 12 · Этот + sustantivo»
+B1INS[11].9	ESCRIBIR	За ___ (эта дверь) стоят гости.	этой дверью	эту дверь  ✗  этого дверь	Fem. irregular -ь: эта → этой + дверью.	B1INS[11] «Ej 12 · Этот + sustantivo»
+B1INS[12].0	ESCRIBIR	Преподаватель пишет ___ (красная ручка).	красной ручкой	красную ручку  ✗  красного ручку	Fem.: ая→ой + ручкой. SIN preposición (instrumento).	B1INS[12] «Ej 13 · Adjetivo + sustantivo»
+B1INS[12].1	ESCRIBIR	Я заказываю кофе с ___ (горячее молоко).	горячим молоком	горячее молоко  ✗  горячего молока	Neutro: ое→ым + молоком. CON с.	B1INS[12] «Ej 13 · Adjetivo + sustantivo»
+B1INS[12].2	ESCRIBIR	Её дочь хочет стать ___ (детский терапевт).	детским терапевтом	детский терапевт  ✗  детского терапевта  ✗  детском терапевте	Masc.: ий→им + терапевтом.	B1INS[12] «Ej 13 · Adjetivo + sustantivo»
+B1INS[12].3	ESCRIBIR	Девушка танцует с ___ (симпатичный мужчина).	симпатичным мужчиной	симпатичного мужчину  ✗  симпатичного мужчина	Masc. en -а: ий→им + мужчиной.	B1INS[12] «Ej 13 · Adjetivo + sustantivo»
+B1INS[12].4	ESCRIBIR	Я занимаюсь ___ (классический балет).	классическим балетом	классический балет  ✗  классического балета  ✗  классическом балете	Masc.: ий→им + балетом. SIN preposición.	B1INS[12] «Ej 13 · Adjetivo + sustantivo»
+B1INS[12].5	ESCRIBIR	Мой друг работает ___ (главный бухгалтер).	главным бухгалтером	главный бухгалтер  ✗  главного бухгалтера  ✗  главном бухгалтере	Masc.: ый→ым + бухгалтером. SIN preposición.	B1INS[12] «Ej 13 · Adjetivo + sustantivo»
+B1INS[12].6	ESCRIBIR	Перед ___ (торговые центры) есть парковки.	торговыми центрами	торговые центры  ✗  торговых центров  ✗  торговым центрам	Plural: ые→ыми + центрами.	B1INS[12] «Ej 13 · Adjetivo + sustantivo»
+B1INS[12].7	ESCRIBIR	Юрий Гагарин был ___ (первый космонавт).	первым космонавтом	первый космонавт  ✗  первого космонавта  ✗  первом космонавте	Masc.: ый→ым + космонавтом. быть + instr.	B1INS[12] «Ej 13 · Adjetivo + sustantivo»
+B1INS[12].8	ESCRIBIR	Я иду в магазин за ___ (свежий хлеб).	свежим хлебом	свежий хлеб  ✗  свежего хлеба	Masc.: ий→им + хлебом. ⚠️ "за + instr" = "a por".	B1INS[12] «Ej 13 · Adjetivo + sustantivo»
+B1INS[12].9	ESCRIBIR	Они гордятся ___ (хорошие университеты).	хорошими университетами	хорошие университеты  ✗  хороших университетов  ✗  хорошим университетам	Plural: ие→ими + университетами.	B1INS[12] «Ej 13 · Adjetivo + sustantivo»
+B1INS[13].0	CONSTRUIR PREGUNTA	Ты / гордиться / наша успешная фирма?	Ты гордишься нашей успешной фирмой?	Ты гордишься нашу успешную фирму  ✗  Ты гордишься нашей успешной фирмы  ✗  Ты гордишься нашего успешную фирму	гордиться + instr. Fem.: ая→ой.	B1INS[13] «Ej 14 · Crea frases»
+B1INS[13].1	CONSTRUIR PREGUNTA	Мы / пользоваться / ваши английские словари	Мы пользуемся вашими английскими словарями.	Мы пользуемся ваши английские словари  ✗  Мы пользуемся ваших английских словарей  ✗  Мы пользуемся вашим английским словарями	пользоваться + instr. Plural: ие→ими + ями.	B1INS[13] «Ej 14 · Crea frases»
+B1INS[13].2	CONSTRUIR PREGUNTA	Он / интересоваться / трудные древние языки	Он интересуется трудными древними языками.	Он интересуется трудные древние языки  ✗  Он интересуется трудных древних языков  ✗  Он интересуется трудным древным языками	интересоваться + instr. Plural: ые→ыми + ями.	B1INS[13] «Ej 14 · Crea frases»
+B1INS[13].3	CONSTRUIR PREGUNTA	Я / заниматься / важное научное исследование	Я занимаюсь важным научным исследованием.	Я занимаюсь важное научное исследование  ✗  Я занимаюсь важного научного исследования  ✗  Я занимаюсь важном научном исследовании	заниматься + instr. Neutro: ое→ым + ем.	B1INS[13] «Ej 14 · Crea frases»
+B1INS[13].4	CONSTRUIR PREGUNTA	Его сын / мечтать / стать / великий русский писатель	Его сын мечтает стать великим русским писателем.	Его сын мечтает стать великий русский писатель  ✗  Его сын мечтает стать великого русского писателя  ✗  Его сын мечтает великим русским писателем	стать + instr. Masc.: ий→им + ем.	B1INS[13] «Ej 14 · Crea frases»
+B1INS[14].0	ESCRIBIR	Я часто встречаюсь с ___ (мой лучший друг Сергей).	моим лучшим другом Сергеем	мой лучший друг Сергей  ✗  моего лучшего друга Сергея  ✗  моём лучшем друге Сергее	Masc.: ый→ым + другом. Nombre: Сергеем (й→ем).	B1INS[14] «Ej 15 · Texto: mi amigo Sergéi»
+B1INS[14].1	ESCRIBIR	В субботу я всегда обедаю с ___ (он) в кафе перед ___ (мой дом).	ним;моим домом	он  ✗  мой дом	Masc. pronombre con prep.: ним. Masc.: моим + домом.	B1INS[14] «Ej 15 · Texto: mi amigo Sergéi»
+B1INS[14].2	ESCRIBIR	В кафе я обычно заказываю мясо с ___ (жареная картошка).	жареной картошкой	жареную картошку  ✗  жареной картошки	Fem.: ая→ой + картошкой.	B1INS[14] «Ej 15 · Texto: mi amigo Sergéi»
+B1INS[14].3	ESCRIBIR	...и кофе с ___ (молоко и сахар).	молоком и сахаром	молоко и сахар  ✗  молока и сахара	Neutro +ом; Masc. +ом.	B1INS[14] «Ej 15 · Texto: mi amigo Sergéi»
+B1INS[14].4	ESCRIBIR	Сергей очень любит пиццу с ___ (колбаса и сыр).	колбасой и сыром	колбаса и сыр  ✗  колбасы и сыра	Fem. ая→ой; Masc. +ом.	B1INS[14] «Ej 15 · Texto: mi amigo Sergéi»
+B1INS[14].5	ESCRIBIR	Сергей студент. Он учится со ___ (я) в институте.	мной	я  ✗  мне  ✗  меня	Instr. con "со": я → мной.	B1INS[14] «Ej 15 · Texto: mi amigo Sergéi»
+B1INS[14].6	ESCRIBIR	Сергей интересуется ___ (русская история).	русской историей	русскую историю  ✗  русской истории	Fem.: ая→ой + историей. SIN preposición.	B1INS[14] «Ej 15 · Texto: mi amigo Sergéi»
+B1INS[14].7	ESCRIBIR	...___ (экономика) и ___ (иностранные языки).	экономикой;иностранными языками	экономику  ✗  иностранные языки	Fem. а→ой; Plural ые→ыми + ями.	B1INS[14] «Ej 15 · Texto: mi amigo Sergéi»
+B1INS[14].8	ESCRIBIR	...занимается ___ (плавание).	плаванием	плавание  ✗  плавания  ✗  плаванию	Neutro -ие → -ием. SIN preposición.	B1INS[14] «Ej 15 · Texto: mi amigo Sergéi»
+B1INS[14].9	ESCRIBIR	Он хочет стать ___ (известный спортсмен).	известным спортсменом	известный спортсмен  ✗  известного спортсмена  ✗  известном спортсмене	Masc.: ый→ым + спортсменом.	B1INS[14] «Ej 15 · Texto: mi amigo Sergéi»
+B1INS[14].10	ESCRIBIR	Я думаю, что его родители очень гордятся ___ (он).	им	он  ✗  его  ✗  ним	Instr. SIN prep.: он → им.	B1INS[14] «Ej 15 · Texto: mi amigo Sergéi»
+B1INS[14].11	ESCRIBIR	___ (Это лето) Сергей хочет работать ___ (официант).	Этим летом;официантом	Это лето  ✗  официант	Neutro: это → этим + летом. Masc.: +ом. SIN preposición.	B1INS[14] «Ej 15 · Texto: mi amigo Sergéi»
+B1GEN[0].0	ESCRIBIR	В комнате нет ___ (диван).	дивана	диван  ✗  дивану  ✗  диване	Masc.: +а. нет + gen.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].1	ESCRIBIR	В комнате нет ___ (кресло).	кресла	кресло  ✗  креслу  ✗  кресле	Neutro -о → а.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].2	ESCRIBIR	В городе не было ___ (кинотеатр).	кинотеатра	кинотеатр  ✗  кинотеатру  ✗  кинотеатере	Masc.: +а.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].3	ESCRIBIR	В городе не было ___ (библиотека).	библиотеки	библиотека  ✗  библиотеку  ✗  библиотеке	Fem. -а → и.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].4	ESCRIBIR	На кухне нет ___ (плита).	плиты	плита  ✗  плиту  ✗  плите	Fem. -а → ы.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].5	ESCRIBIR	На кухне нет ___ (холодильник).	холодильника	холодильник  ✗  холодильнику  ✗  холодильнике	Masc.: +а.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].6	ESCRIBIR	В магазине не будет ___ (хлеб).	хлеба	хлеб  ✗  хлебу  ✗  хлебе	Masc.: +а.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].7	ESCRIBIR	В магазине не будет ___ (молоко).	молока	молоко  ✗  молоку  ✗  молоке	Neutro -о → а.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].8	ESCRIBIR	В гараже нет ___ (машина).	машины	машина  ✗  машину  ✗  машине	Fem. -а → ы.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].9	ESCRIBIR	В гараже нет ___ (мотоцикл).	мотоцикла	мотоцикл  ✗  мотоциклу  ✗  мотоцикле	Masc.: +а.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].10	ESCRIBIR	В ресторане не было ___ (повар).	повара	повар  ✗  повару  ✗  поваре	Masc.: +а.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].11	ESCRIBIR	В ресторане не было ___ (официантка).	официантки	официантка  ✗  официантку  ✗  официантке	Fem. -а → и.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].12	ESCRIBIR	На столе нет ___ (сахар).	сахара	сахар  ✗  сахару  ✗  сахаре	Masc.: +а.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].13	ESCRIBIR	На столе нет ___ (соль).	соли	соль  ✗  солью	Fem. -ь → и.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].14	ESCRIBIR	На заводе нет ___ (инженер).	инженера	инженер  ✗  инженеру  ✗  инженере	Masc.: +а.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].15	ESCRIBIR	На заводе нет ___ (секретарь).	секретаря	секретарь  ✗  секретарю  ✗  секретаре	Masc. -ь → я.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].16	ESCRIBIR	В супе не будет ___ (картофель).	картофеля	картофель  ✗  картофелю  ✗  картофеле	Masc. -ь → я.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].17	ESCRIBIR	В супе не будет ___ (капуста).	капусты	капуста  ✗  капусту  ✗  капусте	Fem. -а → ы.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].18	ESCRIBIR	В библиотеке нет ___ (словарь).	словаря	словарь  ✗  словарю  ✗  словаре	Masc. -ь → я.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[0].19	ESCRIBIR	В библиотеке нет ___ (журнал).	журнала	журнал  ✗  журналу  ✗  журнале	Masc.: +а.	B1GEN[0] «Ej 1 · Ausencia (нет / не было / не будет)»
+B1GEN[1].0	ESCRIBIR	Он пьёт много ___ (вода).	воды	вода  ✗  воду  ✗  воде	Fem. -а → ы. много + gen.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[1].1	ESCRIBIR	Он пьёт много ___ (сок).	сока	сок  ✗  соку  ✗  соке	Masc.: +а.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[1].2	ESCRIBIR	У нас есть немного ___ (мука).	муки	мука  ✗  муку  ✗  маке	Fem. -а → ы.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[1].3	ESCRIBIR	У нас есть немного ___ (варенье).	варенья	варенье  ✗  варенью  ✗  вареньем	Neutro -е → я.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[1].4	ESCRIBIR	Извините, у меня сейчас мало ___ (время).	времени	время  ✗  временем	Irregular: время → времени.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[1].5	ESCRIBIR	Весной на улице много ___ (снег).	снега	снег  ✗  снегу  ✗  снеге	Masc.: +а.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[1].6	ESCRIBIR	Весной на улице много ___ (грязь).	грязи	грязь  ✗  грязью	Fem. -ь → и.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[1].7	ESCRIBIR	В этом регионе много ___ (золото).	золота	золото  ✗  золоту  ✗  золоте	Neutro -о → а.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[1].8	ESCRIBIR	В этом регионе много ___ (серебро).	серебра	серебро  ✗  серебру  ✗  серебре	Neutro -о → а.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[1].9	ESCRIBIR	Дайте, пожалуйста, бутылку ___ (пиво).	пива	пиво  ✗  пиву  ✗  пиве	Neutro -о → а.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[1].10	ESCRIBIR	На обед он ест тарелку ___ (суп).	супа	суп  ✗  супу  ✗  супе	Masc.: +а.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[1].11	ESCRIBIR	В интернете есть много ___ (информация).	информации	информация  ✗  информацию	Fem. -ия → -ии.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[1].12	ESCRIBIR	Она купила килограмм ___ (колбаса).	колбасы	колбаса  ✗  колбасу  ✗  колбасе	Fem. -а → ы.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[1].13	ESCRIBIR	На столе есть чашка ___ (чай).	чая	чай  ✗  чаю  ✗  чае	Masc. -й → я.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[1].14	ESCRIBIR	На столе есть пачка ___ (печенье).	печенья	печенье  ✗  печенью  ✗  печеньем	Neutro -е → я.	B1GEN[1] «Ej 2 · Cantidad (много / мало / несколько...)»
+B1GEN[2].0	ESCRIBIR	В зале было 2 ___ (стол).	стола	стол  ✗  столов  ✗  столу	Num. en 2 → gen. SINGULAR.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].1	ESCRIBIR	В зале было 7 ___ (диван).	диванов	диван  ✗  дивана  ✗  дивану	Num. en 7 → gen. PLURAL.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].2	ESCRIBIR	У бабушки есть 3 ___ (внучка).	внучки	внучка  ✗  внучек  ✗  внучке	Fem. -а → и (gen. sing. tras 3).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].3	ESCRIBIR	У бабушки есть 5 ___ (внук).	внуков	внук  ✗  внука  ✗  внуку	Masc. plural: +ов.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].4	ESCRIBIR	Мы ждём уже 2 ___ (час).	часа	час  ✗  часов  ✗  часу	Num. en 2 → gen. sing.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].5	ESCRIBIR	Мы ждём уже 35 ___ (минута).	минут	минута  ✗  минуты  ✗  минуте	Fem. plural: ∅ (gen. pl.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].6	ESCRIBIR	Книга стоит 67 ___ (рубль).	рублей	рубль  ✗  рубля  ✗  рублю	Masc. plural -ь → -ей.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].7	ESCRIBIR	Книга стоит 62 ___ (рубль)?	рубля	рубль  ✗  рублей  ✗  рублю	Num. en 2 → gen. sing. -ь → я.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].8	ESCRIBIR	Она живёт здесь 3 ___ (месяц).	месяца	месяц  ✗  месяцев  ✗  месяцу	Num. en 3 → gen. sing.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].9	ESCRIBIR	Она живёт здесь 16 ___ (день).	дней	день  ✗  дня  ✗  дню	Masc. plural -ь → -ей. ⚠️ Irregular: день → дней.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].10	ESCRIBIR	Он работает там уже 2 ___ (год).	года	год  ✗  лет  ✗  году	Num. en 2 → gen. sing. ⚠️ Irregular acento.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].11	ESCRIBIR	Он работает там уже 3 ___ (неделя).	недели	неделя  ✗  недель  ✗  неделе	Fem. -я → и (gen. sing.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].12	ESCRIBIR	В этой квартире 5 ___ (комната).	комнат	комната  ✗  комнаты  ✗  комнате	Fem. plural: ∅.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].13	ESCRIBIR	В этой квартире 1 ___ (кухня).	кухня	кухни  ✗  кухне  ✗  кухню	Num. en 1 → NOMINATIVO.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].14	ESCRIBIR	В журнале 34 ___ (страница).	страницы	страница  ✗  страниц  ✗  странице	Fem. -а → ы (gen. sing.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].15	ESCRIBIR	В журнале 15 ___ (фотография).	фотографий	фотография  ✗  фотографии	Fem. -ия → -ий (gen. plural).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].16	ESCRIBIR	Мы купили в киоске 7 ___ (газета).	газет	газета  ✗  газеты  ✗  газете	Fem. plural: ∅.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].17	ESCRIBIR	Мы купили в киоске 3 ___ (книга).	книги	книга  ✗  книг  ✗  книге	Fem. -а → и (gen. sing.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].18	ESCRIBIR	В парке гуляют 11 ___ (мальчик).	мальчиков	мальчик  ✗  мальчика  ✗  мальчику	⚠️ 11-14 → gen. PLURAL.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].19	ESCRIBIR	В парке гуляют 4 ___ (девочка).	девочки	девочка  ✗  девочек  ✗  девочке	Fem. -а → и (gen. sing. tras 4).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].20	ESCRIBIR	На улице я вижу 2 ___ (автобус).	автобуса	автобус  ✗  автобусов  ✗  автобусу	Masc.: +а (gen. sing.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].21	ESCRIBIR	На улице я вижу 4 ___ (трамвай).	трамвая	трамвай  ✗  трамваев  ✗  трамваю	Masc. -й → я (gen. sing.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].22	ESCRIBIR	В её районе есть 3 ___ (магазин).	магазина	магазин  ✗  магазинов  ✗  магазину	Masc.: +а (gen. sing.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].23	ESCRIBIR	В её районе есть 5 ___ (аптека).	аптек	аптека  ✗  аптеки  ✗  аптеке	Fem. plural: ∅ (gen. pl.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].24	ESCRIBIR	В гараже есть 4 ___ (велосипед).	велосипеда	велосипед  ✗  велосипедов  ✗  велосипеду	Masc.: +а (gen. sing.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].25	ESCRIBIR	В гараже есть 1 ___ (машина).	машина	машины  ✗  машине  ✗  машину	Num. en 1 → NOMINATIVO.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].26	ESCRIBIR	В сумке есть 33 ___ (лимон).	лимона	лимон  ✗  лимонов  ✗  лимону	Num. en 3 → gen. sing.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].27	ESCRIBIR	В сумке есть 12 ___ (яблоко).	яблок	яблоко  ✗  яблока  ✗  яблоку	⚠️ 12 → gen. PLURAL: яблок.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].28	ESCRIBIR	На столе стоят 5 ___ (стакан).	стаканов	стакан  ✗  стакана  ✗  стакану	Masc. plural: +ов.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].29	ESCRIBIR	На столе стоят 3 ___ (бутылка).	бутылки	бутылка  ✗  бутылок  ✗  бутылке	Fem. -а → и (gen. sing.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].30	ESCRIBIR	Официант несёт 2 ___ (вилка).	вилки	вилка  ✗  вилок  ✗  вилке	Fem. -а → и (gen. sing.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].31	ESCRIBIR	Официант несёт 6 ___ (салфетка).	салфеток	салфетка  ✗  салфетки  ✗  салфетке	Fem. plural: inserta -о- (gen. pl.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].32	ESCRIBIR	Она покупает 7 ___ (чашка).	чашек	чашка  ✗  чашки  ✗  чашке	Fem. plural: inserta -е- tras ш.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].33	ESCRIBIR	Она покупает 4 ___ (тарелка).	тарелки	тарелка  ✗  тарелок  ✗  тарелке	Fem. -а → и (gen. sing.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].34	ESCRIBIR	У мальчика было 20 ___ (карандаш).	карандашей	карандаш  ✗  карандаша  ✗  карандашу	Masc. -ш: plural -ей.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].35	ESCRIBIR	У мальчика было 13 ___ (ручка).	ручек	ручка  ✗  ручке	⚠️ 13 → gen. PLURAL: inserta -е- tras ч.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].36	ESCRIBIR	В холодильнике есть 5 ___ (помидор).	помидоров	помидор  ✗  помидора  ✗  помидору	Masc. plural: +ов.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].37	ESCRIBIR	В холодильнике есть 11 ___ (груша).	груш	груша  ✗  груши  ✗  груше	⚠️ 11 → gen. PLURAL: ∅.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].38	ESCRIBIR	В офисе есть 9 ___ (компьютер).	компьютеров	компьютер  ✗  компьютера  ✗  компьютеру	Masc. plural: +ов.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].39	ESCRIBIR	В офисе есть 2 ___ (принтер).	принтера	принтер  ✗  принтеров  ✗  принтеру	Masc.: +а (gen. sing.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].40	ESCRIBIR	В доме должно быть 3 ___ (дверь).	двери	дверь  ✗  дверей  ✗  дверю	Fem. -ь → и (gen. sing.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].41	ESCRIBIR	В доме должно быть 5 ___ (окно).	окон	окно  ✗  окна  ✗  окну	Neutro plural: ∅ (irregular). ⚠️ окон.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].42	ESCRIBIR	На выставке есть 23 ___ (картина).	картины	картина  ✗  картин  ✗  картине	Fem. -а → ы (gen. sing. tras 3).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].43	ESCRIBIR	На выставке есть 8 ___ (скульптура).	скульптур	скульптура  ✗  скульптуры  ✗  скульптуре	Fem. plural: ∅.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].44	ESCRIBIR	Они строят 3 ___ (театр).	театра	театр  ✗  театров  ✗  театру	Masc.: +а (gen. sing.).	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[2].45	ESCRIBIR	Они строят 5 ___ (больница).	больниц	больница  ✗  больницы  ✗  больнице	Fem. plural: ∅. Tras ц.	B1GEN[2] «Ej 3 · Después de números»
+B1GEN[3].0	ESCRIBIR	У ___ (мой отец) нет ___ (братья).	моего отца;братьев	мой отец  ✗  братья	Gen. Masc. irregular: моего + отца. Gen. plural irregular: братьев.	B1GEN[3] «Ej 4 · У + sustantivo + нет/много + sustantivo»
+B1GEN[3].1	ESCRIBIR	У ___ (моя мать) много ___ (подруги).	моей матери;подруг	моя мать  ✗  подруги	Gen. Fem. irregular: моей + матери. Gen. plural: подруг.	B1GEN[3] «Ej 4 · У + sustantivo + нет/много + sustantivo»
+B1GEN[3].2	ESCRIBIR	У ___ (наша тётя) нет ___ (дети).	нашей тёти;детей	наша тётя  ✗  дети	Gen. Fem.: нашей + тёти. Gen. plural irregular: детей.	B1GEN[3] «Ej 4 · У + sustantivo + нет/много + sustantivo»
+B1GEN[3].3	ESCRIBIR	У ___ (твой сын) мало ___ (друзья).	твоего сына;друзей	твой сын  ✗  друзья	Gen. Masc.: твоего + сына. Gen. plural irregular: друзей.	B1GEN[3] «Ej 4 · У + sustantivo + нет/много + sustantivo»
+B1GEN[3].4	ESCRIBIR	У ___ (ваш дедушка) нет ___ (сёстры).	вашего дедушки;сестёр	ваш дедушка  ✗  сёстры	Gen. Masc. en -а: вашего + дедушки. Gen. plural irregular: сестёр.	B1GEN[3] «Ej 4 · У + sustantivo + нет/много + sustantivo»
+B1GEN[3].5	ESCRIBIR	У ___ (его бухгалтер) мало ___ (деньги).	его бухгалтера;денег	его бухгалтер  ✗  деньги	Gen. Masc.: его + бухгалтера. Gen. plural irregular: денег.	B1GEN[3] «Ej 4 · У + sustantivo + нет/много + sustantivo»
+B1GEN[3].6	ESCRIBIR	У ___ (наши студенты) много ___ (вопросы).	наших студентов;вопросов	наши студенты  ✗  вопросы	Gen. plural: наших + +ов. Gen. plural: +ов.	B1GEN[3] «Ej 4 · У + sustantivo + нет/много + sustantivo»
+B1GEN[3].7	ESCRIBIR	У ___ (их переводчик) много ___ (словари).	их переводчика;словарей	их переводчик  ✗  словари	Gen. Masc.: их + переводчика. Gen. plural -ь → -ей.	B1GEN[3] «Ej 4 · У + sustantivo + нет/много + sustantivo»
+B1GEN[3].8	ESCRIBIR	У ___ (её дочери) нет ___ (кошки).	её дочери;кошек	её дочери  ✗  кошки	Gen. Fem. irregular: её + дочери. Gen. plural: inserta -е- tras ш.	B1GEN[3] «Ej 4 · У + sustantivo + нет/много + sustantivo»
+B1GEN[3].9	ESCRIBIR	У ___ (твоя соседка) нет ___ (яблоки).	твоей соседки;яблок	твоя соседка  ✗  яблоки	Gen. Fem.: твоей + соседки. Gen. plural neutro: ∅.	B1GEN[3] «Ej 4 · У + sustantivo + нет/много + sustantivo»
+B1GEN[4].0	ESCRIBIR	Это дом ___ (мой старший брат).	моего старшего брата	мой старший брат  ✗  моему старшему брату  ✗  моём старшем брате	Masc.: ый→ого + брата.	B1GEN[4] «Ej 5 · Posesión con adjetivo»
+B1GEN[4].1	ESCRIBIR	Это машина ___ (наш хороший друг).	нашего хорошего друга	наш хороший друг  ✗  нашему хорошему другу  ✗  нашем хорошем друге	Masc.: ий→его + друга.	B1GEN[4] «Ej 5 · Posesión con adjetivo»
+B1GEN[4].2	ESCRIBIR	Это дочь ___ (ваш новый сосед).	вашего нового соседа	ваш новый сосед  ✗  вашему новому соседу  ✗  вашем новом соседе	Masc.: ый→ого + соседа.	B1GEN[4] «Ej 5 · Posesión con adjetivo»
+B1GEN[4].3	ESCRIBIR	Это проект ___ (их главный инженер).	их главного инженера	их главный инженер  ✗  их главному инженеру  ✗  их главном инженере	Masc.: ый→ого + инженера. их invariable.	B1GEN[4] «Ej 5 · Posesión con adjetivo»
+B1GEN[4].4	ESCRIBIR	Это квартира ___ (её младшая сестра).	её младшей сестры	её младшая сестра  ✗  её младшую сестру  ✗  её младшей сестре	Fem.: ая→ой + сестры.	B1GEN[4] «Ej 5 · Posesión con adjetivo»
+B1GEN[4].5	ESCRIBIR	Это фотография ___ (наша большая семья).	нашей большой семьи	наша большая семья  ✗  нашу большую семью  ✗  нашей большой семье	Fem.: ая→ой + семьи.	B1GEN[4] «Ej 5 · Posesión con adjetivo»
+B1GEN[4].6	ESCRIBIR	Это игрушки ___ (твой маленький сын).	твоего маленького сына	твой маленький сын  ✗  твоему маленькому сыну  ✗  твоём маленьком сыне	Masc.: ый→ого + сына.	B1GEN[4] «Ej 5 · Posesión con adjetivo»
+B1GEN[4].7	ESCRIBIR	Это просьба ___ (мой строгий начальник).	моего строгого начальника	мой строгий начальник  ✗  моему строгому начальнику  ✗  моём строгом начальнике	Masc.: ий→ого + начальника.	B1GEN[4] «Ej 5 · Posesión con adjetivo»
+B1GEN[4].8	ESCRIBIR	Это ошибка ___ (твой ленивый студент).	твоего ленивого студента	твой ленивый студент  ✗  твоему ленивому студенту  ✗  твоём ленивом студенте	Masc.: ый→ого + студента.	B1GEN[4] «Ej 5 · Posesión con adjetivo»
+B1GEN[4].9	ESCRIBIR	Это больница ___ (наша родная деревня).	нашей родной деревни	наша родная деревня  ✗  нашу родную деревню  ✗  нашей родной деревне	Fem.: ая→ой + деревни.	B1GEN[4] «Ej 5 · Posesión con adjetivo»
+B1GEN[5].0	ESCRIBIR	У нас есть суп? Да, у нас ___ (он) очень много.	его	он  ✗  нему  ✗  им	Gen. tras много: él → его.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].1	ESCRIBIR	У ___ (я) нет времени сегодня.	меня	я  ✗  мне  ✗  мной	Genitivo (нет): я → меня.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].2	ESCRIBIR	У ___ (ты) есть вопросы?	тебя	ты  ✗  тебе  ✗  тобой	Genitivo (у + есть): ты → тебя.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].3	ESCRIBIR	У ___ (мы) сегодня экзамен.	нас	мы  ✗  нам  ✗  нами	Genitivo (у): мы → нас.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].4	ESCRIBIR	У ___ (вы) очень красивый дом.	вас	вы  ✗  вам  ✗  вами	Genitivo (у): вы → вас.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].5	ESCRIBIR	У ___ (они) родился сын.	них	они  ✗  их  ✗  ими	Genitivo con preposición: они → их → них.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].6	ESCRIBIR	У ___ (я) болит голова.	меня	я  ✗  мне  ✗  мной	Genitivo (у + estado): я → меня.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].7	ESCRIBIR	У ___ (она) вчера была встреча.	неё	она  ✗  её  ✗  ей	Genitivo con preposición: она → её → неё.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].8	ESCRIBIR	У ___ (он) новая машина.	него	он  ✗  его  ✗  им	Genitivo con preposición: он → его → него.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].9	ESCRIBIR	Этот подарок для ___ (она).	неё	она  ✗  её  ✗  ей	Genitivo (para): она → её → неё.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].10	ESCRIBIR	Около ___ (мы) остановилась машина.	нас	мы  ✗  нам  ✗  нами	Genitivo (около): мы → нас.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].11	ESCRIBIR	Это старый стул. У ___ (он) сломалась ножка.	него	он  ✗  его  ✗  им	Genitivo con preposición: он → его → него.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].12	ESCRIBIR	Без ___ (вы) мы не справимся.	вас	вы  ✗  вам  ✗  вами	Genitivo (без): вы → вас.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].13	ESCRIBIR	Дети скучают без ___ (они).	них	они  ✗  их  ✗  ими	Genitivo con preposición (без): они → их → них.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].14	ESCRIBIR	У ___ (ты) красные глаза. Ты плакал?	тебя	ты  ✗  тебе  ✗  тобой	Genitivo (у + estado): ты → тебя.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].15	ESCRIBIR	Для ___ (они) это не проблема.	них	они  ✗  их  ✗  ими	Genitivo con preposición (для): они → их → них.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].16	ESCRIBIR	Завтра мы играем против ___ (вы).	вас	вы  ✗  вам  ✗  вами	Genitivo (против): вы → вас.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].17	ESCRIBIR	Мне не хватает ___ (ты).	тебя	ты  ✗  тебе  ✗  тобой	Genitivo tras не хватать: ты → тебя.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].18	ESCRIBIR	Он боится ___ (они)?	их	они  ✗  им  ✗  ними	Genitivo tras бояться: они → их (sin preposición).	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].19	ESCRIBIR	У ___ (мы) не было времени.	нас	мы  ✗  нам  ✗  нами	Genitivo (не было): мы → нас.	B1GEN[5] «Ej 6 · Pronombres personales»
+B1GEN[5].20	ESCRIBIR	У ___ (она) хороший вкус.	неё	она  ✗  её  ✗  ей	Genitivo con preposición: она → её → неё.	B1GEN[5] «Ej 6 · Pronombres personales»

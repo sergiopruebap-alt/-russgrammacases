@@ -1,0 +1,4 @@
+v6 · ÁRBOL DE CONOCIMIENTOS
+anteriores): árbol tronco → ramas (un caso cada una) → copa (repaso), con
+/* ── Forma del árbol ──
+/* La biblioteca y la teoría solo recogen casos: el repaso mixto no es un caso, vive en la copa del árbol */

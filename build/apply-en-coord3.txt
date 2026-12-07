@@ -1,0 +1,11 @@
+en: 0 error(es), 0 aviso(s)
+en: 2 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+   1213 | Ausencia (tiempo) → Чего?
+      antes: Absence (animate masculine plural) → Чего?
+      ahora: Absence (time) → Чего?
+      motivo: auditoría: el ítem pasó a «У дяди нет времени» (con «сыновей» la pregunta correcta era «Кого?»)
+   1909 | Tras 3 → gen. sing: ые→их + утки.
+      antes: Gen. pl.: ые→ых + уток.
+      ahora: After 3 → gen. sg: ые→их + утки.
+      motivo: auditoría: la respuesta correcta tras «три» era «белых утки» (la oficial «белых уток» era agramatical)
+Guardado en build\i18n\overrides\en.tsv (50 correcciones para en)

@@ -1,0 +1,120 @@
+=================== build/i18n/review/ar-B.notes.md
+# Errores factuales del original español (bloque B, AR)
+
+- 0667 · «⚠️ Acento fijo: поезде (no поезде).» · El contraste del paréntesis es vacío: las dos palabras son idénticas carácter a carácter (comprobado byte a byte); casi seguro se perdió una marca de acento en la segunda («no поезде́»). Tal cual, la nota dice «no поезде» refiriéndose a «поезде» · Sugerencia: reconstruir el contraste real de acento, p. ej. «по́езде (no поезде́)», o eliminar el paréntesis.
+
+- 0752 · «Femenino → -е (сумке, г→з).» · Error factual: сумка → сумке no tiene alteración consonántica (la к se mantiene: в сумке) y en «сумка» no hay ninguna г. La alternancia г→з solo se da en otros lexemas (друг → о друге); г→ж corresponde a книга → книге, que es el sujeto de esta frase · Sugerencia: «Femenino → -е (сумке, к sin cambios).»
+
+- 0787 · «⚠️ во + vocal. Ac = Nom.» · Error factual: «во» nunca se usa ante vocal (ante vocal es «в»: в апреле, в Англии); «во» aparece ante grupos de consonantes, aquí вт de вторник · Sugerencia: «⚠️ во + grupo de consonantes (вт). Ac = Nom.»
+
+=================== build/i18n/review/ar-C.notes.md
+# Errores factuales del original español · bloque C (AR)
+
+1643 · «Мне нравиться гулять по ___ улицам.» (contexto del ejercicio) · El ruso del ejercicio usa el infinitivo «нравиться» donde debe ir la forma conjugada: «Мне нравится гулять по узким улицам». · Corrección sugerida: «Мне нравится гулять по ___ улицам.»
+
+acc.html · «3 reglas críticas» (título de la caja de notas) · El título dice «3 reglas» pero debajo se enumeran 4 (1–4). · Corrección sugerida: renombrar a «4 reglas críticas» (o eliminar la regla 4).
+
+=================== build/i18n/review/ar-D.notes.md
+# Errores factuales del original español · bloque D (AR)
+
+1765 · contexto «Чем он режет мясо? (его острый нож) → Он режет мясо его острым ножном.» · «ножном» no existe como forma rusa; el instrumental de «нож» es «ножом» (así lo dice la propia nota explicativa de esa línea: «ый→ым + ножом»). · Corrección sugerida: «Он режет мясо его острым ножом.»
+
+1997 · contexto «У меня есть три ___ (старшие сёстры). → старшие сёстры» · Tras «три» el sustantivo debe ir en genitivo singular; la respuesta mostrada es nominativo plural sin cambios (y con ё) y contradice la propia nota explicativa («Tras 3 → gen. sing: ые→их + сёстры»). · Corrección sugerida: «→ старших сестры» y en la nota «+ сестры» en lugar de «+ сёстры».
+
+=================== build/i18n/review/en-A.notes.md
+# en-A.notes.md — errores factuales del original español (bloque A, ids 0001–0580)
+
+Ningún error factual claro detectado en las 580 líneas revisadas.
+
+=================== build/i18n/review/en-B.notes.md
+# EN · Bloque B — errores factuales claros del original español
+
+- 0649 · «⚠️ г→з en la raíz: друге.» (ejercicio: Она спрашивает о ___ (друг) → друге) · La preposicional de друг es «о дру́ге» sin mutación: la г se conserva. г→з solo ocurre en el tema del plural (друз-, друзе́й, друзьях). Tal cual, el apunte induce la forma imposible «*друзе». · Sugerencia: quitar «г→з» aquí (p. ej. «⚠️ la г se conserva: друге») o reservarlo para el tema de plural.
+- 0650 · «⚠️ г→з: книге.» (ejercicio: Мы говорим о ___ (книга) → книге) · «о кни́ге» conserva la к, sin mutación, y la raíz de книга nunca lleva з. · Quitar la nota de mutación.
+- 0752 · «Femenino → -е (сумке, г→з).» (ejercicio: Книга лежит в ___ (твоя сумка) → твоей сумке) · «су́мке» conserva la к, sin mutación; además la palabra ni siquiera lleva г. · Quitar «г→з».
+- 0772 · «Masc. animado: cons.+а. ⚠️ г→з en la raíz.» (ejercicio: Мы ждём ___ (друг) → друга) · El acusativo «друга» conserva la г; no hay mutación. · Quitar el aviso o referirlo solo al plural (друзей).
+- 0902 · «Masc.: cons.+у. ⚠️ г→з en la raíz.» (ejercicio: Я иду в гости к ___ (друг) → другу) · «другу» conserva la г; no hay mutación. · Ídem.
+- 0825 · «Fem. animado: quita -а → inserta -о-.» (ejercicio: официантка → официанток ‖ девочка → девочек) · La regla vale para «официанток», pero para «девочк-» la vocal de apoyo es -е- (tras ч): «девочек», no «*девочок». · Sugerencia: «quita -а → inserta -о- (o -е- tras ш/ж/ч/щ)».
+- 0844 · «Fem. animado plural: inserta -о-.» (ejercicio: Мальчики ждут ___ (девочки) → девочек, con opciones девочк/девочок/девочек) · En «девочек» la vocal insertada es -е- (tras ч); «девочок» (con -о-) es justo el distractor erróneo que muestra el propio ejercicio. · «inserta -е- tras ч».
+- 0667 · «⚠️ Acento fijo: поезде (no поезде).» · Las dos formas rusas son idénticas carácter a carácter, así que la contraposición «(no …)» queda vacía y sin sentido. Parece perderse las marcas de acento al generar el texto (p. ej. «по́езде (no поезде́)»). · Restaurar las marcas de acento o la forma contrastada que se quería avisar.
+
+=================== build/i18n/review/en-C.notes.md
+# Notas · errores del original español (bloque C, EN)
+
+## 1508
+- Texto: «Ты знаешь моих ___ (тётей / тёт / тёть)?  →  тёть» con nota «Masc.-like fem. -я: plural -ь (no -ей).»
+- Qué está mal: el acusativo/genitivo plural normativo de «тётя» es «тёт» (terminación cero), no «тёть». El ejercicio marca «тёть» como respuesta correcta y la nota enseña la regla «-я → -ь» apoyada en esa forma.
+- Corrección sugerida: respuesta «тёт» (distractores «тётей / тёть») y nota del tipo «Fem. -я: plural ∅ (no -ей)». Ojo: el mismo ejemplo «тёть» aparece en la teoría acc.html (tabla Pl. animado: regla «я→ь» y ejemplo «гостей · подруг · тёть»), también con «тёт» como forma correcta.
+
+## acc.html (teoría, build/i18n/theory/es/acc.html)
+- Texto: «3 reglas críticas»
+- Qué está mal: la caja enumera 4 reglas numeradas (1–4), no 3.
+- Corrección sugerida: cambiar el título a «4 reglas críticas» (y «4 critical rules» en la traducción EN).
+
+=================== build/i18n/review/en-D.notes.md
+# Errores del original español · bloque D (EN)
+
+- 1765 · ejercicio: «Чем он режет мясо? (его острый нож) → Он режет мясо его острым ножном.» · errata en la respuesta rusa: «ножном» no existe; el instrumental de «нож» es «ножом» (como bien dice la nota explicativa de la misma línea) · corregir a «Он режет мясо его острым ножом.»
+
+- 1997 · ejercicio: «У меня есть три ___ (старшие сёстры). → старшие сёстры» · la respuesta dada deja el sustantivo en plural «сёстры», pero según la propia nota de la línea («Tras 3 → gen. sing.») y la regla general (2,3,4 + gen. sg.) debe ser «три старшие сестры» (gen. sg. de «сестра» es «сестры», sin ё) · corregir la respuesta del ejercicio a «три старшие сестры»
+
+- gen.html (teoría, es) · «⚠️ 11–14 son la excepción: apesar de acabar en 1-4, llevan genitivo plural» · errata ortográfica: «apesar» → «a pesar» · la traducción EN («although they end in 1-4») ya dice lo correcto, no hay que tocarla
+
+=================== build/i18n/review/ru-A.notes.md
+# Errores factuales del original español · bloque A · RU
+
+Ningún error factual claro detectado en el original español de las hojas ru-A1–ru-A4 (580 líneas revisadas).
+Las reglas, terminaciones y ejemplos del original (врачей, студенток, девушек, два стола, 11–14, у + genitivo, за + В. п. / Т. п., в лесу / о лесе, сыновья (-овь-), дочери (-ер-), ба́нки, словари́…) son correctos.
+
+=================== build/i18n/review/ru-B.notes.md
+# RU · Bloque B · Errores factuales del original español (solo constancia, no se corrigieron en la traducción)
+
+- 0628 · «-а → -е con acento desplazado.» (Твой брат живёт в ___ (Москва) → Москве) · Москва́ → в Москве́: el acento sigue en la última sílaba, no hay desplazamiento (a diferencia de 0583 дорогой → дорогая, donde sí se desplaza) · Sugerencia: «-а → -е (ударение на конце)» o eliminar «con acento desplazado».
+- 0667 · «⚠️ Acento fijo: поезде (no поезде).» · Las dos formas citadas son idénticas sin marca de acento; la afirmación no distingue nada (se perdió el acento gráfico del original) · Sugerencia: «по́езде (ударение на о, не на е)».
+- 0680 · «деревня → в деревнях: -я → -ях, acento al final.» · дере́внях lleva el acento en la raíz (де-ре́-внях), no en el final · Sugerencia: «ударение в корне» o eliminar la nota de acento.
+- 0752 · «Femenino → -е (сумке, г→з).» (Книга лежит в ___ (твоя сумка) → твоей сумке) · сумка no contiene г y сумке no presenta alternancia г→з (la к se conserva: сумка → сумке); parece copiada de друг → друге · Sugerencia: eliminar «г→з».
+- 0772 · «Masc. animado: cons.+а. ⚠️ г→з en la raíz.» (Мы ждём ___ (друг) → друга) · En el acusativo «друга» no hay alternancia г→з (la г se conserva); г→з solo aparece en предложный: о друге · Sugerencia: eliminar «⚠️ г→з en la raíz».
+- 0787 · «⚠️ во + vocal. Ac = Nom.» (Врач не работает во ___ (вторник)) · «во» se usa ante grupo de consonantes (вт-), no ante vocal; ante vocal se usa «в». El propio bloque lo explica correctamente en 0890 · Sugerencia: «во + grupo de consonantes».
+- 0902 · «Masc.: cons.+у. ⚠️ г→з en la raíz.» (Я иду в гости к ___ (друг) → другу) · En el dativo «другу» no hay alternancia г→з · Sugerencia: eliminar «⚠️ г→з en la raíz».
+- 0925 · «деревня → по деревням: Fem. -я → -ям, acento final.» · дере́вням lleva el acento en la raíz (де-ре́-вням), no en el final · Sugerencia: «ударение en la raíz» o eliminar la nota de acento.
+
+=================== build/i18n/review/ru-C.notes.md
+# Notas · posibles errores del original español (bloque C · RU)
+
+- acc.html (teoría, sin id) · «3 reglas críticas» · el bloque «3 reglas críticas» enumera en realidad 4 reglas numeradas (1–4) · retitular «4 reglas críticas» o eliminar el número del título.
+
+=================== build/i18n/review/ru-D.notes.md
+# Errores del original español · bloque D (RU) — hojas ru-D1/ru-D2
+
+Formato: id (o archivo) · texto · qué está mal · corrección sugerida.
+La traducción RU de estas líneas es fiel al original, por eso NO se corrigió en la traducción.
+
+## id 1765 · errata en el ejercicio (columna contexto)
+
+- Texto: «Чем он режет мясо? (его острый нож) → Он режет мясо его острым ножном.»
+- Qué está mal: «ножном» (forma de preposicional) es errata; el instrumental de «нож» es «ножом»,
+  que es lo que dicen correctamente la explicación («+ ножом») y su traducción RU.
+- Corrección sugerida: «Он режет мясо его острым ножом.»
+
+## id 1997 · explicación contradictoria con la respuesta correcta
+
+- Texto: «У меня есть три ___ (старшие сёстры) → старшие сёстры» · explicación: «Acus. plural inanimado...
+  ⚠️ NO: animado pero irregular. Tras 3 → gen. sing: ые→их + сёстры.»
+- Qué está mal: la explicación dice «tras 3 → gen. sing: ые→их + сёстры», pero la respuesta mostrada
+  «старшие сёстры» no aplica ningún cambio y además «сёстры» (con ё) es nominativo plural: el genitivo
+  singular de «сестра» es «сестры» (sin ё). Tras 2,3,4 con femenino lo normado es adjetivo en
+  nominativo plural + sustantivo en genitivo singular.
+- Corrección sugerida: respuesta «старшие сестры» y explicación tipo «Tras 3 → sustantivo en gen. sing
+  (сестра → сестры, sin ё); el adjetivo fem. queda en plural nominativo» — o bien respuesta «старших сестры».
+  Tal como está, explicación y respuesta se contradicen.
+
+## build/i18n/theory/es/ins.html · línea 30 · «за + Acus» mal asignado
+
+- Texto: «⚠️ за + Instr = detrás (estático). за + Acus = "a por / a buscar": Я иду в магазин за свежим хлебом → Instr.»
+- Qué está mal: «идти за хлебом» («a por pan») se construye con INSTRUMENTAL (за свежим хлебом), como
+  confirma el propio ejemplo etiquetado «→ Instr», que contradice el rótulo «за + Acus» de la misma frase.
+  «за + Acus» es movimiento a posición detrás de algo («зайти за угол»), no «a por».
+- Corrección sugerida: «⚠️ за + Instr = detrás (estático) y también "a por": Я иду в магазин за свежим хлебом.
+  за + Acus = movimiento detrás de: зайти за угол.»
+  (La traducción RU hereda la misma contradicción; corregir los dos archivos juntos.)
+

@@ -1,0 +1,59 @@
+=== en
+0904	Masc.: +у. The person who likes goes in the dative.	«la persona que gusta» es quien experimenta el gusto (dativo), no «la persona gustada»
+0911	пальто (n) → нужно (neuter).	terminología: «neutro» completo → neuter (glosario; el mismo bloque usa Neuter en B1/B2)
+0928	Neuter -о → -ам.	terminología: «Neutro» completo → Neuter (glosario), no la abreviatura Neut.
+0953	Masc./neuter: моему.	terminología: «neutro» completo → neuter (glosario)
+0954	Masc./neuter: нашему.	terminología: «neutro» completo → neuter (glosario)
+0977	Neuter -ие: твой → твоему + зданию.	terminología: «Neutro» completo → Neuter (glosario)
+0984	Neuter: наш → нашему + вину.	terminología: «Neutro» completo → Neuter (glosario)
+1000	Person who likes → Кому?	«persona que gusta» = quien gusta (experimentador), no el gustado
+1014	Neuter -о: +ом (fixed stress).	terminología: «Neutro» completo → Neuter (glosario)
+1017	Neuter -е → -ем.	terminología: «Neutro» completo → Neuter (glosario)
+1026	Neuter -о → -ом. Time: Когда?	terminología: «Neutro» completo → Neuter (glosario)
+1031	Neuter -о → -ом.	terminología: «Neutro» completo → Neuter (glosario)
+1037	Neuter -о → -ом. под = under.	terminología: «Neutro» completo → Neuter (glosario)
+1038	Masc.: +ом. перед = before.	«antes de» es temporal (перед завтраком = before breakfast), no «delante de»
+1055	Neuter -е → -ями.	terminología: «Neutro» completo → Neuter (glosario)
+1063	Neuter -о → +ами.	terminología: «Neutro» completo → Neuter (glosario)
+1102	Neuter: твоё → твоим + креслом.	terminología: «Neutro» completo → Neuter (glosario)
+1115	Neuter: наше → нашим + зеркалом.	terminología: «Neutro» completo → Neuter (glosario)
+1154	Neuter -е → я.	terminología: «Neutro» completo → Neuter (glosario)
+1156	Neuter -о → а (final stress).	terminología: «Neutro» completo → Neuter (glosario)
+1159	Neuter -о → а.	terminología: «Neutro» completo → Neuter (glosario)
+1453	Instrument: на + prep. Plural ие→их + ах.	«Instrumento» aquí es la función (tocar un instrumento), no el caso Instrumental; glosario y coherencia con 1379/1386
+1461	Fem. -а → -е. Instrument.	«Instrumento» es la función (tocar un instrumento), no el nombre del caso; coherencia con 1386
+1508	Masc.-like fem. -я: plural -ь (not -ей).	resto de español: «no» por «not»
+1695	Fem. -а → -ой. ⚠️ Instrument WITHOUT с.	«Instrumento SIN с» es la función instrumento, no el caso; coherencia con 1725/1728
+1812	Num. ending in 2 → gen. SINGULAR.	"Num. en 2" = numeral terminado en 2; "in 2" no transmite ese sentido en inglés
+1813	Num. ending in 7 → gen. PLURAL.	"Num. en 7" = terminado en 7; "in 7" es ambiguo en inglés
+1814	Num. ending in 2 → gen. sg.	"Num. en 2" = terminado en 2; "in 2" es ambiguo en inglés
+1816	Num. ending in 2 → gen. sg. -ь → я.	"Num. en 2" = terminado en 2; "in 2" es ambiguo en inglés
+1817	Num. ending in 3 → gen. sg.	"Num. en 3" = terminado en 3; "in 3" es ambiguo en inglés
+=== ru
+0294	"животное" (живое существо) — одушевл. или неодушевл. грамматически?	Glosa tautológica: "(animal)" se tradujo repitiendo "животное"; reescrita como definición breve
+0321	Моего друга зовут Иван — дословно "моего друга называют Иваном".	La glosa española «a mi amigo le llaman Iván» se volvió tautológica; paráfrasis literal en ruso
+0327	за + В. п. = "спасибо за / в обмен на". за + Т. п. = "позади".	Glosa circular: «por» se tradujo como "за"; reescrita con el uso típico (спасибо за)
+0329	за + Т. п. = позиция позади чего-то (статична).	Concordancia: "(статично)" debe referirse a «позиция» → "(статична)"
+0478	⚠️ Означает "живое существо", но грамматически НЕОДУШЕВЛ.	Glosa tautológica: «Significa "animal"» se tradujo como "Означает 'животное'" (la palabra se explica a sí misma)
+0479	Реальное насекомое → одушевл.	Glosa tautológica "(муха)" repite la palabra del ejercicio; se elimina la repetición
+0483	⚠️ Означает "живое существо", но грамматически НЕОДУШЕВЛ.	Glosa tautológica: «Significa "insecto"» se tradujo como "Означает 'насекомое'" (la palabra se explica a sí misma)
+0484	Реальное насекомое → одушевл.	Glosa tautológica "(жук)" repite la palabra del ejercicio; se elimina la repetición
+1037	Ср.р. -о → -ом. под = внизу чего-либо.	El original glossa «debajo de»; «под = под» era tautología → definición breve en ruso
+1038	М.р.: +ом. перед = раньше чего-либо.	El original glossa «antes de» (temporal); «перед = перед» era tautología
+1039	М.р. -ф: +ом. за = позади чего-либо.	El original glossa «detrás de»; «за = за» era tautología
+1040	Ж.р. -а → -ой. рядом с = возле чего-либо.	El original glossa «al lado de»; «рядом с = рядом с» era tautología
+1041	Ж.р. -ь → +ью. за = позади чего-либо.	El original glossa «detrás de»; «за = за» era tautología
+1208	кому → Для кого?	"Para quién" es la pista española; en la versión rusa la pista es «кому»: quedaba tautológico «Для кого → Для кого?»
+1248	Принадлежность: родительный без предлога.	La palabra española "de" quedó sin traducir; definición breve en ruso (la posesión se expresa con genitivo sin preposición)
+1256	После 1 (подразумевается) → именительный. Если "одна подруга" → подруга.	«Si es "una amiga"» se volvió tautológico («Если это "подруга" → подруга»); glosa con la cantidad: «одна подруга»
+1472	"о" (разговорное) → про + В. п.	"sobre" quedó sin traducir; sustituido por su equivalente ruso «о» (coloquial)
+1477	"о" → про + В. п.	"sobre" quedó sin traducir; sustituido por «о»
+1479	"про" + предлог: она → её → неё.	"prep." significaba «con preposición», no preposicional: про rige el acusativo (В. п.), no el preposicional
+1482	"за" + предлог: он → его → него.	"prep." = preposición; за rige el acusativo, no П. п.
+1485	"на" + предлог (движение): она → её → неё.	"prep." = preposición; «на неё» es acusativo de dirección, no П. п.
+1486	"в" + предлог: она → её → неё.	"prep." = preposición; «в неё» es acusativo (играть в неё), no П. п.
+1490	"на" + предлог: он → его → него.	"prep." = preposición; «на него» es acusativo, no П. п.
+1491	"про" + предлог: он → его → него.	"prep." = preposición; про rige el acusativo, no П. п.
+1493	о + человек → Про кого?	"sobre" quedó sin traducir; definición breve en ruso («о + человек»)
+2012	Родительный (у + состояние): я → меня.	"estado" (situación) se tradujo como el verbo "был"; debe ser "состояние" (у меня болит голова = estado)
+2019	Родительный (у + состояние): ты → тебя.	"estado" (situación) se tradujo como el verbo "был"; debe ser "состояние" (у тебя красные глаза = estado)

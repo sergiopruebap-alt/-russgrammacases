@@ -1,0 +1,50 @@
+0628	-а → -е (Москве: stress on the last syllable).	original corregido: el acento no se desplaza (sigue en la última sílaba)
+0649	⚠️ The г stays the same: друге.	original corregido: no hay alternancia г→з en друге
+0650	⚠️ -а → -е, the г stays the same: книге.	original corregido: no hay alternancia г→з en книге
+0667	⚠️ Fixed stress: по́езде (not поезде́).	original corregido: se habían perdido las marcas de acento
+0680	-я → -ях, stress on the root.	original corregido: деревнях lleva el acento en la raíz
+0752	Feminine → -е (сумке).	original corregido: nota falsa eliminada
+0772	Masc. animate: cons.+а. ⚠️ The г stays the same: друга.	original corregido: no hay alternancia en друга
+0787	⚠️ во + consonant cluster. Acc = Nom.	original corregido: во va ante grupo de consonantes, no ante vocal
+0825	Fem. animate: drop -а → insert -о- (or -е- after ш/ж/ч/щ).	original corregido: vocal de apoyo -е- tras ш/ж/ч/щ (девочек)
+0902	Masc.: cons.+у. ⚠️ The г stays the same: другу.	original corregido: no hay alternancia en другу
+0904	Masc.: +у. The person who likes goes in the dative.	«la persona que gusta» es quien experimenta el gusto (dativo), no «la persona gustada»
+0911	пальто (n) → нужно (neuter).	terminología: «neutro» completo → neuter (glosario; el mismo bloque usa Neuter en B1/B2)
+0925	Fem. -я → -ям, stress on the root.	original corregido: деревням lleva el acento en la raíz
+0928	Neuter -о → -ам.	terminología: «Neutro» completo → Neuter (glosario), no la abreviatura Neut.
+0953	Masc./neuter: моему.	terminología: «neutro» completo → neuter (glosario)
+0954	Masc./neuter: нашему.	terminología: «neutro» completo → neuter (glosario)
+0977	Neuter -ие: твой → твоему + зданию.	terminología: «Neutro» completo → Neuter (glosario)
+0984	Neuter: наш → нашему + вину.	terminología: «Neutro» completo → Neuter (glosario)
+1000	Person who likes → Кому?	«persona que gusta» = quien gusta (experimentador), no el gustado
+1014	Neuter -о: +ом (fixed stress).	terminología: «Neutro» completo → Neuter (glosario)
+1017	Neuter -е → -ем.	terminología: «Neutro» completo → Neuter (glosario)
+1026	Neuter -о → -ом. Time: Когда?	terminología: «Neutro» completo → Neuter (glosario)
+1031	Neuter -о → -ом.	terminología: «Neutro» completo → Neuter (glosario)
+1037	Neuter -о → -ом. под = under.	terminología: «Neutro» completo → Neuter (glosario)
+1038	Masc.: +ом. перед = before.	«antes de» es temporal (перед завтраком = before breakfast), no «delante de»
+1055	Neuter -е → -ями.	terminología: «Neutro» completo → Neuter (glosario)
+1063	Neuter -о → +ами.	terminología: «Neutro» completo → Neuter (glosario)
+1102	Neuter: твоё → твоим + креслом.	terminología: «Neutro» completo → Neuter (glosario)
+1115	Neuter: наше → нашим + зеркалом.	terminología: «Neutro» completo → Neuter (glosario)
+1154	Neuter -е → я.	terminología: «Neutro» completo → Neuter (glosario)
+1156	Neuter -о → а (final stress).	terminología: «Neutro» completo → Neuter (glosario)
+1159	Neuter -о → а.	terminología: «Neutro» completo → Neuter (glosario)
+1213	Absence (time) → Чего?	auditoría: el ítem pasó a «У дяди нет времени» (con «сыновей» la pregunta correcta era «Кого?»)
+1453	Instrument: на + prep. Plural ие→их + ах.	«Instrumento» aquí es la función (tocar un instrumento), no el caso Instrumental; glosario y coherencia con 1379/1386
+1461	Fem. -а → -е. Instrument.	«Instrumento» es la función (tocar un instrumento), no el nombre del caso; coherencia con 1386
+1479	After "про": она → её → неё.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1482	After "за": он → его → него.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1485	After "на" (movement): она → её → неё.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1486	After "в": она → её → неё.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1490	After "на": он → его → него.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1491	After "про": он → его → него.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1508	Fem. in -я → -ей: тётей (same as ь → -ей).	original corregido: тётя → тётей (no existe «тёть» ni la regla «я → ь»)
+1695	Fem. -а → -ой. ⚠️ Instrument WITHOUT с.	«Instrumento SIN с» es la función instrumento, no el caso; coherencia con 1725/1728
+1812	Num. ending in 2 → gen. SINGULAR.	"Num. en 2" = numeral terminado en 2; "in 2" no transmite ese sentido en inglés
+1813	Num. ending in 7 → gen. PLURAL.	"Num. en 7" = terminado en 7; "in 7" es ambiguo en inglés
+1814	Num. ending in 2 → gen. sg.	"Num. en 2" = terminado en 2; "in 2" es ambiguo en inglés
+1816	Num. ending in 2 → gen. sg. -ь → я.	"Num. en 2" = terminado en 2; "in 2" es ambiguo en inglés
+1817	Num. ending in 3 → gen. sg.	"Num. en 3" = terminado en 3; "in 3" es ambiguo en inglés
+1909	After 3 → gen. sg: ые→их + утки.	auditoría: la respuesta correcta tras «три» era «белых утки» (la oficial «белых уток» era agramatical)
+1997	Numeral 3 → adjective in the gen. plural + noun in the gen. singular: ые→их + сестры.	original corregido: tras 3 el sustantivo va en genitivo singular (сестры, sin ё)

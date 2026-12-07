@@ -1,0 +1,135 @@
+1 | Ej 1 · Clasifica por género
+     EN: Ex 1 · Sort by gender
+     RU: Упр. 1 · Распредели по роду
+3 | Ej 3 · ¿Animado o inanimado?
+     EN: Ex 3 · Animate or inanimate?
+     RU: Упр. 3 · Одушевл. или неодушевл.?
+7 | Ej 7 · Elige la forma de «этот»
+     EN: Ex 7 · Pick the form of «этот»
+     RU: Упр. 7 · Выбери форму «этот»
+12 | Ej 12 · Combina posesivo + adjetivo + sustantivo
+     EN: Ex 12 · Combine possessive + adjective + noun
+     RU: Упр. 12 · Сочетай притяжательное + прилагательное + сущ.
+13 | Ej 1 · Sustantivos masculinos
+     EN: Ex 1 · Masculine nouns
+     RU: Упр. 1 · Существительные мужского рода
+20 | Ej 8 · Pronombres personales
+     EN: Ex 8 · Personal pronouns
+     RU: Упр. 8 · Личные местоимения
+22 | Ej 10 · Plural en contexto
+     EN: Ex 10 · Plural in context
+     RU: Упр. 10 · Мн. ч. в контексте
+30 | Ej 2 · Animado (persona o animal)
+     EN: Ex 2 · Animate (person or animal)
+     RU: Упр. 2 · Одушевл. (человек или животное)
+31 | Ej 3 · Dirección (movimiento)
+     EN: Ex 3 · Direction (movement)
+     RU: Упр. 3 · Направление (движение)
+60 | Ej 1 · Compañía (с + instr.)
+     EN: Ex 1 · Company (с + instr.)
+     RU: Упр. 1 · Компания (с + Т. п.)
+75 | Ej 6 · У + pronombre
+     EN: Ex 6 · У + pronoun
+     RU: Упр. 6 · У + местоимение
+90 | Ej 5 · Transporte, instrumentos, ropa, meses
+     EN: Ex 5 · Transport, instruments, clothes, months
+     RU: Упр. 5 · Транспорт, инструменты, одежда, месяцы
+100 | Ej 1 · Sustantivos en acusativo
+     EN: Ex 1 · Nouns in the accusative
+     RU: Упр. 1 · Существительные в винительном
+120 | Ej 11 · Adjetivo + sustantivo
+     EN: Ex 11 · Adjective + noun
+     RU: Упр. 11 · Прилагательное + сущ.
+148 | Género: masculino, femenino y neutro
+     EN: Gender: masculine, feminine and neuter
+     RU: Род: мужской, женский и средний
+150 | Animado e inanimado
+     EN: Animate and inanimate
+     RU: Одушевл. и неодушевл.
+175 | Necesidad: нужен / нужна / нужно / нужны
+     EN: Need: нужен / нужна / нужно / нужны
+     RU: Необходимость: нужен / нужна / нужно / нужны
+190 | Preposiciones (без, для, из, до…)
+     EN: Prepositions (без, для, из, до…)
+     RU: Предлоги (без, для, из, до…)
+200 | Adjetivos
+     EN: Adjectives
+     RU: Прилагательные
+219 | ¿Cuántos casos tiene el ruso?
+     EN: How many cases does Russian have?
+     RU: Сколько падежей в русском языке?
+221 | ¿Qué caso expresa el SUJETO de la frase?
+     EN: Which case expresses the SUBJECT of the sentence?
+     RU: Какой падеж выражает ПОДЛЕЖАЩЕЕ предложения?
+225 | Dativo
+     EN: Dative
+     RU: Дательный
+230 | El nominativo es la forma base de toda palabra.
+     EN: The nominative is the base form of every word.
+     RU: Именительный — базовая форма любого слова.
+236 | Hay movimiento (иду) → acusativo. Compáralo con "Я работаю на заводе" (preposicional).
+     EN: There is movement (иду) → accusative. Compare it with "Я работаю на заводе" (prepositional).
+     RU: Есть движение (иду) → винительный. Сравни с "Я работаю на заводе" (предложный).
+240 | в январе, в мае, в декабре → preposicional (Когда?).
+     EN: в январе, в мае, в декабре → prepositional (Когда?).
+     RU: в январе, в мае, в декабре → предложный (Когда?).
+246 | Tema (О чём?)
+     EN: Topic (О чём?)
+     RU: Тема (О чём?)
+262 | обо мне. Es la única forma.
+     EN: обо мне. It is the only form.
+     RU: обо мне. Это единственная форма.
+268 | Los instrumentos musicales van en PREPOSICIONAL con на, no en instrumental.
+     EN: Musical instruments go in the PREPOSITIONAL with на, not in the instrumental.
+     RU: Музыкальные инструменты стоят в ПРЕДЛОЖНОМ с на, а не в творительном.
+274 | ¿Qué prenda de ropa es INVARIABLE?
+     EN: Which item of clothing is INVARIABLE?
+     RU: Какой предмет одежды НЕИЗМЕНЯЕМ?
+281 | Con в/на + lugar → -у acentuado. Con о + tema → -е regular. Igual: в саду/о саде, в шкафу/о шкафе.
+     EN: With в/на + place → stressed -у. With о + topic → regular -е. Same: в саду/о саде, в шкафу/о шкафе.
+     RU: С в/на + место → -у под ударением. С о + тема → -е правильная. Так же: в саду/о саде, в шкафу/о шкафе.
+581 | песня femenino.
+     EN: песня feminine.
+     RU: песня женский род.
+600 | юбка femenino.
+     EN: юбка feminine.
+     RU: юбка женский род.
+620 | ⚠️ Tras ж se escribe е, nunca о átona.
+     EN: ⚠️ After ж write е, never unstressed о.
+     RU: ⚠️ После ж пишется е, никогда безударная о.
+640 | Mes con в → preposicional -е (masculino -ь).
+     EN: Month with в → prepositional -е (masculine -ь).
+     RU: Месяц с в → предложный -е (мужской род -ь).
+660 | Transporte (На чём?) → preposicional -е.
+     EN: Transport (На чём?) → prepositional -е.
+     RU: Транспорт (На чём?) → предложный -е.
+680 | -я → -ях, acento al final.
+     EN: -я → -ях, final stress.
+     RU: -я → -ях, ударение на конце.
+700 | Quitas -ах.
+     EN: You drop -ах.
+     RU: Уберите -ах.
+720 | Masculino/neutro → моём.
+     EN: Masculine/neuter → моём.
+     RU: Мужской/средний род → моём.
+740 | дом masculino → твоём + -е.
+     EN: дом masculine → твоём + -е.
+     RU: дом мужской род → твоём + -е.
+760 | Plural → наших + -ах.
+     EN: Plural → наших + -ах.
+     RU: Мн. ч. → наших + -ах.
+780 | Masc. inanimado: Ac = Nom.
+     EN: Masc. inanimate: Acc = Nom.
+     RU: М.р. неодушевл.: В. п. = И. п.
+800 | Pronombre personal: мы → нас.
+     EN: Personal pronoun: мы → нас.
+     RU: Личное местоимение: мы → нас.
+820 | Fem. animado: quita -а → inserta -о- (no hay ш/ж/ч/щ).
+     EN: Fem. animate: drop -а → insert -о- (no ш/ж/ч/щ).
+     RU: Ж.р. одушевл.: уберите -а → вставьте -о- (нет ш/ж/ч/щ).
+840 | Irregular: друзья → друзей.
+     EN: Irregular: друзья → друзей.
+     RU: Неправильная форма: друзья → друзей.
+860 | Fem. plural animado: твои → твоих + -ок.
+     EN: Fem. animate plural: твои → твоих + -ок.
+     RU: Ж.р. мн. ч. одушевл.: твои → твоих + -ок.

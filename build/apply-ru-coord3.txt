@@ -1,0 +1,11 @@
+ru: 0 error(es), 0 aviso(s)
+ru: 2 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+   1213 | Ausencia (tiempo) → Чего?
+      antes: Отсутствие (одушевл. мн. ч. мужской род) → Чего?
+      ahora: Отсутствие (время) → Чего?
+      motivo: auditoría: el ítem pasó a «У дяди нет времени» (con «сыновей» la pregunta correcta era «Кого?»)
+   1909 | Tras 3 → gen. sing: ые→их + утки.
+      antes: Р. п. мн. ч.: ые→ых + уток.
+      ahora: После 3 → Р. п. ед. ч.: ые→их + утки.
+      motivo: auditoría: la respuesta correcta tras «три» era «белых утки» (la oficial «белых уток» era agramatical)
+Guardado en build\i18n\overrides\ru.tsv (46 correcciones para ru)

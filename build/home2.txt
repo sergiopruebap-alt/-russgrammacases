@@ -1,0 +1,14 @@
+  /* los niveles no se eligen: se abren en orden al completar el anterior; la lista va en «Cómo vas» */
+  const lvSteps=LVS.map((o,q)=>{ const un=lvUnlocked(o.k),done=levelDone(o.k),here=o.k===v;
+    return '<button class="lvst '+(here?'on':done?'done':un?'open':'lock')+'" onclick="setLevel(\''+o.k+'\')"><b>'+(q+1)+'</b><span>'+o.n+'</span><i>'+(done?'\u2713':here?'\u25cf':un?'\u25cb':'\ud83d\udd12')+'</i></button>'; }).join('');
+  const head='<div class="lh"><div class="lh-top"><div><div class="lh-kick">'+U('lvlN',k+1)+'</div><h1>'+LVS[k].n+' \u00b7 '+U(LVS[k].u)+'</h1></div><button class="lhb" onclick="guide(1)">\ud83d\udcda '+U('guide')+'</button></div>'
+    +'<div class="lh-bar"><i style="width:'+pc+'%"></i></div><div class="lh-meta"><span>'+U('brkLessons',doneN,A.length)+'</span><b>'+pc+' %</b></div><div class="lh-next">'+nx+'</div></div>';
+  const tile=(ic,v,l)=>'<div class="tile"><div class="v">'+(ic?'<span class="ti">'+ic+'</span>':'')+v+'</div><div class="l">'+l+'</div></div>';
+  const side='<div class="side-in"><h3>'+U('brkHowT')+'</h3><div class="tiles">'+tile('\u2b50',stars,U('starsL'))+tile('\ud83d\udd25',S.best,U('streakL'))+tile('',lrn+' %',U('learned'))+tile('',fir+' %',U('solid'))+'</div>'
+    +'<div class="srows"><div class="srow"><span>'+U('dueT')+'</span><b>'+d.due+'</b></div><div class="srow"><span>'+U('failsL')+'</span><b class="'+(fails?'bad':'')+'">'+fails+'</b></div></div>'
+    +'<h3 class="lvh">'+U('levels')+'</h3><div class="lvls">'+lvSteps+'</div></div>';
+  const step=(a,b)=>'<div class="step"><b>'+a+'</b><span>'+b+'</span></div>';
+
+  app.innerHTML='<div class="hmap">'+head+'<aside class="haside">'+side+'</aside><div class="map" id="map">'+mapSVG(v,SI,open,up)+'</div></div>'
+    +'<div class="modal" id="guide" onclick="if(event.target===this)guide(0)"><div class="gcard"><button class="btn gx" onclick="guide(0)">\u2715</button><h3>'+U('how')+'</h3>'
+    +'<div class="steps">'+step(U('s1'),U('s1d'))+step(U('s2'),U('s2d'))+step(U('s3'),U('s3d'))+'</div><p>'+U('howT')+'</p></div></div>';

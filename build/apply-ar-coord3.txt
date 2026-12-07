@@ -1,0 +1,11 @@
+ar: 0 error(es), 0 aviso(s)
+ar: 2 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+   1213 | Ausencia (tiempo) → Чего?
+      antes: الغياب (حيّ جمع مذكر) → Чего?
+      ahora: الغياب (الزمن) → Чего?
+      motivo: auditoría: el ítem pasó a «У дяди нет времени» (con «сыновей» la pregunta correcta era «Кого?»)
+   1909 | Tras 3 → gen. sing: ые→их + утки.
+      antes: الإضافي جمع: ые→ых + уток.
+      ahora: بعد 3 → الإضافي المفرد: ые→их + утки.
+      motivo: auditoría: la respuesta correcta tras «три» era «белых утки»
+Guardado en build\i18n\overrides\ar.tsv (34 correcciones para ar)

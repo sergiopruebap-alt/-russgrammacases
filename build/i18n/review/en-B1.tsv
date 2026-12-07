@@ -1,0 +1,150 @@
+0581	EXPLICACIÓN tras responder	хороший + песня → ___ песня  →  хорошая	песня femenino.	песня feminine.
+0582	EXPLICACIÓN tras responder	хороший + люди → ___ люди  →  хорошие	люди plural.	люди plural.
+0583	EXPLICACIÓN tras responder	дорогой + шапка → ___ шапка  →  дорогая	шапка femenino, ой→ая con acento desplazado.	шапка feminine, ой→ая with shifted stress.
+0584	EXPLICACIÓN tras responder	дорогой + вино → ___ вино  →  дорогое	вино neutro.	вино neuter.
+0585	EXPLICACIÓN tras responder	дорогой + сапоги → ___ сапоги  →  дорогие	сапоги plural.	сапоги plural.
+0586	EXPLICACIÓN tras responder	маленький + окно → ___ окно  →  маленькое	окно neutro.	окно neuter.
+0587	EXPLICACIÓN tras responder	маленький + кошка → ___ кошка  →  маленькая	кошка femenino.	кошка feminine.
+0588	EXPLICACIÓN tras responder	маленький + дети → ___ дети  →  маленькие	дети plural.	дети plural.
+0589	EXPLICACIÓN tras responder	плохой + парк → ___ парк  →  плохой	парк masculino.	парк masculine.
+0590	EXPLICACIÓN tras responder	плохой + дни → ___ дни  →  плохие	дни plural.	дни plural.
+0591	EXPLICACIÓN tras responder	короткий + урок → ___ урок  →  короткий	урок masculino.	урок masculine.
+0592	EXPLICACIÓN tras responder	короткий + ночь → ___ ночь  →  короткая	ночь FEMENINO en -ь.	ночь FEMININE in -ь.
+0593	EXPLICACIÓN tras responder	короткий + слова → ___ слова  →  короткие	слова plural.	слова plural.
+0594	EXPLICACIÓN tras responder	бедный + страна → ___ страна  →  бедная	страна femenino.	страна feminine.
+0595	EXPLICACIÓN tras responder	бедный + студенты → ___ студенты  →  бедные	студенты plural.	студенты plural.
+0596	EXPLICACIÓN tras responder	бедный + сын → ___ сын  →  бедный	сын masculino.	сын masculine.
+0597	EXPLICACIÓN tras responder	вкусный + салаты → ___ салаты  →  вкусные	салаты plural.	салаты plural.
+0598	EXPLICACIÓN tras responder	вкусный + еда → ___ еда  →  вкусная	еда femenino.	еда feminine.
+0599	EXPLICACIÓN tras responder	вкусный + печенье → ___ печенье  →  вкусное	печенье neutro.	печенье neuter.
+0600	EXPLICACIÓN tras responder	красивый + юбка → ___ юбка  →  красивая	юбка femenino.	юбка feminine.
+0601	EXPLICACIÓN tras responder	красивый + улицы → ___ улицы  →  красивые	улицы plural.	улицы plural.
+0602	EXPLICACIÓN tras responder	красивый + лицо → ___ лицо  →  красивое	лицо neutro.	лицо neuter.
+0603	EXPLICACIÓN tras responder	умный + мальчик → ___ мальчик  →  умный	мальчик masculino.	мальчик masculine.
+0604	EXPLICACIÓN tras responder	умный + братья → ___ братья  →  умные	братья plural.	братья plural.
+0605	EXPLICACIÓN tras responder	старый + дом → ___ дом  →  старый	дом masculino.	дом masculine.
+0606	EXPLICACIÓN tras responder	старый + магазины → ___ магазины  →  старые	магазины plural.	магазины plural.
+0607	EXPLICACIÓN tras responder	старый + скрипка → ___ скрипка  →  старая	скрипка femenino.	скрипка feminine.
+0608	EXPLICACIÓN tras responder	мой + родной + деревня → ___  →  моя родная деревня	деревня femenino → todo en femenino.	деревня feminine → all feminine.
+0609	EXPLICACIÓN tras responder	твой + скучный + друг → ___  →  твой скучный друг	друг masculino → todo en masculino.	друг masculine → all masculine.
+0610	EXPLICACIÓN tras responder	наш + богатый + театр → ___  →  наш богатый театр	театр masculino.	театр masculine.
+0611	EXPLICACIÓN tras responder	ваш + большой + упражнение → ___  →  ваше большое упражнение	упражнение neutro.	упражнение neuter.
+0612	EXPLICACIÓN tras responder	его + интересный + история → ___  →  его интересная история	его es invariable, pero el adjetivo concuerda con история (f).	его is invariable, but the adjective agrees with история (f).
+0613	EXPLICACIÓN tras responder	её + русский + песня → ___  →  её русская песня	её invariable; песня femenino → русская.	её invariable; песня feminine → русская.
+0614	EXPLICACIÓN tras responder	их + длинный + урок → ___  →  их длинный урок	их invariable; урок masculino → длинный.	их invariable; урок masculine → длинный.
+0615	EXPLICACIÓN tras responder	Я живу в ___ (город).  →  городе	Lugar (Где?) con в → consonante + е.	Place (Где?) with в → consonant + е.
+0616	EXPLICACIÓN tras responder	Мы гуляем в ___ (парк).  →  парке	Lugar → -е. "парку" es dativo.	Place → -е. "парку" is dative.
+0617	EXPLICACIÓN tras responder	Гид работает в ___ (музей).  →  музее	-й → -е (музе-е, doble е).	-й → -е (музе-е, double е).
+0618	EXPLICACIÓN tras responder	Ты живёшь в ___ (Лондон)?  →  Лондоне	Ciudad masculina → -е.	Masculine city → -е.
+0619	EXPLICACIÓN tras responder	Моя подруга учится в ___ (университет).  →  университете  ‖  Официант работает в ___ (ресторан).  →  ресторане	Lugar → -е.	Place → -е.
+0620	EXPLICACIÓN tras responder	Люди отдыхают на ___ (пляж).  →  пляже	⚠️ Tras ж se escribe е, nunca о átona.	⚠️ After ж write е, never unstressed о.
+0621	EXPLICACIÓN tras responder	Я смотрю слово в ___ (словарь).  →  словаре	Masculino -ь → -е acentuado.	Masculine -ь → stressed -е.
+0622	EXPLICACIÓN tras responder	Кошка спит на ___ (диван).  →  диване	Superficie con на → -е.	Surface with на → -е.
+0623	EXPLICACIÓN tras responder	Мы работаем в ___ (фирма).  →  фирме  ‖  Вчера я был в ___ (библиотека).  →  библиотеке	-а → -е.	-а → -е.
+0624	EXPLICACIÓN tras responder	Врач работает в ___ (больница).  →  больнице	⚠️ Tras ц se escribe е, no ы.	⚠️ After ц write е, not ы.
+0625	EXPLICACIÓN tras responder	Они живут в ___ (Россия).  →  России	⚠️ -ия → -ии (¡no -ие!). Trampa nº1.	⚠️ -ия → -ии (not -ие!). Trap no. 1.
+0626	EXPLICACIÓN tras responder	В ___ (море) есть рыба.  →  море	Neutro -е → -е (no cambia).	Neuter -е → -е (no change).
+0627	EXPLICACIÓN tras responder	Я завтракаю на ___ (кухня).  →  кухне  ‖  Моя бабушка живёт в ___ (деревня).  →  деревне	-я → -е.	-я → -е.
+0628	EXPLICACIÓN tras responder	Твой брат живёт в ___ (Москва)?  →  Москве	-а → -е con acento desplazado.	-а → -е with shifted stress.
+0629	EXPLICACIÓN tras responder	В ___ (упражнение) есть новое слово.  →  упражнении	⚠️ -ие → -ии.	⚠️ -ие → -ии.
+0630	EXPLICACIÓN tras responder	Я покупаю хлеб ___ рынке.  →  на	рынок siempre con на: на рынке.	рынок always with на: на рынке.
+0631	EXPLICACIÓN tras responder	Повар работает ___ ресторане.  →  в	ресторан = espacio cerrado → в.	ресторан = enclosed space → в.
+0632	EXPLICACIÓN tras responder	Нож лежит ___ столе.  →  на	Superficie → на.	Surface → на.
+0633	EXPLICACIÓN tras responder	Инженер работает ___ заводе.  →  на	⚠️ Excepción fija: SIEMPRE на заводе.	⚠️ Fixed exception: ALWAYS на заводе.
+0634	EXPLICACIÓN tras responder	Мои родители живут ___ деревне.  →  в	деревня → в.	деревня → в.
+0635	EXPLICACIÓN tras responder	Люди гуляют ___ парке.  →  в	парк → в.	парк → в.
+0636	EXPLICACIÓN tras responder	Дети играют ___ улице.  →  на	⚠️ Excepción fija: SIEMPRE на улице.	⚠️ Fixed exception: ALWAYS на улице.
+0637	EXPLICACIÓN tras responder	___ площади есть театр.  →  На	⚠️ Excepción fija: SIEMPRE на площади.	⚠️ Fixed exception: ALWAYS на площади.
+0638	EXPLICACIÓN tras responder	Посол работает ___ посольстве.  →  в	посольство → в.	посольство → в.
+0639	EXPLICACIÓN tras responder	Почтальон работает ___ почте.  →  на	⚠️ Excepción fija: SIEMPRE на почте.	⚠️ Fixed exception: ALWAYS на почте.
+0640	EXPLICACIÓN tras responder	Она была в России в ___ (апрель).  →  апреле	Mes con в → preposicional -е (masculino -ь).	Month with в → prepositional -е (masculine -ь).
+0641	EXPLICACIÓN tras responder	Я не работал в ___ (январь).  →  январе	-ь → -е acentuado.	-ь → stressed -е.
+0642	EXPLICACIÓN tras responder	В ___ (июль) всегда хорошая погода.  →  июле  ‖  Мы были в Москве в ___ (декабрь).  →  декабре	-ь → -е.	-ь → -е.
+0643	EXPLICACIÓN tras responder	Ты работаешь в ___ (август)?  →  августе  ‖  Он думает об ___ (отпуск).  →  отпуске	Consonante + е.	Consonant + е.
+0644	EXPLICACIÓN tras responder	В ___ (май) я отдыхаю.  →  мае	⚠️ -й → -е con acento en la raíz: мае.	⚠️ -й → -е with stress on the root: мае.
+0645	EXPLICACIÓN tras responder	Они были в Германии в ___ (март).  →  марте	Consonante + е, acento марте.	Consonant + е, stress on марте.
+0646	EXPLICACIÓN tras responder	Я думаю об ___ (экзамен).  →  экзамене	Consonante + е. "об" porque empieza por vocal.	Consonant + е. "об" because it starts with a vowel.
+0647	EXPLICACIÓN tras responder	Студент спрашивает об ___ (упражнение).  →  упражнении	-ие → -ии.	-ие → -ии.
+0648	EXPLICACIÓN tras responder	Дедушка думает о ___ (жизнь).  →  жизни	⚠️ Femenino en -ь → -и (no -е).	⚠️ Feminine in -ь → -и (not -е).
+0649	EXPLICACIÓN tras responder	Девушка спрашивает о ___ (друг).  →  друге	⚠️ г→з en la raíz: друге.	⚠️ г→з in the root: друге.
+0650	EXPLICACIÓN tras responder	Мы говорим о ___ (книга).  →  книге	⚠️ г→з: книге.	⚠️ г→з: книге.
+0651	EXPLICACIÓN tras responder	Мы гуляем в ___ (лес).  →  лесу	⚠️ в + lugar (Где?) → 2º preposicional en -у. "о лесе" sí sería -е.	⚠️ в + place (Где?) → 2nd prepositional in -у. "о лесе" would indeed be -е.
+0652	EXPLICACIÓN tras responder	Футболка лежит в ___ (шкаф).  →  шкафу	в + lugar → шкафу. Pero: о шкафе.	в + place → шкафу. But: о шкафе.
+0653	EXPLICACIÓN tras responder	Отец спрашивает о ___ (дочь).  →  дочери	дочь es irregular: дочери en prep/dat/gen.	дочь is irregular: дочери in prep/dat/gen.
+0654	EXPLICACIÓN tras responder	Туристы гуляют на ___ (площадь).  →  площади	площадь es FEMENINO en -ь → -и.	площадь is FEMININE in -ь → -и.
+0655	EXPLICACIÓN tras responder	Телевизор стоит в ___ (угол).  →  углу	в + lugar → углу. Pero: об угле.	в + place → углу. But: об угле.
+0656	EXPLICACIÓN tras responder	Мы смотрим слова в ___ (словарь).  →  словаре	словарь es MASCULINO → -е (no -и).	словарь is MASCULINE → -е (not -и).
+0657	EXPLICACIÓN tras responder	Сын часто думает о ___ (мать).  →  матери	мать es irregular: матери.	мать is irregular: матери.
+0658	EXPLICACIÓN tras responder	Собака спит на ___ (пол).  →  полу	на + superficie → полу. Pero: о поле (sobre el campo).	на + surface → полу. But: о поле (about the field).
+0659	EXPLICACIÓN tras responder	Дядя отдыхает в ___ (сад).  →  саду	в + lugar → саду. Pero: о саде.	в + place → саду. But: о саде.
+0660	EXPLICACIÓN tras responder	Девушка едет на ___ (машина).  →  машине	Transporte (На чём?) → preposicional -е.	Transport (На чём?) → prepositional -е.
+0661	EXPLICACIÓN tras responder	Мы едем на ___ (трамвай).  →  трамвае	-й → -е.	-й → -е.
+0662	EXPLICACIÓN tras responder	Мой сын хорошо играет на ___ (гитара).  →  гитаре	Instrumento musical → PREPOSICIONAL con на.	Musical instrument → PREPOSITIONAL with на.
+0663	EXPLICACIÓN tras responder	Вы едете на ___ (автобус)?  →  автобусе  ‖  Мальчик едет на ___ (велосипед).  →  велосипеде	Transporte → -е.	Transport → -е.
+0664	EXPLICACIÓN tras responder	Музыкант играет на ___ (скрипка).  →  скрипке	Instrumento → -е.	Instrument → -е.
+0665	EXPLICACIÓN tras responder	Они едут на ___ (метро).  →  метро	⚠️ метро es INVARIABLE.	⚠️ метро is INVARIABLE.
+0666	EXPLICACIÓN tras responder	Наш отец играет на ___ (пианино).  →  пианино  ‖  Мой дядя хорошо играет на ___ (пианино).  →  пианино	⚠️ пианино es INVARIABLE.	⚠️ пианино is INVARIABLE.
+0667	EXPLICACIÓN tras responder	Я еду на ___ (поезд).  →  поезде	⚠️ Acento fijo: поезде (no поезде).	⚠️ Fixed stress: поезде (not поезде).
+0668	EXPLICACIÓN tras responder	Это моя жена. Я часто думаю о ___ (она).  →  ней	Preposicional de она = ней (con о ya hay preposición).	Prepositional of она = ней (with о there is already a preposition).
+0669	EXPLICACIÓN tras responder	Что ты думаешь обо ___ (я)?  →  мне	Preposicional de я = мне. "обо" es obligatorio ante мне.	Prepositional of я = мне. "обо" is required before мне.
+0670	EXPLICACIÓN tras responder	Этот мужчина спрашивал о ___ (ты).  →  тебе	Preposicional de ты = тебе.	Prepositional of ты = тебе.
+0671	EXPLICACIÓN tras responder	Это умные собаки. Я читала о ___ (они).  →  них	Preposicional de они = них (tras preposición).	Prepositional of они = них (after a preposition).
+0672	EXPLICACIÓN tras responder	Я ничего не знаю о ___ (он).  →  нём	Preposicional de он = нём (con н- tras preposición).	Prepositional of он = нём (with н- after a preposition).
+0673	EXPLICACIÓN tras responder	Вы говорите о ___ (мы)?  →  нас	Preposicional de мы = нас.	Prepositional of мы = нас.
+0674	EXPLICACIÓN tras responder	Я часто думаю о ___ (ты)!  →  тебе	Preposicional = тебе.	Prepositional = тебе.
+0675	EXPLICACIÓN tras responder	Мы всё знаем о ___ (вы).  →  вас	Preposicional de вы = вас.	Prepositional of вы = вас.
+0676	EXPLICACIÓN tras responder	Это его подруга. Он всегда говорит о ___ (она).  →  ней	ней tras preposición.	ней after a preposition.
+0677	EXPLICACIÓN tras responder	Что ты знаешь о ___ (они)?  →  них	них tras preposición.	них after a preposition.
+0678	EXPLICACIÓN tras responder	город → в ___  →  городах	Plural desde nominativo SINGULAR: город + ах.	Plural from the SINGULAR nominative: город + ах.
+0679	EXPLICACIÓN tras responder	страна → в ___  →  странах	страна + ах, acento se desplaza: странах.	страна + ах, the stress shifts: странах.
+0680	EXPLICACIÓN tras responder	деревня → в ___  →  деревнях	-я → -ях, acento al final.	-я → -ях, final stress.
+0681	EXPLICACIÓN tras responder	школа → в ___  →  школах	Consonante base + ах.	Base consonant + ах.
+0682	EXPLICACIÓN tras responder	концерт → на ___  →  концертах  ‖  магазин → в ___  →  магазинах	+ ах.	+ ах.
+0683	EXPLICACIÓN tras responder	словарь → в ___  →  словарях	Masculino -ь → -ях.	Masculine -ь → -ях.
+0684	EXPLICACIÓN tras responder	сын → о ___  →  сыновьях	⚠️ Irregular: mantiene el -овь- del plural.	⚠️ Irregular: keeps the -овь- of the plural.
+0685	EXPLICACIÓN tras responder	мужчина → о ___  →  мужчинах  ‖  на скрипках → ___  →  скрипка	-а → -ах.	-а → -ах.
+0686	EXPLICACIÓN tras responder	тетрадь → в ___  →  тетрадях	Femenino -ь → -ях.	Feminine -ь → -ях.
+0687	EXPLICACIÓN tras responder	друг → о ___  →  друзьях	⚠️ Irregular: друзья → друзьях.	⚠️ Irregular: друзья → друзьях.
+0688	EXPLICACIÓN tras responder	окно → в ___  →  окнах	+ ах, acento окнах.	+ ах, stress on окнах.
+0689	EXPLICACIÓN tras responder	зима → о ___  →  зимах	+ ах, acento зимах.	+ ах, stress on зимах.
+0690	EXPLICACIÓN tras responder	зеркало → в ___  →  зеркалах	+ ах, acento al final.	+ ах, final stress.
+0691	EXPLICACIÓN tras responder	лес → в ___  →  лесах	⚠️ En PLURAL es regular: лесах (el -у solo es singular).	⚠️ In the PLURAL it is regular: лесах (the -у is only singular).
+0692	EXPLICACIÓN tras responder	тётя → о ___  →  тётях	-я → -ях.	-я → -ях.
+0693	EXPLICACIÓN tras responder	Люди живут в ___ (города).  →  городах	Lugar plural → -ах.	Place in the plural → -ах.
+0694	EXPLICACIÓN tras responder	Ветеринар читает о ___ (кошки).  →  кошках	Tema plural → -ах.	Topic in the plural → -ах.
+0695	EXPLICACIÓN tras responder	Учитель рассказывает о ___ (писатели).  →  писателях	⚠️ -ь → -ях: писателях.	⚠️ -ь → -ях: писателях.
+0696	EXPLICACIÓN tras responder	Мы говорим о ___ (братья).  →  братьях	⚠️ Irregular: братья → братьях.	⚠️ Irregular: братья → братьях.
+0697	EXPLICACIÓN tras responder	Бабушка спрашивает о ___ (внуки).  →  внуках	⚠️ Tras к → ах, y acento внуках.	⚠️ After к → ах, and stress on внуках.
+0698	EXPLICACIÓN tras responder	в спальнях → ___  →  спальня	-ях → -я (femenino).	-ях → -я (feminine).
+0699	EXPLICACIÓN tras responder	на спектаклях → ___  →  спектакль	-ях → -ь (masculino).	-ях → -ь (masculine).
+0700	EXPLICACIÓN tras responder	в шкафах → ___  →  шкаф  ‖  в журналах → ___  →  журнал	Quitas -ах.	You drop -ах.
+0701	EXPLICACIÓN tras responder	на улицах → ___  →  улица	Quitas -ах → -а.	You drop -ах → -а.
+0702	EXPLICACIÓN tras responder	на кроватях → ___  →  кровать	Femenino en -ь → -ях.	Feminine in -ь → -ях.
+0703	EXPLICACIÓN tras responder	в креслах → ___  →  кресло  ‖  о блюдах → ___  →  блюдо	Neutro -о → -ах.	Neuter -о → -ах.
+0704	EXPLICACIÓN tras responder	в песнях → ___  →  песня	-ях → -я.	-ях → -я.
+0705	EXPLICACIÓN tras responder	о матерях → ___  →  мать	⚠️ Irregular: матерях viene de мать.	⚠️ Irregular: матерях comes from мать.
+0706	EXPLICACIÓN tras responder	о людях → ___  →  человек	⚠️ людях es el plural de ЧЕЛОВЕК, no de "люди".	⚠️ людях is the plural of ЧЕЛОВЕК, not of "люди".
+0707	EXPLICACIÓN tras responder	о дочерях → ___  →  дочь	⚠️ Irregular: дочерях viene de дочь.	⚠️ Irregular: дочерях comes from дочь.
+0708	EXPLICACIÓN tras responder	о ночах → ___  →  ночь	Femenino -ь → -ах (no -ях).	Feminine -ь → -ах (not -ях).
+0709	EXPLICACIÓN tras responder	о сёстрах → ___  →  сестра	⚠️ Irregular: сёстры → сёстрах, de сестра.	⚠️ Irregular: сёстры → сёстрах, from сестра.
+0710	EXPLICACIÓN tras responder	о морях → ___  →  море	Neutro -е → -ях.	Neuter -е → -ях.
+0711	EXPLICACIÓN tras responder	о зданиях → ___  →  здание	⚠️ -ие → -иях en plural.	⚠️ -ие → -иях in the plural.
+0712	EXPLICACIÓN tras responder	Я читаю книгу об экономике.  →  О чём ты читаешь книгу?	Tema con о → О чём?	Topic with о → О чём?
+0713	EXPLICACIÓN tras responder	Девочка едет на велосипеде.  →  На чём едет девочка?  ‖  Мы едем в театр на метро.  →  На чём мы едем в театр?	Transporte → На чём?	Transport → На чём?
+0714	EXPLICACIÓN tras responder	Мы работаем в посольстве.  →  Где вы работаете?	Lugar con в → Где?	Place with в → Где?
+0715	EXPLICACIÓN tras responder	Музыкант играет на пианино.  →  На чём играет музыкант?  ‖  Я хочу играть на гитаре.  →  На чём ты хочешь играть?	Instrumento musical → На чём?	Musical instrument → На чём?
+0716	EXPLICACIÓN tras responder	Я был в России в октябре.  →  Когда ты был в России?  ‖  В январе они не работают.  →  Когда они не работают?	Mes → Когда?	Month → Когда?
+0717	EXPLICACIÓN tras responder	Дети говорят о родителях.  →  О ком говорят дети?	⚠️ родители son PERSONAS → О ком? (no О чём?)	⚠️ родители are PEOPLE → О ком? (not О чём?)
+0718	EXPLICACIÓN tras responder	Директор думает о работе.  →  О чём думает директор?	Tema (aunque "работа" también sea lugar, aquí о → tema).	Topic (although "работа" is also a place, here о → topic).
+0719	EXPLICACIÓN tras responder	я → ___  →  мне	Preposicional de я.	Prepositional of я.
+0720	EXPLICACIÓN tras responder	мой → ___  →  моём	Masculino/neutro → моём.	Masculine/neuter → моём.
+0721	EXPLICACIÓN tras responder	наш → ___  →  нашем	Masculino → нашем.	Masculine → нашем.
+0722	EXPLICACIÓN tras responder	его → ___  →  его	⚠️ его es SIEMPRE invariable.	⚠️ его is ALWAYS invariable.
+0723	EXPLICACIÓN tras responder	он → ___  →  нём	Tras preposición → нём.	After a preposition → нём.
+0724	EXPLICACIÓN tras responder	ваша → ___  →  вашей  ‖  На ___ (ваша улица) есть новая аптека.  →  вашей улице	Femenino → вашей.	Feminine → вашей.
+0725	EXPLICACIÓN tras responder	её → ___  →  её	⚠️ её posesivo es SIEMPRE invariable.	⚠️ её possessive is ALWAYS invariable.
+0726	EXPLICACIÓN tras responder	наши → ___  →  наших	Plural → наших.	Plural → наших.
+0727	EXPLICACIÓN tras responder	моя → ___  →  моей	Femenino → моей.	Feminine → моей.
+0728	EXPLICACIÓN tras responder	ты → ___  →  тебе	Preposicional de ты.	Prepositional of ты.
+0729	EXPLICACIÓN tras responder	их → ___  →  их	⚠️ их es SIEMPRE invariable.	⚠️ их is ALWAYS invariable.
+0730	EXPLICACIÓN tras responder	моё → ___  →  моём	Neutro → моём (igual que masculino).	Neuter → моём (same as masculine).

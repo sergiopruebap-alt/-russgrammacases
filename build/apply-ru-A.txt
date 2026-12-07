@@ -1,0 +1,35 @@
+ru: 0 error(es), 0 aviso(s)
+ru: 8 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+   294 | "животное" (animal) — ¿animado o inanimado gramaticalmente?
+      antes: "животное" (животное) — одушевл. или неодушевл. грамматически?
+      ahora: "животное" (живое существо) — одушевл. или неодушевл. грамматически?
+      motivo: Glosa tautológica: "(animal)" se tradujo repitiendo "животное"; reescrita como definición breve
+   321 | Моего друга зовут Иван — "a mi amigo le llaman Iván".
+      antes: Моего друга зовут Иван — "моего друга зовут Иван".
+      ahora: Моего друга зовут Иван — дословно "моего друга называют Иваном".
+      motivo: La glosa española «a mi amigo le llaman Iván» se volvió tautológica; paráfrasis literal en ruso
+   327 | за + acus = "por / a cambio de". за + instr = "detrás de".
+      antes: за + В. п. = "за / в обмен на". за + Т. п. = "позади".
+      ahora: за + В. п. = "спасибо за / в обмен на". за + Т. п. = "позади".
+      motivo: Glosa circular: «por» se tradujo como "за"; reescrita con el uso típico (спасибо за)
+   329 | за + instrumental = posición detrás de algo (estático).
+      antes: за + Т. п. = позиция позади чего-то (статично).
+      ahora: за + Т. п. = позиция позади чего-то (статична).
+      motivo: Concordancia: "(статично)" debe referirse a «позиция» → "(статична)"
+   478 | ⚠️ Significa "animal" pero gramaticalmente es INANIMADO.
+      antes: ⚠️ Означает "животное", но грамматически НЕОДУШЕВЛ.
+      ahora: ⚠️ Означает "живое существо", но грамматически НЕОДУШЕВЛ.
+      motivo: Glosa tautológica: «Significa "animal"» se tradujo como "Означает 'животное'" (la palabra se explica a sí misma)
+   479 | Insecto real (mosca) → animado.
+      antes: Реальное насекомое (муха) → одушевл.
+      ahora: Реальное насекомое → одушевл.
+      motivo: Glosa tautológica "(муха)" repite la palabra del ejercicio; se elimina la repetición
+   483 | ⚠️ Significa "insecto" pero gramaticalmente es INANIMADO.
+      antes: ⚠️ Означает "насекомое", но грамматически НЕОДУШЕВЛ.
+      ahora: ⚠️ Означает "живое существо", но грамматически НЕОДУШЕВЛ.
+      motivo: Glosa tautológica: «Significa "insecto"» se tradujo como "Означает 'насекомое'" (la palabra se explica a sí misma)
+   484 | Insecto real (escarabajo) → animado.
+      antes: Реальное насекомое (жук) → одушевл.
+      ahora: Реальное насекомое → одушевл.
+      motivo: Glosa tautológica "(жук)" repite la palabra del ejercicio; se elimina la repetición
+Guardado en build\i18n\overrides\ru.tsv (8 correcciones para ru)

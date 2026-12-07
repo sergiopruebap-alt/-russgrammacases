@@ -1,0 +1,44 @@
+1035 | Masc. -ь → +ём (acento final).
+     EN: Masc. -ь → +ём (final stress).
+     RU: М.р. -ь → +ём (ударение на конце).
+1036 | Masc.: +ом.
+     EN: Masc.: +ом.
+     RU: М.р.: +ом.
+1037 | Neutro -о → -ом. под = debajo de.
+     EN: Neut. -о → -ом. под = under.
+     RU: Ср.р. -о → -ом. под = под.
+1038 | Masc.: +ом. перед = antes de.
+     EN: Masc.: +ом. перед = in front of.
+     RU: М.р.: +ом. перед = перед.
+1039 | Masc. -ф: +ом. за = detrás de.
+     EN: Masc. -ф: +ом. за = behind.
+     RU: М.р. -ф: +ом. за = за.
+1040 | Fem. -а → -ой. рядом с = al lado de.
+     EN: Fem. -а → -ой. рядом с = next to.
+     RU: Ж.р. -а → -ой. рядом с = рядом с.
+1041 | Fem. -ь → +ью. за = detrás de.
+     EN: Fem. -ь → +ью. за = behind.
+     RU: Ж.р. -ь → +ью. за = за.
+1042 | Fem. -я → -ей.
+     EN: Fem. -я → -ей.
+     RU: Ж.р. -я → -ей.
+879 | её invariable + fem. -а → -у.
+     EN: её invariable + fem. -а → -у.
+     RU: её неизменяемое слово + ж.р. -а → -у.
+884 | Fem. animado plural: quita -а → inserta -е- tras ч.
+     EN: Fem. animate plural: drop -а → insert -е- after ч.
+     RU: Ж.р. одушевл. мн. ч.: уберите -а → вставьте -е- после ч.
+919 | Fem. -а → -ам.
+     EN: Fem. -а → -ам.
+     RU: Ж.р. -а → -ам.
+1125 | Fem. plural: ваши → вашими + ручками. ⚠️ SIN с (instrumento).
+     EN: Fem. plural: ваши → вашими + ручками. ⚠️ WITHOUT с (instrument).
+     RU: Ж.р. мн. ч.: ваши → вашими + ручками. ⚠️ БЕЗ с (инструмент).
+1472 | "sobre" (coloquial) → про + Ac.
+     RU: "sobre" (разговорное) → про + В. п.
+1477 | "sobre" → про + Ac.
+     RU: "sobre" → про + В. п.
+1493 | "sobre" persona → Про кого?
+     RU: "sobre" человек → Про кого?
+1248 | Posesión: "de" = genitivo.
+     RU: Принадлежность: "de" = родительный.

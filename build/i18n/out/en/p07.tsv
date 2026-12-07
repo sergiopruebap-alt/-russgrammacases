@@ -1,0 +1,266 @@
+1741	Instr. with "со": я → мной.
+1742	Instr. with prep.: оно → ним.
+1743	Instr. with prep.: они → ними.
+1744	Instr. with prep.: мы → нами.
+1745	Instr. WITHOUT prep.: он → им.
+1746	Instr. WITHOUT prep.: ты → тобой.
+1747	Instr. WITHOUT prep.: они → ими.
+1748	Ingredient → С чем?
+1749	Interest → Чем (WITHOUT a preposition).
+1750	Instrument → Чем (WITHOUT a preposition).
+1751	Manner (with difficulty) → Как?
+1752	Fem.: твоя → твоей + сестрой.
+1753	их invariable + Fem. -а → -ой.
+1754	Masc.: мой → моим + компьютером.
+1755	Plural: её invariable + родителями.
+1756	Masc. possessive invariable + Fem. -а → -ой.
+1757	Masc. irregular: твой → твоим + отцом.
+1758	Fem. plural irregular: нашими + дочерьми.
+1759	Masc. -ш: ваш → вашим + карандашом.
+1760	их invariable + Fem. -я → -ей.
+1761	Plural: нашими + домами.
+1762	гордиться + instr. Fem.: ая→ой.
+1763	с + instr. Fem.: ая→ой.
+1764	работать + instr. Masc.: ый→ым.
+1765	Instr. (instrument). Masc. -ж: ый→ым + ножом.
+1766	пользоваться + instr. Fem.: ая→ой.
+1767	с + instr. plural: ые→ыми + ами.
+1768	Fem.: ая→ой + весной.
+1769	Neut.: ое→ым + летом.
+1770	Fem. irregular: ая→ой + ночью.
+1771	Masc.: ий→им + вечером.
+1772	Fem.: эта → этой + зимой.
+1773	Neut.: ее→им + утром.
+1774	Fem. irregular: ая→ой + осенью.
+1775	Plural: +ами (both irregular).
+1776	Neut.: это → этим + деревом.
+1777	Fem.: эта → этой + женщиной.
+1778	Plural irregular: эти → этими + людьми.
+1779	Neut.: это → этим + морем.
+1780	Fem.: эта → этой + победой.
+1781	Masc.: этот → этим + ингредиентом.
+1782	Fem. plural: эти → этими + книгами.
+1783	Masc.: этот → этим + театром.
+1784	Fem. irregular -ь: эта → этой + дверью.
+1785	Fem.: ая→ой + ручкой. WITHOUT a preposition (instrument).
+1786	Neut.: ое→ым + молоком. WITH с.
+1787	Masc.: ий→им + терапевтом.
+1788	Masc. in -а: ий→им + мужчиной.
+1789	Masc.: ий→им + балетом. WITHOUT a preposition.
+1790	Masc.: ый→ым + бухгалтером. WITHOUT a preposition.
+1791	Plural: ые→ыми + центрами.
+1792	Masc.: ый→ым + космонавтом. быть + instr.
+1793	Masc.: ий→им + хлебом. ⚠️ "за + instr" = "to fetch".
+1794	Plural: ие→ими + университетами.
+1795	пользоваться + instr. Plural: ие→ими + ями.
+1796	интересоваться + instr. Plural: ые→ыми + ями.
+1797	заниматься + instr. Neut.: ое→ым + ем.
+1798	стать + instr. Masc.: ий→им + ем.
+1799	Masc.: ый→ым + другом. Name: Сергеем (й→ем).
+1800	Masc. pronoun with prep.: ним. Masc.: моим + домом.
+1801	Fem.: ая→ой + картошкой.
+1802	Neut. +ом; Masc. +ом.
+1803	Fem. ая→ой; Masc. +ом.
+1804	Fem.: ая→ой + историей. WITHOUT a preposition.
+1805	Fem. а→ой; Plural ые→ыми + ями.
+1806	Neut. -ие → -ием. WITHOUT a preposition.
+1807	Masc.: ый→ым + спортсменом.
+1808	Neut.: это → этим + летом. Masc.: +ом. WITHOUT a preposition.
+1809	Masc.: +а. нет + gen.
+1810	Fem. -а → ы. много + gen.
+1811	Irregular: время → времени.
+1812	Num. in 2 → gen. SINGULAR.
+1813	Num. in 7 → gen. PLURAL.
+1814	Num. in 2 → gen. sg.
+1815	Fem. plural: ∅ (gen. pl.).
+1816	Num. in 2 → gen. sg. -ь → я.
+1817	Num. in 3 → gen. sg.
+1818	Masc. plural -ь → -ей. ⚠️ Irregular: день → дней.
+1819	Fem. -я → и (gen. sg.).
+1820	Fem. plural: ∅.
+1821	Fem. -ия → -ий (gen. pl.).
+1822	⚠️ 11-14 → gen. PLURAL.
+1823	Fem. -а → и (gen. sg. after 4).
+1824	Masc. -й → я (gen. sg.).
+1825	⚠️ 12 → gen. PLURAL: яблок.
+1826	Fem. plural: insert -о- (gen. pl.).
+1827	Fem. plural: insert -е- after ш.
+1828	Masc. -ш: plural -ей.
+1829	⚠️ 13 → gen. PLURAL: insert -е- after ч.
+1830	⚠️ 11 → gen. PLURAL: ∅.
+1831	Neut. plural: ∅ (irregular). ⚠️ окон.
+1832	Fem. -а → ы (gen. sg. after 3).
+1833	Fem. plural: ∅. After ц.
+1834	Gen. Masc. irregular: моего + отца. Gen. pl. irregular: братьев.
+1835	Gen. Fem. irregular: моей + матери. Gen. pl.: подруг.
+1836	Gen. Fem.: нашей + тёти. Gen. pl. irregular: детей.
+1837	Gen. Masc.: твоего + сына. Gen. pl. irregular: друзей.
+1838	Gen. Masc. in -а: вашего + дедушки. Gen. pl. irregular: сестёр.
+1839	Gen. Masc.: его + бухгалтера. Gen. pl. irregular: денег.
+1840	Gen. pl.: наших + +ов. Gen. pl.: +ов.
+1841	Gen. Masc.: их + переводчика. Gen. pl. -ь → -ей.
+1842	Gen. Fem. irregular: её + дочери. Gen. pl.: insert -е- after ш.
+1843	Gen. Fem.: твоей + соседки. Gen. pl. neuter: ∅.
+1844	Masc.: ый→ого + брата.
+1845	Masc.: ий→его + друга.
+1846	Masc.: ый→ого + соседа.
+1847	Masc.: ый→ого + инженера. их invariable.
+1848	Fem.: ая→ой + сестры.
+1849	Fem.: ая→ой + семьи.
+1850	Masc.: ый→ого + сына.
+1851	Masc.: ий→ого + начальника.
+1852	Masc.: ый→ого + студента.
+1853	Fem.: ая→ой + деревни.
+1854	Gen. after много: he → его.
+1855	Agrees with "телефон" (m) → Чей?
+1856	Agrees with "рубашка" (f) → Чья?
+1857	Origin person → От кого?
+1858	Absence person → Кого?
+1859	Agrees with "платье" (n) → Чьё?
+1860	Absence/ingredient → Без чего?
+1861	Agrees with "часы" (pl) → Чьи?
+1862	Fem.: ая→ой + больницы. около + gen.
+1863	Neut.: ое→ого + масла. без + gen.
+1864	Fem. irregular: ая→ой + осени. до + gen.
+1865	Masc.: ый→ого + парка. вокруг + gen.
+1866	Masc.: ый→ого + центра. недалеко от + gen.
+1867	Fem.: ая→ой + тёти. для + gen.
+1868	Plural irregular: ые→ых + листьев. из + gen.
+1869	Masc.: ый→ого + экзамена. после + gen.
+1870	Masc.: ый→ого + приятеля. от + gen.
+1871	Masc.: ый→ого + моста. у + gen.
+1872	Gen. Fem.: ая→ой + студентки.
+1873	Gen. Masc.: ый→ого + музыканта.
+1874	Gen. pl.: ые→ых + животных.
+1875	Gen. Neut.: ое→ого + блюда.
+1876	Gen. Masc.: ый→ого + журнала.
+1877	Gen. pl.: ые→ых + слов. After 4 → gen. sg.
+1878	Gen. pl.: ые→ых + яиц (irregular). After 1 → nominative.
+1879	Gen. pl.: ые→ых + девушек. After 3 → gen. sg.
+1880	Gen. pl.: ые→ых + книг. After 6 → gen. pl.
+1881	Gen. pl.: ие→их + спектаклей. After 4 → gen. sg.
+1882	Gen. pl.: ие→их + +ов.
+1883	Gen. pl.: ые→ых + словарей.
+1884	Gen. pl.: ые→ых + закусок.
+1885	Gen. pl. irregular: ые→ых + деревьев.
+1886	"of" = gen. without prep. ые→ых + +ов.
+1887	Gen. pl.: ые→ых + +ов.
+1888	Gen. pl. irregular: ые→ых + детей.
+1889	Gen. pl.: ие→их + картин.
+1890	Gen. pl.: ые→ых + дверей.
+1891	Gen. pl.: ые→ых + нянь (Fem. -я → ∅, insert -ь-).
+1892	Gen. pl.: ые→ых + упражнений.
+1893	Gen. pl.: ые→ых + конфет.
+1894	Gen. pl.: ые→ых + музеев.
+1895	Gen. pl.: ые→ых + ножей.
+1896	Gen. pl.: ые→ых + дней (irregular).
+1897	Gen. pl.: ие→их + улиц.
+1898	Gen. pl.: ие→их + красок.
+1899	Gen. pl.: ые→ых + скульптур.
+1900	"of" = gen. without prep. ые→ых + писателей.
+1901	Gen. pl.: ые→ых + девушек.
+1902	Gen. Fem.: ая→ой + актрисы. Gen. pl.: ые→ых + ролей.
+1903	After 4 → gen. sg: ые→ых + текста. without + gen: словарь → словаря.
+1904	Gen. Masc.: ый→ого + учителя. After 2 → gen. sg: ые→ых + ученика.
+1905	Gen. pl.: чашек. Gen. Masc.: ый→ого + кофе.
+1906	Gen. pl.: ые→ых + +ов. Gen. pl.: ые→ых + картин.
+1907	Gen. pl.: моих + (in -а → и).
+1908	Gen. with prep.: них. Gen. pl.: ые→ых + куриц.
+1909	Gen. pl.: ые→ых + уток.
+1910	Nominative (one).
+1911	Gen.: их invariable + дома.
+1912	Gen.: нас. Gen. pl.: ые→ых + яблок.
+1913	Gen. pl.: ые→ых + груш.
+1914	Gen. Masc.: ый→ого + сада.
+1915	Gen.: лука, моркови (-ь→и), помидоров (+ов), картошки (-а→и), чеснока (-о→а).
+1916	After 2 → gen. sg: ый→ых + помидора.
+1917	Gen. Fem.: ая→ой + бабушки. Possession.
+1918	Gen.: меня. Gen. pl.: овощей (-щ→+ей).
+1919	Gen. pl.: +ов.
+1920	Instr. (с + ingredient). Fem. ая→ой.
+1921	Prep. plural (о + topic). ие→их + ах.
+1922	Dat. (indirect object). ый→ому + у.
+1923	Gen. (недалеко от). ый→ого + а.
+1924	Prep. (time). ая→ой + е.
+1925	Instr. (рядом с). ые→ыми + ами.
+1926	Dat. (нельзя). ая→ой + е.
+1927	Gen. (quantity). ые→ых + груш.
+1928	Acc. (animate direct object). ая→ую + у.
+1929	Instr. (гордиться). ый→ым + ом. его invariable.
+1930	Prep. (place). ый→ом + е.
+1931	Gen. (quantity). ое→ого + а.
+1932	Acc. (direct object). яя→юю + у.
+1933	Acc. (movement). ая→ую + у.
+1934	Instr. (под). это→этим + ым + ом.
+1935	Gen. (после). ые→ых + +ов.
+1936	Prep. (place). ые→ых + ах.
+1937	Dat. (к + person). ой→ому + у.
+1938	Prep. (о + topic). Neut. -ие → -ии.
+1939	Dat. (нравится). ые→ым + ам.
+1940	Instr. (стать). ые→ыми + ами.
+1941	Acc. (duration). Masc. inanimate: Acc = Nom.
+1942	Instr. (за). ое→ым + ом.
+1943	Gen. (quantity). ые→ых + +ов.
+1944	Prep. (об + topic). ая→ой + е.
+1945	Dat. (state). ая→ой + е.
+1946	Acc. (day). ая→ую + у.
+1947	Prep. (time). ый→ом + году (2nd prep.).
+1948	Acc. plural animate. ые→ых + +ов.
+1949	Instr. (instrument). ый→ым + карандашом. WITHOUT a preposition.
+1950	Dat. (age). ая→ой + дочери (irregular).
+1951	Gen. (около). ой→ого + а.
+1952	Acc. (direct object). ая→ую + ю.
+1953	Prep. (place). ое→ом + е.
+1954	Gen. (quantity). ые→ых + блюд.
+1955	Prep. (о + topic). ый→ом + е.
+1956	Dat. (по + place). ые→ым + ям.
+1957	Prep. (place). ый→ом + шкафу (2nd prep.).
+1958	Acc. animate. ый→ого + врача.
+1959	Gen. (possession "of"). ый→ого + я.
+1960	Gen. (у + person). ий→его + а.
+1961	Instr. (time). ое→ым + ом.
+1962	Acc. (зовут). Fem. ая→ую + у.
+1963	Instr. (интересуется). ая→ой + ей. WITHOUT a preposition.
+1964	Dat. (надо). ые→ым + ам.
+1965	Gen. (после). ая→ой + ы.
+1966	Instr. (работать). ый→ым + ом. WITHOUT a preposition.
+1967	Dat. (по + place). ые→ым + ам.
+1968	Dat. (помогать). Plural irregular: этим + ым + людям.
+1969	Prep. (о + topic). ый→ом + е. его invariable.
+1970	Instr. (над). ая→ой + ой.
+1971	Gen. (около). ая→ой + и.
+1972	Prep. (place). ый→ом + аэропорту (2nd prep.).
+1973	Acc. plural animate. ые→ых + певиц.
+1974	Gen. (без). ий→его + а.
+1975	Dat. (indirect object). ая→ой + е.
+1976	Gen. (possession "of"). ое→ого + а.
+1977	Acc. (inanimate direct object). ая→ую + площадь (-ь does not change).
+1978	Dat. (age). ой→ому + е. ⚠️ Masc. in -а: possessive masc.
+1979	Prep. (transport). ый→ом + е.
+1980	Gen. (quantity). ые→ых + слов.
+1981	Prep. (place). ие→их + ах.
+1982	Prep. (о + topic). ое→ом + е.
+1983	Instr. (пользоваться). ые→ыми + ами. WITHOUT a preposition.
+1984	Instr. (с + ingredient). ое→ым + ем.
+1985	Prep. (clothes). ое→ом + ⚠️ пальто invariable.
+1986	Dat. (нравится). ая→ой + дочери (irregular).
+1987	Instr. (time). ая→ой + весной.
+1988	Acc. animate. ый→ого + а.
+1989	Gen. (quantity). ый→ого + а.
+1990	Dat. (по + communication). ый→ому + у.
+1991	Instr. (между). ие→ими + ами.
+1992	Prep. (place). ое→ом + -ии (trap).
+1993	Acc. (frequency). Masc.: Acc = Nom.
+1994	Acc. plural inanimate: Acc = Nom.
+1995	Gen. (у + person/animal). ый→ого + а.
+1996	Instr. (заниматься). ие→ими + ами. WITHOUT a preposition.
+1997	Acc. plural inanimate... ⚠️ NO: animate but irregular. After 3 → gen. sg: ые→их + сёстры.
+1998	Dat. (к + person). ый→ому + у.
+1999	Gen. (quantity). ые→ых + песен (irregular).
+2000	Prep. (place). ая→ой + ой.
+2001	Dat. (нравится). ый→ому + ю.
+2002	Instr. (instrument). ая→ой + ой. WITHOUT a preposition.
+2003	Instr. (перед). ый→ым + ем.
+2004	Prep. (place). ые→ых + ях.
+2005	Dat. (indirect object). ые→ым + ам.
+2006	Acc. plural animate. ые→ых + подруг.

@@ -1,0 +1,22 @@
+a1.nom: 12 ejercicios, 200 ítems
+a1.prep: 16 ejercicios, 190 ítems
+a1.acc: 15 ejercicios, 172 ítems
+a1.dat: 16 ejercicios, 168 ítems
+a1.ins: 15 ejercicios, 172 ítems
+a1.gen: 13 ejercicios, 179 ítems
+a1.rev: 4 ejercicios, 94 ítems
+b1.prep: 15 ejercicios, 172 ítems
+b1.acc: 15 ejercicios, 157 ítems
+b1.dat: 15 ejercicios, 157 ítems
+b1.ins: 15 ejercicios, 152 ítems
+b1.gen: 13 ejercicios, 193 ítems
+b1.rev: 4 ejercicios, 94 ítems
+TOTAL: 168 ejercicios, 2100 ítems | examen: 56 preguntas
+Prompts con texto latino (español mezclado): 83
+a1: 57 lecciones; ejercicios fuera del plan: ninguno
+b1: 36 lecciones; ejercicios fuera del plan: ninguno
+Títulos de ejercicio únicos: 147 | why únicos: 1580 (47510 car.)
+Respuestas/trampas de ejercicio con texto latino: 4 p. ej.: (sin с) ¦ (sin с) / (sin с) ¦ с / (sin с) ¦ (sin с) / с
+Teoría: 7 bloques, 26174 car.
+Opciones erróneas por ítem de escritura: {"1":20,"2":265,"3":1733}
+Sin problemas de datos.

@@ -1,0 +1,10 @@
+# EN · Bloque B — errores factuales claros del original español
+
+- 0649 · «⚠️ г→з en la raíz: друге.» (ejercicio: Она спрашивает о ___ (друг) → друге) · La preposicional de друг es «о дру́ге» sin mutación: la г se conserva. г→з solo ocurre en el tema del plural (друз-, друзе́й, друзьях). Tal cual, el apunte induce la forma imposible «*друзе». · Sugerencia: quitar «г→з» aquí (p. ej. «⚠️ la г se conserva: друге») o reservarlo para el tema de plural.
+- 0650 · «⚠️ г→з: книге.» (ejercicio: Мы говорим о ___ (книга) → книге) · «о кни́ге» conserva la к, sin mutación, y la raíz de книга nunca lleva з. · Quitar la nota de mutación.
+- 0752 · «Femenino → -е (сумке, г→з).» (ejercicio: Книга лежит в ___ (твоя сумка) → твоей сумке) · «су́мке» conserva la к, sin mutación; además la palabra ni siquiera lleva г. · Quitar «г→з».
+- 0772 · «Masc. animado: cons.+а. ⚠️ г→з en la raíz.» (ejercicio: Мы ждём ___ (друг) → друга) · El acusativo «друга» conserva la г; no hay mutación. · Quitar el aviso o referirlo solo al plural (друзей).
+- 0902 · «Masc.: cons.+у. ⚠️ г→з en la raíz.» (ejercicio: Я иду в гости к ___ (друг) → другу) · «другу» conserva la г; no hay mutación. · Ídem.
+- 0825 · «Fem. animado: quita -а → inserta -о-.» (ejercicio: официантка → официанток ‖ девочка → девочек) · La regla vale para «официанток», pero para «девочк-» la vocal de apoyo es -е- (tras ч): «девочек», no «*девочок». · Sugerencia: «quita -а → inserta -о- (o -е- tras ш/ж/ч/щ)».
+- 0844 · «Fem. animado plural: inserta -о-.» (ejercicio: Мальчики ждут ___ (девочки) → девочек, con opciones девочк/девочок/девочек) · En «девочек» la vocal insertada es -е- (tras ч); «девочок» (con -о-) es justo el distractor erróneo que muestra el propio ejercicio. · «inserta -е- tras ч».
+- 0667 · «⚠️ Acento fijo: поезде (no поезде).» · Las dos formas rusas son idénticas carácter a carácter, así que la contraposición «(no …)» queda vacía y sin sentido. Parece perderse las marcas de acento al generar el texto (p. ej. «по́езде (no поезде́)»). · Restaurar las marcas de acento o la forma contrastada que se quería avisar.

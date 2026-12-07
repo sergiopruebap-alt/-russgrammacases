@@ -1,0 +1,150 @@
+0301	OPCIÓN DEL EXAMEN (correcta)	Pregunta: En acusativo, ¿qué le pasa a un masculino INANIMADO?	Acusativo = Nominativo	Винительный = Именительный
+0302	OPCIÓN DEL EXAMEN (distractor)	Pregunta: En acusativo, ¿qué le pasa a un masculino INANIMADO?	Añade -а	Добавьте -а
+0303	OPCIÓN DEL EXAMEN (distractor)	Pregunta: En acusativo, ¿qué le pasa a un masculino INANIMADO?	Añade -ов	Добавьте -ов
+0304	OPCIÓN DEL EXAMEN (distractor)	Pregunta: En acusativo, ¿qué le pasa a un masculino INANIMADO?	Cambia a -у	Меняется на -у
+0305	EXPLICACIÓN DEL EXAMEN	Pregunta: En acusativo, ¿qué le pasa a un masculino INANIMADO?  ·  Correcta: Acusativo = Nominativo	Я вижу стол, Я вижу дом. No cambia nada.	Я вижу стол, Я вижу дом. Ничего не меняется.
+0306	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Añade -а (como el genitivo)	En acusativo, ¿qué le pasa a un masculino ANIMADO?	Что происходит с существительным мужского рода ОДУШЕВЛ. в винительном падеже?
+0307	OPCIÓN DEL EXAMEN (correcta)	Pregunta: En acusativo, ¿qué le pasa a un masculino ANIMADO?	Añade -а (como el genitivo)	Добавьте -а (как в родительном)
+0308	OPCIÓN DEL EXAMEN (distractor)	Pregunta: En acusativo, ¿qué le pasa a un masculino ANIMADO?	Se queda igual	Остаётся так же
+0309	OPCIÓN DEL EXAMEN (distractor)	Pregunta: En acusativo, ¿qué le pasa a un masculino ANIMADO?	Añade -у	Добавьте -у
+0310	OPCIÓN DEL EXAMEN (distractor)	Pregunta: En acusativo, ¿qué le pasa a un masculino ANIMADO?	Añade -ом	Добавьте -ом
+0311	EXPLICACIÓN DEL EXAMEN	Pregunta: En acusativo, ¿qué le pasa a un masculino ANIMADO?  ·  Correcta: Añade -а (como el genitivo)	Я вижу студента, Я вижу брата.	Я вижу студента, Я вижу брата.
+0312	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: девушек	¿Cómo se forma el acusativo/genitivo plural femenino de "девушка"?	Как образуется винительный/родительный падеж мн. ч. женского рода от "девушка"?
+0313	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Cómo se forma el acusativo/genitivo plural femenino de "девушка"?  ·  Correcta: девушек	Quitas -а → девушк → queda grupo consonántico → insertas -е- tras ш.	Уберите -а → девушк → остаётся группа согласных → вставьте -е- после ш.
+0314	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: студенток	¿Y el de "студентка"?	А от "студентка"?
+0315	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Y el de "студентка"?  ·  Correcta: студенток	Aquí se inserta -о- porque no hay ш/ж/ч/щ.	Здесь вставляется -о-, потому что нет ш/ж/ч/щ.
+0316	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: врачей	¿Qué terminación de plural acusativo lleva "врач"?	Какое окончание мн. ч. винительного падежа у "врач"?
+0317	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué terminación de plural acusativo lleva "врач"?  ·  Correcta: врачей	Masculinos en ж/ч/ш/щ → -ей, no -ов.	Мужской род на ж/ч/ш/щ → -ей, не -ов.
+0318	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Nominativo	"Меня зовут Наташа" — ¿en qué caso está "Наташа"?	"Меня зовут Наташа" — в каком падеже "Наташа"?
+0319	EXPLICACIÓN DEL EXAMEN	Pregunta: "Меня зовут Наташа" — ¿en qué caso está "Наташа"?  ·  Correcta: Nominativo	Меня es acusativo (objeto directo), pero el nombre va en NOMINATIVO.	Меня — винительный (прямое дополнение), но имя стоит в ИМЕНИТЕЛЬНОМ.
+0320	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Acusativo	¿Qué caso rige la construcción "зовут"?	Какой падеж требует конструкция "зовут"?
+0321	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué caso rige la construcción "зовут"?  ·  Correcta: Acusativo	Моего друга зовут Иван — "a mi amigo le llaman Iván".	Моего друга зовут Иван — "моего друга зовут Иван".
+0322	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Acusativo	¿Qué caso usa "играть в футбол"?	Какой падеж использует "играть в футбол"?
+0323	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué caso usa "играть в футбол"?  ·  Correcta: Acusativo	Deportes y juegos: играть в + acusativo (Во что?).	Спорт и игры: играть в + винительный (Во что?).
+0324	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Acusativo	¿Qué caso usan "каждый / целый / весь" + tiempo?	Какой падеж используют "каждый / целый / весь" + время?
+0325	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué caso usan "каждый / целый / весь" + tiempo?  ·  Correcta: Acusativo	каждую неделю, целый час, всю неделю.	каждую неделю, целый час, всю неделю.
+0326	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Acusativo	"Спасибо за помощь" — ¿qué caso rige "за" aquí?	"Спасибо за помощь" — какой падеж требует "за" здесь?
+0327	EXPLICACIÓN DEL EXAMEN	Pregunta: "Спасибо за помощь" — ¿qué caso rige "за" aquí?  ·  Correcta: Acusativo	за + acus = "por / a cambio de". за + instr = "detrás de".	за + В. п. = "за / в обмен на". за + Т. п. = "позади".
+0328	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Instrumental	"Очки лежали за креслом" — ¿qué caso rige "за" aquí?	"Очки лежали за креслом" — какой падеж требует "за" здесь?
+0329	EXPLICACIÓN DEL EXAMEN	Pregunta: "Очки лежали за креслом" — ¿qué caso rige "за" aquí?  ·  Correcta: Instrumental	за + instrumental = posición detrás de algo (estático).	за + Т. п. = позиция позади чего-то (статично).
+0330	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Dativo	¿Qué caso expresa el OBJETO INDIRECTO (Кому?)?	Какой падеж выражает КОСВЕННОЕ ДОПОЛНЕНИЕ (Кому?)?
+0331	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué caso expresa el OBJETO INDIRECTO (Кому?)?  ·  Correcta: Dativo	Я дарю подарок брату — el destinatario va en dativo.	Я дарю подарок брату — адресат стоит в дательном.
+0332	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Dativo	¿Qué caso usa la EDAD en ruso?	Какой падеж использует ВОЗРАСТ по-русски?
+0333	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué caso usa la EDAD en ruso?  ·  Correcta: Dativo	Моему сыну 12 лет. La persona en dativo.	Моему сыну 12 лет. Человек стоит в дательном.
+0334	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Dativo	¿Qué caso rige "нравиться"?	Какой падеж требует "нравиться"?
+0335	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué caso rige "нравиться"?  ·  Correcta: Dativo	Мне нравится футбол — literalmente "el fútbol me agrada a mí".	Мне нравится футбол — буквально "футбол нравится мне".
+0336	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: футбол	En "Мне нравится футбол", ¿cuál es el SUJETO gramatical?	Что является грамматическим ПОДЛЕЖАЩИМ в "Мне нравится футбол"?
+0337	OPCIÓN DEL EXAMEN (distractor)	Pregunta: En "Мне нравится футбол", ¿cuál es el SUJETO gramatical?	No hay sujeto	Подлежащего нет
+0338	EXPLICACIÓN DEL EXAMEN	Pregunta: En "Мне нравится футбол", ¿cuál es el SUJETO gramatical?  ·  Correcta: футбол	футбол es el sujeto (nominativo); мне es objeto indirecto (dativo).	футбол — подлежащее (именительный); мне — косвенное дополнение (дательный).
+0339	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Con la cosa necesitada	¿Con qué concuerda "нужен / нужна / нужно / нужны"?	С чем согласуется "нужен / нужна / нужно / нужны"?
+0340	OPCIÓN DEL EXAMEN (correcta)	Pregunta: ¿Con qué concuerda "нужен / нужна / нужно / нужны"?	Con la cosa necesitada	С нужным предметом
+0341	OPCIÓN DEL EXAMEN (distractor)	Pregunta: ¿Con qué concuerda "нужен / нужна / нужно / нужны"?	Con la persona	С человеком
+0342	OPCIÓN DEL EXAMEN (distractor)	Pregunta: ¿Con qué concuerda "нужен / нужна / нужно / нужны"?	Siempre en masculino	Всегда в мужском роде
+0343	OPCIÓN DEL EXAMEN (distractor)	Pregunta: ¿Con qué concuerda "нужен / нужна / нужно / нужны"?	Con el verbo	С глаголом
+0344	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Con qué concuerda "нужен / нужна / нужно / нужны"?  ·  Correcta: Con la cosa necesitada	Мне нужен зонт (m), мне нужна вода (f), мне нужны друзья (pl).	Мне нужен зонт (м.р.), мне нужна вода (ж.р.), мне нужны друзья (мн. ч.).
+0345	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Va seguido de infinitivo	"Мне нужно есть фрукты" — ¿por qué "нужно" y no "нужен"?	"Мне нужно есть фрукты" — почему "нужно", а не "нужен"?
+0346	OPCIÓN DEL EXAMEN (correcta)	Pregunta: "Мне нужно есть фрукты" — ¿por qué "нужно" y no "нужен"?	Va seguido de infinitivo	После него идёт инфинитив
+0347	OPCIÓN DEL EXAMEN (distractor)	Pregunta: "Мне нужно есть фрукты" — ¿por qué "нужно" y no "нужен"?	Porque фрукты es plural	Потому что фрукты — мн. ч.
+0348	OPCIÓN DEL EXAMEN (distractor)	Pregunta: "Мне нужно есть фрукты" — ¿por qué "нужно" y no "нужен"?	Porque мне es dativo	Потому что мне — дательный
+0349	OPCIÓN DEL EXAMEN (distractor)	Pregunta: "Мне нужно есть фрукты" — ¿por qué "нужно" y no "нужен"?	Es una excepción	Это исключение
+0350	EXPLICACIÓN DEL EXAMEN	Pregunta: "Мне нужно есть фрукты" — ¿por qué "нужно" y no "нужен"?  ·  Correcta: Va seguido de infinitivo	Con infinitivo se usa siempre la forma neutra нужно.	С инфинитивом всегда используется форма среднего рода нужно.
+0351	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: к	¿Qué preposición de dativo se usa para ir a ver a una PERSONA?	Какой предлог дательного падежа используется, чтобы навестить ЧЕЛОВЕКА?
+0352	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué preposición de dativo se usa para ir a ver a una PERSONA?  ·  Correcta: к	Я иду к врачу, к подруге. Para lugares se usa в/на + acusativo.	Я иду к врачу, к подруге. Для мест используется в/на + винительный.
+0353	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Dativo	"Кто вы по профессии?" — ¿qué caso rige "по"?	"Кто вы по профессии?" — какой падеж требует "по"?
+0354	EXPLICACIÓN DEL EXAMEN	Pregunta: "Кто вы по профессии?" — ¿qué caso rige "по"?  ·  Correcta: Dativo	по + dativo. También: по национальности, по телефону, по улице.	по + Д. п. Также: по национальности, по телефону, по улице.
+0355	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Instrumental SIN preposición	¿Qué caso expresa el INSTRUMENTO con el que haces algo?	Какой падеж выражает ИНСТРУМЕНТ, которым что-то делают?
+0356	OPCIÓN DEL EXAMEN (correcta)	Pregunta: ¿Qué caso expresa el INSTRUMENTO con el que haces algo?	Instrumental SIN preposición	Творительный БЕЗ предлога
+0357	OPCIÓN DEL EXAMEN (distractor)	Pregunta: ¿Qué caso expresa el INSTRUMENTO con el que haces algo?	Instrumental con "с"	Творительный с "с"
+0358	OPCIÓN DEL EXAMEN (distractor)	Pregunta: ¿Qué caso expresa el INSTRUMENTO con el que haces algo?	Acusativo con "с"	Винительный с "с"
+0359	OPCIÓN DEL EXAMEN (distractor)	Pregunta: ¿Qué caso expresa el INSTRUMENTO con el que haces algo?	Preposicional con "на"	Предложный с "на"
+0360	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué caso expresa el INSTRUMENTO con el que haces algo?  ·  Correcta: Instrumental SIN preposición	Я пишу ручкой. En ruso NO se añade preposición.	Я пишу ручкой. По-русски предлог НЕ добавляется.
+0361	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Herramienta vs compañía	"Я ем суп ложкой" vs "Я иду с ложкой" — ¿cuál es la diferencia?	"Я ем суп ложкой" vs "Я иду с ложкой" — в чём разница?
+0362	OPCIÓN DEL EXAMEN (correcta)	Pregunta: "Я ем суп ложкой" vs "Я иду с ложкой" — ¿cuál es la diferencia?	Herramienta vs compañía	Инструмент vs компания
+0363	OPCIÓN DEL EXAMEN (distractor)	Pregunta: "Я ем суп ложкой" vs "Я иду с ложкой" — ¿cuál es la diferencia?	Singular vs plural	Ед. ч. vs мн. ч.
+0364	OPCIÓN DEL EXAMEN (distractor)	Pregunta: "Я ем суп ложкой" vs "Я иду с ложкой" — ¿cuál es la diferencia?	Presente vs pasado	Настоящее время vs прошедшее
+0365	OPCIÓN DEL EXAMEN (distractor)	Pregunta: "Я ем суп ложкой" vs "Я иду с ложкой" — ¿cuál es la diferencia?	No hay diferencia	Нет разницы
+0366	EXPLICACIÓN DEL EXAMEN	Pregunta: "Я ем суп ложкой" vs "Я иду с ложкой" — ¿cuál es la diferencia?  ·  Correcta: Herramienta vs compañía	Sin с = instrumento. Con с = lo llevas contigo (compañía).	Без с = инструмент. С с = берёте с собой (компания).
+0367	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Instrumental	¿Qué caso rige el verbo "быть" con un sustantivo (profesión)?	Какой падеж требует глагол "быть" с существительным (профессия)?
+0368	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué caso rige el verbo "быть" con un sustantivo (profesión)?  ·  Correcta: Instrumental	Он был писателем. Мой муж работает инженером.	Он был писателем. Мой муж работает инженером.
+0369	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: стать, работать, заниматься, интересоваться, гордиться, пол…	¿Qué verbos rigen instrumental además de быть?	Какие глаголы требуют творительного падежа, кроме быть?
+0370	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué verbos rigen instrumental además de быть?  ·  Correcta: стать, работать, заниматься, интересоваться, гордиться, пол…	Los 7 verbos clave del instrumental.	7 ключевых глаголов творительного падежа.
+0371	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: ним / ней / ними	¿Qué le pasa a "им / ей / ими" tras una preposición?	Что происходит с "им / ей / ими" после предлога?
+0372	OPCIÓN DEL EXAMEN (distractor)	Pregunta: ¿Qué le pasa a "им / ей / ими" tras una preposición?	Se quedan igual	Остаются так же
+0373	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué le pasa a "им / ей / ими" tras una preposición?  ·  Correcta: ним / ней / ними	Я им пишу (sin prep) vs Я с ним говорю (con prep). Igual en genitivo, dativo y acusativo.	Я им пишу (без предлога) vs Я с ним говорю (с предлогом). Так же в родительном, дательном и винительном.
+0374	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Nunca о átona tras ц/ш/ж/ч/щ	¿Por qué se escribe "с курицей" y no "с курицой"?	Почему пишется "с курицей", а не "с курицой"?
+0375	OPCIÓN DEL EXAMEN (correcta)	Pregunta: ¿Por qué se escribe "с курицей" y no "с курицой"?	Nunca о átona tras ц/ш/ж/ч/щ	Никогда безударная о после ц/ш/ж/ч/щ
+0376	OPCIÓN DEL EXAMEN (distractor)	Pregunta: ¿Por qué se escribe "с курицей" y no "с курицой"?	Es una excepción lexical	Это лексическое исключение
+0377	OPCIÓN DEL EXAMEN (distractor)	Pregunta: ¿Por qué se escribe "с курицей" y no "с курицой"?	Porque es femenino	Потому что это женский род
+0378	OPCIÓN DEL EXAMEN (distractor)	Pregunta: ¿Por qué se escribe "с курицей" y no "с курицой"?	Porque lleva с	Потому что есть с
+0379	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Por qué se escribe "с курицей" y no "с курицой"?  ·  Correcta: Nunca о átona tras ц/ш/ж/ч/щ	Regla ortográfica: tras ж ч ш щ ц, si la о no es acentuada, se escribe е.	Орфографическое правило: после ж ч ш щ ц, если о не под ударением, пишется е.
+0380	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: ы, ю, я	¿Qué letras NUNCA se escriben tras г к х ж ч ш щ?	Какие буквы НИКОГДА не пишутся после г к х ж ч ш щ?
+0381	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué letras NUNCA se escriben tras г к х ж ч ш щ?  ·  Correcta: ы, ю, я	Se escriben и, у, а. Por eso: врачи (no врачы), подруги (no подругы).	Пишутся и, у, а. Поэтому: врачи (не врачы), подруги (не подругы).
+0382	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Genitivo	¿Qué caso expresa POSESIÓN (Чей?)?	Какой падеж выражает ПРИНАДЛЕЖНОСТЬ (Чей?)?
+0383	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué caso expresa POSESIÓN (Чей?)?  ·  Correcta: Genitivo	Это машина моего брата.	Это машина моего брата.
+0384	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Genitivo	¿Qué caso va después de "нет / не было / не будет"?	Какой падеж стоит после "нет / не было / не будет"?
+0385	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué caso va después de "нет / не было / не будет"?  ·  Correcta: Genitivo	У меня нет карандаша. La ausencia siempre en genitivo.	У меня нет карандаша. Отсутствие всегда в родительном.
+0386	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Genitivo SINGULAR	Después de un número acabado en 2, 3 o 4, ¿qué caso lleva el sustantivo?	После числительного, оканчивающегося на 2, 3 или 4, какой падеж у существительного?
+0387	OPCIÓN DEL EXAMEN (correcta)	Pregunta: Después de un número acabado en 2, 3 o 4, ¿qué caso lleva el sustantivo?	Genitivo SINGULAR	Родительный ЕД. Ч.
+0388	OPCIÓN DEL EXAMEN (distractor)	Pregunta: Después de un número acabado en 2, 3 o 4, ¿qué caso lleva el sustantivo?	Genitivo plural	Родительный мн. ч.
+0389	EXPLICACIÓN DEL EXAMEN	Pregunta: Después de un número acabado en 2, 3 o 4, ¿qué caso lleva el sustantivo?  ·  Correcta: Genitivo SINGULAR	два стола, три стола, сорок два стола.	два стола, три стола, сорок два стола.
+0390	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Genitivo PLURAL	Después de un número acabado en 5–9 o 0, ¿qué caso lleva el sustantivo?	После числительного, оканчивающегося на 5–9 или 0, какой падеж у существительного?
+0391	OPCIÓN DEL EXAMEN (correcta)	Pregunta: Después de un número acabado en 5–9 o 0, ¿qué caso lleva el sustantivo?  ‖  Pregunta: ¿Y los ADJETIVOS tras un número acabado en 2, 3, 4?	Genitivo PLURAL	Родительный МН. Ч.
+0392	EXPLICACIÓN DEL EXAMEN	Pregunta: Después de un número acabado en 5–9 o 0, ¿qué caso lleva el sustantivo?  ·  Correcta: Genitivo PLURAL	пять столов, шестьдесят столов.	пять столов, шестьдесят столов.
+0393	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Genitivo PLURAL	¿Y los ADJETIVOS tras un número acabado en 2, 3, 4?	А ПРИЛАГАТЕЛЬНЫЕ после числительного, оканчивающегося на 2, 3, 4?
+0394	OPCIÓN DEL EXAMEN (distractor)	Pregunta: ¿Y los ADJETIVOS tras un número acabado en 2, 3, 4?	Nominativo singular	Именительный ед. ч.
+0395	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Y los ADJETIVOS tras un número acabado en 2, 3, 4?  ·  Correcta: Genitivo PLURAL	два новых стола — el adjetivo va en genitivo plural aunque el sustantivo sea singular.	два новых стола — прилагательное стоит в родительном мн. ч., хотя существительное — ед. ч.
+0396	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: 11–14 son excepción	"11 мальчиков" — ¿por qué genitivo plural si acaba en 1?	"11 мальчиков" — почему родительный мн. ч., если оканчивается на 1?
+0397	OPCIÓN DEL EXAMEN (correcta)	Pregunta: "11 мальчиков" — ¿por qué genitivo plural si acaba en 1?	11–14 son excepción	11–14 — исключение
+0398	OPCIÓN DEL EXAMEN (distractor)	Pregunta: "11 мальчиков" — ¿por qué genitivo plural si acaba en 1?	Es un error	Это ошибка
+0399	OPCIÓN DEL EXAMEN (distractor)	Pregunta: "11 мальчиков" — ¿por qué genitivo plural si acaba en 1?	Porque мальчик es animado	Потому что мальчик — одушевл.
+0400	OPCIÓN DEL EXAMEN (distractor)	Pregunta: "11 мальчиков" — ¿por qué genitivo plural si acaba en 1?	Porque es plural	Потому что это мн. ч.
+0401	EXPLICACIÓN DEL EXAMEN	Pregunta: "11 мальчиков" — ¿por qué genitivo plural si acaba en 1?  ·  Correcta: 11–14 son excepción	Los números 11, 12, 13, 14 llevan siempre genitivo plural.	Числительные 11, 12, 13, 14 всегда требуют родительного мн. ч.
+0402	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Genitivo	¿Qué caso llevan "много / мало / несколько / сколько"?	Какой падеж у "много / мало / несколько / сколько"?
+0403	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué caso llevan "много / мало / несколько / сколько"?  ·  Correcta: Genitivo	много воды, мало времени, сколько друзей.	много воды, мало времени, сколько друзей.
+0404	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Чьё?	"Это платье матери" — ¿qué pregunta corresponde?	"Это платье матери" — какой вопрос соответствует?
+0405	EXPLICACIÓN DEL EXAMEN	Pregunta: "Это платье матери" — ¿qué pregunta corresponde?  ·  Correcta: Чьё?	La pregunta concuerda con la cosa poseída: платье es neutro → Чьё?	Вопрос согласуется с предметом: платье — средний род → Чьё?
+0406	PREGUNTA DEL EXAMEN DE TEORÍA	Correcta: Posesión ("mi hermano tiene")	¿Qué significa "у" + genitivo en "У моего брата есть дом"?	Что означает "у" + родительный в "У моего брата есть дом"?
+0407	OPCIÓN DEL EXAMEN (correcta)	Pregunta: ¿Qué significa "у" + genitivo en "У моего брата есть дом"?	Posesión ("mi hermano tiene")	Принадлежность ("мой брат имеет")
+0408	OPCIÓN DEL EXAMEN (distractor)	Pregunta: ¿Qué significa "у" + genitivo en "У моего брата есть дом"?	Ubicación ("cerca de")	Расположение ("около")
+0409	OPCIÓN DEL EXAMEN (distractor)	Pregunta: ¿Qué significa "у" + genitivo en "У моего брата есть дом"?	Origen ("desde")	Происхождение ("от")
+0410	OPCIÓN DEL EXAMEN (distractor)	Pregunta: ¿Qué significa "у" + genitivo en "У моего брата есть дом"?	Ausencia	Отсутствие
+0411	EXPLICACIÓN DEL EXAMEN	Pregunta: ¿Qué significa "у" + genitivo en "У моего брата есть дом"?  ·  Correcta: Posesión ("mi hermano tiene")	Literalmente "junto a mi hermano hay una casa" = mi hermano tiene una casa.	Буквально "возле моего брата есть дом" = мой брат имеет дом.
+0412	PISTA entre paréntesis al final de la pregunta	Антон читает журнал. → (persona)  →  Кто читает журнал?  ‖  Музыкант играет очень хорошо. → (persona)  →  Кто играет очень хорошо?	persona	о человеке
+0413	PISTA entre paréntesis al final de la pregunta	Там лежит книга. → (cosa)  →  Что там лежит?  ‖  Телевизор стоит там. → (cosa)  →  Что стоит там?	cosa	о предмете
+0414	PISTA entre paréntesis al final de la pregunta	Мой родной город — Москва. → (cualidad m.)  →  Какой твой родной город?	cualidad m.	какой м.р.
+0415	PISTA entre paréntesis al final de la pregunta	Это улица Пушкина. → (cualidad f.)  →  Какая это улица?	cualidad f.	какая ж.р.
+0416	PISTA entre paréntesis al final de la pregunta	Это озеро Байкал. → (cualidad n.)  →  Какое это озеро?	cualidad n.	какое ср.р.
+0417	PISTA entre paréntesis al final de la pregunta	Это русские книги. → (cualidad pl.)  →  Какие это книги?	cualidad pl.	какие мн.ч.
+0418	PISTA entre paréntesis al final de la pregunta	Мама идёт в магазин. (hacia dónde)  →  Куда идёт мама?  ‖  Они идут к подруге. (hacia dónde)  →  Куда они идут?	hacia dónde	куда
+0419	PISTA entre paréntesis al final de la pregunta	Мальчики играют в футбол. (a qué juego)  →  Во что играют мальчики?	a qué juego	во что
+0420	PISTA entre paréntesis al final de la pregunta	Она не ест фрукты. (qué cosa)  →  Что она не ест?  ‖  Вчера я смотрел фильм. (qué cosa)  →  Что ты смотрел вчера?	qué cosa	что
+0421	PISTA entre paréntesis al final de la pregunta	Я гуляю в парке в субботу. (cuándo)  →  Когда ты гуляешь в парке?  ‖  В пятницу он был в Москве. (cuándo)  →  Когда он был в Москве?	cuándo	когда
+0422	PISTA entre paréntesis al final de la pregunta	Она любит брата. (a quién)  →  Кого она любит?  ‖  Я дарю книгу другу. (a quién)  →  Кому ты даришь книгу?	a quién	кому
+0423	PISTA entre paréntesis al final de la pregunta	Дедушку зовут Иван. (cómo se llama)  →  Как зовут дедушку?	cómo se llama	как зовут
+0424	PISTA entre paréntesis al final de la pregunta	Дедушке 86 лет. (cuántos años)  →  Сколько лет дедушке?  ‖  Моему мужу 36 лет. (cuántos años)  →  Сколько лет твоему мужу?	cuántos años	сколько лет
+0425	PISTA entre paréntesis al final de la pregunta	Мальчик гуляет по парку. (dónde)  →  Где мальчик гуляет?  ‖  Сумка лежит за шкафом. (dónde)  →  Где лежит сумка?	dónde	где
+0426	OPCIÓN DE RESPUESTA (correcta)	Он рисует ___ карандашом.  ‖  Мы переводим текст ___ словарём.	(sin с)	(без с)
+0427	PISTA entre paréntesis al final de la pregunta	Мы едим суп ложкой. (con qué)  →  Чем вы едите суп?  ‖  Он пьёт чай с печеньем. (con qué)  →  С чем он пьёт чай?	con qué	чем
+0428	PISTA entre paréntesis al final de la pregunta	Я иду в кино с другом. (con quién)  →  С кем ты идёшь в кино?  ‖  Мы идём в кино с друзьями. (con quién)  →  С кем вы идёте в кино?	con quién	с кем
+0429	PISTA entre paréntesis al final de la pregunta	Я хочу быть инженером. (qué profesión)  →  Кем ты хочешь быть?  ‖  Их дочь работает учителем. (qué profesión)  →  Кем работает их дочь?	qué profesión	кем
+0430	PISTA entre paréntesis al final de la pregunta	Это собака брата. (de quién)  →  Чья это собака?  ‖  Это компьютер инженера. (de quién)  →  Чей это компьютер?	de quién	чей
+0431	PISTA entre paréntesis al final de la pregunta	Я готовлю суп для сына. (para quién)  →  Для кого ты готовишь суп?	para quién	кому
+0432	PISTA entre paréntesis al final de la pregunta	В городе есть 5 театров. (cuántos)  →  Сколько театров есть в городе?  ‖  Мы купили два журнала. (cuántos)  →  Сколько журналов вы купили?	cuántos	сколько
+0433	PISTA entre paréntesis al final de la pregunta	Иван едет в театр на машине. (en qué transporte)  →  На чём Иван едет в театр?	en qué transporte	на чём
+0434	PISTA entre paréntesis al final de la pregunta	Турист спрашивает о городе. (sobre qué)  →  О чём спрашивает турист?	sobre qué	о чём
+0435	PISTA entre paréntesis al final de la pregunta	Моя дочь играет на скрипке. (en qué instrumento)  →  На чём играет твоя дочь?	en qué instrumento	на каком инструменте
+0436	PISTA entre paréntesis al final de la pregunta	Я иду на вечеринку в платье. (con qué ropa)  →  В чём ты идёшь на вечеринку?	con qué ropa	в чём
+0437	PISTA entre paréntesis al final de la pregunta	Катя катается на велосипеде. (en qué)  →  На чём катается Катя?  ‖  Музыкант играет на флейте. (en qué)  →  На чём играет музыкант?	en qué	на чём
+0438	PISTA entre paréntesis al final de la pregunta	Журналист пишет об актёре. (sobre quién)  →  О ком пишет журналист?	sobre quién	о ком
+0439	PISTA entre paréntesis al final de la pregunta	Он по профессии почтальон. (qué prof.)  →  Кто он по профессии?	qué prof.	кем
+0440	OPCIÓN DE RESPUESTA (correcta)	Мы едим суп ___ ложкой, а режем хлеб ___ ножом.  ‖  Ты хочешь бутерброд ___ сыром и ___ колбасой?	(sin с) / (sin с)	(без с) / (без с)
+0441	OPCIÓN DE RESPUESTA (distractor)	Мы едим суп ___ ложкой, а режем хлеб ___ ножом.  ‖  Максим занимается ___ физикой ___ учителем.	с / (sin с)	с / (без с)
+0442	OPCIÓN DE RESPUESTA (distractor)	Мы едим суп ___ ложкой, а режем хлеб ___ ножом.  ‖  Максим занимается ___ физикой ___ учителем.	(sin с) / с	(без с) / с
+0443	PISTA entre paréntesis al final de la pregunta	Я интересуюсь историей. (de qué)  →  Чем ты интересуешься?	de qué	чем
+0444	PISTA entre paréntesis al final de la pregunta	Я пишу по-русски с трудом. (cómo)  →  Как ты пишешь по-русски?	cómo	как
+0445	PISTA entre paréntesis al final de la pregunta	Он готовит суп без лука. (sin qué)  →  Без чего он готовит суп?	sin qué	без чего
+0446	EXPLICACIÓN tras responder	море  →  Neutro	-ье → neutro (no femenino aunque parezca).	-ье → средний род (не женский, хотя похоже).
+0447	EXPLICACIÓN tras responder	дочь  →  Femenino	Femenino en -ь. ¡Ojo con день (m)!	Женский род на -ь. Внимание: день (м.р.)!
+0448	EXPLICACIÓN tras responder	язык  →  Masculino  ‖  суп  →  Masculino	Consonante final → masculino.	Конечная согласная → мужской род.
+0449	EXPLICACIÓN tras responder	семья  →  Femenino  ‖  тётя  →  Femenino	-я → femenino.	-я → женский род.
+0450	EXPLICACIÓN tras responder	платье  →  Neutro	-ье → NEUTRO. Trampa clásica.	-ье → СРЕДНИЙ РОД. Типичная ловушка.

@@ -1,0 +1,165 @@
+themeDark:
+  es · Oscuro
+  en · Dark
+  ru · Тёмный
+  ar · داكن
+themeLight:
+  es · Claro
+  en · Light
+  ru · Светлый
+  ar · فاتح
+toLight:
+  es · Cambiar a tema claro
+  en · Switch to the light theme
+  ru · Перейти на светлую тему
+  ar · التبديل إلى المظهر الفاتح
+toDark:
+  es · Cambiar a tema oscuro
+  en · Switch to the dark theme
+  ru · Перейти на тёмную тему
+  ar · التبديل إلى المظهر الداكن
+deep:
+  es · Afianzado
+  en · Written solid
+  ru · Укреплено
+  ar · مُرسَّخ
+wrBtn:
+  es · Afianzar escribiendo
+  en · Practise by typing
+  ru · Укрепить письмом
+  ar · رسِّخ بالكتابة
+tagWr:
+  es · ✍️ Afianzar
+  en · ✍️ Written solid
+  ru · ✍️ Укрепление
+  ar · ✍️ ترسيخ
+fbWr:
+  es · ✍️ ¡Afianzada! La escribiste bien: vuelve en {0}
+  en · ✍️ Written solid! You typed it right: it comes back in {0}
+  ru · ✍️ Укреплено! Вы написали его верно: вернётся через {0}
+  ar · ✍️ مُرسَّخة! كتبتها صحيحًا: تعود بعد {0}
+missWr:
+  es · afianza escribiendo {0} palabras (pasa a Escribir)
+  en · type {0} words correctly to make them written solid (switch to Typing)
+  ru · укрепить письмом слова ({0}) в режиме «Ввод»
+  ar · رسِّخ {0} كلمات بالكتابة (بدّل إلى وضع الكتابة)
+missWr1:
+  es · afianza escribiendo 1 palabra (pasa a Escribir)
+  en · type 1 word correctly to make it written solid (switch to Typing)
+  ru · укрепить письмом 1 слово в режиме «Ввод»
+  ar · رسِّخ كلمة واحدة بالكتابة (بدّل إلى وضع الكتابة)
+missWait:
+  es · {0} esperan su repaso o aún no están firmes
+  en · {0} are waiting for their review or are not solid yet
+  ru · {0} ждут своего повтора или ещё не прочно
+  ar · {0} تنتظر مراجعتها أو لم ترسخ بعد
+missWait1:
+  es · 1 espera su repaso o aún no está firme
+  en · 1 is waiting for its review or is not solid yet
+  ru · 1 ждёт своего повтора или ещё не прочно
+  ar · واحدة تنتظر مراجعتها أو لم ترسخ بعد
+s4:
+  es · 4 · Escribe para la tercera estrella
+  en · 4 · Type your way to the third star
+  ru · 4 · Пишите ради третьей звезды
+  ar · ٤ · اكتب لنيل النجمة الثالثة
+s4d:
+  es · Con Opciones llegas hasta la ★★. Para la ★★★ pasa a Escribir y responde cada palabra escribiéndola: lo que ya está firme queda afianzado y la lección se vuelve dominada.
+  en · With Choices you get as far as ★★. For ★★★ switch to Typing and answer each word by writing it: what is already solid becomes written solid and the lesson becomes mastered.
+  ru · С «Вариантами» можно дойти до ★★. Для ★★★ перейдите в «Ввод» и отвечайте на каждое слово письменно: то, что уже прочно, укрепится, и урок будет освоен.
+  ar · بوضع «اختيار» تصل إلى ★★. أما ★★★ فبدّل إلى وضع الكتابة وأجب عن كل كلمة بكتابتها: ما هو راسخ يُرسَّخ، ويصبح الدرس متقَنًا.
+rule1:
+  es · 80 % aprendido y 80 % de aciertos
+  en · 80 % learned and 80 % correct
+  ru · 80 % выучено и 80 % верных
+  ar · 80 % متعلَّمًا و80 % صحيحًا
+rule2:
+  es · 80 % de la lección firme: cada palabra acertada dos veces
+  en · 80 % of the lesson solid: every word right twice
+  ru · 80 % урока прочно: каждое слово верно дважды
+  ar · 80 % من الدرس راسخ: كل كلمة صحيحة مرتين
+rule3:
+  es · todas las palabras afianzadas escribiendo (modo Escribir) y nada por reforzar
+  en · every word typed correctly (Typing mode) and nothing left to reinforce
+  ru · все слова укреплены письмом (режим «Ввод») и ничего не ждёт усиления
+  ar · كل الكلمات مُرسَّخة بالكتابة (وضع الكتابة) ولا شيء ينتظر التعزيز
+modeOpt:
+  es · Opciones: eliges la respuesta entre varias. Así se llega a la ★★; la ★★★ se gana escribiendo.
+  en · Choices: you pick the answer from options. This gets you to ★★; ★★★ is earned by typing.
+  ru · Варианты: вы выбираете ответ из предложенных. Так можно дойти до ★★; ★★★ получают вводом.
+  ar · اختيار: تختار الإجابة من خيارات. يوصلك إلى ★★؛ أما ★★★ فتُنال بالكتابة.
+modeTyp:
+  es · Escribir: escribes la respuesta. Es la técnica final: afianza lo firme y abre la ★★★.
+  en · Typing: you write the answer. It is the final technique: it makes what is solid written solid and unlocks ★★★.
+  ru · Ввод: вы пишете ответ сами. Это последний приём: укрепляет прочно выученное и открывает ★★★.
+  ar · كتابة: تكتب الإجابة بنفسك. هي التقنية الختامية: ترسِّخ ما هو راسخ وتفتح ★★★.
+fbCap:
+  es · Ya está firme. Para afianzarla y llegar a la ★★★, prácticala escribiendo
+  en · It is solid now. To make it written solid and reach ★★★, practise it by typing
+  ru · Теперь оно прочно. Чтобы укрепить его и получить ★★★, тренируйте его вводом
+  ar · أصبحت راسخة. لترسيخها والوصول إلى ★★★ تدرّب عليها بالكتابة
+fbCap:
+  es · Ya está firme. Para afianzarla y llegar a la ★★★, prácticala escribiendo
+  en · It is solid now. To make it written solid and reach ★★★, practise it by typing
+  ru · Теперь оно прочно. Чтобы укрепить его и получить ★★★, тренируйте его вводом
+  ar · أصبحت راسخة. لترسيخها والوصول إلى ★★★ تدرّب عليها بالكتابة
+fbL1:
+  es · Aprendida: vuelve en {0}
+  en · Learned: it comes back in {0}
+  ru · Выучено: вернётся через {0}
+  ar · تعلَّمتها: تعود بعد {0}
+fbL2:
+  es · ¡Firme! La acertaste dos veces: vuelve en {0}
+  en · Solid! You got it right twice: it comes back in {0}
+  ru · Прочно! Дважды верно: вернётся через {0}
+  ar · راسخة! أجبت عنها صحيحًا مرتين: تعود بعد {0}
+fbL3:
+  es · Afianzada: vuelve en {0}
+  en · Well established: it comes back in {0}
+  ru · Укреплено: вернётся через {0}
+  ar · مُرسَّخة: تعود بعد {0}
+fbL4:
+  es · Consolidada: vuelve en {0}
+  en · Consolidated: it comes back in {0}
+  ru · Закреплено: вернётся через {0}
+  ar · مثبَّتة: تعود بعد {0}
+howT:
+  es · La ruta se recorre de arriba abajo: cada nodo es una lección y se abre al superar la anterior. Una lección queda superada con 80 % aprendido y 80 % de aciertos (★), firme cuando el 80 % de sus palabras están aprendidas dos veces (★★) y dominada cuando todas sus palabras están afianzadas escribiendo, en el modo Escribir, y no queda nada por reforzar (★★★). Lo que aprendes vuelve a los 7 min, al día siguiente, a los 3 días y a los 7 días: cada acierto a tiempo lo hace durar más; un fallo lo baja y lo marca para reforzar. Y todas las sesiones traen un poco de las lecciones anteriores, aunque todavía no les toque: por eso lo visto no se olvida. Esa vuelta constante es el aprendizaje espiralado. Al completar un nivel se desbloquea el siguiente: no hace falta elegirlo.
+  en · The path runs from top to bottom: each node is a lesson and opens when you pass the one before. A lesson is passed with 80 % learned and 80 % correct (★), solid when 80 % of its words have been right twice (★★) and mastered when all its words have been typed correctly, in Typing mode, and nothing is left to reinforce (★★★). What you learn comes back after 7 min, the next day, after 3 days and after 7 days: each correct answer on time makes it last longer; a miss moves it down and marks it for reinforcement. And every session brings a little from earlier lessons, even when it is not due yet: that is why nothing you have seen is forgotten. That constant return is spiral learning. Completing a level unlocks the next one; there is nothing to choose.
+  ru · Путь проходится сверху вниз: каждый узел — это урок, который открывается после предыдущего. Урок пройден, когда 80 % выучено и 80 % верных ответов (★); прочно — когда 80 % его слов дважды отвечены верно (★★); освоен — когда все его слова укреплены письмом, в режиме «Ввод», и ничего не ждёт усиления (★★★). Выученное возвращается через 7 мин, на следующий день, через 3 дня и через 7 дней: каждый верный ответ вовремя продлевает память; ошибка понижает слово и отмечает его для усиления. И каждая сессия приносит немного из прошлых уроков, даже если ещё не пора: поэтому пройденное не забывается. Это постоянное возвращение и есть спиральное обучение. Пройдя уровень, вы открываете следующий: выбирать ничего не нужно.
+  ar · يُقطع المسار من الأعلى إلى الأسفل: كل عقدة درس يُفتح باجتياز الذي قبله. يُجتاز الدرس بـ80 % متعلَّمًا و80 % إجابات صحيحة (★)، ويصبح راسخًا عندما تُجاب 80 % من كلماته صحيحًا مرتين (★★)، ومتقَنًا عندما تُكتب كل كلماته كتابة صحيحة، في وضع الكتابة، ولا يبقى ما ينتظر التعزيز (★★★). يعود ما تتعلمه بعد 7 دقائق، ثم في اليوم التالي، ثم بعد 3 أيام، ثم بعد 7 أيام: كل إجابة صحيحة في وقتها تجعله يبقى أطول؛ والخطأ ينزله ويعلّمه للتعزيز. وكل جلسة تجلب قليلًا من الدروس السابقة حتى لو لم يحن موعده: لذلك لا يُنسى ما رأيته. هذا العود الدائم هو التعلّم اللولبي. بإكمال المستوى يُفتح الذي يليه؛ لا حاجة لاختياره.
+star1:
+  es · Superada
+  en · Passed
+  ru · Пройден
+  ar · مجتاز
+star2:
+  es · Firme
+  en · Solid
+  ru · Прочно
+  ar · راسخ
+star3:
+  es · Dominada
+  en · Mastered
+  ru · Освоен
+  ar · متقَن
+solid:
+  es · Firme
+  en · Solid
+  ru · Прочно
+  ar · راسخ
+consol:
+  es · Consolidado
+  en · Consolidated
+  ru · Закреплено
+  ar · مثبَّت
+learned:
+  es · Aprendido
+  en · Learned
+  ru · Выучено
+  ar · متعلَّم
+fxL:
+  es · Por reforzar
+  en · To reinforce
+  ru · Для усиления
+  ar · للتعزيز

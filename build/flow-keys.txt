@@ -1,0 +1,358 @@
+practice:
+  es · Practicar
+  en · Practice
+  ru · Практика
+  ar · تدرّب
+  usos: 2
+weakBtn:
+  es · Reforzar puntos débiles ({0})
+  en · Reinforce weak points ({0})
+  ru · Слабые места ({0})
+  ar · تقوية نقاط الضعف ({0})
+  usos: 1
+mixL:
+  es · Cada sesión empieza con repaso de lecciones anteriores ({0} pendientes ahora) y sigue con lo nuevo.
+  en · Each session starts with a review of earlier lessons ({0} due now), then new material.
+  ru · Сессия начинается с повторения прошлых уроков ({0} сейчас), затем новое.
+  ar · تبدأ كل جلسة بمراجعة دروس سابقة ({0} مستحقة الآن) ثم الجديد.
+  usos: 1
+firstL:
+  es · Es tu primera lección: aquí solo practicas lo nuevo. Desde la siguiente, lo anterior volverá a aparecer.
+  en · This is your first lesson: new material only. From the next one, earlier lessons come back.
+  ru · Это первый урок: только новое. Дальше пройденное будет возвращаться.
+  ar · هذا درسك الأول: تتدرب على الجديد فقط. من الدرس التالي سيعود إليك ما سبق.
+  usos: 1
+howPr:
+  es · Cómo practicar
+  en · How to practice
+  ru · Как тренироваться
+  ar · طريقة التدرّب
+  usos: 1
+modeOpt:
+  es · Opciones: eliges entre respuestas. Llega solo hasta la caja 2.
+  en · Choices: pick an answer. Reaches box 2 only.
+  ru · Варианты: выбор ответа. Только до ящика 2.
+  ar · اختيار: تختار من إجابات. يصل حتى الصندوق 2 فقط.
+  usos: 0
+modeTyp:
+  es · Escribir: produces la forma tú mismo. Necesario para consolidar.
+  en · Typing: you produce the form yourself. Needed to consolidate.
+  ru · Ввод: вы пишете форму сами. Нужно для закрепления.
+  ar · كتابة: تكتب الصيغة بنفسك. ضرورية للتثبيت.
+  usos: 0
+pass3:
+  es · 3 · Para superar la lección
+  en · 3 · To pass the lesson
+  ru · 3 · Чтобы пройти урок
+  ar · ٣ · لاجتياز الدرس
+  usos: 1
+c1:
+  es · Aprendido ≥80 % (ahora {0} %)
+  en · Learned ≥80 % (now {0} %)
+  ru · Выучено ≥80 % (сейчас {0} %)
+  ar · متعلَّم ≥80 % (الآن {0} %)
+  usos: 1
+c2:
+  es · Precisión ≥80 en tus últimas respuestas (ahora {0}; mínimo {1})
+  en · Accuracy ≥80 on your recent answers (now {0}; minimum {1})
+  ru · Точность ≥80 по последним ответам (сейчас {0}; минимум {1})
+  ar · الدقة ≥80 في آخر إجاباتك (الآن {0}؛ الحد الأدنى {1})
+  usos: 1
+c3:
+  es · Un ítem cuenta como aprendido en cuanto lo aciertas una vez; los fallos vuelven en los repasos hasta que los aciertes.
+  en · An item counts as learned as soon as you get it right once; misses come back in reviews until you get them right.
+  ru · Задание считается выученным после первого верного ответа; ошибки возвращаются в повторениях, пока не ответите верно.
+  ar · يُعدّ العنصر متعلَّمًا من أول إجابة صحيحة؛ والأخطاء تعود في المراجعات حتى تجيبها صحيحًا.
+  usos: 1
+starsHow:
+  es · ★ superada · ★★ 80 % de los ítems firmes · ★★★ 60 % consolidados (escribiendo) y ningún fallo pendiente
+  en · ★ passed · ★★ 80 % of the items solid · ★★★ 60 % consolidated (by typing) and no pending miss
+  ru · ★ пройден · ★★ 80 % заданий прочно · ★★★ 60 % закреплено (вводом) и нет ошибок
+  ar · ★ مجتاز · ★★ 80 % من العناصر راسخة · ★★★ 60 % مثبَّتة (بالكتابة) بلا أخطاء معلّقة
+  usos: 1
+star1:
+  es · Superada
+  en · Passed
+  ru · Пройден
+  ar · مجتاز
+  usos: 0
+star2:
+  es · Firme
+  en · Solid
+  ru · Прочно
+  ar · راسخ
+  usos: 0
+star3:
+  es · Consolidada
+  en · Consolidated
+  ru · Закреплён
+  ar · مثبَّت
+  usos: 0
+nextIs:
+  es · Se abre después: 
+  en · Opens next: 
+  ru · Дальше откроется: 
+  ar · يُفتح بعده: 
+  usos: 1
+nextsIs:
+  es · Se abren después: 
+  en · Open next: 
+  ru · Дальше откроются: 
+  ar · يُفتح بعده: 
+  usos: 0
+lastL:
+  es · Es la última lección de este nivel.
+  en · This is the last lesson of this level.
+  ru · Это последний урок уровня.
+  ar · هذا آخر درس في هذا المستوى.
+  usos: 1
+free:
+  es · Ejercicios de esta lección (práctica libre)
+  en · Exercises in this lesson (free practice)
+  ru · Упражнения урока (свободная практика)
+  ar · تمارين هذا الدرس (تدريب حر)
+  usos: 1
+th1:
+  es · 1 · Teoría puntual de esta lección
+  en · 1 · Focused theory for this lesson
+  ru · 1 · Теория к уроку
+  ar · ١ · نظرية موجزة لهذا الدرس
+  usos: 1
+pr2:
+  es · 2 · Práctica
+  en · 2 · Practice
+  ru · 2 · Практика
+  ar · ٢ · التدريب
+  usos: 1
+keyI:
+  es · Idea clave
+  en · Key idea
+  ru · Главное
+  ar · الفكرة الأساسية
+  usos: 1
+toReinf:
+  es · por reforzar
+  en · to reinforce
+  ru · повторить
+  ar · للتقوية
+  usos: 2
+teoLink:
+  es · Teoría completa
+  en · Full theory
+  ru · Полная теория
+  ar · النظرية الكاملة
+  usos: 1
+fbDown:
+  es · ↓ Baja de caja: volverá a salir en los repasos
+  en · ↓ Moves down a New: it will come back in reviews
+  ru · ↓ Опускается в «Новое»: вернётся в повторениях
+  ar · ↓ ينزل إلى «جديد»: سيعود في المراجعات
+  usos: 1
+fbNew:
+  es · Es nuevo: se repite en los repasos hasta que lo aciertes
+  en · New item: it will repeat in reviews until you get it right
+  ru · Новое задание: повторится, пока не ответите верно
+  ar · عنصر جديد: سيتكرر في المراجعات حتى تجيبه صحيحًا
+  usos: 1
+fbCap:
+  es · Correcto en modo Opciones: aquí no sube de la caja 2. Escribe para consolidar
+  en · Correct in Choices mode: it stays at box 2 here. Switch to Typing to consolidate
+  ru · Верно в режиме вариантов: выше ящика 2 здесь не поднимается. Перейдите на ввод, чтобы закрепить
+  ar · صحيح في وضع الاختيار: لا يرتفع هنا فوق الصندوق 2. انتقل إلى الكتابة للتثبيت
+  usos: 1
+fbUp:
+  es · ↑ Caja {0} de 4 · vuelve en {1}
+  en · ↑ Box {0} of 4 · due in {1}
+  ru · ↑ Ящик {0} из 4 · повтор через {1}
+  ar · ↑ الصندوق {0} من 4 · يعود بعد {1}
+  usos: 1
+fbTop:
+  es · Consolidado · próximo repaso en {0}
+  en · Consolidated · next review in {0}
+  ru · Закреплено · следующий повтор через {0}
+  ar · مثبَّت · المراجعة التالية بعد {0}
+  usos: 1
+fbStay:
+  es · Aún no sube de caja: vuelve a repasarlo en {0}
+  en · Not moving up yet: review it again in {0}
+  ru · Ящик пока не растёт: повторите через {0}
+  ar · لم يرتقِ بعد: راجعه مجددًا بعد {0}
+  usos: 1
+fast:
+  es · rápido
+  en · fast
+  ru · быстро
+  ar · سريع
+  usos: 1
+slow:
+  es · lento ({0} s)
+  en · slow ({0} s)
+  ru · медленно ({0} с)
+  ar · بطيء ({0} ث)
+  usos: 1
+itemUp:
+  es · ↑ Suben de caja: {0} · ↓ Bajan: {1}
+  en · ↑ Moved up: {0} · ↓ Dropped: {1}
+  ru · ↑ Поднялись: {0} · ↓ Опустились: {1}
+  ar · ↑ ارتقى: {0} · ↓ تراجع: {1}
+  usos: 1
+again:
+  es · Otra sesión
+  en · Another session
+  ru · Ещё сессия
+  ar · جلسة أخرى
+  usos: 1
+nextLes:
+  es · Siguiente lección
+  en · Next lesson
+  ru · Следующий урок
+  ar · الدرس التالي
+  usos: 1
+toLesson:
+  es · Volver a la lección
+  en · Back to the lesson
+  ru · К уроку
+  ar · العودة إلى الدرس
+  usos: 1
+revDay:
+  es · Repaso del día ({0})
+  en · Daily review ({0})
+  ru · Повтор дня ({0})
+  ar · مراجعة اليوم ({0})
+  usos: 3
+noneDue:
+  es · Nada pendiente ahora. Próximo repaso en {0}.
+  en · Nothing due now. Next review in {0}.
+  ru · Сейчас повторять нечего. Следующее через {0}.
+  ar · لا شيء مستحق الآن. المراجعة التالية بعد {0}.
+  usos: 4
+noWeakL:
+  es · Sin puntos débiles en esta lección
+  en · No weak points in this lesson
+  ru · В этом уроке нет слабых мест
+  ar · لا نقاط ضعف في هذا الدرس
+  usos: 1
+ses:
+  es · Sesión
+  en · Session
+  ru · Сессия
+  ar · الجلسة
+  usos: 1
+sesRev:
+  es · repaso
+  en · review
+  ru · повтор
+  ar · مراجعة
+  usos: 1
+sesNew:
+  es · nuevo
+  en · new
+  ru · новое
+  ar · جديد
+  usos: 1
+sesOf:
+  es · de
+  en · of
+  ru · из
+  ar · من
+  usos: 1
+sesFail:
+  es · fallos
+  en · misses
+  ru · ошибки
+  ar · أخطاء
+  usos: 1
+dueT:
+  es · Repasos hoy
+  en · Reviews due
+  ru · Повторов сегодня
+  ar · مراجعات اليوم
+  usos: 2
+learned:
+  es · Aprendido
+  en · Learned
+  ru · Выучено
+  ar · متعلَّم
+  usos: 8
+solid:
+  es · Firme
+  en · Solid
+  ru · Прочно
+  ar · راسخ
+  usos: 8
+cons:
+  usos: 0
+ol:
+  usos: 0
+toReinf:
+  es · por reforzar
+  en · to reinforce
+  ru · повторить
+  ar · للتقوية
+  usos: 2
+libTitle:
+  es · Biblioteca de ejercicios
+  en · Exercise library
+  ru · Библиотека упражнений
+  ar · مكتبة التمارين
+  usos: 1
+nav_lib:
+  es · Biblioteca
+  en · Library
+  ru · Библиотека
+  ar · المكتبة
+  usos: 0
+consol:
+  es · Consolidado
+  en · Consolidated
+  ru · Закреплено
+  ar · مثبَّت
+  usos: 1
+dueT:
+  es · Repasos hoy
+  en · Reviews due
+  ru · Повторов сегодня
+  ar · مراجعات اليوم
+  usos: 2
+libTitle:
+  es · Biblioteca de ejercicios
+  en · Exercise library
+  ru · Библиотека упражнений
+  ar · مكتبة التمارين
+  usos: 1
+nav_lib:
+  es · Biblioteca
+  en · Library
+  ru · Библиотека
+  ar · المكتبة
+  usos: 0
+nav_theory:
+  es · Teoría
+  en · Theory
+  ru · Теория
+  ar · النظرية
+  usos: 0
+nav_exam:
+  es · Examen
+  en · Exam
+  ru · Экзамен
+  ar · اختبار
+  usos: 0
+startHere:
+  es · Empieza aquí
+  en · Start here
+  ru · Начните здесь
+  ar · ابدأ من هنا
+  usos: 0
+nextUp:
+  es · Siguiente
+  en · Next
+  ru · Далее
+  ar · التالي
+  usos: 1
+cont:
+  es · Continuar
+  en · Continue
+  ru · Продолжить
+  ar · تابع
+  usos: 4

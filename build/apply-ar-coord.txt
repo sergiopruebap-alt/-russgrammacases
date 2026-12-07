@@ -1,0 +1,95 @@
+ar: 0 error(es), 0 aviso(s)
+ar: 23 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+   215 | Repaso mixto 1
+      antes: مراجعة مختلطة ١
+      ahora: مراجعة مختلطة 1
+      motivo: coherencia: cifras occidentales, como el resto de la interfaz
+   216 | Repaso mixto 2
+      antes: مراجعة مختلطة ٢
+      ahora: مراجعة مختلطة 2
+      motivo: coherencia: cifras occidentales, como el resto de la interfaz
+   217 | Repaso mixto 3
+      antes: مراجعة مختلطة ٣
+      ahora: مراجعة مختلطة 3
+      motivo: coherencia: cifras occidentales, como el resto de la interfaz
+   218 | Repaso mixto 4
+      antes: مراجعة مختلطة ٤
+      ahora: مراجعة مختلطة 4
+      motivo: coherencia: cifras occidentales, como el resto de la interfaz
+   628 | -а → -е (Москве: acento en la última sílaba).
+      antes: -а → -е مع انتقال التشديد.
+      ahora: -а → -е (Москве: التشديد على المقطع الأخير).
+      motivo: original corregido: el acento no se desplaza (sigue en la última sílaba)
+   649 | ⚠️ La г se conserva: друге.
+      antes: ⚠️ г→з في الجذر: друге.
+      ahora: ⚠️ حرف г يبقى دون تغيير: друге.
+      motivo: original corregido: no hay alternancia г→з en друге
+   650 | ⚠️ -а → -е, la г se conserva: книге.
+      antes: ⚠️ г→з: книге.
+      ahora: ⚠️ -а → -е، حرف г يبقى دون تغيير: книге.
+      motivo: original corregido: no hay alternancia г→з en книге
+   667 | ⚠️ Acento fijo: по́езде (no поезде́).
+      antes: ⚠️ تشديد ثابت: поезде (لا поезде).
+      ahora: ⚠️ تشديد ثابت: по́езде (وليس поезде́).
+      motivo: original corregido: se habían perdido las marcas de acento
+   680 | -я → -ях, acento en la raíz.
+      antes: -я → -ях، تشديد على آخر الكلمة.
+      ahora: -я → -ях، التشديد في الجذر.
+      motivo: original corregido: деревнях lleva el acento en la raíz
+   752 | Femenino → -е (сумке).
+      antes: مؤنث → -е (сумке، г→з).
+      ahora: مؤنث → -е (сумке).
+      motivo: original corregido: nota falsa eliminada
+   772 | Masc. animado: cons.+а. ⚠️ La г se conserva: друга.
+      antes: مذكر حيّ: حرف ساكن+а. ⚠️ г→з في الجذر.
+      ahora: مذكر حيّ: حرف ساكن+а. ⚠️ حرف г يبقى دون تغيير: друга.
+      motivo: original corregido: no hay alternancia en друга
+   787 | ⚠️ во + grupo de consonantes. Ac = Nom.
+      antes: ⚠️ во + حرف متحرك. المفعولي = الاسمي.
+      ahora: ⚠️ во + مجموعة حروف ساكنة. المفعولي = الاسمي.
+      motivo: original corregido: во va ante grupo de consonantes, no ante vocal
+   825 | Fem. animado: quita -а → inserta -о- (o -е- tras ш/ж/ч/щ).
+      antes: مؤنث حيّ: احذف -а → أدخل -о-.
+      ahora: مؤنث حيّ: احذف -а → أدخل -о- (أو -е- بعد ш/ж/ч/щ).
+      motivo: original corregido: vocal de apoyo -е- tras ш/ж/ч/щ (девочек)
+   902 | Masc.: cons.+у. ⚠️ La г se conserva: другу.
+      antes: مذكر: حرف ساكن+у. ⚠️ г→з في الجذر.
+      ahora: مذكر: حرف ساكن+у. ⚠️ حرف г يبقى دون تغيير: другу.
+      motivo: original corregido: no hay alternancia en другу
+   925 | Fem. -я → -ям, acento en la raíz.
+      antes: مؤنث -я → -ям، تشديد على آخر الكلمة.
+      ahora: مؤنث -я → -ям، التشديد في الجذر.
+      motivo: original corregido: деревням lleva el acento en la raíz
+   1479 | Tras "про": она → её → неё.
+      antes: "про" + حرف جر: она → её → неё.
+      ahora: بعد "про": она → её → неё.
+      motivo: original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+   1482 | Tras "за": он → его → него.
+      antes: "за" + حرف جر: он → его → него.
+      ahora: بعد "за": он → его → него.
+      motivo: original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+   1485 | Tras "на" (movimiento): она → её → неё.
+      antes: "на" + حرف جر (الحركة): она → её → неё.
+      ahora: بعد "на" (الحركة): она → её → неё.
+      motivo: original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+   1486 | Tras "в": она → её → неё.
+      antes: "в" + حرف جر: она → её → неё.
+      ahora: بعد "в": она → её → неё.
+      motivo: original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+   1490 | Tras "на": он → его → него.
+      antes: "на" + حرف جر: он → его → него.
+      ahora: بعد "на": он → его → него.
+      motivo: original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+   1491 | Tras "про": он → его → него.
+      antes: "про" + حرف جر: он → его → него.
+      ahora: بعد "про": он → его → него.
+      motivo: original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+   1508 | Fem. en -я → -ей: тётей (como ь → -ей).
+      antes: مؤنث -я يشبه المذكر: جمع -ь (وليس -ей).
+      ahora: مؤنث ينتهي بـ -я → -ей: тётей (مثل ь → -ей).
+      motivo: original corregido: тётя → тётей (no existe «тёть» ni la regla «я → ь»)
+   1997 | Numeral 3 → adjetivo en gen. plural + sustantivo en gen. singular: ые→их + сестры.
+      antes: المفعولي جمع غير حي... ⚠️ لا: حيّ لكن شاذ. بعد 3 → الإضافي المفرد: ые→их + сёстры.
+      ahora: العدد 3 → الصفة في الإضافي الجمع + الاسم في الإضافي المفرد: ые→их + сестры.
+      motivo: original corregido: tras 3 el sustantivo va en genitivo singular (сестры, sin ё)
+Guardado en build\i18n\overrides\ar.tsv (25 correcciones para ar)

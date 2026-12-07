@@ -1,0 +1,326 @@
+== contexto 1030-1042
+   1030 | Fem. -а → -ой. Estación.
+      EN: Fem. -а → -ой. Season.
+   1031 | Neutro -о → -ом.
+      EN: Neut. -о → -ом.
+   1032 | Fem. -ь → +ью.
+      EN: Fem. -ь → +ью.
+   1033 | Masc.: +ом. Ser/profesión.
+      EN: Masc.: +ом. To be/profession.
+   1034 | Masc. -ч: +ом (acento final).
+      EN: Masc. -ч: +ом (final stress).
+   1035 | Masc. -ь → +ём (acento final).
+      EN: Masc. -ь → +ём (final stress).
+   1036 | Masc.: +ом.
+      EN: Masc.: +ом.
+   1037 | Neutro -о → -ом. под = debajo de.
+      EN: Neut. -о → -ом. под = under.
+   1038 | Masc.: +ом. перед = antes de.
+      EN: Masc.: +ом. перед = in front of.
+   1039 | Masc. -ф: +ом. за = detrás de.
+      EN: Masc. -ф: +ом. за = behind.
+   1040 | Fem. -а → -ой. рядом с = al lado de.
+      EN: Fem. -а → -ой. рядом с = next to.
+   1041 | Fem. -ь → +ью. за = detrás de.
+      EN: Fem. -ь → +ью. за = behind.
+   1042 | Fem. -я → -ей.
+      EN: Fem. -я → -ей.
+   1030 | Fem. -а → -ой. Estación.
+      RU: Ж.р. -а → -ой. Время года.
+   1031 | Neutro -о → -ом.
+      RU: Ср.р. -о → -ом.
+   1032 | Fem. -ь → +ью.
+      RU: Ж.р. -ь → +ью.
+   1033 | Masc.: +ом. Ser/profesión.
+      RU: М.р.: +ом. быть/профессия.
+   1034 | Masc. -ч: +ом (acento final).
+      RU: М.р. -ч: +ом (ударение на конце).
+   1035 | Masc. -ь → +ём (acento final).
+      RU: М.р. -ь → +ём (ударение на конце).
+   1036 | Masc.: +ом.
+      RU: М.р.: +ом.
+   1037 | Neutro -о → -ом. под = debajo de.
+      RU: Ср.р. -о → -ом. под = под.
+   1038 | Masc.: +ом. перед = antes de.
+      RU: М.р.: +ом. перед = перед.
+   1039 | Masc. -ф: +ом. за = detrás de.
+      RU: М.р. -ф: +ом. за = за.
+   1040 | Fem. -а → -ой. рядом с = al lado de.
+      RU: Ж.р. -а → -ой. рядом с = рядом с.
+   1041 | Fem. -ь → +ью. за = detrás de.
+      RU: Ж.р. -ь → +ью. за = за.
+   1042 | Fem. -я → -ей.
+      RU: Ж.р. -я → -ей.
+   1030 | Fem. -а → -ой. Estación.
+      AR: مؤنث -а → -ой. الفصل.
+   1031 | Neutro -о → -ом.
+      AR: محايد -о → -ом.
+   1032 | Fem. -ь → +ью.
+      AR: مؤنث -ь → +ью.
+   1033 | Masc.: +ом. Ser/profesión.
+      AR: مذكر: +ом. يكون/المهنة.
+   1034 | Masc. -ч: +ом (acento final).
+      AR: مذكر -ч: +ом (تشديد على آخر الكلمة).
+   1035 | Masc. -ь → +ём (acento final).
+      AR: مذكر -ь → +ём (تشديد على آخر الكلمة).
+   1036 | Masc.: +ом.
+      AR: مذكر: +ом.
+   1037 | Neutro -о → -ом. под = debajo de.
+      AR: محايد -о → -ом. под = تحت.
+   1038 | Masc.: +ом. перед = antes de.
+      AR: مذكر: +ом. перед = قبل.
+   1039 | Masc. -ф: +ом. за = detrás de.
+      AR: مذكر -ф: +ом. за = خلف.
+   1040 | Fem. -а → -ой. рядом с = al lado de.
+      AR: مؤنث -а → -ой. рядом с = بجانب.
+   1041 | Fem. -ь → +ью. за = detrás de.
+      AR: مؤنث -ь → +ью. за = خلف.
+   1042 | Fem. -я → -ей.
+      AR: مؤنث -я → -ей.
+
+== RU: инструмент
+   19 | Ej 7 · Transporte e instrumentos
+      RU: Упр. 7 · Транспорт и инструменты
+   62 | Ej 3 · Instrumento y tiempo
+      RU: Упр. 3 · Инструмент и время
+   90 | Ej 5 · Transporte, instrumentos, ropa, meses
+      RU: Упр. 5 · Транспорт, инструменты, одежда, месяцы
+   122 | Ej 1 · Instrumento de la acción (Чем?)
+      RU: Упр. 1 · Инструмент действия (Чем?)
+   163 | Transporte, instrumentos y ropa
+      RU: Транспорт, инструменты и одежда
+   179 | Instrumento y tiempo (Чем? Когда?)
+      RU: Инструмент и время (Чем? Когда?)
+   205 | Instrumento, tiempo y preposiciones
+      RU: Инструмент, время и предлоги
+   264 | Instrumento musical (На чём?)
+      RU: Музыкальный инструмент (На чём?)
+   265 | Instrumento de acción
+      RU: Инструмент действия
+   268 | Los instrumentos musicales van en PREPOSICIONAL con на, no en instrumental.
+      RU: Музыкальные инструменты стоят в ПРЕДЛОЖНОМ с на, а не в творительном.
+   355 | ¿Qué caso expresa el INSTRUMENTO con el que haces algo?
+      RU: Какой падеж выражает ИНСТРУМЕНТ, которым что-то делают?
+   362 | Herramienta vs compañía
+      RU: Инструмент vs компания
+   366 | Sin с = instrumento. Con с = lo llevas contigo (compañía).
+      RU: Без с = инструмент. С с = берёте с собой (компания).
+   435 | en qué instrumento
+      RU: на каком инструменте
+   662 | Instrumento musical → PREPOSICIONAL con на.
+      RU: Музыкальный инструмент → ПРЕДЛОЖНЫЙ с на.
+   664 | Instrumento → -е.
+      RU: Инструмент → -е.
+   715 | Instrumento musical → На чём?
+      RU: Музыкальный инструмент → На чём?
+   1023 | Fem. -а → -ой. SIN preposición (instrumento).
+      RU: Ж.р. -а → -ой. БЕЗ предлога (инструмент).
+   1073 | Instrumento (uso el lápiz): SIN preposición.
+      RU: Инструмент (использую карандаш): БЕЗ предлога.
+   1075 | Instrumento (uso el diccionario): SIN preposición.
+      RU: Инструмент (использую словарь): БЕЗ предлога.
+   1078 | Instrumento: SIN preposición.
+      RU: Инструмент: БЕЗ предлога.
+   1082 | Instrumento → Чем?
+      RU: Инструмент → Чем?
+   1089 | Fem.: моя → моей + ручкой. ⚠️ Instrumento SIN с.
+      RU: Ж.р.: моя → моей + ручкой. ⚠️ Инструмент БЕЗ с.
+   1094 | Plural: мои → моими + карандашами. ⚠️ SIN с (instrumento).
+      RU: Мн. ч.: мои → моими + карандашами. ⚠️ БЕЗ с (инструмент).
+   1099 | Fem.: твоя → твоей + вилкой. ⚠️ SIN с (instrumento).
+      RU: Ж.р.: твоя → твоей + вилкой. ⚠️ БЕЗ с (инструмент).
+   1116 | Plural: наши → нашими + инструментами. ⚠️ SIN с (instrumento).
+      RU: Мн. ч.: наши → нашими + инструментами. ⚠️ БЕЗ с (инструмент).
+   1125 | Fem. plural: ваши → вашими + ручками. ⚠️ SIN с (instrumento).
+      RU: Ж.р. мн. ч.: ваши → вашими + ручками. ⚠️ БЕЗ с (инструмент).
+   1303 | Instrumental (instrumento): Fem. -а → ой. SIN preposición.
+      RU: Творительный (инструмент): Ж.р. -а → ой. БЕЗ предлога.
+   1349 | Instrumental (instrumento): моя → моей + ложкой. SIN preposición.
+      RU: Творительный (инструмент): моя → моей + ложкой. БЕЗ предлога.
+   1379 | Instrumento musical → prep. con на.
+      RU: Музыкальный инструмент → П. п. с на.
+   1386 | Instrumento → На чём?
+      RU: Инструмент → На чём?
+   1453 | Instrumento: на + prep. Plural ие→их + ах.
+      RU: Инструмент: на + П. п. Мн. ч. ие→их + ах.
+   1461 | Fem. -а → -е. Instrumento.
+      RU: Ж.р. -а → -е. Инструмент.
+   1695 | Fem. -а → -ой. ⚠️ Instrumento SIN с.
+      RU: Ж.р. -а → -ой. ⚠️ Инструмент БЕЗ с.
+   1724 | Ambos son instrumentos: SIN с.
+      RU: Оба — инструменты: БЕЗ с.
+   1725 | заниматься = instrumento (SIN с). учителем = compañía (CON с).
+      RU: заниматься = инструмент (БЕЗ с). учителем = компания («вместе с») (С с).
+   1728 | Instrumento (parte del cuerpo): SIN с.
+      RU: Инструмент (часть тела): БЕЗ с.
+   1750 | Instrumento → Чем (SIN preposición).
+      RU: Инструмент → Чем (БЕЗ предлога).
+   1765 | Instr. (instrumento). Masc. -ж: ый→ым + ножом.
+      RU: Т. п. (инструмент). М.р. -ж: ый→ым + ножом.
+   1785 | Fem.: ая→ой + ручкой. SIN preposición (instrumento).
+      RU: Ж.р.: ая→ой + ручкой. БЕЗ предлога (инструмент).
+   1949 | Instr. (instrumento). ый→ым + карандашом. SIN preposición.
+      RU: Т. п. (инструмент). ый→ым + карандашом. БЕЗ предлога.
+   2002 | Instr. (instrumento). ая→ой + ой. SIN preposición.
+      RU: Т. п. (инструмент). ая→ой + ой. БЕЗ предлога.
+
+== AR: instrumental (الأداة/الحال) muestas
+   total 69
+   21 | Ej 9 · Preposicional plural
+      AR: تمرين 9 · الجمع في الحالة الجارّة
+   62 | Ej 3 · Instrumento y tiempo
+      AR: تمرين 3 · الأداة والزمن
+   82 | Repaso 1 · Pronombres (todos los casos)
+      AR: مراجعة 1 · الضمائر (كل الحالات)
+   83 | Repaso 2 · Sustantivos (todos los casos)
+      AR: مراجعة 2 · الأسماء (كل الحالات)
+   84 | Repaso 3 · Plural (todos los casos)
+      AR: مراجعة 3 · الجمع (كل الحالات)
+   85 | Repaso 4 · Posesivo + sustantivo (todos los casos)
+      AR: مراجعة 4 · ضمير الملكية + الاسم (كل الحالات)
+   92 | Ej 8 · Preposicional plural
+      AR: تمرين 8 · الجمع في الحالة الجارّة
+   115 | Ej 4 · Dativo plural
+      AR: تمرين 4 · الجمع في الحالة الإهدائية
+   116 | Ej 5 · Más dativo plural
+      AR: تمرين 5 · مزيد من الجمع في الحالة الإهدائية
+   144 | Repaso 1 · Mezcla (todos los casos)
+      AR: مراجعة 1 · خليط (كل الحالات)
+   145 | Repaso 2 · Mezcla (todos los casos)
+      AR: مراجعة 2 · خليط (كل الحالات)
+   146 | Repaso 3 · Mezcla (todos los casos)
+      AR: مراجعة 3 · خليط (كل الحالات)
+
+== EN: instrumental samples
+   total 74
+
+== RU: letras latinas sueltas
+
+== AR: letras latinas sueltas
+   88 | تمرين 3 · الصيغة الصحيحة (-у vs -е)
+   276 | "в лесу" vs "о лесе" — لماذا يختلفان؟
+   361 | "Я ем суп ложкой" vs "Я иду с ложкой" — ما الفرق؟
+   362 | الأداة vs المرافقة
+   363 | المفرد vs الجمع
+   364 | المضارع vs الماضي
+   373 | Я им пишу (بدون حرف جر) vs Я с ним говорю (مع حرف جر). كذلك في الإضافي والإهدائي والمفعولي.
+
+== RU: X → X / X significa X
+   231 | ¿A qué pregunta responde el lugar donde algo ESTÁ (Где?)?
+      RU: На какой вопрос отвечает место, где что-то НАХОДИТСЯ (Где?)?
+   233 | ¿A qué pregunta responde la dirección HACIA donde algo va (Куда?)?
+      RU: На какой вопрос отвечает направление, КУДА что-то движется (Куда?)?
+   313 | Quitas -а → девушк → queda grupo consonántico → insertas -е- tras ш.
+      RU: Уберите -а → девушк → остаётся группа согласных → вставьте -е- после ш.
+   355 | ¿Qué caso expresa el INSTRUMENTO con el que haces algo?
+      RU: Какой падеж выражает ИНСТРУМЕНТ, которым что-то делают?
+   547 | ⚠️ мужчина termina en -а pero es MASCULINO.
+      RU: ⚠️ мужчина оканчивается на -а, но МУЖСКОЙ РОД.
+   574 | дедушка es MASCULINO aunque acabe en -а.
+      RU: дедушка — МУЖСКОЙ РОД, хотя оканчивается на -а.
+   617 | -й → -е (музе-е, doble е).
+      RU: -й → -е (музе-е, двойная е).
+   648 | ⚠️ Femenino en -ь → -и (no -е).
+      RU: ⚠️ Женский род на -ь → -и (не -е).
+   774 | Masc. en -а (como fem.): -у.
+      RU: М.р. на -а (как Ж.р.): -у.
+   777 | Masc. animado: cons.+а. ⚠️ ж→ж.
+      RU: М.р. одушевл.: согл.+а. ⚠️ ж→ж.
+   813 | Fem. animado: quita -а → queda grupo consonántico → inserta -е- tras ш.
+      RU: Ж.р. одушевл.: уберите -а → остаётся группа согласных → вставьте -е- после ш.
+   816 | Fem.-like animado: quita -а → inserta -е-.
+      RU: Одушевл. как Ж.р.: уберите -а → вставьте -е-.
+   821 | Fem. animado: quita -а → inserta -е- tras ш.
+      RU: Ж.р. одушевл.: уберите -а → вставьте -е- после ш.
+   828 | Fem. animado: quita -а → inserta -е- tras ч.
+      RU: Ж.р. одушевл.: уберите -а → вставьте -е- после ч.
+   831 | Fem. animado plural: inserta -е- tras ш.
+      RU: Ж.р. одушевл. мн. ч.: вставьте -е- после ш.
+   835 | Masc. animado en -а: plural como fem. → inserta -е-.
+      RU: М.р. одушевл. на -а: мн. ч. как Ж.р. → вставьте -е-.
+   851 | Masc. animado en -а: мой → моего + дедушку.
+      RU: М.р. одушевл. на -а: мой → моего + дедушку.
+   882 | Masc. animado en -а: posesivo моего + дедушку (no дедушка). ⚠️ "зовут" exige acusativo.
+      RU: М.р. одушевл. на -а: притяжательное местоимение моего + дедушку (не дедушка). ⚠️ "зовут" требует винительный.
+   884 | Fem. animado plural: quita -а → inserta -е- tras ч.
+      RU: Ж.р. одушевл. мн. ч.: уберите -а → вставьте -е- после ч.
+   965 | Masc. en -а: моему (no моей) + дедушке.
+      RU: М.р. на -а: моему (не моей) + дедушке.
+   1010 | Fem. -ь → -и (no -е).
+      RU: Ж.р. -ь → -и (не -е).
+   1021 | Masc. en -а: -ой (como fem.).
+      RU: М.р. на -а: -ой (как ж.р.).
+   1037 | Neutro -о → -ом. под = debajo de.
+      RU: Ср.р. -о → -ом. под = под.
+   1038 | Masc.: +ом. перед = antes de.
+      RU: М.р.: +ом. перед = перед.
+   1039 | Masc. -ф: +ом. за = detrás de.
+      RU: М.р. -ф: +ом. за = за.
+   1041 | Fem. -ь → +ью. за = detrás de.
+      RU: Ж.р. -ь → +ью. за = за.
+   1051 | Masc. en -а: +ами.
+      RU: М.р. на -а: +ами.
+   1068 | я → мной → мной (tras "со"). ⚠️ Acento.
+      RU: я → мной → мной (после "со"). ⚠️ Ударение.
+   1118 | Masc. en -а: ваш → вашим + дедушкой.
+      RU: М.р. на -а: ваш → вашим + дедушкой.
+   1143 | Masc. en -а → и. Pregunta: Чьи это часы?
+      RU: М.р. на -а → и. Вопрос: Чьи это часы?
+   1203 | Masc. en -а → и + Irregular: время → времени.
+      RU: М.р. на -а → и + Неправильная форма: время → времени.
+   1204 | Fem. -а → и + Fem. plural: inserta -е- tras ш.
+      RU: Ж.р. -а → и + Ж.р. мн. ч.: вставьте -е- после ш.
+   1206 | Masc. en -а → и + Fem. plural: ∅.
+      RU: М.р. на -а → и + Ж.р. мн. ч.: ∅.
+   1253 | Fem. animado plural: quita -а → inserta -е- tras ш.
+      RU: Ж.р. одушевл. мн. ч.: уберите -а → вставьте -е- после ш.
+   1263 | Instrumental con preposición: я → мной → мной (acento).
+      RU: Творительный с предлогом: я → мной → мной (ударение).
+   1315 | Genitivo plural: Fem. animado → inserta -е- tras ш.
+      RU: Родительный мн. ч.: Ж.р. одушевл. → вставьте -е- после ш.
+   1365 | о + tema (О чём?) → -е normal. Solo в/на + lugar usa -у.
+      RU: о + тема (О чём?) → обычное -е. Только в/на + место использует -у.
+   1370 | о + tema → -е normal (no -у).
+      RU: о + тема → обычное -е (не -у).
+   1519 | Masc. en -а (como fem. animado): quita -а.
+      RU: М.р. на -а (как Ж.р. одушевл.): уберите -а.
+   1544 | Masc. animado en -а: этот → этого + мужчину.
+      RU: М.р. одушевл. на -а: этот → этого + мужчину.
+   1630 | Masc. en -а: мой → моему (no моей) + дедушке.
+      RU: М.р. на -а: мой → моему (не моей) + дедушке.
+   1735 | Instr. SIN prep.: я → мной → мной (acento).
+      RU: Т. п. БЕЗ предлога: я → мной → мной (ударение).
+   1788 | Masc. en -а: ий→им + мужчиной.
+      RU: М.р. на -а: ий→им + мужчиной.
+   1827 | Fem. plural: inserta -е- tras ш.
+      RU: Ж.р. мн. ч.: вставьте -е- после ш.
+   1829 | ⚠️ 13 → gen. PLURAL: inserta -е- tras ч.
+      RU: ⚠️ 13 → Р. п. МН. Ч.: вставьте -е- после ч.
+   1838 | Gen. Masc. en -а: вашего + дедушки. Gen. plural irregular: сестёр.
+      RU: Р. п. М.р. на -а: вашего + дедушки. Р. п. мн. ч. неправильная форма: сестёр.
+   1842 | Gen. Fem. irregular: её + дочери. Gen. plural: inserta -е- tras ш.
+      RU: Р. п. Ж.р. неправильная форма: её + дочери. Р. п. мн. ч.: вставьте -е- после ш.
+   1907 | Gen. plural: моих + (en -а → и).
+      RU: Р. п. мн. ч.: моих + (на -а → и).
+   1978 | Dat. (edad). ой→ому + е. ⚠️ Masc. en -а: posesivo masc.
+      RU: Д. п. (возраст). ой→ому + е. ⚠️ М.р. на -а: притяжательное местоимение М.р.
+
+== EN: X → X
+   617 | -й → -е (музе-е, doble е).
+      EN: -й → -е (музе-е, double е).
+   777 | Masc. animado: cons.+а. ⚠️ ж→ж.
+      EN: Masc. animate: cons.+а. ⚠️ ж→ж.
+   1068 | я → мной → мной (tras "со"). ⚠️ Acento.
+      EN: я → мной → мной (after "со"). ⚠️ Stress.
+   1263 | Instrumental con preposición: я → мной → мной (acento).
+      EN: Instrumental with a preposition: я → мной → мной (stress).
+   1735 | Instr. SIN prep.: я → мной → мной (acento).
+      EN: Instr. WITHOUT prep.: я → мной → мной (stress).
+
+== AR: X → X
+   608 | деревня femenino → todo en femenino.
+      AR: деревня مؤنث → مؤنث بالكامل.
+   609 | друг masculino → todo en masculino.
+      AR: друг مذكر → مذكر بالكامل.
+
+fin

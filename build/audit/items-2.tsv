@@ -1,0 +1,272 @@
+A1PREP[7].0	ESCRIBIR	Это моя жена. Я часто думаю о ___ (она).	ней	ей  ✗  неё	Preposicional de она = ней (con о ya hay preposición).	A1PREP[7] «Ej 8 · Pronombres personales»
+A1PREP[7].1	ESCRIBIR	Что ты думаешь обо ___ (я)?	мне	меня  ✗  мной	Preposicional de я = мне. "обо" es obligatorio ante мне.	A1PREP[7] «Ej 8 · Pronombres personales»
+A1PREP[7].2	ESCRIBIR	Этот мужчина спрашивал о ___ (ты).	тебе	тебя  ✗  тобой	Preposicional de ты = тебе.	A1PREP[7] «Ej 8 · Pronombres personales»
+A1PREP[7].3	ESCRIBIR	Это умные собаки. Я читала о ___ (они).	них	им  ✗  ними	Preposicional de они = них (tras preposición).	A1PREP[7] «Ej 8 · Pronombres personales»
+A1PREP[7].4	ESCRIBIR	Я ничего не знаю о ___ (он).	нём	его  ✗  ним  ✗  нем	Preposicional de он = нём (con н- tras preposición).	A1PREP[7] «Ej 8 · Pronombres personales»
+A1PREP[7].5	ESCRIBIR	Вы говорите о ___ (мы)?	нас	нам  ✗  нами	Preposicional de мы = нас.	A1PREP[7] «Ej 8 · Pronombres personales»
+A1PREP[7].6	ESCRIBIR	Я часто думаю о ___ (ты)!	тебе	тебя  ✗  тобой	Preposicional = тебе.	A1PREP[7] «Ej 8 · Pronombres personales»
+A1PREP[7].7	ESCRIBIR	Мы всё знаем о ___ (вы).	вас	вам  ✗  вами	Preposicional de вы = вас.	A1PREP[7] «Ej 8 · Pronombres personales»
+A1PREP[7].8	ESCRIBIR	Это его подруга. Он всегда говорит о ___ (она).	ней	ей  ✗  неё	ней tras preposición.	A1PREP[7] «Ej 8 · Pronombres personales»
+A1PREP[7].9	ESCRIBIR	Что ты знаешь о ___ (они)?	них	им  ✗  ними	них tras preposición.	A1PREP[7] «Ej 8 · Pronombres personales»
+A1PREP[8].0	ESCRIBIR	город → в ___	городах	городох  ✗  городам  ✗  городов	Plural desde nominativo SINGULAR: город + ах.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].1	ESCRIBIR	страна → в ___	странах	странахь	страна + ах, acento se desplaza: странах.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].2	ESCRIBIR	деревня → в ___	деревнях	деревням  ✗  деревень	-я → -ях, acento al final.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].3	ESCRIBIR	школа → в ___	школах	школахь  ✗  школам  ✗  школ	Consonante base + ах.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].4	ESCRIBIR	концерт → на ___	концертах	концертов  ✗  концертам  ✗  концертахь	+ ах.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].5	ESCRIBIR	магазин → в ___	магазинах	магазинов  ✗  магазинам  ✗  магазинахь	+ ах.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].6	ESCRIBIR	словарь → в ___	словарях	словарям  ✗  словарей	Masculino -ь → -ях.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].7	ESCRIBIR	сын → о ___	сыновьях	сынах  ✗  сыновьям  ✗  сыновей	⚠️ Irregular: mantiene el -овь- del plural.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].8	ESCRIBIR	мужчина → о ___	мужчинах	мужчинахь  ✗  мужчинам  ✗  мужчин	-а → -ах.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].9	ESCRIBIR	ресторан → в ___	ресторанах	ресторанов  ✗  ресторанам  ✗  ресторанахь	+ ах.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].10	ESCRIBIR	комната → в ___	комнатах	комнатахь  ✗  комнатам  ✗  комнат	+ ах.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].11	ESCRIBIR	тетрадь → в ___	тетрадях	тетрадах  ✗  тетрадям  ✗  тетрадей	Femenino -ь → -ях.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].12	ESCRIBIR	друг → о ___	друзьях	другах  ✗  друзьям  ✗  друзей	⚠️ Irregular: друзья → друзьях.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].13	ESCRIBIR	окно → в ___	окнах	окнам  ✗  окон	+ ах, acento окнах.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].14	ESCRIBIR	зима → о ___	зимах	зимам  ✗  зим	+ ах, acento зимах.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].15	ESCRIBIR	зеркало → в ___	зеркалах	зеркалам  ✗  зеркал	+ ах, acento al final.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].16	ESCRIBIR	тарелка → на ___	тарелках	тарелкахь  ✗  тарелкам  ✗  тарелок	+ ах.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].17	ESCRIBIR	лес → в ___	лесах	лесам  ✗  лесов	⚠️ En PLURAL es regular: лесах (el -у solo es singular).	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].18	ESCRIBIR	урок → на ___	уроках	уроков  ✗  урокам  ✗  урокахь	+ ах.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[8].19	ESCRIBIR	тётя → о ___	тётях	тётяхь  ✗  тётям  ✗  тёть	-я → -ях.	A1PREP[8] «Ej 9 · Preposicional plural»
+A1PREP[9].0	ESCRIBIR	Люди живут в ___ (города).	городах	городам  ✗  городов  ✗  городами	Lugar plural → -ах.	A1PREP[9] «Ej 10 · Plural en contexto»
+A1PREP[9].1	ESCRIBIR	Студенты учатся в ___ (университеты).	университетах	университетов  ✗  университетам  ✗  университетами	+ ах.	A1PREP[9] «Ej 10 · Plural en contexto»
+A1PREP[9].2	ESCRIBIR	Ветеринар читает о ___ (кошки).	кошках	кошек  ✗  кошкам  ✗  кошками	Tema plural → -ах.	A1PREP[9] «Ej 10 · Plural en contexto»
+A1PREP[9].3	ESCRIBIR	Учитель рассказывает о ___ (писатели).	писателях	писателей  ✗  писателям  ✗  писателями	⚠️ -ь → -ях: писателях.	A1PREP[9] «Ej 10 · Plural en contexto»
+A1PREP[9].4	ESCRIBIR	Мальчик думает об ___ (игрушки).	игрушках	игрушек  ✗  игрушкам  ✗  игрушками	+ ах.	A1PREP[9] «Ej 10 · Plural en contexto»
+A1PREP[9].5	ESCRIBIR	Мы занимаемся спортом в ___ (спортклубы).	спортклубах	спортклубов  ✗  спортклубам  ✗  спортклубами	+ ах.	A1PREP[9] «Ej 10 · Plural en contexto»
+A1PREP[9].6	ESCRIBIR	Повар готовит в ___ (рестораны).	ресторанах	ресторанов  ✗  ресторанам  ✗  ресторанами	+ ах.	A1PREP[9] «Ej 10 · Plural en contexto»
+A1PREP[9].7	ESCRIBIR	Мы говорим о ___ (братья).	братьях	братьев  ✗  братьям  ✗  братьями	⚠️ Irregular: братья → братьях.	A1PREP[9] «Ej 10 · Plural en contexto»
+A1PREP[9].8	ESCRIBIR	Бабушка спрашивает о ___ (внуки).	внуках	внуков  ✗  внукам  ✗  внуками	⚠️ Tras к → ах, y acento внуках.	A1PREP[9] «Ej 10 · Plural en contexto»
+A1PREP[9].9	ESCRIBIR	Дети гуляют в ___ (парки).	парках	парков  ✗  паркам  ✗  парками	+ ах.	A1PREP[9] «Ej 10 · Plural en contexto»
+A1PREP[10].0	ESCRIBIR	в спальнях → ___	спальня	спальни  ✗  спальн  ✗  спальнье	-ях → -я (femenino).	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].1	ESCRIBIR	на спектаклях → ___	спектакль	спектакля  ✗  спектакльь	-ях → -ь (masculino).	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].2	ESCRIBIR	в шкафах → ___	шкаф	шкафа  ✗  шкафов	Quitas -ах.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].3	ESCRIBIR	на улицах → ___	улица	улицы  ✗  улиц  ✗  улице	Quitas -ах → -а.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].4	ESCRIBIR	в журналах → ___	журнал	журналы  ✗  журнала  ✗  журналов	Quitas -ах.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].5	ESCRIBIR	на кроватях → ___	кровать	кроватя  ✗  кровати  ✗  кроватей	Femenino en -ь → -ях.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].6	ESCRIBIR	в креслах → ___	кресло	кресла  ✗  кресл  ✗  кресле	Neutro -о → -ах.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].7	ESCRIBIR	на скрипках → ___	скрипка	скрипки  ✗  скрипк  ✗  скрипке	-а → -ах.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].8	ESCRIBIR	в телефонах → ___	телефон	телефоны  ✗  телефона  ✗  телефонов	Quitas -ах.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].9	ESCRIBIR	в песнях → ___	песня	песни  ✗  песнь  ✗  песне	-ях → -я.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].10	ESCRIBIR	о матерях → ___	мать	матери  ✗  матеря  ✗  матерей	⚠️ Irregular: матерях viene de мать.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].11	ESCRIBIR	об актёрах → ___	актёр	актёра  ✗  актёры  ✗  актёров	Quitas -ах.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].12	ESCRIBIR	о картинах → ___	картина	картины  ✗  картин  ✗  картине	Quitas -ах.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].13	ESCRIBIR	о людях → ___	человек	люди  ✗  людей  ✗  людям	⚠️ людях es el plural de ЧЕЛОВЕК, no de "люди".	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].14	ESCRIBIR	о дочерях → ___	дочь	дочери  ✗  дочеря  ✗  дочерей	⚠️ Irregular: дочерях viene de дочь.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].15	ESCRIBIR	о ночах → ___	ночь	ночи  ✗  ночей  ✗  ночам	Femenino -ь → -ах (no -ях).	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].16	ESCRIBIR	о сёстрах → ___	сестра	сёстры  ✗  сестёр  ✗  сёстрам	⚠️ Irregular: сёстры → сёстрах, de сестра.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].17	ESCRIBIR	о блюдах → ___	блюдо	блюда  ✗  блюд  ✗  блюде	Neutro -о → -ах.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].18	ESCRIBIR	о морях → ___	море	моря  ✗  морей  ✗  морям	Neutro -е → -ях.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[10].19	ESCRIBIR	о зданиях → ___	здание	здании  ✗  зданий  ✗  зданиям	⚠️ -ие → -иях en plural.	A1PREP[10] «Ej 11 · Ingeniería inversa → nominativo singular»
+A1PREP[11].0	CONSTRUIR PREGUNTA	Я читаю книгу об экономике.	О чём ты читаешь книгу?	Где ты читаешь книгу?  ✗  На чём ты читаешь книгу?  ✗  Когда ты читаешь книгу?	Tema con о → О чём?	A1PREP[11] «Ej 12 · Construye la pregunta»
+A1PREP[11].1	CONSTRUIR PREGUNTA	Девочка едет на велосипеде.	На чём едет девочка?	Где едет девочка?  ✗  О чём едет девочка?  ✗  Куда едет девочка?	Transporte → На чём?	A1PREP[11] «Ej 12 · Construye la pregunta»
+A1PREP[11].2	CONSTRUIR PREGUNTA	Мы работаем в посольстве.	Где вы работаете?	О чём вы работаете?  ✗  На чём вы работаете?  ✗  Когда вы работаете?	Lugar con в → Где?	A1PREP[11] «Ej 12 · Construye la pregunta»
+A1PREP[11].3	CONSTRUIR PREGUNTA	Музыкант играет на пианино.	На чём играет музыкант?	Где играет музыкант?  ✗  О чём играет музыкант?  ✗  Когда играет музыкант?	Instrumento musical → На чём?	A1PREP[11] «Ej 12 · Construye la pregunta»
+A1PREP[11].4	CONSTRUIR PREGUNTA	Я был в России в октябре.	Когда ты был в России?	Где ты был в России?  ✗  О чём ты был в России?  ✗  На чём ты был в России?	Mes → Когда?	A1PREP[11] «Ej 12 · Construye la pregunta»
+A1PREP[11].5	CONSTRUIR PREGUNTA	Дети говорят о родителях.	О ком говорят дети?	О чём говорят дети?  ✗  Где говорят дети?  ✗  На чём говорят дети?	⚠️ родители son PERSONAS → О ком? (no О чём?)	A1PREP[11] «Ej 12 · Construye la pregunta»
+A1PREP[11].6	CONSTRUIR PREGUNTA	Мы едем в театр на метро.	На чём мы едем в театр?	Где мы едем в театр?  ✗  Куда мы едем в театр?  ✗  О чём мы едем в театр?	Transporte → На чём?	A1PREP[11] «Ej 12 · Construye la pregunta»
+A1PREP[11].7	CONSTRUIR PREGUNTA	В январе они не работают.	Когда они не работают?	Где они не работают?  ✗  О чём они не работают?  ✗  На чём они не работают?	Mes → Когда?	A1PREP[11] «Ej 12 · Construye la pregunta»
+A1PREP[11].8	CONSTRUIR PREGUNTA	Директор думает о работе.	О чём думает директор?	Где думает директор?  ✗  На чём думает директор?  ✗  Когда думает директор?	Tema (aunque "работа" también sea lugar, aquí о → tema).	A1PREP[11] «Ej 12 · Construye la pregunta»
+A1PREP[11].9	CONSTRUIR PREGUNTA	Я хочу играть на гитаре.	На чём ты хочешь играть?	Где ты хочешь играть?  ✗  О чём ты хочешь играть?  ✗  Когда ты хочешь играть?	Instrumento musical → На чём?	A1PREP[11] «Ej 12 · Construye la pregunta»
+A1PREP[12].0	ESCRIBIR	я → ___	мне	меня  ✗  мной	Preposicional de я.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].1	ESCRIBIR	мой → ___	моём	моей  ✗  моих  ✗  моего	Masculino/neutro → моём.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].2	ESCRIBIR	наш → ___	нашем	нашей  ✗  наших  ✗  нашего	Masculino → нашем.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].3	ESCRIBIR	его → ___	его	нему  ✗  ним	⚠️ его es SIEMPRE invariable.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].4	ESCRIBIR	он → ___	нём	его  ✗  ним  ✗  нем	Tras preposición → нём.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].5	ESCRIBIR	ваша → ___	вашей	вашем  ✗  ваших  ✗  вашу	Femenino → вашей.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].6	ESCRIBIR	её → ___	её	ней  ✗  ей	⚠️ её posesivo es SIEMPRE invariable.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].7	ESCRIBIR	наши → ___	наших	нашим  ✗  нашими  ✗  нашего	Plural → наших.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].8	ESCRIBIR	моя → ___	моей	моём  ✗  моих  ✗  мою	Femenino → моей.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].9	ESCRIBIR	ты → ___	тебе	тебя  ✗  тобой	Preposicional de ты.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].10	ESCRIBIR	их → ___	их	ним  ✗  ними	⚠️ их es SIEMPRE invariable.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].11	ESCRIBIR	моё → ___	моём	моей  ✗  моих  ✗  моего	Neutro → моём (igual que masculino).	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].12	ESCRIBIR	твои → ___	твоих	твоим  ✗  твоими  ✗  твоего	Plural → твоих.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].13	ESCRIBIR	ваше → ___	вашем	вашей  ✗  ваших  ✗  вашего	Neutro → вашем.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].14	ESCRIBIR	мои → ___	моих	моим  ✗  моими  ✗  моего	Plural → моих.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].15	ESCRIBIR	они → ___	них	им  ✗  ними	Tras preposición → них.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].16	ESCRIBIR	твоя → ___	твоей	твоём  ✗  твоих  ✗  твою	Femenino → твоей.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].17	ESCRIBIR	вы → ___	вас	вам  ✗  вами	Preposicional de вы.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].18	ESCRIBIR	твоё → ___	твоём	твоей  ✗  твоих  ✗  твоего	Neutro → твоём.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[12].19	ESCRIBIR	она → ___	ней	ей  ✗  неё	Tras preposición → ней.	A1PREP[12] «Ej 13 · Formas de pronombres»
+A1PREP[13].0	ESCRIBIR	В ___ (мой город) есть театр.	моём городе	мой город  ✗  моей городе  ✗  моих городах	город masculino singular → моём + -е.	A1PREP[13] «Ej 14 · Posesivo + sustantivo (masc./neutro)»
+A1PREP[13].1	ESCRIBIR	Он живёт в ___ (твой дом)?	твоём доме	твой дом  ✗  твоей доме  ✗  твоих домах	дом masculino → твоём + -е.	A1PREP[13] «Ej 14 · Posesivo + sustantivo (masc./neutro)»
+A1PREP[13].2	ESCRIBIR	Я думаю о ___ (наш преподаватель).	нашем преподавателе	наш преподаватель  ✗  нашей преподавателе  ✗  наших преподавателях	Masculino → нашем + -е.	A1PREP[13] «Ej 14 · Posesivo + sustantivo (masc./neutro)»
+A1PREP[13].3	ESCRIBIR	Она читает об ___ (их президент).	их президенте	них президенте  ✗  их президента	⚠️ их es invariable, NO lleva н- (solo los personales la llevan).	A1PREP[13] «Ej 14 · Posesivo + sustantivo (masc./neutro)»
+A1PREP[13].4	ESCRIBIR	Бабушка рассказывает о ___ (её внук).	её внуке	ей внуке  ✗  неё внуке  ✗  её внука	её invariable.	A1PREP[13] «Ej 14 · Posesivo + sustantivo (masc./neutro)»
+A1PREP[13].5	ESCRIBIR	Можно играть на ___ (твоё пианино)?	твоём пианино	твой пианино  ✗  твоей пианино  ✗  твоём пианине	⚠️ El posesivo SÍ declina; пианино NO.	A1PREP[13] «Ej 14 · Posesivo + sustantivo (masc./neutro)»
+A1PREP[13].6	ESCRIBIR	Журналист пишет о ___ (наш дедушка).	нашем дедушке	нашей дедушке  ✗  наш дедушка  ✗  наших дедушках	⚠️ дедушка es MASCULINO → нашем, aunque el sustantivo lleve -е.	A1PREP[13] «Ej 14 · Posesivo + sustantivo (masc./neutro)»
+A1PREP[13].7	ESCRIBIR	В ___ (его магазин) есть хлеб и молоко.	его магазине	его магазина  ✗  нему магазине  ✗  его магазину	его invariable.	A1PREP[13] «Ej 14 · Posesivo + sustantivo (masc./neutro)»
+A1PREP[13].8	ESCRIBIR	В ___ (ваш театр) был интересный спектакль.	вашем театре	ваш театр  ✗  вашей театре  ✗  ваших театрах	театр masculino → вашем.	A1PREP[13] «Ej 14 · Posesivo + sustantivo (masc./neutro)»
+A1PREP[13].9	ESCRIBIR	Он едет на ___ (мой велосипед).	моём велосипеде	мой велосипед  ✗  моей велосипеде  ✗  моим велосипедом	Transporte → preposicional, no instrumental.	A1PREP[13] «Ej 14 · Posesivo + sustantivo (masc./neutro)»
+A1PREP[14].0	ESCRIBIR	В ___ (наша страна) есть большие города.	нашей стране	нашем стране  ✗  наша страна  ✗  наших странах	страна femenino → нашей + -е.	A1PREP[14] «Ej 15 · Posesivo + sustantivo (femenino)»
+A1PREP[14].1	ESCRIBIR	Я часто думаю о ___ (моя подруга).	моей подруге	моём подруге  ✗  моя подруга  ✗  моих подругах	Femenino → моей + -е.	A1PREP[14] «Ej 15 · Posesivo + sustantivo (femenino)»
+A1PREP[14].2	ESCRIBIR	Мы едем на ___ (твоя машина).	твоей машине	твоём машине  ✗  твоя машина  ✗  твоих машинах	Transporte femenino → preposicional.	A1PREP[14] «Ej 15 · Posesivo + sustantivo (femenino)»
+A1PREP[14].3	ESCRIBIR	Почему ты играешь на ___ (его скрипка)?	его скрипке	его скрипки  ✗  нему скрипке  ✗  его скрипкой	его invariable + скрипке.	A1PREP[14] «Ej 15 · Posesivo + sustantivo (femenino)»
+A1PREP[14].4	ESCRIBIR	На ___ (ваша улица) есть новая аптека.	вашей улице	вашем улице  ✗  ваша улица  ✗  ваших улицах	Femenino → вашей.	A1PREP[14] «Ej 15 · Posesivo + sustantivo (femenino)»
+A1PREP[14].5	ESCRIBIR	В ___ (её комната) спит собака.	её комнате	ей комнате  ✗  неё комнате  ✗  её комнату	её invariable.	A1PREP[14] «Ej 15 · Posesivo + sustantivo (femenino)»
+A1PREP[14].6	ESCRIBIR	Книга лежит в ___ (твоя сумка).	твоей сумке	твоём сумке  ✗  твоя сумка  ✗  твоей сумки	Femenino → -е (сумке, г→з).	A1PREP[14] «Ej 15 · Posesivo + sustantivo (femenino)»
+A1PREP[14].7	ESCRIBIR	Я ничего не знаю об ___ (их мать).	их матери	них матери  ✗  их мать  ✗  их матерях	⚠️ мать irregular → матери; их invariable.	A1PREP[14] «Ej 15 · Posesivo + sustantivo (femenino)»
+A1PREP[14].8	ESCRIBIR	В ___ (ваша песня) есть трудные слова.	вашей песне	вашем песне  ✗  ваша песня  ✗  ваших песнях	Femenino → вашей + -е.	A1PREP[14] «Ej 15 · Posesivo + sustantivo (femenino)»
+A1PREP[14].9	ESCRIBIR	Дедушка рассказывает о ___ (его деревня).	его деревне	его деревни  ✗  нему деревне  ✗  его деревню	его invariable + деревне.	A1PREP[14] «Ej 15 · Posesivo + sustantivo (femenino)»
+A1PREP[15].0	ESCRIBIR	На ___ (наши уроки) студенты читают тексты.	наших уроках	нашим уроках  ✗  наши уроки  ✗  нашими уроками	Plural preposicional → наших + -ах.	A1PREP[15] «Ej 16 · Posesivo + sustantivo (plural)»
+A1PREP[15].1	ESCRIBIR	Музыкант играет на ___ (мои инструменты).	моих инструментах	моим инструментах  ✗  мои инструменты  ✗  моими инструментами	Plural → моих + -ах.	A1PREP[15] «Ej 16 · Posesivo + sustantivo (plural)»
+A1PREP[15].2	ESCRIBIR	В ___ (твои упражнения) есть ошибки.	твоих упражнениях	твоим упражнениях  ✗  твои упражнения  ✗  твоими упражнениями	Plural → твоих + -ях.	A1PREP[15] «Ej 16 · Posesivo + sustantivo (plural)»
+A1PREP[15].3	ESCRIBIR	Он не любит говорить о ___ (его проблемы).	его проблемах	его проблемы  ✗  их проблемах  ✗  его проблемами	его invariable + -ах.	A1PREP[15] «Ej 16 · Posesivo + sustantivo (plural)»
+A1PREP[15].4	ESCRIBIR	В ___ (наши квартиры) есть мебель.	наших квартирах	нашим квартирах  ✗  наши квартиры  ✗  нашими квартирами	Plural → наших + -ах.	A1PREP[15] «Ej 16 · Posesivo + sustantivo (plural)»
+A1PREP[15].5	ESCRIBIR	Она спрашивает о ___ (её братья).	её братьях	ей братьях  ✗  её братьев  ✗  её братьями	⚠️ братья → братьях (irregular).	A1PREP[15] «Ej 16 · Posesivo + sustantivo (plural)»
+A1PREP[15].6	ESCRIBIR	В ___ (ваши компьютеры) есть вирус.	ваших компьютерах	вашим компьютерах  ✗  ваши компьютеры  ✗  вашими компьютерами	Plural → ваших + -ах.	A1PREP[15] «Ej 16 · Posesivo + sustantivo (plural)»
+A1PREP[15].7	ESCRIBIR	Я думаю об ___ (их слова).	их словах	них словах  ✗  их слов  ✗  их словами	их invariable (sin н-) + словах.	A1PREP[15] «Ej 16 · Posesivo + sustantivo (plural)»
+A1PREP[15].8	ESCRIBIR	Что ты знаешь о ___ (мои дети)?	моих детях	моим детях  ✗  мои детей  ✗  моими детьми	⚠️ дети → детях (irregular).	A1PREP[15] «Ej 16 · Posesivo + sustantivo (plural)»
+A1PREP[15].9	ESCRIBIR	Эти люди работают в ___ (наши рестораны).	наших ресторанах	нашим ресторанах  ✗  наши рестораны  ✗  нашими ресторанами	Plural → наших + -ах.	A1PREP[15] «Ej 16 · Posesivo + sustantivo (plural)»
+A1ACC[0].0	ESCRIBIR	Отец читает ___ (газета).	газету	газета  ✗  газеты  ✗  газете	Femenino -а → -у. Objeto directo: Что?	A1ACC[0] «Ej 1 · Objeto directo (femenino e inanimado)»
+A1ACC[0].1	ESCRIBIR	Мы смотрим ___ (телевизор).	телевизор	телевизора  ✗  телевизору  ✗  телевизоре	Masc. inanimado: Acusativo = Nominativo.	A1ACC[0] «Ej 1 · Objeto directo (femenino e inanimado)»
+A1ACC[0].2	ESCRIBIR	Девушка слушает ___ (музыка).	музыку	музыка  ✗  музыки  ✗  музыке	Femenino -а → -у.	A1ACC[0] «Ej 1 · Objeto directo (femenino e inanimado)»
+A1ACC[0].3	ESCRIBIR	Я делаю ___ (упражнение).	упражнение	упражнения  ✗  упражнению  ✗  упражнении	Neutro -ие: Acusativo = Nominativo.	A1ACC[0] «Ej 1 · Objeto directo (femenino e inanimado)»
+A1ACC[0].4	ESCRIBIR	Студенты читают ___ (книга).	книгу	книга  ✗  книги  ✗  книге	Femenino -а → -у.	A1ACC[0] «Ej 1 · Objeto directo (femenino e inanimado)»
+A1ACC[0].5	ESCRIBIR	Я покупаю ___ (молоко).	молоко	молока  ✗  молоку  ✗  молоке	Neutro -о: Acusativo = Nominativo.	A1ACC[0] «Ej 1 · Objeto directo (femenino e inanimado)»
+A1ACC[0].6	ESCRIBIR	Наш сын не любит ___ (рыба).	рыбу	рыба  ✗  рыбы  ✗  рыбе	Femenino -а → -у.	A1ACC[0] «Ej 1 · Objeto directo (femenino e inanimado)»
+A1ACC[0].7	ESCRIBIR	Он смотрит ___ (фильм).	фильм	фильма  ✗  фильму  ✗  фильме	Masc. inanimado: Acusativo = Nominativo.	A1ACC[0] «Ej 1 · Objeto directo (femenino e inanimado)»
+A1ACC[0].8	ESCRIBIR	Писатель пишет ___ (рассказ).	рассказ	рассказа  ✗  рассказу  ✗  рассказе	Masc. inanimado: Acusativo = Nominativo.	A1ACC[0] «Ej 1 · Objeto directo (femenino e inanimado)»
+A1ACC[0].9	ESCRIBIR	Я люблю ___ (курица).	курицу	курица  ✗  курицы  ✗  курице	Femenino -а → -у.	A1ACC[0] «Ej 1 · Objeto directo (femenino e inanimado)»
+A1ACC[1].0	ESCRIBIR	Я люблю ___ (брат).	брата	брат  ✗  брату  ✗  брате	Masc. animado: cons.+а (como genitivo).	A1ACC[1] «Ej 2 · Animado (persona o animal)»
+A1ACC[1].1	ESCRIBIR	Студенты слушают ___ (преподаватель).	преподавателя	преподаватель  ✗  преподавателю  ✗  преподавателе	Masc. animado: cons.+я.	A1ACC[1] «Ej 2 · Animado (persona o animal)»
+A1ACC[1].2	ESCRIBIR	Мы ждём ___ (друг).	друга	друг  ✗  другу  ✗  друге	Masc. animado: cons.+а. ⚠️ г→з en la raíz.	A1ACC[1] «Ej 2 · Animado (persona o animal)»
+A1ACC[1].3	ESCRIBIR	Он знает ___ (писатель).	писателя	писатель  ✗  писателю  ✗  писателе	Masc. animado -ь → я.	A1ACC[1] «Ej 2 · Animado (persona o animal)»
+A1ACC[1].4	ESCRIBIR	Она любит ___ (дедушка).	дедушку	дедушка  ✗  дедушки  ✗  дедушке	Masc. en -а (como fem.): -у.	A1ACC[1] «Ej 2 · Animado (persona o animal)»
+A1ACC[1].5	ESCRIBIR	Преподаватель спрашивает ___ (студент).	студента	студент  ✗  студенту  ✗  студенте	Masc. animado: cons.+а.	A1ACC[1] «Ej 2 · Animado (persona o animal)»
+A1ACC[1].6	ESCRIBIR	Я знаю ___ (актёр).	актёра	актёр  ✗  актёру  ✗  актёре	Masc. animado: cons.+а.	A1ACC[1] «Ej 2 · Animado (persona o animal)»
+A1ACC[1].7	ESCRIBIR	Мы любим ___ (дядя).	дядю	дядя  ✗  дяди  ✗  дяде	Masc. animado -я → ю.	A1ACC[1] «Ej 2 · Animado (persona o animal)»
+A1ACC[1].8	ESCRIBIR	Она ждёт ___ (муж).	мужа	муж  ✗  мужу  ✗  муже	Masc. animado: cons.+а. ⚠️ ж→ж.	A1ACC[1] «Ej 2 · Animado (persona o animal)»
+A1ACC[1].9	ESCRIBIR	Ты знаешь ___ (переводчик)?	переводчика	переводчик  ✗  переводчику  ✗  переводчике	Masc. animado: cons.+а.	A1ACC[1] «Ej 2 · Animado (persona o animal)»
+A1ACC[2].0	ESCRIBIR	Завтра я иду на ___ (выставка).	выставку	выставка  ✗  выставки  ✗  выставке	Movimiento (Куда?) + на → acusativo -у.	A1ACC[2] «Ej 3 · Dirección (movimiento)»
+A1ACC[2].1	ESCRIBIR	Когда ты идёшь на ___ (работа)?	работу	работа  ✗  работы  ✗  работе	Movimiento → acusativo -у.	A1ACC[2] «Ej 3 · Dirección (movimiento)»
+A1ACC[2].2	ESCRIBIR	Туристы идут в ___ (музей).	музей	музея  ✗  музею  ✗  музее	Masc. inanimado: Ac = Nom.	A1ACC[2] «Ej 3 · Dirección (movimiento)»
+A1ACC[2].3	ESCRIBIR	Бизнесмен едет в ___ (Москва).	Москву	Москва  ✗  Москвы  ✗  Москве	Femenino -а → -у, acento final.	A1ACC[2] «Ej 3 · Dirección (movimiento)»
+A1ACC[2].4	ESCRIBIR	Когда вы едете в ___ (Россия)?	Россию	Россия  ✗  России  ✗  Россие	-ия → -ию (trampa: no -ие).	A1ACC[2] «Ej 3 · Dirección (movimiento)»
+A1ACC[2].5	ESCRIBIR	В субботу мы идём в ___ (театр).	театр	театра  ✗  театру  ✗  театре	Masc. inanimado: Ac = Nom.	A1ACC[2] «Ej 3 · Dirección (movimiento)»
+A1ACC[2].6	ESCRIBIR	Инженер идёт на ___ (фабрика).	фабрику	фабрика  ✗  фабрики  ✗  фабрике	Movimiento → acusativo -у.	A1ACC[2] «Ej 3 · Dirección (movimiento)»
+A1ACC[2].7	ESCRIBIR	В выходные мы едем в ___ (деревня).	деревню	деревня  ✗  деревни  ✗  деревне	Femenino -я → -ю.	A1ACC[2] «Ej 3 · Dirección (movimiento)»
+A1ACC[2].8	ESCRIBIR	Врач идёт в ___ (больница).	больницу	больница  ✗  больницы  ✗  больнице	Femenino -а → -у. Tras ц → у (no ы).	A1ACC[2] «Ej 3 · Dirección (movimiento)»
+A1ACC[2].9	ESCRIBIR	Летом они едут на ___ (море).	море	моря  ✗  морю	Neutro: Ac = Nom.	A1ACC[2] «Ej 3 · Dirección (movimiento)»
+A1ACC[3].0	ESCRIBIR	Я встаю рано в ___ (пятница).	пятницу	пятница  ✗  пятницы  ✗  пятнице	Día de la semana → acusativo (Когда?). -а → -у.	A1ACC[3] «Ej 4 · Días de la semana y deportes»
+A1ACC[3].1	ESCRIBIR	Они занимаются спортом в ___ (понедельник).	понедельник	понедельника  ✗  понедельнику  ✗  понедельнике	Masc. inanimado: Ac = Nom.	A1ACC[3] «Ej 4 · Días de la semana y deportes»
+A1ACC[3].2	ESCRIBIR	Врач не работает во ___ (вторник).	вторник	вторника  ✗  вторнику  ✗  вторнике	⚠️ во + vocal. Ac = Nom.	A1ACC[3] «Ej 4 · Días de la semana y deportes»
+A1ACC[3].3	ESCRIBIR	Мой брат любит играть в ___ (футбол).	футбол	футбола  ✗  футболу  ✗  футболе	Deporte (Во что?) → Ac = Nom.	A1ACC[3] «Ej 4 · Días de la semana y deportes»
+A1ACC[3].4	ESCRIBIR	Ты идёшь в театр в ___ (воскресенье)?	воскресенье	воскресенья  ✗  воскресенью  ✗  воскресеньи	Neutro -е: Ac = Nom.	A1ACC[3] «Ej 4 · Días de la semana y deportes»
+A1ACC[3].5	ESCRIBIR	Я смотрю телевизор в ___ (выходные).	выходные	выходной  ✗  выходных  ✗  выходным	Solo plural (выходные) → Ac = Nom.	A1ACC[3] «Ej 4 · Días de la semana y deportes»
+A1ACC[3].6	ESCRIBIR	Мы идём в ресторан в ___ (четверг).	четверг	четверга  ✗  четвергу  ✗  четверге	Masc. inanimado: Ac = Nom.	A1ACC[3] «Ej 4 · Días de la semana y deportes»
+A1ACC[3].7	ESCRIBIR	Она читает газету в ___ (суббота).	субботу	суббота  ✗  субботы  ✗  субботе	Día → acusativo -у.	A1ACC[3] «Ej 4 · Días de la semana y deportes»
+A1ACC[3].8	ESCRIBIR	Наш отец хорошо играет в ___ (шахматы).	шахматы	шахмат  ✗  шахматам  ✗  шахматах	Solo plural → Ac = Nom.	A1ACC[3] «Ej 4 · Días de la semana y deportes»
+A1ACC[3].9	ESCRIBIR	Где вы были в ___ (среда)?	среду	среда  ✗  среды  ✗  среде	Día → acusativo -у.	A1ACC[3] «Ej 4 · Días de la semana y deportes»
+A1ACC[4].0	CONSTRUIR PREGUNTA	Мама идёт в магазин. (hacia dónde)	Куда идёт мама?	Что идёт мама?  ✗  Где идёт мама?  ✗  Когда идёт мама?	Movimiento → Куда?	A1ACC[4] «Ej 5 · Construye la pregunta»
+A1ACC[4].1	CONSTRUIR PREGUNTA	Мальчики играют в футбол. (a qué juego)	Во что играют мальчики?	Что играют мальчики?  ✗  Во что играют?  ✗  Кто играет?	Deportes/juegos → Во что?	A1ACC[4] «Ej 5 · Construye la pregunta»
+A1ACC[4].2	CONSTRUIR PREGUNTA	Она не ест фрукты. (qué cosa)	Что она не ест?	Кого она не ест?  ✗  Как она не ест?  ✗  Где она не ест?	Objeto directo inanimado → Что?	A1ACC[4] «Ej 5 · Construye la pregunta»
+A1ACC[4].3	CONSTRUIR PREGUNTA	Я гуляю в парке в субботу. (cuándo)	Когда ты гуляешь в парке?	Где ты гуляешь?  ✗  Как ты гуляешь?  ✗  Кто гуляет?	Día → Когда?	A1ACC[4] «Ej 5 · Construye la pregunta»
+A1ACC[4].4	CONSTRUIR PREGUNTA	Вчера я смотрел фильм. (qué cosa)	Что ты смотрел вчера?	Кого ты смотрел?  ✗  Когда ты смотрел?  ✗  Как ты смотрел?	Objeto directo inanimado → Что?	A1ACC[4] «Ej 5 · Construye la pregunta»
+A1ACC[4].5	CONSTRUIR PREGUNTA	Она любит брата. (a quién)	Кого она любит?	Что она любит?  ✗  Как она любит?  ✗  Где она любит?	Objeto directo animado → Кого?	A1ACC[4] «Ej 5 · Construye la pregunta»
+A1ACC[4].6	CONSTRUIR PREGUNTA	Дедушку зовут Иван. (cómo se llama)	Как зовут дедушку?	Что зовут дедушку?  ✗  Кто зовут дедушку?  ✗  Где зовут дедушку?	Nombre → Как зовут?	A1ACC[4] «Ej 5 · Construye la pregunta»
+A1ACC[4].7	CONSTRUIR PREGUNTA	В пятницу он был в Москве. (cuándo)	Когда он был в Москве?	Где он был?  ✗  Как он был?  ✗  Кто был?	Día → Когда?	A1ACC[4] «Ej 5 · Construye la pregunta»
+A1ACC[4].8	CONSTRUIR PREGUNTA	Повар готовит блюдо. (qué cosa)	Что готовит повар?	Кого готовит повар?  ✗  Где готовит повар?  ✗  Как готовит повар?	Objeto directo inanimado → Что?	A1ACC[4] «Ej 5 · Construye la pregunta»
+A1ACC[5].0	ESCRIBIR	Я люблю ___ (ты)!	тебя	ты  ✗  тебе  ✗  тобой	Pronombre personal: ты → тебя (como genitivo).	A1ACC[5] «Ej 6 · Pronombres personales»
+A1ACC[5].1	ESCRIBIR	Вы помните ___ (мы)?	нас	мы  ✗  нам  ✗  нами	Pronombre personal: мы → нас.	A1ACC[5] «Ej 6 · Pronombres personales»
+A1ACC[5].2	ESCRIBIR	Как ___ (он) зовут?	его	он  ✗  нему  ✗  им	Pronombre personal: он → его.	A1ACC[5] «Ej 6 · Pronombres personales»
+A1ACC[5].3	ESCRIBIR	Извините, я не знаю ___ (вы).	вас	вы  ✗  вам  ✗  вами	Pronombre personal: вы → вас.	A1ACC[5] «Ej 6 · Pronombres personales»
+A1ACC[5].4	ESCRIBIR	Это мои дети. Я люблю ___ (они).	их	они  ✗  ним  ✗  ими	Pronombre personal: они → их.	A1ACC[5] «Ej 6 · Pronombres personales»
+A1ACC[5].5	ESCRIBIR	Ты понимаешь ___ (я)?	меня	я  ✗  мне  ✗  мной	Pronombre personal: я → меня.	A1ACC[5] «Ej 6 · Pronombres personales»
+A1ACC[5].6	ESCRIBIR	Я не знаю, как ___ (она) зовут.	её	она  ✗  ней	Pronombre personal: она → её.	A1ACC[5] «Ej 6 · Pronombres personales»
+A1ACC[5].7	ESCRIBIR	Вчера я видела ___ (ты) в парке.	тебя	ты  ✗  тебе  ✗  тобой	Pronombre personal: ты → тебя.	A1ACC[5] «Ej 6 · Pronombres personales»
+A1ACC[5].8	ESCRIBIR	Он плохо говорит по-русски. Я не понимаю ___ (он).	его	он  ✗  нему  ✗  им	Pronombre personal: он → его.	A1ACC[5] «Ej 6 · Pronombres personales»
+A1ACC[5].9	ESCRIBIR	Преподаватель спрашивает ___ (мы).	нас	мы  ✗  нам  ✗  нами	Pronombre personal: мы → нас.	A1ACC[5] «Ej 6 · Pronombres personales»
+A1ACC[6].0	ESCRIBIR	Мы любим читать ___ (журналы).	журналы	журналов  ✗  журналам  ✗  журналах	Masc. inanimado plural: Ac = Nom.	A1ACC[6] «Ej 7 · Plural animado»
+A1ACC[6].1	ESCRIBIR	Директор ждёт ___ (инженеры).	инженеров	инженеры  ✗  инженерам  ✗  инженерах	Masc. animado plural: +ов.	A1ACC[6] «Ej 7 · Plural animado»
+A1ACC[6].2	ESCRIBIR	Девочка любит ___ (собаки).	собак	собаки  ✗  собакам  ✗  собаках	Fem. animado plural: quita -а.	A1ACC[6] «Ej 7 · Plural animado»
+A1ACC[6].3	ESCRIBIR	Студент учит ___ (слова).	слова	слов  ✗  словам  ✗  словах	Neutro inanimado plural: Ac = Nom.	A1ACC[6] «Ej 7 · Plural animado»
+A1ACC[6].4	ESCRIBIR	Мы ищем ___ (переводчики).	переводчиков	переводчики  ✗  переводчикам  ✗  переводчиках	Masc. animado plural: +ов.	A1ACC[6] «Ej 7 · Plural animado»
+A1ACC[6].5	ESCRIBIR	Ребёнок не ест ___ (овощи).	овощи	овощей  ✗  овощам  ✗  овощах	Masc. inanimado plural en -и: Ac = Nom.	A1ACC[6] «Ej 7 · Plural animado»
+A1ACC[6].6	ESCRIBIR	Вчера я видела ___ (подруги).	подруг	подруги  ✗  подругам  ✗  подругах	Fem. animado plural: quita -а (nada que insertar).	A1ACC[6] «Ej 7 · Plural animado»
+A1ACC[6].7	ESCRIBIR	Я слушаю ___ (музыканты).	музыкантов	музыканты  ✗  музыкантам  ✗  музыкантах	Masc. animado plural: +ов.	A1ACC[6] «Ej 7 · Plural animado»
+A1ACC[6].8	ESCRIBIR	Они любят пить ___ (соки).	соки	соков  ✗  сокам  ✗  соках	Masc. inanimado plural: Ac = Nom.	A1ACC[6] «Ej 7 · Plural animado»
+A1ACC[6].9	ESCRIBIR	Дедушка любит ___ (внуки).	внуков	внуки  ✗  внукам  ✗  внуках	Masc. animado plural: +ов.	A1ACC[6] «Ej 7 · Plural animado»
+A1ACC[7].0	ESCRIBIR	кошка → Я вижу ___	кошек	кошка  ✗  кошк  ✗  кошков	Fem. animado: quita -а → queda grupo consonántico → inserta -е- tras ш.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].1	ESCRIBIR	мать → Я вижу ___	матерей	матери  ✗  мать  ✗  матрей	Irregular: мать → матери → матерей.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].2	ESCRIBIR	брат → Я вижу ___	братьев	братья  ✗  братов  ✗  братев	Irregular: брат → братья → братьев.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].3	ESCRIBIR	дедушка → Я вижу ___	дедушек	дедушки  ✗  дедушк  ✗  дедушков	Fem.-like animado: quita -а → inserta -е-.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].4	ESCRIBIR	мальчик → Я вижу ___	мальчиков	мальчики  ✗  мальчик  ✗  мальчикев	Masc. animado regular: +ов.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].5	ESCRIBIR	дочь → Я вижу ___	дочерей	дочери  ✗  дочь  ✗  дочерёв	Irregular: дочь → дочери → дочерей.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].6	ESCRIBIR	врач → Я вижу ___	врачей	врачи  ✗  врачов  ✗  врач	Masc. en -ч: plural -ей (no -ов).	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].7	ESCRIBIR	студентка → Я вижу ___	студенток	студентки  ✗  студентк  ✗  студентков	Fem. animado: quita -а → inserta -о- (no hay ш/ж/ч/щ).	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].8	ESCRIBIR	бабушка → Я вижу ___	бабушек	бабушки  ✗  бабушк  ✗  бабушков	Fem. animado: quita -а → inserta -е- tras ш.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].9	ESCRIBIR	сын → Я вижу ___	сыновей	сыновья  ✗  сынов	Irregular: сын → сыновья → сыновей.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].10	ESCRIBIR	друг → Я вижу ___	друзей	друзья  ✗  другов  ✗  друг	Irregular: друг → друзья → друзей.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].11	ESCRIBIR	ребёнок → Я вижу ___	детей	дети  ✗  ребёнков  ✗  ребёнк	Irregular: ребёнок → дети → детей.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].12	ESCRIBIR	официантка → Я вижу ___	официанток	официантки  ✗  официантк  ✗  официантков	Fem. animado: quita -а → inserta -о-.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].13	ESCRIBIR	человек → Я вижу ___	людей	люди  ✗  человеков  ✗  человек	Irregular: человек → люди → людей.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].14	ESCRIBIR	девушка → Я вижу ___	девушек	девушки  ✗  девушк  ✗  девушков	Fem. animado: quita -а → inserta -е- tras ш.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].15	ESCRIBIR	учитель → Я вижу ___	учителей	учители  ✗  учителов  ✗  учитель	Masc. animado -ь → -ей.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].16	ESCRIBIR	девочка → Я вижу ___	девочек	девочки  ✗  девочк  ✗  девочков	Fem. animado: quita -а → inserta -о-.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].17	ESCRIBIR	писатель → Я вижу ___	писателей	писатели  ✗  писателов  ✗  писатель	Masc. animado -ь → -ей.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].18	ESCRIBIR	внучка → Я вижу ___	внучек	внучки  ✗  внучк  ✗  внучков	Fem. animado: quita -а → inserta -е- tras ч.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[7].19	ESCRIBIR	преподаватель → Я вижу ___	преподавателей	преподаватели  ✗  преподавателов  ✗  преподаватель	Masc. animado -ь → -ей.	A1ACC[7] «Ej 8 · Plural (todas las formas)»
+A1ACC[8].0	ESCRIBIR	Вчера я видел ___ (журналист).	журналиста	журналист  ✗  журналисту  ✗  журналисте	Masc. animado singular: +а.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].1	ESCRIBIR	Мы знаем ___ (писатели).	писателей	писатели  ✗  писателов  ✗  писатель	Masc. animado plural -ь → -ей.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].2	ESCRIBIR	Моя сестра очень любит ___ (кошки).	кошек	кошки  ✗  кошкам  ✗  кошках	Fem. animado plural: inserta -е- tras ш.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].3	ESCRIBIR	Завтра они идут в ___ (школа).	школу	школа  ✗  школы  ✗  школе	Movimiento → -у.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].4	ESCRIBIR	Она часто носит ___ (джинсы).	джинсы	джинсов  ✗  джинсам  ✗  джинсах	Solo plural (inanimado): Ac = Nom.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].5	ESCRIBIR	Дети слушают ___ (учитель).	учителя	учитель  ✗  учителю  ✗  учителе	Masc. animado singular -ь → -я.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].6	ESCRIBIR	Внуки спрашивают ___ (дедушки) о войне.	дедушек	дедушки  ✗  дедушк  ✗  дедушков	Masc. animado en -а: plural como fem. → inserta -е-.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].7	ESCRIBIR	Студент читает ___ (история).	историю	история  ✗  истории  ✗  историе	Fem. -ия → -ию.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].8	ESCRIBIR	В выходные они едут на ___ (родина).	родину	родина  ✗  родины  ✗  родине	Movimiento → -у.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].9	ESCRIBIR	Твой брат играет в ___ (баскетбол)?	баскетбол	баскетбола  ✗  баскетболу  ✗  баскетболе	Deporte (m inanim): Ac = Nom.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].10	ESCRIBIR	Он делает домашнее задание в ___ (пятница).	пятницу	пятница  ✗  пятницы  ✗  пятнице	Día → -у.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].11	ESCRIBIR	Туристы спрашивают ___ (гид) о музее.	гида	гид  ✗  гиду  ✗  гиде	Masc. animado: +а.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].12	ESCRIBIR	Я часто встречаю ___ (друзья).	друзей	друзья  ✗  другов  ✗  друг	Irregular: друзья → друзей.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].13	ESCRIBIR	Родители любят ___ (сын).	сына	сын  ✗  сыну  ✗  сыне	Masc. animado: +а.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].14	ESCRIBIR	Бабушка спрашивает ___ (внуки) о школе.	внуков	внуки  ✗  внукам  ✗  внуках	Masc. animado plural: +ов.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].15	ESCRIBIR	В ___ (среда) магазин не работает.	среду	среда  ✗  среды  ✗  среде	Día → -у.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].16	ESCRIBIR	Эта компания ищет ___ (инженеры).	инженеров	инженеры  ✗  инженерам  ✗  инженерах	Masc. animado plural: +ов.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].17	ESCRIBIR	Ребёнок не пьёт ___ (молоко).	молоко	молока  ✗  молоку  ✗  молоке	Neutro: Ac = Nom.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].18	ESCRIBIR	Ты любишь ___ (картошка).	картошку	картошка  ✗  картошки  ✗  картошке	Fem. -а → -у.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].19	ESCRIBIR	Я жду ___ (братья).	братьев	братья  ✗  братов  ✗  братев	Irregular: братья → братьев.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].20	ESCRIBIR	Мы приглашаем ___ (врачи) на конференцию.	врачей	врачи  ✗  врачиов  ✗  врач	Masc. en -ч: plural -ей.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].21	ESCRIBIR	Утром люди идут на ___ (работа).	работу	работа  ✗  работы  ✗  работе	Movimiento → -у.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[8].22	ESCRIBIR	Мальчики ждут ___ (девочки) в парке.	девочек	девочки  ✗  девочк  ✗  девочков	Fem. animado plural: inserta -о-.	A1ACC[8] «Ej 9 · Mixto (singular y plural)»
+A1ACC[9].0	ESCRIBIR	Он знает ___ (мой брат).	моего брата	мой брата  ✗  моему брата  ✗  моём брата	Masc. animado: мой → моего + брат → брата.	A1ACC[9] «Ej 10 · Posesivo + sustantivo (1)»
+A1ACC[9].1	ESCRIBIR	Ты видел ___ (мой дом)?	мой дом	моего дома  ✗  моему дому  ✗  моём доме	Masc. inanimado: Ac = Nom (no cambia).	A1ACC[9] «Ej 10 · Posesivo + sustantivo (1)»
+A1ACC[9].2	ESCRIBIR	___ (Моя сестра) зовут Наташа.	Мою сестру	Моя сестра  ✗  Моей сестры  ✗  Моей сестре	Fem.: моя → мою + сестра → сестру.	A1ACC[9] «Ej 10 · Posesivo + sustantivo (1)»
+A1ACC[9].3	ESCRIBIR	Вы читали ___ (мои книги)?	мои книги	моих книг  ✗  моим книгам  ✗  моих книгах	Plural inanimado: Ac = Nom.	A1ACC[9] «Ej 10 · Posesivo + sustantivo (1)»
+A1ACC[9].4	ESCRIBIR	Я жду ___ (мои студенты).	моих студентов	мои студенты  ✗  моим студентам  ✗  моих студентах	Plural animado: мои → моих + -ов.	A1ACC[9] «Ej 10 · Posesivo + sustantivo (1)»
+A1ACC[9].5	ESCRIBIR	___ (Мой сын) зовут Антон.	Моего сына	Мой сына  ✗  Моему сыну  ✗  Моём сыне	Masc. animado: мой → моего.	A1ACC[9] «Ej 10 · Posesivo + sustantivo (1)»
+A1ACC[9].6	ESCRIBIR	Я люблю слушать ___ (мой дедушка).	моего дедушку	мой дедушку  ✗  моему дедушке  ✗  моём дедушке	Masc. animado en -а: мой → моего + дедушку.	A1ACC[9] «Ej 10 · Posesivo + sustantivo (1)»
+A1ACC[9].7	ESCRIBIR	Вы ели ___ (моё блюдо)?	моё блюдо	моего блюда  ✗  моему блюду  ✗  моём блюде	Neutro: Ac = Nom.	A1ACC[9] «Ej 10 · Posesivo + sustantivo (1)»
+A1ACC[9].8	ESCRIBIR	Ты видела ___ (моя футболка)?	мою футболку	моя футболка  ✗  моей футболки  ✗  моей футболке	Fem.: моя → мою + -у.	A1ACC[9] «Ej 10 · Posesivo + sustantivo (1)»
+A1ACC[9].9	ESCRIBIR	___ (Мои друзья) зовут Иван и Саша.	Моих друзей	Мои друзья  ✗  Моим друзьям  ✗  Моих друзьях	Plural animado irregular: мои → моих + друзей.	A1ACC[9] «Ej 10 · Posesivo + sustantivo (1)»
+A1ACC[10].0	ESCRIBIR	Как зовут ___ (твой друг)?	твоего друга	твой друга  ✗  твоему другу  ✗  твоём друге	Masc. animado: твой → твоего.	A1ACC[10] «Ej 11 · Posesivo + sustantivo (2)»
+A1ACC[10].1	ESCRIBIR	Я читал ___ (твоё письмо).	твоё письмо	твоего письма  ✗  твоему письму  ✗  твоём письме	Neutro: Ac = Nom.	A1ACC[10] «Ej 11 · Posesivo + sustantivo (2)»
+A1ACC[10].2	ESCRIBIR	Он знает ___ (твои подруги).	твоих подруг	твои подруги  ✗  твоим подругам  ✗  твоих подругах	Plural animado fem.: твои → твоих + подруг.	A1ACC[10] «Ej 11 · Posesivo + sustantivo (2)»
+A1ACC[10].3	ESCRIBIR	Она рисует ___ (твоя собака).	твою собаку	твоя собака  ✗  твоей собаки  ✗  твоей собаке	Fem.: твоя → твою + -у.	A1ACC[10] «Ej 11 · Posesivo + sustantivo (2)»
+A1ACC[10].4	ESCRIBIR	Как зовут ___ (твои родители)?	твоих родителей	твои родители  ✗  твоим родителям  ✗  твоих родителях	Plural animado: твои → твоих.	A1ACC[10] «Ej 11 · Posesivo + sustantivo (2)»
+A1ACC[10].5	ESCRIBIR	Я люблю ___ (твоя улыбка).	твою улыбку	твоя улыбка  ✗  твоей улыбки  ✗  твоей улыбке	Fem.: -ая → -ую.	A1ACC[10] «Ej 11 · Posesivo + sustantivo (2)»
+A1ACC[10].6	ESCRIBIR	В театре мы видели ___ (твой дядя).	твоего дядю	твой дядю  ✗  твоему дяде  ✗  твоём дяде	Masc. animado en -я: твой → твоего + дядю.	A1ACC[10] «Ej 11 · Posesivo + sustantivo (2)»
+A1ACC[10].7	ESCRIBIR	Я спрашиваю ___ (твои студентки).	твоих студенток	твои студентки  ✗  твоим студенткам  ✗  твоих студентках	Fem. plural animado: твои → твоих + -ок.	A1ACC[10] «Ej 11 · Posesivo + sustantivo (2)»
+A1ACC[10].8	ESCRIBIR	Мы покупаем ___ (твой дом).	твой дом	твоего дома  ✗  твоему дому  ✗  твоём доме	Masc. inanimado: Ac = Nom.	A1ACC[10] «Ej 11 · Posesivo + sustantivo (2)»
+A1ACC[10].9	ESCRIBIR	Они ждут ___ (твой преподаватель).	твоего преподавателя	твой преподавателя  ✗  твоему преподавателю  ✗  твоём преподавателе	Masc. animado -ь: твой → твоего + -я.	A1ACC[10] «Ej 11 · Posesivo + sustantivo (2)»
+A1ACC[11].0	ESCRIBIR	Вы идёте на ___ (наш концерт)?	наш концерт	нашего концерта  ✗  нашему концерту  ✗  нашем концерте	Masc. inanimado: Ac = Nom.	A1ACC[11] «Ej 12 · Posesivo + sustantivo (3)»
+A1ACC[11].1	ESCRIBIR	___ (Наш директор) зовут Иван Иванович.	Нашего директора	Наш директора  ✗  Нашему директору  ✗  Нашем директоре	Masc. animado: наш → нашего + -а.	A1ACC[11] «Ej 12 · Posesivo + sustantivo (3)»
+A1ACC[11].2	ESCRIBIR	Мы любим ___ (наша страна).	нашу страну	наша страна  ✗  нашей страны  ✗  нашей стране	Fem.: наша → нашу + -у.	A1ACC[11] «Ej 12 · Posesivo + sustantivo (3)»
+A1ACC[11].3	ESCRIBIR	Ты ешь ___ (наши овощи).	наши овощи	наших овощей  ✗  нашим овощам  ✗  наших овощах	Plural inanimado: Ac = Nom.	A1ACC[11] «Ej 12 · Posesivo + sustantivo (3)»
+A1ACC[11].4	ESCRIBIR	Как зовут ___ (наш повар)?	нашего повара	Наш повара  ✗  Нашему повару  ✗  Нашем поваре	Masc. animado: наш → нашего + -а.	A1ACC[11] «Ej 12 · Posesivo + sustantivo (3)»
+A1ACC[11].5	ESCRIBIR	Художник рисует ___ (наши сыновья).	наших сыновей	наши сыновья  ✗  нашим сыновьям  ✗  наших сыновьях	Plural animado irregular: наши → наших + сыновей.	A1ACC[11] «Ej 12 · Posesivo + sustantivo (3)»
+A1ACC[11].6	ESCRIBIR	Я жду ___ (наш официант).	нашего официанта	наш официанта  ✗  нашему официанту  ✗  нашем официанте	Masc. animado: наш → нашего + -а.	A1ACC[11] «Ej 12 · Posesivo + sustantivo (3)»
+A1ACC[11].7	ESCRIBIR	Она покупает ___ (наша обувь).	нашу обувь	наша обувь  ✗  нашей обуви	Fem. en -ь: наша → нашу + обувь (no cambia).	A1ACC[11] «Ej 12 · Posesivo + sustantivo (3)»
+A1ACC[11].8	ESCRIBIR	Учитель учит ___ (наши дети).	наших детей	наши дети  ✗  нашим детям  ✗  наших детях	Plural animado irregular: наши → наших + детей.	A1ACC[11] «Ej 12 · Posesivo + sustantivo (3)»
+A1ACC[11].9	ESCRIBIR	Ты хочешь играть в ___ (наша игра)?	нашу игру	наша игра  ✗  нашей игры  ✗  нашей игре	Fem.: наша → нашу + -у.	A1ACC[11] «Ej 12 · Posesivo + sustantivo (3)»
+A1ACC[12].0	ESCRIBIR	Как зовут ___ (ваш юрист)?	вашего юриста	ваш юриста  ✗  вашему юристу  ✗  вашем юристе	Masc. animado: ваш → вашего + -а.	A1ACC[12] «Ej 13 · Posesivo + sustantivo (4)»
+A1ACC[12].1	ESCRIBIR	Мы всегда покупаем ___ (ваши продукты).	ваши продукты	ваших продуктов  ✗  вашим продуктам  ✗  ваших продуктах	Plural inanimado: Ac = Nom.	A1ACC[12] «Ej 13 · Posesivo + sustantivo (4)»
+A1ACC[12].2	ESCRIBIR	Вы хорошо знаете ___ (ваша история)?	вашу историю	ваша история  ✗  вашей истории	Fem. -ия: ваша → вашу + -ию.	A1ACC[12] «Ej 13 · Posesivo + sustantivo (4)»
+A1ACC[12].3	ESCRIBIR	___ (Ваш сосед) зовут Николай?	Вашего соседа	Ваш соседа  ✗  Вашему соседу  ✗  Вашем соседе	Masc. animado: ваш → вашего + -а.	A1ACC[12] «Ej 13 · Posesivo + sustantivo (4)»
+A1ACC[12].4	ESCRIBIR	Я иду на ___ (ваш спектакль).	ваш спектакль	вашего спектакля  ✗  вашему спектаклю  ✗  вашем спектакле	Masc. inanimado -ь: Ac = Nom.	A1ACC[12] «Ej 13 · Posesivo + sustantivo (4)»
+A1ACC[12].5	ESCRIBIR	Он не любит ___ (ваши дочери).	ваших дочерей	ваши дочери  ✗  вашим дочерям  ✗  ваших дочерях	Plural animado irregular: ваши → ваших + дочерей.	A1ACC[12] «Ej 13 · Posesivo + sustantivo (4)»
+A1ACC[12].6	ESCRIBIR	В субботу я видела ___ (ваш врач).	вашего врача	ваш врача  ✗  вашему врачу  ✗  вашем враче	Masc. animado -ч: ваш → вашего + врача (acentuado).	A1ACC[12] «Ej 13 · Posesivo + sustantivo (4)»
+A1ACC[12].7	ESCRIBIR	Где вы покупаете ___ (ваша одежда)?	вашу одежду	ваша одежда  ✗  вашей одежды  ✗  вашей одежде	Fem.: ваша → вашу + -у.	A1ACC[12] «Ej 13 · Posesivo + sustantivo (4)»
+A1ACC[12].8	ESCRIBIR	Мы слушаем ___ (ваш переводчик).	вашего переводчика	ваш переводчика  ✗  вашему переводчику  ✗  вашем переводчике	Masc. animado: ваш → вашего + -а.	A1ACC[12] «Ej 13 · Posesivo + sustantivo (4)»
+A1ACC[12].9	ESCRIBIR	Я люблю ___ (ваше пиво).	ваше пиво	вашего пива  ✗  вашему пиву  ✗  вашем пиве	Neutro: Ac = Nom.	A1ACC[12] «Ej 13 · Posesivo + sustantivo (4)»

@@ -1,0 +1,19 @@
+ru: 0 error(es), 0 aviso(s)
+ru: 4 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+   1886 | "de" = gen. sin prep. ые→ых + +ов.
+      antes: "de" = Р. п. без предлога. ые→ых + +ов.
+      ahora: Р. п. без предлога. ые→ых + +ов.
+      motivo: original con palabra española ("de"): definición breve en ruso
+   1900 | "de" = gen. sin prep. ые→ых + писателей.
+      antes: "de" = Р. п. без предлога. ые→ых + писателей.
+      ahora: Р. п. без предлога. ые→ых + писателей.
+      motivo: original con palabra española ("de"): definición breve en ruso
+   1959 | Gen. (posesión "de"). ый→ого + я.
+      antes: Р. п. (принадлежность "de"). ый→ого + я.
+      ahora: Р. п. (принадлежность). ый→ого + я.
+      motivo: original con palabra española ("de"): definición breve en ruso
+   1976 | Gen. (posesión "de"). ое→ого + а.
+      antes: Р. п. (принадлежность "de"). ое→ого + а.
+      ahora: Р. п. (принадлежность). ое→ого + а.
+      motivo: original con palabra española ("de"): definición breve en ruso
+Guardado en build\i18n\overrides\ru.tsv (44 correcciones para ru)

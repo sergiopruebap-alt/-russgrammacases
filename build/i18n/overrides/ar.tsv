@@ -1,0 +1,34 @@
+0163	وسائل النقل والآلات الموسيقية والملابس	Glosario: transporte = وسيلة النقل; el mismo bloque usa وسائل النقل en 0019 y 0090 (المواصلات es sinónimo pero rompe la consistencia)
+0165	ضمير الملكية + الاسم	Glosario: "Posesivo + sustantivo" = ضمير الملكية + الاسم, forma usada en 0038-0042, 0085 y 0107 (aquí "ملكية + اسم")
+0172	المفعول به غير المباشر (Кому?)	Glosario: "Objeto indirecto" = المفعول به غير المباشر, como en 0044 y 0330 (aquí falta به)
+0195	مراجعة: ضمير الملكية + الاسم	Glosario: "Posesivo + sustantivo" = ضمير الملكية + الاسم, como en 0085 (aquí "ملكية + اسم")
+0197	الوظائف: الموضوع ووسائل النقل والملابس والأشهر	Glosario: transporte = وسيلة النقل, coherente con 0090 que traduce la misma lista de funciones (المواصلات)
+0202	المفعول به المباشر وحروف الجر	Glosario: "Objeto directo" = المفعول به المباشر, como en 0029 y 0166 (aquí solo "المفعول به")
+0204	المفعول به غير المباشر والحالات وк/по	Glosario: "Objeto indirecto" = المفعول به غير المباشر, como en 0044 (aquí falta به)
+0215	مراجعة مختلطة 1	coherencia: cifras occidentales, como el resto de la interfaz
+0216	مراجعة مختلطة 2	coherencia: cifras occidentales, como el resto de la interfaz
+0217	مراجعة مختلطة 3	coherencia: cifras occidentales, como el resto de la interfaz
+0218	مراجعة مختلطة 4	coherencia: cifras occidentales, como el resto de la interfaz
+0628	-а → -е (Москве: التشديد على المقطع الأخير).	original corregido: el acento no se desplaza (sigue en la última sílaba)
+0649	⚠️ حرف г يبقى دون تغيير: друге.	original corregido: no hay alternancia г→з en друге
+0650	⚠️ -а → -е، حرف г يبقى دون تغيير: книге.	original corregido: no hay alternancia г→з en книге
+0667	⚠️ تشديد ثابت: по́езде (وليس поезде́).	original corregido: se habían perdido las marcas de acento
+0680	-я → -ях، التشديد في الجذر.	original corregido: деревнях lleva el acento en la raíz
+0752	مؤنث → -е (сумке).	original corregido: nota falsa eliminada
+0772	مذكر حيّ: حرف ساكن+а. ⚠️ حرف г يبقى دون تغيير: друга.	original corregido: no hay alternancia en друга
+0787	⚠️ во + مجموعة حروف ساكنة. المفعولي = الاسمي.	original corregido: во va ante grupo de consonantes, no ante vocal
+0825	مؤنث حيّ: احذف -а → أدخل -о- (أو -е- بعد ш/ж/ч/щ).	original corregido: vocal de apoyo -е- tras ш/ж/ч/щ (девочек)
+0902	مذكر: حرف ساكن+у. ⚠️ حرف г يبقى دون تغيير: другу.	original corregido: no hay alternancia en другу
+0925	مؤنث -я → -ям، التشديد في الجذر.	original corregido: деревням lleva el acento en la raíz
+1213	الغياب (الزمن) → Чего?	auditoría: el ítem pasó a «У дяди нет времени» (con «сыновей» la pregunta correcta era «Кого?»)
+1453	الأداة: на + الجاري. جمع ие→их + ах.	«Instrumento» = instrumento musical, no caso instrumental; la propia nota dice «на + preposicional»
+1461	مؤنث -а → -е. الأداة.	«Instrumento» = instrumento musical, no caso instrumental (la forma скрипке es preposicional)
+1479	بعد "про": она → её → неё.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1482	بعد "за": он → его → него.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1485	بعد "на" (الحركة): она → её → неё.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1486	بعد "в": она → её → неё.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1490	بعد "на": он → его → него.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1491	بعد "про": он → его → него.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1508	مؤنث ينتهي بـ -я → -ей: тётей (مثل ь → -ей).	original corregido: тётя → тётей (no existe «тёть» ni la regla «я → ь»)
+1909	بعد 3 → الإضافي المفرد: ые→их + утки.	auditoría: la respuesta correcta tras «три» era «белых утки»
+1997	العدد 3 → الصفة في الإضافي الجمع + الاسم في الإضافي المفرد: ые→их + сестры.	original corregido: tras 3 el sustantivo va en genitivo singular (сестры, sin ё)

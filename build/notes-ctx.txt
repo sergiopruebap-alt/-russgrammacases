@@ -1,0 +1,112 @@
+294 | "животное" (animal) — ¿animado o inanimado gramaticalmente?
+      EN: "животное" (animal) — animate or grammatically inanimate?
+      RU: "животное" (животное) — одушевл. или неодушевл. грамматически?
+      AR: null
+321 | Моего друга зовут Иван — "a mi amigo le llaman Iván".
+      EN: Моего друга зовут Иван — "my friend is called Ivan".
+      RU: Моего друга зовут Иван — "моего друга зовут Иван".
+      AR: null
+327 | за + acus = "por / a cambio de". за + instr = "detrás de".
+      EN: за + acc = "for / in exchange for". за + instr = "behind".
+      RU: за + В. п. = "за / в обмен на". за + Т. п. = "позади".
+      AR: null
+329 | за + instrumental = posición detrás de algo (estático).
+      EN: за + instrumental = position behind something (static).
+      RU: за + Т. п. = позиция позади чего-то (статично).
+      AR: null
+478 | ⚠️ Significa "animal" pero gramaticalmente es INANIMADO.
+      EN: ⚠️ It means "animal" but is grammatically INANIMATE.
+      RU: ⚠️ Означает "животное", но грамматически НЕОДУШЕВЛ.
+      AR: null
+479 | Insecto real (mosca) → animado.
+      EN: Real insect (fly) → animate.
+      RU: Реальное насекомое (муха) → одушевл.
+      AR: null
+483 | ⚠️ Significa "insecto" pero gramaticalmente es INANIMADO.
+      EN: ⚠️ It means "insect" but is grammatically INANIMATE.
+      RU: ⚠️ Означает "насекомое", но грамматически НЕОДУШЕВЛ.
+      AR: null
+484 | Insecto real (escarabajo) → animado.
+      EN: Real insect (beetle) → animate.
+      RU: Реальное насекомое (жук) → одушевл.
+      AR: null
+628 | -а → -е con acento desplazado.
+      EN: -а → -е with shifted stress.
+      RU: -а → -е с переходом ударения.
+      AR: -а → -е مع انتقال التشديد.
+649 | ⚠️ г→з en la raíz: друге.
+      EN: ⚠️ г→з in the root: друге.
+      RU: ⚠️ г→з в корне: друге.
+      AR: ⚠️ г→з في الجذر: друге.
+650 | ⚠️ г→з: книге.
+      EN: ⚠️ г→з: книге.
+      RU: ⚠️ г→з: книге.
+      AR: ⚠️ г→з: книге.
+667 | ⚠️ Acento fijo: поезде (no поезде).
+      EN: ⚠️ Fixed stress: поезде (not поезде).
+      RU: ⚠️ Фиксированное ударение: поезде (не поезде).
+      AR: ⚠️ تشديد ثابت: поезде (لا поезде).
+680 | -я → -ях, acento al final.
+      EN: -я → -ях, final stress.
+      RU: -я → -ях, ударение на конце.
+      AR: -я → -ях، تشديد على آخر الكلمة.
+752 | Femenino → -е (сумке, г→з).
+      EN: Feminine → -е (сумке, г→з).
+      RU: Женский род → -е (сумке, г→з).
+      AR: مؤنث → -е (сумке، г→з).
+772 | Masc. animado: cons.+а. ⚠️ г→з en la raíz.
+      EN: Masc. animate: cons.+а. ⚠️ г→з in the root.
+      RU: М.р. одушевл.: согл.+а. ⚠️ г→з в корне.
+      AR: مذكر حيّ: حرف ساكن+а. ⚠️ г→з في الجذر.
+787 | ⚠️ во + vocal. Ac = Nom.
+      EN: ⚠️ во + vowel. Acc = Nom.
+      RU: ⚠️ во + гласная. В. п. = И. п.
+      AR: ⚠️ во + حرف متحرك. المفعولي = الاسمي.
+825 | Fem. animado: quita -а → inserta -о-.
+      EN: Fem. animate: drop -а → insert -о-.
+      RU: Ж.р. одушевл.: уберите -а → вставьте -о-.
+      AR: مؤنث حيّ: احذف -а → أدخل -о-.
+844 | Fem. animado plural: inserta -о-.
+      EN: Fem. animate plural: insert -о-.
+      RU: Ж.р. одушевл. мн. ч.: вставьте -о-.
+      AR: مؤنث حيّ جمع: أدخل -о-.
+902 | Masc.: cons.+у. ⚠️ г→з en la raíz.
+      EN: Masc.: cons.+у. ⚠️ г→з in the root.
+      RU: М.р.: согл.+у. ⚠️ г→з в корне.
+      AR: مذكر: حرف ساكن+у. ⚠️ г→з في الجذر.
+925 | Fem. -я → -ям, acento final.
+      EN: Fem. -я → -ям, final stress.
+      RU: Ж.р. -я → -ям, ударение на конце.
+      AR: مؤنث -я → -ям، تشديد على آخر الكلمة.
+1479 | "про" + prep.: она → её → неё.
+      EN: "про" + prep.: она → её → неё.
+      RU: "про" + П. п.: она → её → неё.
+      AR: "про" + الجاري: она → её → неё.
+1482 | "за" + prep.: он → его → него.
+      EN: "за" + prep.: он → его → него.
+      RU: "за" + П. п.: он → его → него.
+      AR: "за" + الجاري: он → его → него.
+1485 | "на" + prep. (movimiento): она → её → неё.
+      EN: "на" + prep. (movement): она → её → неё.
+      RU: "на" + П. п. (движение): она → её → неё.
+      AR: "на" + الجاري (الحركة): она → её → неё.
+1486 | "в" + prep.: она → её → неё.
+      EN: "в" + prep.: она → её → неё.
+      RU: "в" + П. п.: она → её → неё.
+      AR: "в" + الجاري: она → её → неё.
+1490 | "на" + prep.: он → его → него.
+      EN: "на" + prep.: он → его → него.
+      RU: "на" + П. п.: он → его → него.
+      AR: "на" + الجاري: он → его → него.
+1491 | "про" + prep.: он → его → него.
+      EN: "про" + prep.: он → его → него.
+      RU: "про" + П. п.: он → его → него.
+      AR: "про" + الجاري: он → его → него.
+1765 | Instr. (instrumento). Masc. -ж: ый→ым + ножом.
+      EN: Instr. (instrument). Masc. -ж: ый→ым + ножом.
+      RU: null
+      AR: null
+1997 | Acus. plural inanimado... ⚠️ NO: animado pero irregular. Tras 3 → gen. sing: ые→их + сёстры.
+      EN: Acc. plural inanimate... ⚠️ NO: animate but irregular. After 3 → gen. sg: ые→их + сёстры.
+      RU: null
+      AR: null

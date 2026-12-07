@@ -1,0 +1,5 @@
+  let nx,ses='';
+  if(up>=0){ const l=A[up],p=planLes(v,up),nr=p.rev.length+p.pr.length,nf=p.pr.concat(p.rev).filter(o=>S.mem[o.id].x).length,nn=p.nw.length,nxx=dueIn(v,up).nx;
+    if(!nr&&!nn) ses=nxx<=BRK?'<button class="btn" onclick="startBreak(Date.now()+'+nxx+',\'les\','+up+')">\ud83c\udf45 '+U('brkT')+' \u00b7 '+mmss(nxx)+'</button>':U('noneDue',fmt(nxx));
+    else ses=U('ses')+(nr?' \u00b7 '+U('sesRev')+': '+nr+(p.pend>nr?' '+U('sesOf')+' '+p.pend:'')+(nf?' ('+nf+' '+U('sesFail')+')':''):'')+(nn?' \u00b7 '+U('sesNew')+': '+nn:'');
+    nx='<div class="kick">'+U(fresh?'startHere':'nextUp')+'</div><h2>'+T(tr(l.title))+'</h2><p>'+T(tn(l.cid)+' \u00b7 '+where(v,l))+'</p><div class="sess">'+ses+'</div><div class="btns"><button class="btn pri big" onclick="openLes('+up+')">\u25b6 '+U('cont')+'</button></div>'; }

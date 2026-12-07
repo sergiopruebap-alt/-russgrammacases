@@ -1,0 +1,150 @@
+0731	EXPLICACIÓN tras responder	твои → ___  →  твоих	Plural → твоих.	Мн. ч. → твоих.
+0732	EXPLICACIÓN tras responder	ваше → ___  →  вашем	Neutro → вашем.	Средний род → вашем.
+0733	EXPLICACIÓN tras responder	мои → ___  →  моих	Plural → моих.	Мн. ч. → моих.
+0734	EXPLICACIÓN tras responder	они → ___  →  них	Tras preposición → них.	После предлога → них.
+0735	EXPLICACIÓN tras responder	твоя → ___  →  твоей	Femenino → твоей.	Женский род → твоей.
+0736	EXPLICACIÓN tras responder	вы → ___  →  вас	Preposicional de вы.	Предложный от вы.
+0737	EXPLICACIÓN tras responder	твоё → ___  →  твоём	Neutro → твоём.	Средний род → твоём.
+0738	EXPLICACIÓN tras responder	она → ___  →  ней	Tras preposición → ней.	После предлога → ней.
+0739	EXPLICACIÓN tras responder	В ___ (мой город) есть театр.  →  моём городе	город masculino singular → моём + -е.	город мужской род ед. ч. → моём + -е.
+0740	EXPLICACIÓN tras responder	Он живёт в ___ (твой дом)?  →  твоём доме	дом masculino → твоём + -е.	дом мужской род → твоём + -е.
+0741	EXPLICACIÓN tras responder	Я думаю о ___ (наш преподаватель).  →  нашем преподавателе	Masculino → нашем + -е.	Мужской род → нашем + -е.
+0742	EXPLICACIÓN tras responder	Она читает об ___ (их президент).  →  их президенте	⚠️ их es invariable, NO lleva н- (solo los personales la llevan).	⚠️ их — неизменяемое слово, НЕ принимает н- (н- только у личных местоимений).
+0743	EXPLICACIÓN tras responder	Бабушка рассказывает о ___ (её внук).  →  её внуке  ‖  В ___ (её комната) спит собака.  →  её комнате	её invariable.	её — неизменяемое слово.
+0744	EXPLICACIÓN tras responder	Можно играть на ___ (твоё пианино)?  →  твоём пианино	⚠️ El posesivo SÍ declina; пианино NO.	⚠️ Притяжательное местоимение склоняется; пианино — нет.
+0745	EXPLICACIÓN tras responder	Журналист пишет о ___ (наш дедушка).  →  нашем дедушке	⚠️ дедушка es MASCULINO → нашем, aunque el sustantivo lleve -е.	⚠️ дедушка — МУЖСКОЙ РОД → нашем, хотя у существительного -е.
+0746	EXPLICACIÓN tras responder	В ___ (ваш театр) был интересный спектакль.  →  вашем театре	театр masculino → вашем.	театр мужской род → вашем.
+0747	EXPLICACIÓN tras responder	Он едет на ___ (мой велосипед).  →  моём велосипеде	Transporte → preposicional, no instrumental.	Транспорт → предложный, не творительный.
+0748	EXPLICACIÓN tras responder	В ___ (наша страна) есть большие города.  →  нашей стране	страна femenino → нашей + -е.	страна женский род → нашей + -е.
+0749	EXPLICACIÓN tras responder	Я часто думаю о ___ (моя подруга).  →  моей подруге	Femenino → моей + -е.	Женский род → моей + -е.
+0750	EXPLICACIÓN tras responder	Мы едем на ___ (твоя машина).  →  твоей машине	Transporte femenino → preposicional.	Транспорт женского рода → предложный.
+0751	EXPLICACIÓN tras responder	Почему ты играешь на ___ (его скрипка)?  →  его скрипке	его invariable + скрипке.	его — неизменяемое слово + скрипке.
+0752	EXPLICACIÓN tras responder	Книга лежит в ___ (твоя сумка).  →  твоей сумке	Femenino → -е (сумке, г→з).	Женский род → -е (сумке, г→з).
+0753	EXPLICACIÓN tras responder	Я ничего не знаю об ___ (их мать).  →  их матери	⚠️ мать irregular → матери; их invariable.	⚠️ мать — неправильная форма → матери; их — неизменяемое слово.
+0754	EXPLICACIÓN tras responder	В ___ (ваша песня) есть трудные слова.  →  вашей песне	Femenino → вашей + -е.	Женский род → вашей + -е.
+0755	EXPLICACIÓN tras responder	Дедушка рассказывает о ___ (его деревня).  →  его деревне	его invariable + деревне.	его — неизменяемое слово + деревне.
+0756	EXPLICACIÓN tras responder	На ___ (наши уроки) студенты читают тексты.  →  наших уроках	Plural preposicional → наших + -ах.	Предложный мн. ч. → наших + -ах.
+0757	EXPLICACIÓN tras responder	Музыкант играет на ___ (мои инструменты).  →  моих инструментах	Plural → моих + -ах.	Мн. ч. → моих + -ах.
+0758	EXPLICACIÓN tras responder	В ___ (твои упражнения) есть ошибки.  →  твоих упражнениях	Plural → твоих + -ях.	Мн. ч. → твоих + -ях.
+0759	EXPLICACIÓN tras responder	Он не любит говорить о ___ (его проблемы).  →  его проблемах	его invariable + -ах.	его — неизменяемое слово + -ах.
+0760	EXPLICACIÓN tras responder	В ___ (наши квартиры) есть мебель.  →  наших квартирах  ‖  Эти люди работают в ___ (наши рестораны).  →  наших ресторанах	Plural → наших + -ах.	Мн. ч. → наших + -ах.
+0761	EXPLICACIÓN tras responder	Она спрашивает о ___ (её братья).  →  её братьях	⚠️ братья → братьях (irregular).	⚠️ братья → братьях (неправильная форма).
+0762	EXPLICACIÓN tras responder	В ___ (ваши компьютеры) есть вирус.  →  ваших компьютерах	Plural → ваших + -ах.	Мн. ч. → ваших + -ах.
+0763	EXPLICACIÓN tras responder	Я думаю об ___ (их слова).  →  их словах	их invariable (sin н-) + словах.	их — неизменяемое слово (без н-) + словах.
+0764	EXPLICACIÓN tras responder	Что ты знаешь о ___ (мои дети)?  →  моих детях	⚠️ дети → детях (irregular).	⚠️ дети → детях (неправильная форма).
+0765	EXPLICACIÓN tras responder	Отец читает ___ (газета).  →  газету	Femenino -а → -у. Objeto directo: Что?	Женский род -а → -у. Прямое дополнение: Что?
+0766	EXPLICACIÓN tras responder	Мы смотрим ___ (телевизор).  →  телевизор  ‖  Он смотрит ___ (фильм).  →  фильм	Masc. inanimado: Acusativo = Nominativo.	М.р. неодушевл.: Винительный = Именительный.
+0767	EXPLICACIÓN tras responder	Девушка слушает ___ (музыка).  →  музыку  ‖  Студенты читают ___ (книга).  →  книгу	Femenino -а → -у.	Женский род -а → -у.
+0768	EXPLICACIÓN tras responder	Я делаю ___ (упражнение).  →  упражнение	Neutro -ие: Acusativo = Nominativo.	Средний род -ие: Винительный = Именительный.
+0769	EXPLICACIÓN tras responder	Я покупаю ___ (молоко).  →  молоко	Neutro -о: Acusativo = Nominativo.	Средний род -о: Винительный = Именительный.
+0770	EXPLICACIÓN tras responder	Я люблю ___ (брат).  →  брата	Masc. animado: cons.+а (como genitivo).	М.р. одушевл.: согл.+а (как в родительном).
+0771	EXPLICACIÓN tras responder	Студенты слушают ___ (преподаватель).  →  преподавателя	Masc. animado: cons.+я.	М.р. одушевл.: согл.+я.
+0772	EXPLICACIÓN tras responder	Мы ждём ___ (друг).  →  друга	Masc. animado: cons.+а. ⚠️ г→з en la raíz.	М.р. одушевл.: согл.+а. ⚠️ г→з в корне.
+0773	EXPLICACIÓN tras responder	Он знает ___ (писатель).  →  писателя  ‖  Как зовут ___ (учитель)?  →  учителя	Masc. animado -ь → я.	М.р. одушевл. -ь → я.
+0774	EXPLICACIÓN tras responder	Она любит ___ (дедушка).  →  дедушку	Masc. en -а (como fem.): -у.	М.р. на -а (как Ж.р.): -у.
+0775	EXPLICACIÓN tras responder	Преподаватель спрашивает ___ (студент).  →  студента  ‖  Я знаю ___ (актёр).  →  актёра	Masc. animado: cons.+а.	М.р. одушевл.: согл.+а.
+0776	EXPLICACIÓN tras responder	Мы любим ___ (дядя).  →  дядю	Masc. animado -я → ю.	М.р. одушевл. -я → ю.
+0777	EXPLICACIÓN tras responder	Она ждёт ___ (муж).  →  мужа	Masc. animado: cons.+а. ⚠️ ж→ж.	М.р. одушевл.: согл.+а. ⚠️ ж→ж.
+0778	EXPLICACIÓN tras responder	Завтра я иду на ___ (выставка).  →  выставку	Movimiento (Куда?) + на → acusativo -у.	Движение (Куда?) + на → винительный -у.
+0779	EXPLICACIÓN tras responder	Когда ты идёшь на ___ (работа)?  →  работу  ‖  Инженер идёт на ___ (фабрика).  →  фабрику	Movimiento → acusativo -у.	Движение → винительный -у.
+0780	EXPLICACIÓN tras responder	Туристы идут в ___ (музей).  →  музей  ‖  В субботу мы идём в ___ (театр).  →  театр	Masc. inanimado: Ac = Nom.	М.р. неодушевл.: В. п. = И. п.
+0781	EXPLICACIÓN tras responder	Бизнесмен едет в ___ (Москва).  →  Москву	Femenino -а → -у, acento final.	Женский род -а → -у, ударение на конце.
+0782	EXPLICACIÓN tras responder	Когда вы едете в ___ (Россия)?  →  Россию	-ия → -ию (trampa: no -ие).	-ия → -ию (ловушка: не -ие).
+0783	EXPLICACIÓN tras responder	В выходные мы едем в ___ (деревня).  →  деревню	Femenino -я → -ю.	Женский род -я → -ю.
+0784	EXPLICACIÓN tras responder	Врач идёт в ___ (больница).  →  больницу	Femenino -а → -у. Tras ц → у (no ы).	Женский род -а → -у. После ц → у (не ы).
+0785	EXPLICACIÓN tras responder	Летом они едут на ___ (море).  →  море  ‖  Ребёнок не пьёт ___ (молоко).  →  молоко	Neutro: Ac = Nom.	Средний род: В. п. = И. п.
+0786	EXPLICACIÓN tras responder	Я встаю рано в ___ (пятница).  →  пятницу	Día de la semana → acusativo (Когда?). -а → -у.	День недели → винительный (Когда?). -а → -у.
+0787	EXPLICACIÓN tras responder	Врач не работает во ___ (вторник).  →  вторник	⚠️ во + vocal. Ac = Nom.	⚠️ во + гласная. В. п. = И. п.
+0788	EXPLICACIÓN tras responder	Мой брат любит играть в ___ (футбол).  →  футбол	Deporte (Во что?) → Ac = Nom.	Спорт (Во что?) → В. п. = И. п.
+0789	EXPLICACIÓN tras responder	Ты идёшь в театр в ___ (воскресенье)?  →  воскресенье  ‖  Он занимается спортом в ___ (воскресенье).  →  воскресенье	Neutro -е: Ac = Nom.	Средний род -е: В. п. = И. п.
+0790	EXPLICACIÓN tras responder	Я смотрю телевизор в ___ (выходные).  →  выходные	Solo plural (выходные) → Ac = Nom.	Только мн. ч. (выходные) → В. п. = И. п.
+0791	EXPLICACIÓN tras responder	Она читает газету в ___ (суббота).  →  субботу  ‖  Где вы были в ___ (среда)?  →  среду	Día → acusativo -у.	День → винительный -у.
+0792	EXPLICACIÓN tras responder	Наш отец хорошо играет в ___ (шахматы).  →  шахматы	Solo plural → Ac = Nom.	Только мн. ч. → В. п. = И. п.
+0793	EXPLICACIÓN tras responder	Мама идёт в магазин. (hacia dónde)  →  Куда идёт мама?  ‖  Вечером люди идут домой.  →  Куда?	Movimiento → Куда?	Движение → Куда?
+0794	EXPLICACIÓN tras responder	Мальчики играют в футбол. (a qué juego)  →  Во что играют мальчики?	Deportes/juegos → Во что?	Спорт/игры → Во что?
+0795	EXPLICACIÓN tras responder	Она не ест фрукты. (qué cosa)  →  Что она не ест?  ‖  Вчера я смотрел фильм. (qué cosa)  →  Что ты смотрел вчера?	Objeto directo inanimado → Что?	Прямое дополнение неодушевл. → Что?
+0796	EXPLICACIÓN tras responder	Я гуляю в парке в субботу. (cuándo)  →  Когда ты гуляешь в парке?  ‖  В пятницу он был в Москве. (cuándo)  →  Когда он был в Москве?	Día → Когда?	День → Когда?
+0797	EXPLICACIÓN tras responder	Она любит брата. (a quién)  →  Кого она любит?  ‖  Вчера я видел бабушку в магазине.  →  Кого?	Objeto directo animado → Кого?	Прямое дополнение одушевл. → Кого?
+0798	EXPLICACIÓN tras responder	Дедушку зовут Иван. (cómo se llama)  →  Как зовут дедушку?	Nombre → Как зовут?	Имя → Как зовут?
+0799	EXPLICACIÓN tras responder	Я люблю ___ (ты)!  →  тебя	Pronombre personal: ты → тебя (como genitivo).	Личное местоимение: ты → тебя (как в родительном).
+0800	EXPLICACIÓN tras responder	Вы помните ___ (мы)?  →  нас  ‖  Преподаватель спрашивает ___ (мы).  →  нас	Pronombre personal: мы → нас.	Личное местоимение: мы → нас.
+0801	EXPLICACIÓN tras responder	Как ___ (он) зовут?  →  его  ‖  Он плохо говорит по-русски. Я не понимаю ___ (он).  →  его	Pronombre personal: он → его.	Личное местоимение: он → его.
+0802	EXPLICACIÓN tras responder	Извините, я не знаю ___ (вы).  →  вас	Pronombre personal: вы → вас.	Личное местоимение: вы → вас.
+0803	EXPLICACIÓN tras responder	Это мои дети. Я люблю ___ (они).  →  их	Pronombre personal: они → их.	Личное местоимение: они → их.
+0804	EXPLICACIÓN tras responder	Ты понимаешь ___ (я)?  →  меня	Pronombre personal: я → меня.	Личное местоимение: я → меня.
+0805	EXPLICACIÓN tras responder	Я не знаю, как ___ (она) зовут.  →  её	Pronombre personal: она → её.	Личное местоимение: она → её.
+0806	EXPLICACIÓN tras responder	Вчера я видела ___ (ты) в парке.  →  тебя	Pronombre personal: ты → тебя.	Личное местоимение: ты → тебя.
+0807	EXPLICACIÓN tras responder	Мы любим читать ___ (журналы).  →  журналы  ‖  Они любят пить ___ (соки).  →  соки	Masc. inanimado plural: Ac = Nom.	М.р. неодушевл. мн. ч.: В. п. = И. п.
+0808	EXPLICACIÓN tras responder	Директор ждёт ___ (инженеры).  →  инженеров  ‖  Мы ищем ___ (переводчики).  →  переводчиков	Masc. animado plural: +ов.	М.р. одушевл. мн. ч.: +ов.
+0809	EXPLICACIÓN tras responder	Девочка любит ___ (собаки).  →  собак  ‖  Ветеринар лечит ___ (собаки).  →  собак	Fem. animado plural: quita -а.	Ж.р. одушевл. мн. ч.: уберите -а.
+0810	EXPLICACIÓN tras responder	Студент учит ___ (слова).  →  слова	Neutro inanimado plural: Ac = Nom.	Средний род неодушевл. мн. ч.: В. п. = И. п.
+0811	EXPLICACIÓN tras responder	Ребёнок не ест ___ (овощи).  →  овощи	Masc. inanimado plural en -и: Ac = Nom.	М.р. неодушевл. мн. ч. на -и: В. п. = И. п.
+0812	EXPLICACIÓN tras responder	Вчера я видела ___ (подруги).  →  подруг	Fem. animado plural: quita -а (nada que insertar).	Ж.р. одушевл. мн. ч.: уберите -а (вставлять нечего).
+0813	EXPLICACIÓN tras responder	кошка → Я вижу ___  →  кошек	Fem. animado: quita -а → queda grupo consonántico → inserta -е- tras ш.	Ж.р. одушевл.: уберите -а → остаётся группа согласных → вставьте -е- после ш.
+0814	EXPLICACIÓN tras responder	мать → Я вижу ___  →  матерей	Irregular: мать → матери → матерей.	Неправильная форма: мать → матери → матерей.
+0815	EXPLICACIÓN tras responder	брат → Я вижу ___  →  братьев	Irregular: брат → братья → братьев.	Неправильная форма: брат → братья → братьев.
+0816	EXPLICACIÓN tras responder	дедушка → Я вижу ___  →  дедушек	Fem.-like animado: quita -а → inserta -е-.	Одушевл. как Ж.р.: уберите -а → вставьте -е-.
+0817	EXPLICACIÓN tras responder	мальчик → Я вижу ___  →  мальчиков	Masc. animado regular: +ов.	М.р. одушевл. правильная форма: +ов.
+0818	EXPLICACIÓN tras responder	дочь → Я вижу ___  →  дочерей	Irregular: дочь → дочери → дочерей.	Неправильная форма: дочь → дочери → дочерей.
+0819	EXPLICACIÓN tras responder	врач → Я вижу ___  →  врачей	Masc. en -ч: plural -ей (no -ов).	М.р. на -ч: мн. ч. -ей (не -ов).
+0820	EXPLICACIÓN tras responder	студентка → Я вижу ___  →  студенток	Fem. animado: quita -а → inserta -о- (no hay ш/ж/ч/щ).	Ж.р. одушевл.: уберите -а → вставьте -о- (нет ш/ж/ч/щ).
+0821	EXPLICACIÓN tras responder	бабушка → Я вижу ___  →  бабушек  ‖  девушка → Я вижу ___  →  девушек	Fem. animado: quita -а → inserta -е- tras ш.	Ж.р. одушевл.: уберите -а → вставьте -е- после ш.
+0822	EXPLICACIÓN tras responder	сын → Я вижу ___  →  сыновей	Irregular: сын → сыновья → сыновей.	Неправильная форма: сын → сыновья → сыновей.
+0823	EXPLICACIÓN tras responder	друг → Я вижу ___  →  друзей	Irregular: друг → друзья → друзей.	Неправильная форма: друг → друзья → друзей.
+0824	EXPLICACIÓN tras responder	ребёнок → Я вижу ___  →  детей	Irregular: ребёнок → дети → детей.	Неправильная форма: ребёнок → дети → детей.
+0825	EXPLICACIÓN tras responder	официантка → Я вижу ___  →  официанток  ‖  девочка → Я вижу ___  →  девочек	Fem. animado: quita -а → inserta -о-.	Ж.р. одушевл.: уберите -а → вставьте -о-.
+0826	EXPLICACIÓN tras responder	человек → Я вижу ___  →  людей	Irregular: человек → люди → людей.	Неправильная форма: человек → люди → людей.
+0827	EXPLICACIÓN tras responder	учитель → Я вижу ___  →  учителей  ‖  писатель → Я вижу ___  →  писателей	Masc. animado -ь → -ей.	М.р. одушевл. -ь → -ей.
+0828	EXPLICACIÓN tras responder	внучка → Я вижу ___  →  внучек	Fem. animado: quita -а → inserta -е- tras ч.	Ж.р. одушевл.: уберите -а → вставьте -е- после ч.
+0829	EXPLICACIÓN tras responder	Вчера я видел ___ (журналист).  →  журналиста	Masc. animado singular: +а.	М.р. одушевл. ед. ч.: +а.
+0830	EXPLICACIÓN tras responder	Мы знаем ___ (писатели).  →  писателей	Masc. animado plural -ь → -ей.	М.р. одушевл. мн. ч. -ь → -ей.
+0831	EXPLICACIÓN tras responder	Моя сестра очень любит ___ (кошки).  →  кошек  ‖  Он приглашает ___ (девушки) в кино.  →  девушек	Fem. animado plural: inserta -е- tras ш.	Ж.р. одушевл. мн. ч.: вставьте -е- после ш.
+0832	EXPLICACIÓN tras responder	Завтра они идут в ___ (школа).  →  школу  ‖  В выходные они едут на ___ (родина).  →  родину	Movimiento → -у.	Движение → -у.
+0833	EXPLICACIÓN tras responder	Она часто носит ___ (джинсы).  →  джинсы	Solo plural (inanimado): Ac = Nom.	Только мн. ч. (неодушевл.): В. п. = И. п.
+0834	EXPLICACIÓN tras responder	Дети слушают ___ (учитель).  →  учителя	Masc. animado singular -ь → -я.	М.р. одушевл. ед. ч. -ь → -я.
+0835	EXPLICACIÓN tras responder	Внуки спрашивают ___ (дедушки) о войне.  →  дедушек	Masc. animado en -а: plural como fem. → inserta -е-.	М.р. одушевл. на -а: мн. ч. как Ж.р. → вставьте -е-.
+0836	EXPLICACIÓN tras responder	Студент читает ___ (история).  →  историю	Fem. -ия → -ию.	Ж.р. -ия → -ию.
+0837	EXPLICACIÓN tras responder	Твой брат играет в ___ (баскетбол)?  →  баскетбол  ‖  Наш друг играет в ___ (теннис).  →  теннис	Deporte (m inanim): Ac = Nom.	Спорт (м.р. неодушевл.): В. п. = И. п.
+0838	EXPLICACIÓN tras responder	Он делает домашнее задание в ___ (пятница).  →  пятницу  ‖  В ___ (среда) магазин не работает.  →  среду	Día → -у.	День → -у.
+0839	EXPLICACIÓN tras responder	Туристы спрашивают ___ (гид) о музее.  →  гида  ‖  Родители любят ___ (сын).  →  сына	Masc. animado: +а.	М.р. одушевл.: +а.
+0840	EXPLICACIÓN tras responder	Я часто встречаю ___ (друзья).  →  друзей	Irregular: друзья → друзей.	Неправильная форма: друзья → друзей.
+0841	EXPLICACIÓN tras responder	Ты любишь ___ (картошка).  →  картошку  ‖  Девушка покупает ___ (юбка).  →  юбку	Fem. -а → -у.	Ж.р. -а → -у.
+0842	EXPLICACIÓN tras responder	Я жду ___ (братья).  →  братьев  ‖  Сколько ___ (братья) у него есть?  →  братьев	Irregular: братья → братьев.	Неправильная форма: братья → братьев.
+0843	EXPLICACIÓN tras responder	Мы приглашаем ___ (врачи) на конференцию.  →  врачей	Masc. en -ч: plural -ей.	М.р. на -ч: мн. ч. -ей.
+0844	EXPLICACIÓN tras responder	Мальчики ждут ___ (девочки) в парке.  →  девочек  ‖  Мальчики ждут ___ (девочк / девочок / девочек).  →  девочек	Fem. animado plural: inserta -о-.	Ж.р. одушевл. мн. ч.: вставьте -о-.
+0845	EXPLICACIÓN tras responder	Он знает ___ (мой брат).  →  моего брата	Masc. animado: мой → моего + брат → брата.	М.р. одушевл.: мой → моего + брат → брата.
+0846	EXPLICACIÓN tras responder	Ты видел ___ (мой дом)?  →  мой дом	Masc. inanimado: Ac = Nom (no cambia).	М.р. неодушевл.: В. п. = И. п. (не меняется).
+0847	EXPLICACIÓN tras responder	___ (Моя сестра) зовут Наташа.  →  Мою сестру	Fem.: моя → мою + сестра → сестру.	Ж.р.: моя → мою + сестра → сестру.
+0848	EXPLICACIÓN tras responder	Вы читали ___ (мои книги)?  →  мои книги  ‖  Ты ешь ___ (наши овощи).  →  наши овощи	Plural inanimado: Ac = Nom.	Мн. ч. неодушевл.: В. п. = И. п.
+0849	EXPLICACIÓN tras responder	Я жду ___ (мои студенты).  →  моих студентов	Plural animado: мои → моих + -ов.	Мн. ч. одушевл.: мои → моих + -ов.
+0850	EXPLICACIÓN tras responder	___ (Мой сын) зовут Антон.  →  Моего сына	Masc. animado: мой → моего.	М.р. одушевл.: мой → моего.
+0851	EXPLICACIÓN tras responder	Я люблю слушать ___ (мой дедушка).  →  моего дедушку	Masc. animado en -а: мой → моего + дедушку.	М.р. одушевл. на -а: мой → моего + дедушку.
+0852	EXPLICACIÓN tras responder	Ты видела ___ (моя футболка)?  →  мою футболку	Fem.: моя → мою + -у.	Ж.р.: моя → мою + -у.
+0853	EXPLICACIÓN tras responder	___ (Мои друзья) зовут Иван и Саша.  →  Моих друзей	Plural animado irregular: мои → моих + друзей.	Мн. ч. одушевл. неправильная форма: мои → моих + друзей.
+0854	EXPLICACIÓN tras responder	Как зовут ___ (твой друг)?  →  твоего друга	Masc. animado: твой → твоего.	М.р. одушевл.: твой → твоего.
+0855	EXPLICACIÓN tras responder	Он знает ___ (твои подруги).  →  твоих подруг	Plural animado fem.: твои → твоих + подруг.	Мн. ч. одушевл. Ж.р.: твои → твоих + подруг.
+0856	EXPLICACIÓN tras responder	Она рисует ___ (твоя собака).  →  твою собаку	Fem.: твоя → твою + -у.	Ж.р.: твоя → твою + -у.
+0857	EXPLICACIÓN tras responder	Как зовут ___ (твои родители)?  →  твоих родителей	Plural animado: твои → твоих.	Мн. ч. одушевл.: твои → твоих.
+0858	EXPLICACIÓN tras responder	Я люблю ___ (твоя улыбка).  →  твою улыбку	Fem.: -ая → -ую.	Ж.р.: -ая → -ую.
+0859	EXPLICACIÓN tras responder	В театре мы видели ___ (твой дядя).  →  твоего дядю	Masc. animado en -я: твой → твоего + дядю.	М.р. одушевл. на -я: твой → твоего + дядю.
+0860	EXPLICACIÓN tras responder	Я спрашиваю ___ (твои студентки).  →  твоих студенток	Fem. plural animado: твои → твоих + -ок.	Ж.р. мн. ч. одушевл.: твои → твоих + -ок.
+0861	EXPLICACIÓN tras responder	Они ждут ___ (твой преподаватель).  →  твоего преподавателя	Masc. animado -ь: твой → твоего + -я.	М.р. одушевл. -ь: твой → твоего + -я.
+0862	EXPLICACIÓN tras responder	___ (Наш директор) зовут Иван Иванович.  →  Нашего директора  ‖  Как зовут ___ (наш повар)?  →  нашего повара	Masc. animado: наш → нашего + -а.	М.р. одушевл.: наш → нашего + -а.
+0863	EXPLICACIÓN tras responder	Мы любим ___ (наша страна).  →  нашу страну  ‖  Ты хочешь играть в ___ (наша игра)?  →  нашу игру	Fem.: наша → нашу + -у.	Ж.р.: наша → нашу + -у.
+0864	EXPLICACIÓN tras responder	Художник рисует ___ (наши сыновья).  →  наших сыновей	Plural animado irregular: наши → наших + сыновей.	Мн. ч. одушевл. неправильная форма: наши → наших + сыновей.
+0865	EXPLICACIÓN tras responder	Она покупает ___ (наша обувь).  →  нашу обувь	Fem. en -ь: наша → нашу + обувь (no cambia).	Ж.р. на -ь: наша → нашу + обувь (не меняется).
+0866	EXPLICACIÓN tras responder	Учитель учит ___ (наши дети).  →  наших детей	Plural animado irregular: наши → наших + детей.	Мн. ч. одушевл. неправильная форма: наши → наших + детей.
+0867	EXPLICACIÓN tras responder	Как зовут ___ (ваш юрист)?  →  вашего юриста  ‖  ___ (Ваш сосед) зовут Николай?  →  Вашего соседа	Masc. animado: ваш → вашего + -а.	М.р. одушевл.: ваш → вашего + -а.
+0868	EXPLICACIÓN tras responder	Вы хорошо знаете ___ (ваша история)?  →  вашу историю	Fem. -ия: ваша → вашу + -ию.	Ж.р. -ия: ваша → вашу + -ию.
+0869	EXPLICACIÓN tras responder	Я иду на ___ (ваш спектакль).  →  ваш спектакль	Masc. inanimado -ь: Ac = Nom.	М.р. неодушевл. -ь: В. п. = И. п.
+0870	EXPLICACIÓN tras responder	Он не любит ___ (ваши дочери).  →  ваших дочерей	Plural animado irregular: ваши → ваших + дочерей.	Мн. ч. одушевл. неправильная форма: ваши → ваших + дочерей.
+0871	EXPLICACIÓN tras responder	В субботу я видела ___ (ваш врач).  →  вашего врача	Masc. animado -ч: ваш → вашего + врача (acentuado).	М.р. одушевл. -ч: ваш → вашего + врача (под ударением).
+0872	EXPLICACIÓN tras responder	Где вы покупаете ___ (ваша одежда)?  →  вашу одежду	Fem.: ваша → вашу + -у.	Ж.р.: ваша → вашу + -у.
+0873	EXPLICACIÓN tras responder	Мы слушаем ___ (его песня).  →  его песню	его invariable + fem. -я → -ю.	его неизменяемое слово + ж.р. -я → -ю.
+0874	EXPLICACIÓN tras responder	Она читает ___ (их журнал).  →  их журнал  ‖  Вы идёте на ___ (их концерт)?  →  их концерт	их invariable + m inanim: Ac = Nom.	их неизменяемое слово + м.р. неодушевл.: В. п. = И. п.
+0875	EXPLICACIÓN tras responder	Я знаю ___ (её друзья).  →  её друзей	её invariable + plural animado irregular: друзей.	её неизменяемое слово + мн. ч. одушевл. неправильная форма: друзей.
+0876	EXPLICACIÓN tras responder	Они не смотрят ___ (его программа).  →  его программу	его invariable + fem. -а → -у.	его неизменяемое слово + ж.р. -а → -у.
+0877	EXPLICACIÓN tras responder	Она ждёт ___ (её племянники).  →  её племянников	её invariable + plural animado: +ов.	её неизменяемое слово + мн. ч. одушевл.: +ов.
+0878	EXPLICACIÓN tras responder	Я ещё не видела ___ (их родители).  →  их родителей	их invariable + plural animado: -ей.	их неизменяемое слово + мн. ч. одушевл.: -ей.
+0879	EXPLICACIÓN tras responder	Мы не любим ___ (её собака).  →  её собаку	её invariable + fem. -а → -у.	её неизменяемое слово + ж.р. -а → -у.
+0880	EXPLICACIÓN tras responder	Клиенты покупают ___ (наша мебель).  →  нашу мебель	Fem. en -ь: наша → нашу + мебель.	Ж.р. на -ь: наша → нашу + мебель.

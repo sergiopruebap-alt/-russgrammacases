@@ -1,0 +1,383 @@
+=== COLS ===
+Masculino|Femenino|Neutro   <A1NOM[0]>
+Animado|Inanimado   <A1NOM[2]>
+Где?|Когда?|О ком?|О чём?|В чём?|На чём?   <B1PREP[8]>
+Куда?|За что?|Про кого?|Когда?|Как часто?|Кого?|Как долго?|Во что?   <B1ACC[3]>
+
+--- A1PREP[8] Ej 9 · Preposicional plural (fill) cols=null
+0. город → в ___ | городах | городох;городам;городов | Plural desde nominativo SINGULAR: город + ах.
+1. страна → в ___ | странах | странах;странахь;странax | страна + ах, acento se desplaza: странах.
+2. деревня → в ___ | деревнях | деревнях;деревням;деревень | -я → -ях, acento al final.
+3. школа → в ___ | школах | школахь;школам;школ | Consonante base + ах.
+4. концерт → на ___ | концертах | концертов;концертам;концертахь | + ах.
+5. магазин → в ___ | магазинах | магазинов;магазинам;магазинахь | + ах.
+6. словарь → в ___ | словарях | словарях;словарям;словарей | Masculino -ь → -ях.
+7. сын → о ___ | сыновьях | сынах;сыновьям;сыновей | ⚠️ Irregular: mantiene el -овь- del plural.
+8. мужчина → о ___ | мужчинах | мужчинахь;мужчинам;мужчин | -а → -ах.
+9. ресторан → в ___ | ресторанах | ресторанов;ресторанам;ресторанахь | + ах.
+10. комната → в ___ | комнатах | комнатахь;комнатам;комнат | + ах.
+11. тетрадь → в ___ | тетрадях | тетрадах;тетрадям;тетрадей | Femenino -ь → -ях.
+12. друг → о ___ | друзьях | другах;друзьям;друзей | ⚠️ Irregular: друзья → друзьях.
+13. окно → в ___ | окнах | окнах;окнам;окон | + ах, acento окнах.
+14. зима → о ___ | зимах | зимах;зимам;зим | + ах, acento ziмах.
+15. зеркало → в ___ | зеркалах | зеркалах;зеркалам;зеркал | + ах, acento al final.
+16. тарелка → на ___ | тарелках | тарелкахь;тарелкам;тарелок | + ах.
+17. лес → в ___ | лесах | лесах;лесам;лесов | ⚠️ En PLURAL es regular: лесах (el -у solo es singular).
+18. урок → на ___ | уроках | уроков;урокам;урокахь | + ах.
+19. тётя → о ___ | тётях | тётяхь;тётям;тёть | -я → -ях.
+
+--- A1INS[8] Ej 9 · ¿Lleva "с" o no? (pick) cols=null
+0. Он рисует ___ карандашом. | (sin с) | с;со;за | Instrumento (uso el lápiz): SIN preposición.
+1. Отец играет ___ сыном. | с | со;за;по | Compañía (juega con el hijo): CON с.
+2. Мы переводим текст ___ словарём. | (sin с) | с;со;со с | Instrumento (uso el diccionario): SIN preposición.
+3. Я редко разговариваю ___ сестрой. | с | со;за;(sin с) | Compañía: CON с.
+4. Рядом ___ аптекой есть магазин. | с | со;за;(sin с) | "рядом с" = locución fija.
+5. Мальчик пишет упражнение ___ ручкой. | (sin с) | с;со;за | Instrumento: SIN preposición.
+6. Она очень любит кофе ___ молоком. | с | со;за;(sin с) | "con leche" = compañía/ingredientes: CON с.
+7. Они едут в Москву ___ осенью. | (sin с) | с;со;за | "en otoño" = tiempo: SIN preposición.
+8. Наша дочь хочет быть ___ врачом. | (sin с) | с;со;за | Profesión: SIN preposición.
+9. Мы едим рис ___ вилкой. | (sin с) | с;со;за | Instrumento: SIN preposición.
+
+--- B1INS[5] Ej 6 · ¿Lleva "с" o no? (pick) cols=null
+0. Мы едим суп ___ ложкой, а режем хлеб ___ ножом. | (sin с) / (sin с) | с / с;с / (sin с);(sin с) / с | Ambos son instrumentos: SIN с.
+1. Максим занимается ___ физикой ___ учителем. | (sin с) / с | с / с;с / (sin с);(sin с) / с | заниматься = instrumento (SIN с). учителем = compañía (CON с).
+2. Он любит путешествовать ___ самолётом. | (sin с) | с;со;за | "en avión" = transporte (caso especial, SIN с). NOTA: en ruso "viajar en avión" no lleva с.
+3. Сегодня я обедаю ___ директором. | с | (sin с);со;за | Compañía (como acompañante): CON с.
+4. Бабушка плохо слышит ___ левым ухом. | (sin с) | с;со;за | Instrumento (parte del cuerpo): SIN с.
+5. Ты хочешь бутерброд ___ сыром и ___ колбасой? | с / с | (sin с) / (sin с);с / (sin с);(sin с) / с | Ingredientes: CON с.
+6. Дедушка любит играть ___ внуком. | с | (sin с);со;за | Compañía: CON с.
+7. Это мальчик не хочет быть ___ моим другом. | (sin с) | с;со;за | Profesión/identidad (быть): SIN с.
+8. Утром она учится, а вечером работает ___ официанткой. | (sin с) | с;со;за | Profesión (работать): SIN с.
+9. Завтра Антон идёт ___ бабушкой к врачу. | с | (sin с);со;за | Compañía: CON с.
+
+--- A1REVIEW[0] Repaso 1 · Pronombres (todos los casos) (fill) cols=null
+0. Это мой друг. Я разговариваю с ___ (он). | ним | он;его;им | Instrumental con preposición: он → им → ним.
+1. Вы помните ___ (мы)? | нас | мы;нам;нами | Acusativo: мы → нас.
+2. Это наши дети. ___ (Они) зовут Антон и Катя. | Их | Они;Им;Ними | Acusativo: они → их (sin preposición).
+3. Моя бабушка - пенсионерка. ___ (Она) 75 лет. | Ей | Она;Её;Неё | Dativo (edad): она → ей.
+4. Ты хочешь работать со ___ (я)? | мной | я;мне;меня | Instrumental con preposición: я → мной → мной (acento).
+5. Как ___ (вы) зовут? | вас | вы;вам;вами | Acusativo (зовут): вы → вас.
+6. Сколько ___ (ты) лет? | тебе | ты;тебя;тобой | Dativo (edad): ты → тебе.
+7. Это известный актёр. Я читал о ___ (он). | нём | он;его;им | Preposicional con preposición: он → нём.
+8. Извините, я не знаю ___ (вы). | вас | вы;вам;вами | Acusativo: вы → вас.
+9. У ___ (он) есть новая машина. | него | его;он;нему | Genitivo con preposición: его → него.
+10. Это мои внуки. ___ (Они) 5 лет. | Им | Они;Их;Ними | Dativo (edad): они → им.
+11. Я готовлю обед для ___ (вы). | вас | вы;вам;вами | Genitivo con preposición: вы → вас.
+12. Бабушка дарит ___ (я) красивый шарф. | мне | я;меня;мной | Dativo: я → мне.
+13. Это твоя собака? Как ___ (она) зовут? | её | она;ей;неё | Acusativo (зовут): она → её.
+14. Они хотят играть с ___ (мы)? | нами | мы;нам;нас | Instrumental con preposición: мы → нами.
+15. Я часто думаю о ___ (ты). | тебе | ты;тебя;тобой | Preposicional: ты → тебе.
+16. Это мой карандаш. Я ___ (он) рисую. | им | он;его;ним | Instrumental SIN preposición: он → им.
+17. У ___ (мы) есть большой дом. | нас | мы;нам;нами | Genitivo con preposición: мы → нас.
+18. Мы ужинаем с ___ (вы). | вами | вы;вам;вас | Instrumental con preposición: вы → вами.
+19. ___ (Ты) нравится танцевать? | Тебе | Ты;Тебя;Тобой | Dativo (нравится): ты → тебе.
+20. Это мой сын. ___ (Он) нужен новый велосипед. | Ему | Он;Его;Нему | Dativo (нужен): он → ему.
+21. Что ты знаешь обо ___ (я)? | мне | я;меня;мной | Preposicional con "обо": я → мне.
+
+--- A1REVIEW[1] Repaso 2 · Sustantivos (todos los casos) (fill) cols=null
+0. Около ___ (аптека) есть магазин. | аптеки | аптека;аптеку;аптеке | Genitivo (около): Fem. -а → и.
+1. Мы часто едим ___ (рыба). | рыбу | рыба;рыбы;рыбе | Acusativo: Fem. -а → у.
+2. Мать думает о ___ (сын). | сыне | сын;сына;сыну | Preposicional: Masc. cons.+е.
+3. ___ (Туристка) нравится гулять в городе. | Туристке | Туристка;Туристку;Туристкой | Dativo (нравится): Fem. -а → е.
+4. В ___ (суббота) мы идём в театр. | субботу | суббота;субботы;субботе | Acusativo (día): -а → у.
+5. Моя бабушка живёт в ___ (деревня). | деревне | деревня;деревню;деревней | Preposicional: Fem. -я → е.
+6. Учитель читает ___ (журнал). | журнал | журнала;журналу;журнале | Acusativo: Masc. inanimado = Nom.
+7. Сколько лет ___ (дочь)? | дочери | дочь;дочерью;дочери | Dativo: Irregular дочь → дочери.
+8. Я делаю бутерброд с ___ (сыр). | сыром | сыр;сыра;сыру | Instrumental: Masc. +ом.
+9. Завтра она идёт к ___ (подруга). | подруге | подруга;подругу;подругой | Dativo (к): Fem. -а → е.
+10. Я еду на работу на ___ (трамвай). | трамвае | трамвай;трамваю;трамваем | Preposicional (transporte): -й → е.
+11. Ты любишь ___ (брат)? | брата | брат;брату;брате | Acusativo: Masc. animado +а.
+12. У ___ (преподаватель) есть вопрос. | преподавателя | преподаватель;преподавателю;преподавателе | Genitivo (у): Masc. -ь → я.
+13. ___ (Мать) нужно новое пальто. | Матери | Мать;Матерью;Матери | Dativo: Irregular мать → матери.
+14. Мы смотрим программу о ___ (Россия). | России | Россия;Россию;Россией | Preposicional: Fem. -ия → -ии.
+15. Дети гуляют по ___ (парк). | парку | парк;парка;парке | Dativo (по): Masc. +у.
+16. Я покупаю подарок для ___ (племянник). | племянника | племянник;племяннику;племяннике | Genitivo (для): Masc. +а.
+17. Ты идёшь в пятницу на ___ (выставка)? | выставку | выставка;выставки;выставке | Acusativo (movimiento): -а → у.
+18. Она готовит курицу с ___ (картошка). | картошкой | картошка;картошку;картошке | Instrumental (с): Fem. -а → ой.
+19. Я не могу переводить без ___ (словарь). | словаря | словарь;словарю;словаре | Genitivo (без): Masc. -ь → я.
+20. У меня нет ___ (собака). | собаки | собака;собаку;собаке | Genitivo (нет): Fem. -а → и.
+21. ___ (Лето) мы едем в отпуск. | Летом | Лето;Лету;Лете | Instrumental (tiempo): Neutro +ом.
+22. Художник рисует ___ (ручка). | ручкой | ручка;ручку;ручке | Instrumental (instrumento): Fem. -а → ой. SIN preposición.
+23. Мой дедушка был ___ (писатель). | писателем | писатель;писателя;писателю | Instrumental (быть): Masc. -ь → ем.
+
+--- A1REVIEW[2] Repaso 3 · Plural (todos los casos) (fill) cols=null
+0. Я дарю подарок ___ (дети). | детям | дети;детей;детях | Dativo plural irregular: дети → детям.
+1. В ___ (города) есть театры и музеи. | городах | города;городов;городам | Preposicional plural: +ах.
+2. У ___ (переводчики) есть словари. | переводчиков | переводчики;переводчикам;переводчиках | Genitivo plural: +ов.
+3. Она делает салат с ___ (помидоры). | помидорами | помидоры;помидоров;помидорах | Instrumental plural: +ами.
+4. На дороге много ___ (машины). | машин | машины;машина;машине | Genitivo plural: Fem. -ы → ∅.
+5. У меня есть пять ___ (братья). | братьев | братья;братов;братев | Genitivo plural irregular: братья → братьев.
+6. ___ (Девушки) нравятся красивые туфли. | Девушкам | Девушки;Девушек;Девушках | Dativo plural: Fem. -а → ам.
+7. Писатель пишет о ___ (люди). | людях | люди;людей;людям | Preposicional plural irregular: люди → людях.
+8. Завтра она идёт в гости к ___ (родители). | родителям | родители;родителей;родителях | Dativo plural: Masc. -ь → ям.
+9. Я покупаю ___ (фрукты) на рынке. | фрукты | фруктов;фруктам;фруктах | Acusativo plural inanimado = Nom.
+10. У неё нет ___ (кошки). | кошек | кошки;кошка;кошке | Genitivo plural: Fem. animado → inserta -е- tras ш.
+11. Сыновья пишут письма ___ (матери). | матерям | матери;матерей;матерях | Dativo plural irregular: матери → матерям.
+12. Музыканты играют на ___ (скрипки). | скрипках | скрипки;скрипок;скрипкам | Preposicional plural: Fem. -и → ах.
+13. В ___ (упражнения) есть ошибки. | упражнениях | упражнения;упражнений;упражнениям | Preposicional plural: Neutro -ия → иях.
+14. Я не хочу идти в кино без ___ (друзья). | друзей | друзья;другов;друг | Genitivo plural irregular: друзья → друзей.
+15. ___ (Врачи) нужны хорошие лекарства. | Врачам | Врачи;Врачей;Врачах | Dativo plural: Masc. -ч → +ам (acento final).
+16. В музее гид рассказывает о ___ (картины). | картинах | картины;картин;картинам | Preposicional plural: Fem. -ы → ах.
+17. Бизнесмен разговаривает с ___ (клиенты). | клиентами | клиентов;клиентам;клиентах | Instrumental plural: +ами.
+18. Переводчик знает много ___ (слова). | слов | слова;словам;словах | Genitivo plural: Neutro -а → ∅.
+19. У ___ (официанты) нет работы. | официантов | официанты;официантам;официантах | Genitivo plural (у): +ов.
+20. На столе нет ___ (конфеты). | конфет | конфеты;конфета;конфете | Genitivo plural: Fem. -ы → ∅.
+21. Я мало сплю перед ___ (экзамены). | экзаменами | экзаменов;экзаменам;экзаменах | Instrumental plural (перед): +ами.
+22. ___ (Мальчики) нравится играть. | Мальчикам | Мальчики;Мальчиков;Мальчиках | Dativo plural: +ам.
+23. Сколько ___ (квартиры) у тебя есть? | квартир | квартиры;квартира;квартире | Genitivo plural (сколько): Fem. -ы → ∅.
+
+--- A1REVIEW[3] Repaso 4 · Posesivo + sustantivo (todos los casos) (fill) cols=null
+0. Я часто вижу здесь ___ (мои друзья). | моих друзей | мои друзья;моим друзьям;моими друзьями | Acusativo plural animado irregular: моих + друзей.
+1. У ___ (твой брат) есть дети? | твоего брата | твой брата;твоему брату;твоём брате | Genitivo: твой → твоего + брата.
+2. Как зовут ___ (ваш дедушка)? | вашего дедушку | ваш дедушку;вашему дедушке;вашем дедушке | Acusativo animado: ваш → вашего + дедушку.
+3. Это подарок для ___ (его мать). | его матери | его матери;ему матери;нем матери | Genitivo: его invariable + матери (irregular).
+4. Я всё знаю об ___ (их проблемы). | их проблемах | их проблемы;их проблемам;их проблемами | Preposicional plural: их invariable + ах.
+5. ___ (Наши юристы) нужны эти документы. | Нашим юристам | Наши юристы;Наших юристов;Нашими юристами | Dativo plural: нашим + ам.
+6. Завтра я иду к ___ (ваш врач). | вашему врачу | ваш врачу;вашего врача;вашем враче | Dativo: ваш → вашему + врачу.
+7. В ___ (её деревня) есть больница? | её деревне | её деревню;её деревной;её деревне | Preposicional: её invariable + деревне.
+8. У меня нет ___ (твоя ручка). | твоей ручки | твою ручку;твоей ручки;твоего ручку | Genitivo: твоя → твоей + ручки.
+9. Я работаю без ___ (мой компьютер). | моего компьютера | мой компьютера;моему компьютеру;моём компьютере | Genitivo: мой → моего + компьютера.
+10. На ___ (наша улица) есть магазин? | нашей улице | нашу улицу;нашей улице;нашего улицу | Preposicional: наша → нашей + улице.
+11. ___ (Её дочь) 17 лет. | Её дочери | Её дочь;Её дочерью;Её дочери | Dativo (edad): её invariable + дочери (irregular).
+12. Мы разговариваем с ___ (наш преподаватель). | нашим преподавателем | наш преподавателем;нашего преподавателя;нашем преподавателе | Instrumental: наш → нашим + ем.
+13. Я читал много ___ (ваши книги). | ваших книг | ваши книги;вашим книгам;вашими книгами | Genitivo plural: ваших + книг.
+14. ___ (Её сыновья) нравится петь. | Её сыновьям | Её сыновья;Её сыновей;Её сыновьями | Dativo plural irregular: её invariable + сыновьям.
+15. ___ (Мой муж) зовут Дмитрий. | Моего мужа | Мой мужа;Моему мужу;Моём муже | Acusativo (зовут): мой → моего + мужа.
+16. Я иду в кино с ___ (твоя сестра). | твоей сестрой | твою сестру;твоей сестрой;твоего сестру | Instrumental: твоя → твоей + сестрой.
+17. Под ___ (ваш стол) лежит газета. | вашим столом | ваш столом;вашего стола;вашем столе | Instrumental: ваш → вашим + столом.
+18. Мы часто гуляем по ___ (наш город). | нашему городу | наш городу;нашего города;нашем городе | Dativo: наш → нашему + городу.
+19. В ___ (его квартира) нет холодильника. | его квартире | его квартиру;его квартирой;его квартире | Preposicional: его invariable + квартире.
+20. Я никогда не видел ___ (её подруги). | её подруг | её подруги;её подругам;её подругами | Acusativo plural animado: её invariable + подруг.
+21. Мы даём подарки ___ (ваши внуки). | вашим внукам | ваших внуков;вашими внуками;ваши внуки | Dativo plural: вашим + ам.
+22. Почему ты ешь ___ (моя ложка)? | моей ложкой | мою ложку;моей ложкой;моего ложку | Instrumental (instrumento): моя → моей + ложкой. SIN preposición.
+23. Это машина ___ (ваш экономист)? | вашего экономиста | ваш экономиста;вашему экономисту;вашем экономисте | Genitivo: ваш → вашего + экономиста.
+
+--- B1REV[0] Repaso 1 · Mezcla (todos los casos) (fill) cols=null
+0. Я ем мясо с ___ (жареная картошка). | жареной картошкой | жареную картошку;жареной картошки;жареной картошке | Instr. (с + ingrediente). Fem. ая→ой.
+1. Гид рассказывал о ___ (большие слоны). | больших слонах | большие слонах;большим слонам;большими слонами | Prep. plural (о + tema). ие→их + ах.
+2. Учитель объясняет правило ___ (ленивый ученик). | ленивому ученику | ленивый ученику;ленивого ученика;ленивом ученике | Dat. (objeto indirecto). ый→ому + у.
+3. Мой дом недалеко от ___ (торговый центр). | торгового центра | торговый центр;торгового центра;торговом центре | Gen. (недалеко от). ый→ого + а.
+4. На ___ (следующая неделя) мы едем в деревню. | следующей неделе | следующую неделю;следующей неделе;следующей недели | Prep. (tiempo). ая→ой + е.
+5. Рядом с ___ (модные магазины) есть ресторан. | модными магазинами | модные магазины;модных магазинов;модным магазинам | Instr. (рядом с). ые→ыми + ами.
+6. ___ (Больная девочка) нельзя есть мороженое. | Больной девочке | Больноя девочка;Больною девочку;Больной девочке | Dat. (нельзя). ая→ой + е.
+7. Мы купили килограмм ___ (вкусные груши). | вкусных груш | вкусные груши;вкусным грушам;вкусными грушами | Gen. (cantidad). ые→ых + груш.
+8. Студенты не любят ___ (строгая учительница). | строгую учительницу | строгая учительница;строгой учительницы;строгой учительнице | Acus. (objeto directo animado). ая→ую + у.
+9. Отец гордится ___ (его старший сын). | его старшим сыном | его старший сын;его старшего сына;его старшем сыне | Instr. (гордиться). ый→ым + ом. его invariable.
+10. Моя тётя живёт в ___ (красивый город). | красивом городе | красивый городе;красивого города;красивым городом | Prep. (lugar). ый→ом + е.
+11. Он купил бутылку ___ (дорогое вино). | дорогого вина | дорогое вино;дорогого вина;дорогом вине | Gen. (cantidad). ое→ого + а.
+12. Моя подруга носит ___ (синяя юбка). | синюю юбку | синяя юбка;синей юбки;синей юбке | Acus. (objeto directo). яя→юю + у.
+13. Мы идём на ___ (интересная выставка). | интересную выставку | интересная выставка;интересной выставки;интересной выставке | Acus. (movimiento). ая→ую + у.
+14. Под ___ (это большое дерево) спит собака. | этим большим деревом | это большое дерево;этого большиго дерева;этом большиом дереве | Instr. (под). это→этим + ым + ом.
+15. После ___ (сложные экзамены) будут каникулы. | сложных экзаменов | сложные экзамены;сложным экзаменам;сложными экзаменами | Gen. (после). ые→ых + +ов.
+16. На ___ (центральные улицы) всегда есть люди. | центральных улицах | центральные улицы;центральным улицам;центральными улицами | Prep. (lugar). ые→ых + ах.
+17. Мой брат идёт к ___ (зубной врач). | зубному врачу | зубной врач;зубного врача;зубном враче | Dat. (к + persona). ой→ому + у.
+18. Мы разговариваем о ___ (первом упражнение). | первом упражнении | первое упражнение;первого упражнения;первым упражнением | Prep. (о + tema). Neutro -ие → -ии.
+19. Что нравится ___ (богатые бизнесмены)? | богатым бизнесменам | богатые бизнесмены;богатых бизнесменов;богатыми бизнесменами | Dat. (нравится). ые→ым + ам.
+20. Мои дочери хотят стать ___ (известные актрисы). | известными актрисами | известные актрисы;известных актрис;известным актрисам | Instr. (стать). ые→ыми + ами.
+21. Я не был в России ___ (целый год). | целый год | целая год;целую год;целым годом | Acus. (duración). Masc. inanim: Ac = Nom.
+
+=== DUPLICADOS (204) ===
+trampa=respuesta: A1NOM[3].5
+trampa=respuesta: A1NOM[3].6
+trampa=respuesta: A1NOM[3].10
+trampa=respuesta: A1NOM[3].13
+trampa=respuesta: A1NOM[3].16
+trampa=respuesta: A1NOM[3].18
+trampa=respuesta: A1NOM[3].20
+trampa=respuesta: A1NOM[5].2
+trampa=respuesta: A1NOM[5].3
+trampa=respuesta: A1NOM[9].6
+trampa=respuesta: A1PREP[7].0
+trampa=respuesta: A1PREP[7].1
+trampa=respuesta: A1PREP[7].2
+trampa=respuesta: A1PREP[7].3
+trampa=respuesta: A1PREP[7].5
+trampa=respuesta: A1PREP[7].6
+trampa=respuesta: A1PREP[7].7
+trampa=respuesta: A1PREP[7].8
+trampa=respuesta: A1PREP[7].9
+trampa=respuesta: A1PREP[8].1
+trampa=respuesta: A1PREP[8].2
+trampa=respuesta: A1PREP[8].6
+trampa=respuesta: A1PREP[8].13
+trampa=respuesta: A1PREP[8].14
+trampa=respuesta: A1PREP[8].15
+trampa=respuesta: A1PREP[8].17
+trampa=respuesta: A1PREP[12].0
+trampa=respuesta: A1PREP[12].3
+trampa=respuesta: A1PREP[12].6
+trampa=respuesta: A1PREP[12].9
+trampa=respuesta: A1PREP[12].10
+trampa=respuesta: A1PREP[12].15
+trampa=respuesta: A1PREP[12].17
+trampa=respuesta: A1PREP[12].19
+trampa=respuesta: A1PREP[13].3
+trampa=respuesta: A1ACC[2].9
+trampa=respuesta: A1ACC[5].6
+trampa=respuesta: A1ACC[14].3
+trampa=respuesta: A1DAT[4].0
+trampa=respuesta: A1DAT[4].9
+trampa=respuesta: A1DAT[9].0
+trampa=respuesta: A1DAT[9].3
+trampa=respuesta: A1DAT[9].4
+trampa=respuesta: A1DAT[9].6
+trampa=respuesta: A1DAT[9].9
+trampa=respuesta: A1DAT[9].10
+trampa=respuesta: A1DAT[10].2
+trampa=respuesta: A1DAT[10].5
+trampa=respuesta: A1DAT[10].8
+trampa=respuesta: A1INS[2].6
+trampa=respuesta: A1INS[4].8
+trampa=respuesta: A1INS[5].19
+trampa=respuesta: A1INS[10].0
+trampa=respuesta: A1INS[10].1
+trampa=respuesta: A1INS[10].3
+trampa=respuesta: A1INS[10].8
+trampa=respuesta: A1INS[11].0
+trampa=respuesta: A1INS[11].1
+trampa=respuesta: A1INS[11].7
+trampa=respuesta: A1INS[11].9
+trampa=respuesta: A1INS[12].6
+trampa=respuesta: A1INS[13].2
+trampa=respuesta: A1INS[13].5
+trampa=respuesta: A1INS[13].6
+trampa=respuesta: A1INS[14].9
+trampa=respuesta: A1GEN[0].7
+trampa=respuesta: A1GEN[0].11
+trampa=respuesta: A1GEN[5].5
+trampa=respuesta: A1GEN[6].9
+trampa=respuesta: A1GEN[10].7
+trampa=respuesta: A1GEN[12].4
+trampa=respuesta: A1REVIEW[1].7
+trampa=respuesta: A1REVIEW[1].13
+trampa=respuesta: A1REVIEW[3].3
+trampa=respuesta: A1REVIEW[3].7
+trampa=respuesta: A1REVIEW[3].8
+trampa=respuesta: A1REVIEW[3].10
+trampa=respuesta: A1REVIEW[3].11
+trampa=respuesta: A1REVIEW[3].16
+trampa=respuesta: A1REVIEW[3].19
+trampa=respuesta: A1REVIEW[3].22
+trampa=respuesta: B1PREP[2].0
+trampa=respuesta: B1PREP[2].2
+trampa=respuesta: B1PREP[2].7
+trampa=respuesta: B1PREP[6].1
+trampa=respuesta: B1PREP[7].2
+trampa=respuesta: B1PREP[9].0
+trampa=respuesta: B1PREP[9].1
+trampa=respuesta: B1PREP[9].6
+trampa=respuesta: B1PREP[9].8
+trampa=respuesta: B1PREP[11].1
+trampa=respuesta: B1PREP[11].2
+trampa=respuesta: B1PREP[11].3
+trampa=respuesta: B1PREP[11].7
+trampa=respuesta: B1PREP[12].4
+trampa=respuesta: B1PREP[12].5
+trampa=respuesta: B1PREP[14].5
+trampa=respuesta: B1PREP[14].6
+trampa=respuesta: B1ACC[4].7
+trampa=respuesta: B1ACC[6].2
+trampa=respuesta: B1ACC[6].5
+trampa=respuesta: B1ACC[6].6
+trampa=respuesta: B1ACC[7].5
+trampa=respuesta: B1ACC[8].7
+trampa=respuesta: B1DAT[2].4
+trampa=respuesta: B1DAT[2].8
+trampa=respuesta: B1DAT[7].3
+trampa=respuesta: B1DAT[7].4
+trampa=respuesta: B1DAT[7].7
+trampa=respuesta: B1DAT[7].9
+trampa=respuesta: B1DAT[8].3
+trampa=respuesta: B1DAT[8].5
+trampa=respuesta: B1DAT[8].6
+trampa=respuesta: B1DAT[8].7
+trampa=respuesta: B1DAT[8].9
+trampa=respuesta: B1DAT[10].1
+trampa=respuesta: B1DAT[10].2
+trampa=respuesta: B1DAT[11].1
+trampa=respuesta: B1DAT[11].3
+trampa=respuesta: B1DAT[14].12
+trampa=respuesta: B1INS[1].8
+trampa=respuesta: B1INS[1].9
+trampa=respuesta: B1INS[3].0
+trampa=respuesta: B1INS[3].4
+trampa=respuesta: B1INS[3].7
+trampa=respuesta: B1INS[5].1
+trampa=respuesta: B1INS[8].0
+trampa=respuesta: B1INS[8].1
+trampa=respuesta: B1INS[8].3
+trampa=respuesta: B1INS[8].4
+trampa=respuesta: B1INS[8].8
+trampa=respuesta: B1INS[8].8
+trampa=respuesta: B1INS[9].4
+trampa=respuesta: B1INS[10].0
+trampa=respuesta: B1INS[10].1
+trampa=respuesta: B1INS[10].2
+trampa=respuesta: B1INS[10].3
+trampa=respuesta: B1INS[10].4
+trampa=respuesta: B1INS[10].5
+trampa=respuesta: B1INS[10].6
+trampa=respuesta: B1INS[11].1
+trampa=respuesta: B1INS[11].4
+trampa=respuesta: B1INS[11].6
+trampa=respuesta: B1INS[11].9
+trampa=respuesta: B1INS[12].0
+trampa=respuesta: B1INS[12].1
+trampa=respuesta: B1INS[12].3
+trampa=respuesta: B1INS[12].8
+trampa=respuesta: B1INS[14].2
+trampa=respuesta: B1INS[14].6
+trampa=respuesta: B1GEN[0].13
+trampa=respuesta: B1GEN[1].6
+trampa=respuesta: B1GEN[1].11
+trampa=respuesta: B1GEN[2].35
+trampa=respuesta: B1GEN[7].0
+trampa=respuesta: B1GEN[7].2
+trampa=respuesta: B1GEN[7].2
+trampa=respuesta: B1GEN[7].3
+trampa=respuesta: B1GEN[7].4
+trampa=respuesta: B1GEN[7].5
+trampa=respuesta: B1GEN[7].7
+trampa=respuesta: B1GEN[7].8
+trampa=respuesta: B1GEN[7].9
+trampa=respuesta: B1GEN[8].1
+trampa=respuesta: B1GEN[8].2
+trampa=respuesta: B1GEN[8].3
+trampa=respuesta: B1GEN[8].4
+trampa=respuesta: B1GEN[11].1
+trampa=respuesta: B1GEN[11].4
+trampa=respuesta: B1GEN[12].7
+trampa=respuesta: B1REV[0].3
+trampa=respuesta: B1REV[0].4
+trampa=respuesta: B1REV[0].6
+trampa=respuesta: B1REV[0].11
+trampa=respuesta: B1REV[1].2
+trampa=respuesta: B1REV[1].3
+trampa=respuesta: B1REV[1].8
+trampa=respuesta: B1REV[1].8
+trampa=respuesta: B1REV[1].9
+trampa=respuesta: B1REV[1].11
+trampa=respuesta: B1REV[1].14
+trampa=respuesta: B1REV[1].17
+trampa=respuesta: B1REV[1].23
+trampa=respuesta: B1REV[2].2
+trampa=respuesta: B1REV[2].7
+trampa=respuesta: B1REV[2].8
+trampa=respuesta: B1REV[2].9
+trampa=respuesta: B1REV[2].12
+trampa=respuesta: B1REV[2].13
+trampa=respuesta: B1REV[2].14
+trampa=respuesta: B1REV[2].17
+trampa=respuesta: B1REV[2].20
+trampa=respuesta: B1REV[2].23
+trampa=respuesta: B1REV[3].0
+trampa=respuesta: B1REV[3].0
+trampa=respuesta: B1REV[3].1
+trampa=respuesta: B1REV[3].2
+trampa=respuesta: B1REV[3].4
+trampa=respuesta: B1REV[3].7
+trampa=respuesta: B1REV[3].9
+trampa=respuesta: B1REV[3].11
+trampa=respuesta: B1REV[3].16
+trampa=respuesta: B1REV[3].16
+trampa=respuesta: B1REV[3].18

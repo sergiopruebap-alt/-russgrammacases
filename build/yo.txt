@@ -1,0 +1,67 @@
+== variantes de ё que el alumno ve como la misma palabra: 0
+
+== ítems que se quedan con una sola opción errónea: 20
+A1PREP[2].0 «Ej 3 · ¿в o на?»
+   Я покупаю хлеб ___ рынке.  ⇒  на   trampas ["в"]  alts ["на"]
+   why: рынок siempre con на: на рынке.
+A1PREP[2].1 «Ej 3 · ¿в o на?»
+   Повар работает ___ ресторане.  ⇒  в   trampas ["на"]  alts ["в"]
+   why: ресторан = espacio cerrado → в.
+A1PREP[2].2 «Ej 3 · ¿в o на?»
+   Нож лежит ___ столе.  ⇒  на   trampas ["в"]  alts ["на"]
+   why: Superficie → на.
+A1PREP[2].3 «Ej 3 · ¿в o на?»
+   Инженер работает ___ заводе.  ⇒  на   trampas ["в"]  alts ["на"]
+   why: ⚠️ Excepción fija: SIEMPRE на заводе.
+A1PREP[2].4 «Ej 3 · ¿в o на?»
+   Мои родители живут ___ деревне.  ⇒  в   trampas ["на"]  alts ["в"]
+   why: деревня → в.
+A1PREP[2].5 «Ej 3 · ¿в o на?»
+   Люди гуляют ___ парке.  ⇒  в   trampas ["на"]  alts ["в"]
+   why: парк → в.
+A1PREP[2].6 «Ej 3 · ¿в o на?»
+   Дети играют ___ улице.  ⇒  на   trampas ["в"]  alts ["на"]
+   why: ⚠️ Excepción fija: SIEMPRE на улице.
+A1PREP[2].7 «Ej 3 · ¿в o на?»
+   ___ площади есть театр.  ⇒  На   trampas ["В"]  alts ["На"]
+   why: ⚠️ Excepción fija: SIEMPRE на площади.
+A1PREP[2].8 «Ej 3 · ¿в o на?»
+   Посол работает ___ посольстве.  ⇒  в   trampas ["на"]  alts ["в"]
+   why: посольство → в.
+A1PREP[2].9 «Ej 3 · ¿в o на?»
+   Почтальон работает ___ почте.  ⇒  на   trampas ["в"]  alts ["на"]
+   why: ⚠️ Excepción fija: SIEMPRE на почте.
+B1PREP[1].0 «Ej 2 · ¿в o на?»
+   Я покупаю хлеб ___ рынке.  ⇒  на   trampas ["в"]  alts ["на"]
+   why: рынок siempre con на: на рынке.
+B1PREP[1].1 «Ej 2 · ¿в o на?»
+   Повар работает ___ ресторане.  ⇒  в   trampas ["на"]  alts ["в"]
+   why: Espacio cerrado → в.
+B1PREP[1].2 «Ej 2 · ¿в o на?»
+   Нож лежит ___ столе.  ⇒  на   trampas ["в"]  alts ["на"]
+   why: Superficie → на.
+B1PREP[1].3 «Ej 2 · ¿в o на?»
+   Инженер работает ___ заводе.  ⇒  на   trampas ["в"]  alts ["на"]
+   why: Excepción fija: SIEMPRE на заводе.
+B1PREP[1].4 «Ej 2 · ¿в o на?»
+   Мои родители живут ___ деревне.  ⇒  в   trampas ["на"]  alts ["в"]
+   why: деревня → в деревне.
+B1PREP[1].5 «Ej 2 · ¿в o на?»
+   Люди гуляют ___ парке.  ⇒  в   trampas ["на"]  alts ["в"]
+   why: Espacio cerrado → в.
+B1PREP[1].6 «Ej 2 · ¿в o на?»
+   Дети играют ___ улице.  ⇒  на   trampas ["в"]  alts ["на"]
+   why: Excepción fija: SIEMPRE на улице.
+B1PREP[1].7 «Ej 2 · ¿в o на?»
+   ___ площади есть театр.  ⇒  На   trampas ["В"]  alts ["На"]
+   why: Excepción fija: SIEMPRE на площади.
+B1PREP[1].8 «Ej 2 · ¿в o на?»
+   Посол работает ___ посольстве.  ⇒  в   trampas ["на"]  alts ["в"]
+   why: Edificio → в.
+B1PREP[1].9 «Ej 2 · ¿в o на?»
+   Почтальон работает ___ почте.  ⇒  на   trampas ["в"]  alts ["на"]
+   why: Excepción fija: SIEMPRE на почте.
+
+trampas por ítem {"1":20,"2":266,"3":1732}
+
+ítems con varias respuestas aceptadas: 0

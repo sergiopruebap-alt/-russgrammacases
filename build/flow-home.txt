@@ -1,0 +1,4 @@
+  if(up>=0){ const l=A[up],x=SI[up],p=planLes(v,up),nxx=dueIn(v,up).nx;
+    if(!hasNow(p)) ses=nxx<=BRK?'<button class="btn" onclick="startBreak(Date.now()+'+nxx+',\'les\','+up+')">\ud83c\udf45 '+U('brkT')+' \u00b7 '+mmss(nxx)+'</button>':U('noneDue',fmt(nxx));
+    else ses='<span class="pl">'+U('sesPlan')+'</span>'+compN(p.fx.length,p.rev.length+p.pr.length+p.sp.length+p.own.length,p.nw.length);
+    nx='<div class="kick">'+U(fresh?'startHere':'nextUp')+'</div><h2>'+T(tr(l.title))+'</h2><p>'+T(tn(l.cid)+' \u00b7 '+where(v,l))+'</p><div class="sess cstrip">'+ses+'</div><div class="btns"><button class="btn pri big" onclick="openLes('+up+')">\u25b6 '+(x.seen?U('cont'):U('begin'))+'</button></div>'; }

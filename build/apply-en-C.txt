@@ -1,0 +1,19 @@
+en: 0 error(es), 0 aviso(s)
+en: 4 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+   1453 | Instrumento: на + prep. Plural ие→их + ах.
+      antes: Instrumental: на + prep. Plural ие→их + ах.
+      ahora: Instrument: на + prep. Plural ие→их + ах.
+      motivo: «Instrumento» aquí es la función (tocar un instrumento), no el caso Instrumental; glosario y coherencia con 1379/1386
+   1461 | Fem. -а → -е. Instrumento.
+      antes: Fem. -а → -е. Instrumental.
+      ahora: Fem. -а → -е. Instrument.
+      motivo: «Instrumento» es la función (tocar un instrumento), no el nombre del caso; coherencia con 1386
+   1508 | Masc.-like fem. -я: plural -ь (no -ей).
+      antes: Masc.-like fem. -я: plural -ь (no -ей).
+      ahora: Masc.-like fem. -я: plural -ь (not -ей).
+      motivo: resto de español: «no» por «not»
+   1695 | Fem. -а → -ой. ⚠️ Instrumento SIN с.
+      antes: Fem. -а → -ой. ⚠️ Instrumental WITHOUT с.
+      ahora: Fem. -а → -ой. ⚠️ Instrument WITHOUT с.
+      motivo: «Instrumento SIN с» es la función instrumento, no el caso; coherencia con 1725/1728
+Guardado en build\i18n\overrides\en.tsv (25 correcciones para en)

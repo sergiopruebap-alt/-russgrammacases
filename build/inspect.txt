@@ -1,0 +1,466 @@
+=== ALFABETO MEZCLADO (11) ===
+A1PREP[8].1 trap :: странax  <<странax>>
+A1PREP[8].14 why :: ziмах  <<+ ах, acento ziмах.>>
+A1PREP[11].5 why :: rodiтели  <<⚠️ rodiтели son PERSONAS → О ком? (no О чём?)>>
+A1ACC[7].14 why :: insertа  <<Fem. animado: quita -а → insertа -е- tras ш.>>
+A1ACC[7].16 why :: insertа  <<Fem. animado: quita -а → insertа -о-.>>
+A1ACC[7].18 why :: insertа  <<Fem. animado: quita -а → insertа -е- tras ч.>>
+A1ACC[8].6 why :: insertа  <<Masc. animado en -а: plural como fem. → insertа -е-.>>
+A1ACC[8].22 why :: insertа  <<Fem. animado plural: insertа -о-.>>
+A1ACC[14].2 why :: insertа  <<Fem. animado plural: quita -а → insertа -е- tras ч.>>
+A1GEN[12].4 why :: insertа  <<Fem. animado plural: quita -а → insertа -е- tras ш.>>
+B1REV[2].1 trap :: жарkim  <<жарkim странам>>
+
+=== EXAMEN: campos con cirílico ===
+#3 prompt :: ¿A qué pregunta responde el lugar donde algo ESTÁ (Где?)?
+#3 why :: Где? = ubicación estática → preposicional con в/на.
+#4 prompt :: ¿A qué pregunta responde la dirección HACIA donde algo va (Куда?)?
+#4 why :: Куда? = movimiento → acusativo con в/на.
+#5 prompt :: "Я иду на завод" — ¿qué caso es "завод"?
+#5 why :: Hay movimiento (иду) → acusativo. Compáralo con "Я работаю на заводе" (preposicional).
+#6 prompt :: ¿Qué preposición usan SIEMPRE "улица", "площадь" y "работа"?
+#6 answer :: на
+#6 why :: на улице, на площади, на работе. Son excepciones fijas que hay que memorizar.
+#6 trap :: в
+#6 trap :: о
+#6 trap :: по
+#7 prompt :: ¿Qué caso usan los MESES del año con "в"?
+#7 why :: в январе, в мае, в декабре → preposicional (Когда?).
+#8 prompt :: ¿Qué caso usan los DÍAS de la semana con "в"?
+#8 why :: в субботу, в пятницу, во вторник → acusativo (Когда?).
+#9 prompt :: ¿Qué caso usan las ESTACIONES y "утро/вечер/ночь/день" sin preposición?
+#9 why :: зимой, летом, утром, ночью → instrumental (Когда?).
+#10 prompt :: "Я говорю о фильме" — ¿qué función del preposicional es?
+#10 answer :: Tema (О чём?)
+#10 why :: El tema sobre el que se habla/piensa/pregunta va en preposicional con о.
+#10 trap :: Lugar (Где?)
+#10 trap :: Transporte (На чём?)
+#10 trap :: Tiempo (Когда?)
+#11 prompt :: ¿Cuándo la preposición "о" se convierte en "об"?
+#11 why :: об экономике, об опере, об актёре.
+#11 trap :: Delante de ж
+#12 prompt :: ¿Cuándo "о" se convierte en "обо"?
+#12 answer :: Delante de "мне"
+#12 why :: обо мне. Es la única forma.
+#12 trap :: Delante de "тебе"
+#12 trap :: Delante de "нём"
+#13 prompt :: "Я играю на гитаре" — ¿qué función del preposicional?
+#13 answer :: Instrumento musical (На чём?)
+#13 why :: Los instrumentos musicales van en PREPOSICIONAL con на, no en instrumental.
+#14 answer :: пианино
+#14 why :: пианино no cambia: играю на пианино.
+#14 trap :: гитара
+#14 trap :: скрипка
+#14 trap :: флейта
+#15 answer :: метро y такси
+#15 why :: Son palabras extranjeras invariables: на метро, на такси.
+#15 trap :: автобус и поезд
+#15 trap :: трамвай и корабль
+#15 trap :: самолёт и велосипед
+#16 answer :: пальто
+#16 why :: в пальто (no cambia). También метро, такси, кафе, пианино.
+#16 trap :: костюм
+#16 trap :: платье
+#16 trap :: юбка
+#17 prompt :: "в лесу" vs "о лесе" — ¿por qué cambian?
+#17 answer :: Где? usa -у / О чём? usa -е
+#17 why :: Con в/на + lugar → -у acentuado. Con о + tema → -е regular. Igual: в саду/о саде, в шкафу/о шкафе.
+#18 why :: Siempre: город → в городах, студент → студентам.
+#19 why :: Todas las personas y animales. Pero ojo: животное y насекомое son gramaticalmente INANIMADOS.
+#20 prompt :: "животное" (animal) — ¿animado o inanimado gramaticalmente?
+#20 why :: Trampa clásica de examen: significa ser vivo pero es gramaticalmente inanimado. Igual насекомое.
+#21 why :: Я вижу стол, Я вижу дом. No cambia nada.
+#21 trap :: Añade -а
+#21 trap :: Añade -ов
+#21 trap :: Cambia a -у
+#22 answer :: Añade -а (como el genitivo)
+#22 why :: Я вижу студента, Я вижу брата.
+#22 trap :: Añade -у
+#22 trap :: Añade -ом
+#23 prompt :: ¿Cómo se forma el acusativo/genitivo plural femenino de "девушка"?
+#23 answer :: девушек
+#23 why :: Quitas -а → девушк → queda grupo consonántico → insertas -е- tras ш.
+#23 trap :: девушк
+#23 trap :: девушков
+#23 trap :: девушки
+#24 prompt :: ¿Y el de "студентка"?
+#24 answer :: студенток
+#24 why :: Aquí se inserta -о- porque no hay ш/ж/ч/щ.
+#24 trap :: студентек
+#24 trap :: студентк
+#24 trap :: студентков
+#25 prompt :: ¿Qué terminación de plural acusativo lleva "врач"?
+#25 answer :: врачей
+#25 why :: Masculinos en ж/ч/ш/щ → -ей, no -ов.
+#25 trap :: врачов
+#25 trap :: врачи
+#25 trap :: врачам
+#26 prompt :: "Меня зовут Наташа" — ¿en qué caso está "Наташа"?
+#26 why :: Меня es acusativo (objeto directo), pero el nombre va en NOMINATIVO.
+#27 prompt :: ¿Qué caso rige la construcción "зовут"?
+#27 why :: Моего друга зовут Иван — "a mi amigo le llaman Iván".
+#28 prompt :: ¿Qué caso usa "играть в футбол"?
+#28 why :: Deportes y juegos: играть в + acusativo (Во что?).
+#29 prompt :: ¿Qué caso usan "каждый / целый / весь" + tiempo?
+#29 why :: каждую неделю, целый час, всю неделю.
+#30 prompt :: "Спасибо за помощь" — ¿qué caso rige "за" aquí?
+#30 why :: за + acus = "por / a cambio de". за + instr = "detrás de".
+#31 prompt :: "Очки лежали за креслом" — ¿qué caso rige "за" aquí?
+#31 why :: за + instrumental = posición detrás de algo (estático).
+#32 prompt :: ¿Qué caso expresa el OBJETO INDIRECTO (Кому?)?
+#32 why :: Я дарю подарок брату — el destinatario va en dativo.
+#33 why :: Моему сыну 12 лет. La persona en dativo.
+#34 prompt :: ¿Qué caso rige "нравиться"?
+#34 why :: Мне нравится футбол — literalmente "el fútbol me agrada a mí".
+#35 prompt :: En "Мне нравится футбол", ¿cuál es el SUJETO gramatical?
+#35 answer :: футбол
+#35 why :: футбол es el sujeto (nominativo); мне es objeto indirecto (dativo).
+#35 trap :: мне
+#35 trap :: Я
+#36 prompt :: ¿Con qué concuerda "нужен / нужна / нужно / нужны"?
+#36 why :: Мне нужен зонт (m), мне нужна вода (f), мне нужны друзья (pl).
+#37 prompt :: "Мне нужно есть фрукты" — ¿por qué "нужно" y no "нужен"?
+#37 why :: Con infinitivo se usa siempre la forma neutra нужно.
+#37 trap :: Porque фрукты es plural
+#37 trap :: Porque мне es dativo
+#38 answer :: к
+#38 why :: Я иду к врачу, к подруге. Para lugares se usa в/на + acusativo.
+#38 trap :: в
+#38 trap :: на
+#38 trap :: по
+#39 prompt :: "Кто вы по профессии?" — ¿qué caso rige "по"?
+#39 why :: по + dativo. También: по национальности, по телефону, по улице.
+#40 why :: Я пишу ручкой. En ruso NO se añade preposición.
+#40 trap :: Instrumental con "с"
+#40 trap :: Acusativo con "с"
+#40 trap :: Preposicional con "на"
+#41 prompt :: "Я ем суп ложкой" vs "Я иду с ложкой" — ¿cuál es la diferencia?
+#41 why :: Sin с = instrumento. Con с = lo llevas contigo (compañía).
+#42 prompt :: ¿Qué caso rige el verbo "быть" con un sustantivo (profesión)?
+#42 why :: Он был писателем. Мой муж работает инженером.
+#43 prompt :: ¿Qué verbos rigen instrumental además de быть?
+#43 answer :: стать, работать, заниматься, интересоваться, гордиться, пользоваться
+#43 trap :: нравиться, помогать, давать
+#43 trap :: говорить, думать, читать
+#43 trap :: видеть, любить, знать
+#44 prompt :: ¿Qué le pasa a "им / ей / ими" tras una preposición?
+#44 answer :: ним / ней / ними
+#44 why :: Я им пишу (sin prep) vs Я с ним говорю (con prep). Igual en genitivo, dativo y acusativo.
+#44 trap :: имы / ея / ими
+#44 trap :: мной / тобой / нами
+#45 prompt :: ¿Por qué se escribe "с курицей" y no "с курицой"?
+#45 answer :: Nunca о átona tras ц/ш/ж/ч/щ
+#45 why :: Regla ortográfica: tras ж ч ш щ ц, si la о no es acentuada, se escribe е.
+#45 trap :: Porque lleva с
+#46 prompt :: ¿Qué letras NUNCA se escriben tras г к х ж ч ш щ?
+#46 answer :: ы, ю, я
+#46 why :: Se escriben и, у, а. Por eso: врачи (no врачы), подруги (no подругы).
+#46 trap :: а, у, и
+#46 trap :: о, е, ь
+#46 trap :: й, ъ, э
+#47 prompt :: ¿Qué caso expresa POSESIÓN (Чей?)?
+#47 why :: Это машина моего брата.
+#48 prompt :: ¿Qué caso va después de "нет / не было / не будет"?
+#48 why :: У меня нет карандаша. La ausencia siempre en genitivo.
+#49 why :: два стола, три стола, сорок два стола.
+#50 why :: пять столов, шестьдесят столов.
+#51 why :: два новых стола — el adjetivo va en genitivo plural aunque el sustantivo sea singular.
+#52 prompt :: "11 мальчиков" — ¿por qué genitivo plural si acaba en 1?
+#52 trap :: Porque мальчик es animado
+#53 prompt :: ¿Qué caso llevan "много / мало / несколько / сколько"?
+#53 why :: много воды, мало времени, сколько друзей.
+#54 prompt :: "Это платье матери" — ¿qué pregunta corresponde?
+#54 answer :: Чьё?
+#54 why :: La pregunta concuerda con la cosa poseída: платье es neutro → Чьё?
+#54 trap :: Чья?
+#54 trap :: Чей?
+#54 trap :: Чьи?
+#55 prompt :: ¿Qué significa "у" + genitivo en "У моего брата есть дом"?
+
+=== PROMPTS CON TEXTO LATINO (únicos) ===
+Антон читает журнал. → (persona)
+Там лежит книга. → (cosa)
+Мой родной город — Москва. → (cualidad m.)
+Это улица Пушкина. → (cualidad f.)
+Музыкант играет очень хорошо. → (persona)
+Это озеро Байкал. → (cualidad n.)
+Это русские книги. → (cualidad pl.)
+Телевизор стоит там. → (cosa)
+Мама идёт в магазин. (hacia dónde)
+Мальчики играют в футбол. (a qué juego)
+Она не ест фрукты. (qué cosa)
+Я гуляю в парке в субботу. (cuándo)
+Вчера я смотрел фильм. (qué cosa)
+Она любит брата. (a quién)
+Дедушку зовут Иван. (cómo se llama)
+В пятницу он был в Москве. (cuándo)
+Повар готовит блюдо. (qué cosa)
+Я дарю книгу другу. (a quién)
+Актёру нравится фильм. (qué cosa)
+Дедушке 86 лет. (cuántos años)
+Мы дарим футболку брату. (a quién)
+Мальчик гуляет по парку. (dónde)
+Детям нравится шоколад. (a quién)
+Они идут к подруге. (hacia dónde)
+Нам нужен новый шкаф. (qué cosa)
+Мы едим суп ложкой. (con qué)
+Она была в России зимой. (cuándo)
+Я иду в кино с другом. (con quién)
+Сумка лежит за шкафом. (dónde)
+Он пьёт чай с печеньем. (con qué)
+Я хочу быть инженером. (qué profesión)
+Стул стоит под столом. (dónde)
+Он бегает в парке утром. (cuándo)
+Я чищу зубы щёткой. (con qué)
+Это собака брата. (de quién)
+Я готовлю суп для сына. (para quién)
+В городе есть 5 театров. (cuántos)
+Это компьютер инженера. (de quién)
+У меня нет кошки. (qué cosa)
+Это зеркало дочери. (de quién)
+В деревне нет больницы. (qué cosa)
+У дяди нет сыновей. (qué cosa)
+Это туфли моей сестры. (de quién)
+Я читаю книги в библиотеке. (dónde)
+Иван едет в театр на машине. (en qué transporte)
+Мы были в Москве в июле. (cuándo)
+Турист спрашивает о городе. (sobre qué)
+Моя дочь играет на скрипке. (en qué instrumento)
+Я иду на вечеринку в платье. (con qué ropa)
+Дети играют в саду. (dónde)
+Катя катается на велосипеде. (en qué)
+Журналист пишет об актёре. (sobre quién)
+Музыкант играет на флейте. (en qué)
+Моему мужу 36 лет. (cuántos años)
+Повару нужны свежие овощи. (a quién)
+Завтра мы идём к бабушке. (hacia dónde)
+Отец читает сказку дочерям. (a quién)
+Мы гуляем по зоопарку. (dónde)
+Мальчику нравится теннис. (qué cosa)
+Он по профессии почтальон. (qué prof.)
+Спортсменам нужны новые лыжи. (a quién)
+Этому дому уже 1000 лет. (cuántos años)
+Пациенту больно смотреть на свет. (a quién)
+Их дочь работает учителем. (qué profesión)
+Мы готовим суп с капустой. (con qué)
+Наш сын хочет стать юристом. (qué profesión)
+Мы идём в кино с друзьями. (con quién)
+Они гуляют в парке осенью. (cuándo)
+Я интересуюсь историей. (de qué)
+За лесом есть деревня. (dónde)
+Она пользуется интернетом. (qué cosa)
+Очки лежат под столом. (dónde)
+Я пишу по-русски с трудом. (cómo)
+Это телефон моей жены. (de quién)
+Мы купили два журнала. (cuántos)
+Рубашка отца лежит в шкафу. (de quién)
+В городе нет стадиона. (qué cosa)
+Этот подарок от бабушки. (de quién)
+На уроке не было студентки. (a quién)
+В гараже есть пять машин. (cuántos)
+Платье этой актрисы дорогое. (de quién)
+Он готовит суп без лука. (sin qué)
+Я ношу часы брата. (de quién)
+
+=== OPCIONES (respuestas/trampas) CON TEXTO LATINO ===
+A1PREP[8].1 :: странax
+A1INS[8].0 :: (sin с)
+A1INS[8].2 :: (sin с)
+A1INS[8].3 :: (sin с)
+A1INS[8].4 :: (sin с)
+A1INS[8].5 :: (sin с)
+A1INS[8].6 :: (sin с)
+A1INS[8].7 :: (sin с)
+A1INS[8].8 :: (sin с)
+A1INS[8].9 :: (sin с)
+B1INS[5].0 :: (sin с) / (sin с)
+B1INS[5].0 :: с / (sin с)
+B1INS[5].0 :: (sin с) / с
+B1INS[5].1 :: (sin с) / с
+B1INS[5].1 :: с / (sin с)
+B1INS[5].1 :: (sin с) / с
+B1INS[5].2 :: (sin с)
+B1INS[5].3 :: (sin с)
+B1INS[5].4 :: (sin с)
+B1INS[5].5 :: (sin с) / (sin с)
+B1INS[5].5 :: с / (sin с)
+B1INS[5].5 :: (sin с) / с
+B1INS[5].6 :: (sin с)
+B1INS[5].7 :: (sin с)
+B1INS[5].8 :: (sin с)
+B1INS[5].9 :: (sin с)
+B1REV[2].1 :: жарkim странам
+
+=== TÍTULOS DE EJERCICIO POR ARRAY ===
+A1NOM: Ej 1 · Clasifica por género(36) | Ej 2 · Elige el plural correcto(11) | Ej 3 · ¿Animado o inanimado?(19) | Ej 4 · Escribe el plural(22) | Ej 5 · Pronombre personal(8) | Ej 6 · Forma el posesivo(22) | Ej 7 · Elige la forma de «этот»(10) | Ej 8 · Pon «этот» en la forma correcta(11) | Ej 9 · Construye la pregunta(8) | Ej 10 · Encuentra y corrige el error(10) | Ej 11 · Concuerda el adjetivo(36) | Ej 12 · Combina posesivo + adjetivo + sustantivo(7)
+A1PREP: Ej 1 · Sustantivos masculinos(10) | Ej 2 · Femeninos y neutros(10) | Ej 3 · ¿в o на?(10) | Ej 4 · Meses (Cuando?)(10) | Ej 5 · Tema (О чём?)(10) | Ej 6 · Elige la forma correcta(10) | Ej 7 · Transporte e instrumentos(10) | Ej 8 · Pronombres personales(10) | Ej 9 · Preposicional plural(20) | Ej 10 · Plural en contexto(10) | Ej 11 · Ingeniería inversa → nominativo singular(20) | Ej 12 · Construye la pregunta(10) | Ej 13 · Formas de pronombres(20) | Ej 14 · Posesivo + sustantivo (masc./neutro)(10) | Ej 15 · Posesivo + sustantivo (femenino)(10) | Ej 16 · Posesivo + sustantivo (plural)(10)
+A1ACC: Ej 1 · Objeto directo (femenino e inanimado)(10) | Ej 2 · Animado (persona o animal)(10) | Ej 3 · Dirección (movimiento)(10) | Ej 4 · Días de la semana y deportes(10) | Ej 5 · Construye la pregunta(9) | Ej 6 · Pronombres personales(10) | Ej 7 · Plural animado(10) | Ej 8 · Plural (todas las formas)(20) | Ej 9 · Mixto (singular y plural)(23) | Ej 10 · Posesivo + sustantivo (1)(10) | Ej 11 · Posesivo + sustantivo (2)(10) | Ej 12 · Posesivo + sustantivo (3)(10) | Ej 13 · Posesivo + sustantivo (4)(10) | Ej 14 · Posesivo + sustantivo (5)(10) | Ej 15 · Caza el error(10)
+A1DAT: Ej 1 · Objeto indirecto (Кому?)(10) | Ej 2 · Preposiciones по / к(10) | Ej 3 · Gustos (нравится)(10) | Ej 4 · нужен / нужна / нужно / нужны(10) | Ej 5 · Plural (todas las formas)(20) | Ej 6 · Plural en contexto(10) | Ej 7 · Pronombres personales(10) | Ej 8 · Construye frases con нравиться(10) | Ej 9 · Preposiciones по / к(8) | Ej 10 · Forma dativa de pronombres(12) | Ej 11 · Posesivo + sustantivo (1)(10) | Ej 12 · Posesivo + sustantivo (2)(10) | Ej 13 · Posesivo + sustantivo (3)(10) | Ej 14 · Posesivo + sustantivo (4)(10) | Ej 15 · Construye la pregunta(8) | Ej 16 · Caza el error(10)
+A1INS: Ej 1 · Compañía (с + instr.)(10) | Ej 2 · Más compañía (с + instr.)(10) | Ej 3 · Instrumento y tiempo(12) | Ej 4 · Profesión (быть / стать)(8) | Ej 5 · Preposiciones (под/над/перед/за/рядом)(10) | Ej 6 · Plural (todas las formas)(20) | Ej 7 · Plural en contexto(23) | Ej 8 · Pronombres personales(10) | Ej 9 · ¿Lleva "с" o no?(10) | Ej 10 · Construye la pregunta(9) | Ej 11 · Posesivo + sustantivo (1)(10) | Ej 12 · Posesivo + sustantivo (2)(10) | Ej 13 · Posesivo + sustantivo (3)(10) | Ej 14 · Posesivo + sustantivo (4)(10) | Ej 15 · Posesivo + sustantivo (5)(10)
+A1GEN: Ej 1 · Posesión (Чей? Чья? Чьё? Чьи?)(12) | Ej 2 · Ausencia (нет / не было / не будет)(10) | Ej 3 · Cantidad (много / мало / сколько...)(10) | Ej 4 · Después de números (1)(23) | Ej 5 · Después de números (2)(24) | Ej 6 · У + pronombre(23) | Ej 7 · Preposiciones (без/для/из/до/после/у/около/от/вокруг)(10) | Ej 8 · У + sustantivo + нет + sustantivo(10) | Ej 9 · Construye la pregunta(9) | Ej 10 · Сколько + genitivo(10) | Ej 11 · Posesivo + sustantivo (genitivo plural)(23) | Ej 12 · Construye frases(5) | Ej 13 · Caza el error(10)
+A1REVIEW: Repaso 1 · Pronombres (todos los casos)(22) | Repaso 2 · Sustantivos (todos los casos)(24) | Repaso 3 · Plural (todos los casos)(24) | Repaso 4 · Posesivo + sustantivo (todos los casos)(24)
+B1PREP: Ej 1 · Sustantivos en preposicional(10) | Ej 2 · ¿в o на?(10) | Ej 3 · Forma correcta (-у vs -е)(10) | Ej 4 · Tema (О чём? О ком?)(10) | Ej 5 · Transporte, instrumentos, ropa, meses(10) | Ej 6 · Construye la pregunta(10) | Ej 7 · Pronombres personales(23) | Ej 8 · Preposicional plural(12) | Ej 9 · Clasifica por función(19) | Ej 10 · Posesivo + sustantivo (masc./neutro)(10) | Ej 11 · Posesivo + sustantivo (plural)(10) | Ej 12 · Этот + sustantivo(10) | Ej 13 · Adjetivo + sustantivo(10) | Ej 14 · Crea frases(5) | Ej 15 · Texto: la historia de Tom(13)
+B1ACC: Ej 1 · Sustantivos en acusativo(10) | Ej 2 · Preposiciones (про/за/в/во/на)(10) | Ej 3 · Pronombres personales(22) | Ej 4 · Encuentra la pregunta correcta(8) | Ej 5 · каждый / целый / весь + tiempo(10) | Ej 6 · Forma correcta (irregulares)(10) | Ej 7 · Plural animado(10) | Ej 8 · Femenino plural animado(10) | Ej 9 · Posesivo + sustantivo(10) | Ej 10 · Posesivo + sustantivo plural(10) | Ej 11 · Этот + sustantivo(10) | Ej 12 · Adjetivo + sustantivo(10) | Ej 13 · Plural con adjetivos(10) | Ej 14 · Crea frases(5) | Ej 15 · Texto: Andrei y su semana(12)
+B1DAT: Ej 1 · Objeto indirecto (Кому?)(9) | Ej 2 · Rellena con la palabra correcta(8) | Ej 3 · к / по + dativo singular(10) | Ej 4 · Dativo plural(10) | Ej 5 · Más dativo plural(10) | Ej 6 · Construye la pregunta(10) | Ej 7 · Pronombres personales(22) | Ej 8 · Posesivo + sustantivo(10) | Ej 9 · Posesivo + sustantivo plural(10) | Ej 10 · Adjetivo + sustantivo (banco de palabras)(8) | Ej 11 · Adjetivo + sustantivo(10) | Ej 12 · Этот + sustantivo(10) | Ej 13 · Plural con adjetivos(10) | Ej 14 · Crea frases(5) | Ej 15 · Texto: compras de Año Nuevo(15)
+B1INS: Ej 1 · Instrumento de la acción (Чем?)(9) | Ej 2 · Tiempo (Когда?)(10) | Ej 3 · Preposiciones (под/над/перед/за/рядом)(10) | Ej 4 · с + instrumental (en lugar de adverbio)(10) | Ej 5 · Verbos (быть/стать/заниматься/гордиться/...)(10) | Ej 6 · ¿Lleva "с" o no?(10) | Ej 7 · Pronombres personales(22) | Ej 8 · Construye la pregunta(10) | Ej 9 · Posesivo + sustantivo(10) | Ej 10 · Responde con las palabras(6) | Ej 11 · Tiempo con adjetivos(8) | Ej 12 · Этот + sustantivo(10) | Ej 13 · Adjetivo + sustantivo(10) | Ej 14 · Crea frases(5) | Ej 15 · Texto: mi amigo Sergéi(12)
+B1GEN: Ej 1 · Ausencia (нет / не было / не будет)(20) | Ej 2 · Cantidad (много / мало / несколько...)(15) | Ej 3 · Después de números(46) | Ej 4 · У + sustantivo + нет/много + sustantivo(10) | Ej 5 · Posesión con adjetivo(10) | Ej 6 · Pronombres personales(1) | Ej 7 · Construye la pregunta(10) | Ej 8 · Preposiciones (без/для/из/до/после/у/около/от/вокруг)(10) | Ej 9 · Responde con las palabras(5) | Ej 10 · Completa pregunta + respuesta(5) | Ej 11 · Plural con adjetivos(23) | Ej 12 · Crea frases(5) | Ej 13 · Texto: la granja de los abuelos(13)
+B1REV: Repaso 1 · Mezcla (todos los casos)(22) | Repaso 2 · Mezcla (todos los casos)(24) | Repaso 3 · Mezcla (todos los casos)(24) | Repaso 4 · Mezcla (todos los casos)(24)
+
+=== KINDS ===
+{"sort":82,"pick":115,"fill":1694,"ask":149,"fix":40}
+
+=== MUESTRA DE WHY (60 aleatorios) ===
+• Día con consonante cluster: во вторник.
+• Masc.: +ам.
+• Fem.: эта → этой + неделе.
+• Prep. (lugar). ая→ой + ой.
+• Masc. -й: plural -ей.
+• Juego → Во что?
+• Mes → Когда?
+• Masc. -й → я (gen. sing.).
+• Masc. animado: ий→его + повара.
+• Instr. con prep.: оно → им → ним.
+• Fem. -и → -ям (acento final).
+• Masc.: твой → твоему + -у.
+• Dat plural irregular: ым + сыновьям. Plural sujeto: нравятся.
+• театр masculino → вашем.
+• Genitivo: ваш → вашего + экономиста.
+• Masc. inanimado plural en -и: Ac = Nom.
+• Masc. animado: cons.+а. ⚠️ г→з en la raíz.
+• Masc.: ий→ему + учителю.
+• Fem. а→ой; Plural ые→ыми + ями.
+• гордиться + instr. Fem.: ая→ой.
+• ⚠️ Tras ж se escribe е, nunca о átona.
+• Masc. -ж: +а (gen. sing.).
+• Masc.: cons.+у. Edad.
+• Fem. -а → -ой. ⚠️ Tras ш → ой (no ом).
+• Fem. en -ь: наша → нашу + мебель.
+• Masc. -ь → -ем.
+• Gen. plural: ые→ых + девушек. Tras 3 → gen. sing.
+• Fem.: ая→ой + историей. SIN preposición.
+• Fem.: твоя → твоей + вилкой. ⚠️ SIN с (instrumento).
+• Fem.: наша → нашей + выставкой.
+• заниматься = instrumento (SIN с). учителем = compañía (CON с).
+• Mes → Когда?
+• Lugar plural → -ах.
+• Masc.: отец → отцу (irregular).
+• Masc.: +ом. Ser/profesión.
+• Plural irregular: мои → моих + детей.
+• Dat. (надо). ые→ым + ам.
+• Masc.: +а (gen. sing.).
+• Dativo: они → им.
+• Nombre → Как зовут?
+• Fem. plural: ваши → вашими + ручками. ⚠️ SIN с (instrumento).
+• Masc.: +а. нет + gen.
+• Fem. plural: +ами.
+• Fem. -я → -ям, acento final.
+• Genitivo (около): Fem. -а → и.
+• с + instr. plural: ые→ыми + ами.
+• Fem.: эта → эту + субботу.
+• Lugar → -е.
+• о + tema (О чём?) → -е normal. Solo в/на + lugar usa -у.
+• дни plural.
+• Masc. animado: мой → моего + внука.
+• я → мной → мной (tras "со"). ⚠️ Acento.
+• Irregular: их + матерей.
+• Fem. -а → -у.
+• Fem. -ь → +ью. за = detrás de.
+• они → ими → ними (tras preposición).
+• Fem. irregular: твоя → твоей + матерью.
+• Gen. plural: +ов.
+• Masc. en -я: наш → нашим + дядей.
+• Planta → inanimado.
+
+=== WHY MÁS LARGOS (12) ===
+• [92] Acus. plural inanimado... ⚠️ NO: animado pero irregular. Tras 3 → gen. sing: ые→их + сёстры.
+• [91] "en avión" = transporte (caso especial, SIN с). NOTA: en ruso "viajar en avión" no lleva с.
+• [87] Masc. animado en -а: posesivo моего + дедушку (no дедушка). ⚠️ "зовут" exige acusativo.
+• [77] Gen.: лука, моркови (-ь→и), помидоров (+ов), картошки (-а→и), чеснока (-о→а).
+• [71] Fem. animado: quita -а → queda grupo consonántico → inserta -е- tras ш.
+• [67] ⚠️ в + lugar (Где?) → 2º preposicional en -у. "о лесе" sí sería -е.
+• [67] Gen. Masc. irregular: моего + отца. Gen. plural irregular: братьев.
+• [66] книга es cosa → Что? (no Какая, porque preguntamos por el sujeto).
+• [66] Fem. en -ь: acusativo = nominativo (обувь). "-ью" es instrumental.
+• [66] Gen. Masc. en -а: вашего + дедушки. Gen. plural irregular: сестёр.
+• [66] Gen. Fem. irregular: её + дочери. Gen. plural: inserta -е- tras ш.
+• [66] Gen. Masc.: ый→ого + учителя. Tras 2 → gen. sing: ые→ых + ученика.
+
+=== WHY MÁS FRECUENTES (20) ===
+• 21x Masc.: +а.
+• 15x Masc. plural: +ов.
+• 13x Masc.: +ами.
+• 12x Masc.: +ам.
+• 11x + ах.
+• 11x Masc.: cons.+у.
+• 10x Fem. -а → -е.
+• 10x Lugar → Где?
+• 9x Consonante final → masculino.
+• 9x Neutro: Ac = Nom.
+• 9x Masc. animado plural: +ов.
+• 9x Fem. -а → -ой.
+• 9x Masc.: cons.+ом.
+• 9x Masc.: +а (gen. sing.).
+• 7x Masc. inanimado: Ac = Nom.
+• 7x Fem. -а → -ам.
+• 7x Fem. -а → ы.
+• 7x Neutro -о → а.
+• 7x Fem. -а → и (gen. sing.).
+• 6x -а → -е.
+
+=== TODOS LOS PROMPTS DE EXAMEN (56) ===
+0. ¿Cuántos casos tiene el ruso?  ⇒ 6  ✗ 5 ; 7 ; 4
+1. ¿Qué caso expresa el SUJETO de la frase?  ⇒ Nominativo  ✗ Acusativo ; Preposicional ; Dativo
+2. ¿Qué caso es la forma que encuentras en el diccionario?  ⇒ Nominativo  ✗ Genitivo ; Dativo ; Instrumental
+3. ¿A qué pregunta responde el lugar donde algo ESTÁ (Где?)?  ⇒ Preposicional  ✗ Acusativo ; Dativo ; Genitivo
+4. ¿A qué pregunta responde la dirección HACIA donde algo va (Куда?)?  ⇒ Acusativo  ✗ Preposicional ; Dativo ; Instrumental
+5. "Я иду на завод" — ¿qué caso es "завод"?  ⇒ Acusativo  ✗ Preposicional ; Nominativo ; Dativo
+6. ¿Qué preposición usan SIEMPRE "улица", "площадь" y "работа"?  ⇒ на  ✗ в ; о ; по
+7. ¿Qué caso usan los MESES del año con "в"?  ⇒ Preposicional  ✗ Acusativo ; Genitivo ; Dativo
+8. ¿Qué caso usan los DÍAS de la semana con "в"?  ⇒ Acusativo  ✗ Preposicional ; Dativo ; Genitivo
+9. ¿Qué caso usan las ESTACIONES y "утро/вечер/ночь/день" sin preposición?  ⇒ Instrumental  ✗ Preposicional ; Dativo ; Genitivo
+10. "Я говорю о фильме" — ¿qué función del preposicional es?  ⇒ Tema (О чём?)  ✗ Lugar (Где?) ; Transporte (На чём?) ; Tiempo (Когда?)
+11. ¿Cuándo la preposición "о" se convierte en "об"?  ⇒ Delante de vocal  ✗ Delante de consonante ; Siempre en plural ; Delante de ж
+12. ¿Cuándo "о" se convierte en "обо"?  ⇒ Delante de "мне"  ✗ Delante de "тебе" ; Delante de "нём" ; Delante de plural
+13. "Я играю на гитаре" — ¿qué función del preposicional?  ⇒ Instrumento musical (На чём?)  ✗ Instrumento de acción ; Tema ; Ropa
+14. ¿Qué palabra musical es INVARIABLE en preposicional?  ⇒ пианино  ✗ гитара ; скрипка ; флейта
+15. ¿Qué medios de transporte son invariables en preposicional?  ⇒ метро y такси  ✗ автобус и поезд ; трамвай и корабль ; самолёт и велосипед
+16. ¿Qué prenda de ropa es INVARIABLE?  ⇒ пальто  ✗ костюм ; платье ; юбка
+17. "в лесу" vs "о лесе" — ¿por qué cambian?  ⇒ Где? usa -у / О чём? usa -е  ✗ Es un error del libro ; Depende del plural ; Depende del acento
+18. ¿Desde qué forma se construye el PLURAL de todos los casos oblicuos?  ⇒ Nominativo SINGULAR  ✗ Nominativo plural ; Genitivo singular ; La raíz del plural
+19. ¿Qué significa que un sustantivo sea ANIMADO en ruso?  ⇒ Persona o animal  ✗ Cualquier ser vivo ; Solo personas ; Cualquier cosa que se mueve
+20. "животное" (animal) — ¿animado o inanimado gramaticalmente?  ⇒ Inanimado  ✗ Animado ; Depende del contexto ; Solo en plural
+21. En acusativo, ¿qué le pasa a un masculino INANIMADO?  ⇒ Acusativo = Nominativo  ✗ Añade -а ; Añade -ов ; Cambia a -у
+22. En acusativo, ¿qué le pasa a un masculino ANIMADO?  ⇒ Añade -а (como el genitivo)  ✗ Se queda igual ; Añade -у ; Añade -ом
+23. ¿Cómo se forma el acusativo/genitivo plural femenino de "девушка"?  ⇒ девушек  ✗ девушк ; девушков ; девушки
+24. ¿Y el de "студентка"?  ⇒ студенток  ✗ студентек ; студентк ; студентков
+25. ¿Qué terminación de plural acusativo lleva "врач"?  ⇒ врачей  ✗ врачов ; врачи ; врачам
+26. "Меня зовут Наташа" — ¿en qué caso está "Наташа"?  ⇒ Nominativo  ✗ Acusativo ; Dativo ; Genitivo
+27. ¿Qué caso rige la construcción "зовут"?  ⇒ Acusativo  ✗ Dativo ; Nominativo ; Genitivo
+28. ¿Qué caso usa "играть в футбол"?  ⇒ Acusativo  ✗ Preposicional ; Dativo ; Instrumental
+29. ¿Qué caso usan "каждый / целый / весь" + tiempo?  ⇒ Acusativo  ✗ Preposicional ; Genitivo ; Dativo
+30. "Спасибо за помощь" — ¿qué caso rige "за" aquí?  ⇒ Acusativo  ✗ Instrumental ; Genitivo ; Dativo
+31. "Очки лежали за креслом" — ¿qué caso rige "за" aquí?  ⇒ Instrumental  ✗ Acusativo ; Genitivo ; Preposicional
+32. ¿Qué caso expresa el OBJETO INDIRECTO (Кому?)?  ⇒ Dativo  ✗ Acusativo ; Genitivo ; Instrumental
+33. ¿Qué caso usa la EDAD en ruso?  ⇒ Dativo  ✗ Genitivo ; Nominativo ; Acusativo
+34. ¿Qué caso rige "нравиться"?  ⇒ Dativo  ✗ Acusativo ; Nominativo ; Instrumental
+35. En "Мне нравится футбол", ¿cuál es el SUJETO gramatical?  ⇒ футбол  ✗ мне ; No hay sujeto ; Я
+36. ¿Con qué concuerda "нужен / нужна / нужно / нужны"?  ⇒ Con la cosa necesitada  ✗ Con la persona ; Siempre en masculino ; Con el verbo
+37. "Мне нужно есть фрукты" — ¿por qué "нужно" y no "нужен"?  ⇒ Va seguido de infinitivo  ✗ Porque фрукты es plural ; Porque мне es dativo ; Es una excepción
+38. ¿Qué preposición de dativo se usa para ir a ver a una PERSONA?  ⇒ к  ✗ в ; на ; по
+39. "Кто вы по профессии?" — ¿qué caso rige "по"?  ⇒ Dativo  ✗ Preposicional ; Acusativo ; Genitivo
+40. ¿Qué caso expresa el INSTRUMENTO con el que haces algo?  ⇒ Instrumental SIN preposición  ✗ Instrumental con "с" ; Acusativo con "с" ; Preposicional con "на"
+41. "Я ем суп ложкой" vs "Я иду с ложкой" — ¿cuál es la diferencia?  ⇒ Herramienta vs compañía  ✗ Singular vs plural ; Presente vs pasado ; No hay diferencia
+42. ¿Qué caso rige el verbo "быть" con un sustantivo (profesión)?  ⇒ Instrumental  ✗ Nominativo ; Dativo ; Acusativo
+43. ¿Qué verbos rigen instrumental además de быть?  ⇒ стать, работать, заниматься, интересоваться, гордиться, пользоваться  ✗ нравиться, помогать, давать ; говорить, думать, читать ; видеть, любить, знать
+44. ¿Qué le pasa a "им / ей / ими" tras una preposición?  ⇒ ним / ней / ними  ✗ Se quedan igual ; имы / ея / ими ; мной / тобой / нами
+45. ¿Por qué se escribe "с курицей" y no "с курицой"?  ⇒ Nunca о átona tras ц/ш/ж/ч/щ  ✗ Es una excepción lexical ; Porque es femenino ; Porque lleva с
+46. ¿Qué letras NUNCA se escriben tras г к х ж ч ш щ?  ⇒ ы, ю, я  ✗ а, у, и ; о, е, ь ; й, ъ, э
+47. ¿Qué caso expresa POSESIÓN (Чей?)?  ⇒ Genitivo  ✗ Dativo ; Instrumental ; Preposicional
+48. ¿Qué caso va después de "нет / не было / не будет"?  ⇒ Genitivo  ✗ Nominativo ; Acusativo ; Dativo
+49. Después de un número acabado en 2, 3 o 4, ¿qué caso lleva el sustantivo?  ⇒ Genitivo SINGULAR  ✗ Genitivo plural ; Nominativo ; Acusativo
+50. Después de un número acabado en 5–9 o 0, ¿qué caso lleva el sustantivo?  ⇒ Genitivo PLURAL  ✗ Genitivo singular ; Nominativo ; Dativo
+51. ¿Y los ADJETIVOS tras un número acabado en 2, 3, 4?  ⇒ Genitivo PLURAL  ✗ Genitivo singular ; Nominativo plural ; Nominativo singular
+52. "11 мальчиков" — ¿por qué genitivo plural si acaba en 1?  ⇒ 11–14 son excepción  ✗ Es un error ; Porque мальчик es animado ; Porque es plural
+53. ¿Qué caso llevan "много / мало / несколько / сколько"?  ⇒ Genitivo  ✗ Acusativo ; Dativo ; Instrumental
+54. "Это платье матери" — ¿qué pregunta corresponde?  ⇒ Чьё?  ✗ Чья? ; Чей? ; Чьи?
+55. ¿Qué significa "у" + genitivo en "У моего брата есть дом"?  ⇒ Posesión ("mi hermano tiene")  ✗ Ubicación ("cerca de") ; Origen ("desde") ; Ausencia

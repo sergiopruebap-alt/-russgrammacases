@@ -1,0 +1,35 @@
+ar: 0 error(es), 0 aviso(s)
+ar: 8 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+   1453 | Instrumento: на + prep. Plural ие→их + ах.
+      antes: الأدواتي: на + الجاري. جمع ие→их + ах.
+      ahora: الأداة: на + الجاري. جمع ие→их + ах.
+      motivo: «Instrumento» = instrumento musical, no caso instrumental; la propia nota dice «на + preposicional»
+   1461 | Fem. -а → -е. Instrumento.
+      antes: مؤنث -а → -е. الأدواتي.
+      ahora: مؤنث -а → -е. الأداة.
+      motivo: «Instrumento» = instrumento musical, no caso instrumental (la forma скрипке es preposicional)
+   1479 | Tras "про": она → её → неё.
+      antes: "про" + الجاري: она → её → неё.
+      ahora: "про" + حرف جر: она → её → неё.
+      motivo: «prep.» = preposición (про rige acusativo), no el caso preposicional الجاري
+   1482 | Tras "за": он → его → него.
+      antes: "за" + الجاري: он → его → него.
+      ahora: "за" + حرف جر: он → его → него.
+      motivo: «prep.» = preposición (за + acusativo: за него), no el caso preposicional الجاري
+   1485 | Tras "на" (movimiento): она → её → неё.
+      antes: "на" + الجاري (الحركة): она → её → неё.
+      ahora: "на" + حرف جر (الحركة): она → её → неё.
+      motivo: «prep.» = preposición (movimiento = acusativo на неё), no el caso preposicional الجاري
+   1486 | Tras "в": она → её → неё.
+      antes: "в" + الجاري: она → её → неё.
+      ahora: "в" + حرف جر: она → её → неё.
+      motivo: «prep.» = preposición (в + acusativo), no el caso preposicional الجاري
+   1490 | Tras "на": он → его → него.
+      antes: "на" + الجاري: он → его → него.
+      ahora: "на" + حرف جر: он → его → него.
+      motivo: «prep.» = preposición (на + acusativo de dirección), no el caso preposicional الجاري
+   1491 | Tras "про": он → его → него.
+      antes: "про" + الجاري: он → его → него.
+      ahora: "про" + حرف جر: он → его → него.
+      motivo: «prep.» = preposición (про rige acusativo), no el caso preposicional الجاري
+Guardado en build\i18n\overrides\ar.tsv (8 correcciones para ar)

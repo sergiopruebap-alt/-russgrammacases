@@ -1,0 +1,3 @@
+en: 0 error(es), 0 aviso(s)
+en: 0 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+Guardado en build\i18n\overrides\en.tsv (0 correcciones para en)

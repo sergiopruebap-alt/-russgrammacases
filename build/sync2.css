@@ -1,0 +1,32 @@
+
+/* ── v6: perfiles como en Netflix, panel de administrador y cambio de PIN ── */
+/* PIEZA YA MONTADA por build/feat-sync2.js: desde entonces se quedó atrás de src/extra.css. No se usa; se edita src/extra.css directamente. */
+.pftiles{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 8px;margin:18px 0 4px}
+.pf .tile{display:flex;flex-direction:column;align-items:center;gap:8px;width:76px;padding:8px 2px 6px;border-radius:14px;background:none;border:0;color:var(--tx2);font:inherit;cursor:pointer;transition:.15s}
+.pf .tile:hover{background:var(--line);color:var(--tx)}
+.pf .tile.on{background:color-mix(in srgb,var(--ac) 16%,transparent);color:var(--tx)}
+.pf .av{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:20px;font-weight:800;color:#fff;background:var(--ac);flex:0 0 auto}
+.pf .av.add{background:var(--bg3);color:var(--tx2);border:1.5px dashed var(--tx3);font-size:26px}
+.pf .tnm{font-size:12.5px;font-weight:600;max-width:74px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.av.c0{background:#7c6cf6} .av.c1{background:#e0862b} .av.c2{background:#2f9e77} .av.c3{background:#d9566a} .av.c4{background:#3a8fd9} .av.c5{background:#c75bb0} .av.c6{background:#6d9a2c} .av.c7{background:#d9703a}
+.pfform{margin-top:4px}
+.pflink{display:block;margin:12px auto 0;background:none;border:0;color:var(--tx3);font:inherit;font-size:13px;cursor:pointer;text-decoration:underline}
+.pffoot{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.pffoot .pflater{margin:0}
+.gcard.pf.adm{max-width:560px}
+.adrow{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.adrow .ti{width:40px;height:40px;font-size:15px}
+.adn{flex:1 1 0;min-width:0;display:flex;flex-direction:column}
+.adn b{color:var(--tx);font-size:14px;overflow-wrap:anywhere}
+.adn span{font-size:12px;color:var(--tx3)}
+.adbtns{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;align-items:center}
+.adbtns .inp{width:86px;padding:7px 10px;font-size:16px;text-align:center}
+.btn.sm{padding:7px 10px;font-size:12px;border-radius:9px;white-space:nowrap;flex:0 0 auto;min-width:0}
+.btn.sm.danger{color:var(--no)}
+.adpub{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.adpub label{margin-top:0}
+.adpub .seg{margin-top:8px}
+.admsg{font-size:13px;color:var(--ok);margin-top:10px}
+.admsg.bad{color:var(--no)}
+.admsg:empty{display:none}
+.inp.bad{border-color:var(--no)}

@@ -1,0 +1,290 @@
+0291	Solo personas
+0292	Cualquier cosa que se mueve
+0293	Todas las personas y animales. Pero ojo: животное y насекомое son gramaticalmente INANIMADOS.
+0294	"животное" (animal) — ¿animado o inanimado gramaticalmente?
+0295	Inanimado
+0296	Animado
+0297	Depende del contexto
+0298	Solo en plural
+0299	Trampa clásica de examen: significa ser vivo pero es gramaticalmente inanimado. Igual насекомое.
+0300	En acusativo, ¿qué le pasa a un masculino INANIMADO?
+0301	Acusativo = Nominativo
+0302	Añade -а
+0303	Añade -ов
+0304	Cambia a -у
+0305	Я вижу стол, Я вижу дом. No cambia nada.
+0306	En acusativo, ¿qué le pasa a un masculino ANIMADO?
+0307	Añade -а (como el genitivo)
+0308	Se queda igual
+0309	Añade -у
+0310	Añade -ом
+0311	Я вижу студента, Я вижу брата.
+0312	¿Cómo se forma el acusativo/genitivo plural femenino de "девушка"?
+0313	Quitas -а → девушк → queda grupo consonántico → insertas -е- tras ш.
+0314	¿Y el de "студентка"?
+0315	Aquí se inserta -о- porque no hay ш/ж/ч/щ.
+0316	¿Qué terminación de plural acusativo lleva "врач"?
+0317	Masculinos en ж/ч/ш/щ → -ей, no -ов.
+0318	"Меня зовут Наташа" — ¿en qué caso está "Наташа"?
+0319	Меня es acusativo (objeto directo), pero el nombre va en NOMINATIVO.
+0320	¿Qué caso rige la construcción "зовут"?
+0321	Моего друга зовут Иван — "a mi amigo le llaman Iván".
+0322	¿Qué caso usa "играть в футбол"?
+0323	Deportes y juegos: играть в + acusativo (Во что?).
+0324	¿Qué caso usan "каждый / целый / весь" + tiempo?
+0325	каждую неделю, целый час, всю неделю.
+0326	"Спасибо за помощь" — ¿qué caso rige "за" aquí?
+0327	за + acus = "por / a cambio de". за + instr = "detrás de".
+0328	"Очки лежали за креслом" — ¿qué caso rige "за" aquí?
+0329	за + instrumental = posición detrás de algo (estático).
+0330	¿Qué caso expresa el OBJETO INDIRECTO (Кому?)?
+0331	Я дарю подарок брату — el destinatario va en dativo.
+0332	¿Qué caso usa la EDAD en ruso?
+0333	Моему сыну 12 лет. La persona en dativo.
+0334	¿Qué caso rige "нравиться"?
+0335	Мне нравится футбол — literalmente "el fútbol me agrada a mí".
+0336	En "Мне нравится футбол", ¿cuál es el SUJETO gramatical?
+0337	No hay sujeto
+0338	футбол es el sujeto (nominativo); мне es objeto indirecto (dativo).
+0339	¿Con qué concuerda "нужен / нужна / нужно / нужны"?
+0340	Con la cosa necesitada
+0341	Con la persona
+0342	Siempre en masculino
+0343	Con el verbo
+0344	Мне нужен зонт (m), мне нужна вода (f), мне нужны друзья (pl).
+0345	"Мне нужно есть фрукты" — ¿por qué "нужно" y no "нужен"?
+0346	Va seguido de infinitivo
+0347	Porque фрукты es plural
+0348	Porque мне es dativo
+0349	Es una excepción
+0350	Con infinitivo se usa siempre la forma neutra нужно.
+0351	¿Qué preposición de dativo se usa para ir a ver a una PERSONA?
+0352	Я иду к врачу, к подруге. Para lugares se usa в/на + acusativo.
+0353	"Кто вы по профессии?" — ¿qué caso rige "по"?
+0354	по + dativo. También: по национальности, по телефону, по улице.
+0355	¿Qué caso expresa el INSTRUMENTO con el que haces algo?
+0356	Instrumental SIN preposición
+0357	Instrumental con "с"
+0358	Acusativo con "с"
+0359	Preposicional con "на"
+0360	Я пишу ручкой. En ruso NO se añade preposición.
+0361	"Я ем суп ложкой" vs "Я иду с ложкой" — ¿cuál es la diferencia?
+0362	Herramienta vs compañía
+0363	Singular vs plural
+0364	Presente vs pasado
+0365	No hay diferencia
+0366	Sin с = instrumento. Con с = lo llevas contigo (compañía).
+0367	¿Qué caso rige el verbo "быть" con un sustantivo (profesión)?
+0368	Он был писателем. Мой муж работает инженером.
+0369	¿Qué verbos rigen instrumental además de быть?
+0370	Los 7 verbos clave del instrumental.
+0371	¿Qué le pasa a "им / ей / ими" tras una preposición?
+0372	Se quedan igual
+0373	Я им пишу (sin prep) vs Я с ним говорю (con prep). Igual en genitivo, dativo y acusativo.
+0374	¿Por qué se escribe "с курицей" y no "с курицой"?
+0375	Nunca о átona tras ц/ш/ж/ч/щ
+0376	Es una excepción lexical
+0377	Porque es femenino
+0378	Porque lleva с
+0379	Regla ortográfica: tras ж ч ш щ ц, si la о no es acentuada, se escribe е.
+0380	¿Qué letras NUNCA se escriben tras г к х ж ч ш щ?
+0381	Se escriben и, у, а. Por eso: врачи (no врачы), подруги (no подругы).
+0382	¿Qué caso expresa POSESIÓN (Чей?)?
+0383	Это машина моего брата.
+0384	¿Qué caso va después de "нет / не было / не будет"?
+0385	У меня нет карандаша. La ausencia siempre en genitivo.
+0386	Después de un número acabado en 2, 3 o 4, ¿qué caso lleva el sustantivo?
+0387	Genitivo SINGULAR
+0388	Genitivo plural
+0389	два стола, три стола, сорок два стола.
+0390	Después de un número acabado en 5–9 o 0, ¿qué caso lleva el sustantivo?
+0391	Genitivo PLURAL
+0392	пять столов, шестьдесят столов.
+0393	¿Y los ADJETIVOS tras un número acabado en 2, 3, 4?
+0394	Nominativo singular
+0395	два новых стола — el adjetivo va en genitivo plural aunque el sustantivo sea singular.
+0396	"11 мальчиков" — ¿por qué genitivo plural si acaba en 1?
+0397	11–14 son excepción
+0398	Es un error
+0399	Porque мальчик es animado
+0400	Porque es plural
+0401	Los números 11, 12, 13, 14 llevan siempre genitivo plural.
+0402	¿Qué caso llevan "много / мало / несколько / сколько"?
+0403	много воды, мало времени, сколько друзей.
+0404	"Это платье матери" — ¿qué pregunta corresponde?
+0405	La pregunta concuerda con la cosa poseída: платье es neutro → Чьё?
+0406	¿Qué significa "у" + genitivo en "У моего брата есть дом"?
+0407	Posesión ("mi hermano tiene")
+0408	Ubicación ("cerca de")
+0409	Origen ("desde")
+0410	Ausencia
+0411	Literalmente "junto a mi hermano hay una casa" = mi hermano tiene una casa.
+0412	persona
+0413	cosa
+0414	cualidad m.
+0415	cualidad f.
+0416	cualidad n.
+0417	cualidad pl.
+0418	hacia dónde
+0419	a qué juego
+0420	qué cosa
+0421	cuándo
+0422	a quién
+0423	cómo se llama
+0424	cuántos años
+0425	dónde
+0426	(sin с)
+0427	con qué
+0428	con quién
+0429	qué profesión
+0430	de quién
+0431	para quién
+0432	cuántos
+0433	en qué transporte
+0434	sobre qué
+0435	en qué instrumento
+0436	con qué ropa
+0437	en qué
+0438	sobre quién
+0439	qué prof.
+0440	(sin с) / (sin с)
+0441	с / (sin с)
+0442	(sin с) / с
+0443	de qué
+0444	cómo
+0445	sin qué
+0446	-ье → neutro (no femenino aunque parezca).
+0447	Femenino en -ь. ¡Ojo con день (m)!
+0448	Consonante final → masculino.
+0449	-я → femenino.
+0450	-ье → NEUTRO. Trampa clásica.
+0451	-а → femenino.
+0452	Extranjera invariable → neutro.
+0453	-мя → neutro (grupo especial).
+0454	-ие → neutro.
+0455	-ия → femenino.
+0456	-мя → neutro.
+0457	-о → neutro.
+0458	Femenino en -ь (excepción a memorizar).
+0459	-а → femenino (persona femenina).
+0460	Femenino en -ь.
+0461	-а pero MASCULINO: es una persona masculina.
+0462	-й → masculino.
+0463	Masculino en -ь (contraste con ночь, f).
+0464	Masculino en -ь.
+0465	-я pero MASCULINO: persona masculina.
+0466	Tras г nunca se escribe ы → и. "друзья" es el plural de друг.
+0467	Neutro -о → -а con acento desplazado.
+0468	Plural irregular con sufijo -овь-.
+0469	Palabra extranjera INVARIABLE.
+0470	Plural irregular en -ья.
+0471	Tras д sí puede ы, pero -я → -и.
+0472	Irregular: ё y acento en la raíz.
+0473	Tras к → и. Acento al final.
+0474	Irregular con sufijo -ер-.
+0475	-мя → -мена.
+0476	Persona → animado.
+0477	Animal → animado.
+0478	⚠️ Significa "animal" pero gramaticalmente es INANIMADO.
+0479	Insecto real (mosca) → animado.
+0480	Objeto → inanimado.
+0481	Planta → inanimado.
+0482	Personas → animado.
+0483	⚠️ Significa "insecto" pero gramaticalmente es INANIMADO.
+0484	Insecto real (escarabajo) → animado.
+0485	Concepto/objeto → inanimado.
+0486	Objeto/lugar → inanimado.
+0487	Animal → animado (aunque también sea "ratón de ordenador").
+0488	-я → -и.
+0489	-мя → -мена, acento final.
+0490	Irregular: -а acentuado, no -ы.
+0491	Tras ч → и. "врачей" es acus/gen plural.
+0492	Consonante + ы.
+0493	Tras к → и. "кошек" es gen/ac plural.
+0494	Irregular con -ер-.
+0495	Irregular. "друзей" es gen/ac plural.
+0496	Regular con -ы.
+0497	-й → -и.
+0498	-а → -ы.
+0499	Tras к → и, acento en la raíz.
+0500	-ия → -ии.
+0501	-о → -а.
+0502	Masculino -ь → -и acentuado.
+0503	Tras ш → и (nunca ы).
+0504	-а → -ы tras ц (aquí sí, la regla de и es tras г к х ж ч ш щ).
+0505	Extranjera INVARIABLE.
+0506	Irregular: -а acentuado.
+0507	друг es masculino singular → он.
+0508	платье es NEUTRO → оно.
+0509	"учусь" es 1ª persona singular → я.
+0510	"работаешь" es 2ª persona singular → ты.
+0511	Trato formal (nombre+patronímico) → вы.
+0512	"работаем" es 1ª plural → мы.
+0513	дети es plural → они.
+0514	тетрадь es FEMENINO en -ь → она.
+0515	платье es neutro → моё.
+0516	квартира femenino → наша.
+0517	его/её/их son SIEMPRE invariables.
+0518	их invariable, sin н- inicial (no hay preposición).
+0519	упражнение neutro → твоё.
+0520	отчество neutro → ваше.
+0521	парк masculino → мой.
+0522	дети plural → твои.
+0523	книга femenino → наша.
+0524	его invariable, no cambia con el género.
+0525	их invariable. Sin preposición → sin н-.
+0526	газета femenino → ваша.
+0527	ручка femenino → твоя.
+0528	его invariable.
+0529	вино neutro → наше.
+0530	её invariable incluso en plural.
+0531	работа femenino → ваша.
+0532	их invariable.
+0533	школа femenino → моя.
+0534	трамвай masculino → наш (sin acento).
+0535	зеркало neutro → твоё.
+0536	семья femenino singular.
+0537	дом masculino singular.
+0538	тексты plural.
+0539	дети plural (¡no es singular!).
+0540	блюдо neutro.
+0541	студент masculino.
+0542	джинсы siempre plural.
+0543	машина femenino.
+0544	женщина femenino.
+0545	озеро neutro.
+0546	гитара femenino.
+0547	⚠️ мужчина termina en -а pero es MASCULINO.
+0548	перчатки plural.
+0549	пиво neutro.
+0550	диалоги plural.
+0551	журналист masculino.
+0552	девушка femenino.
+0553	дерево neutro.
+0554	переводчики plural.
+0555	собака femenino.
+0556	язык masculino.
+0557	Антон es persona → Кто?
+0558	книга es cosa → Что? (no Какая, porque preguntamos por el sujeto).
+0559	город masculino → Какой?
+0560	улица femenino → Какая?
+0561	Музыкант es persona → Кто?
+0562	озеро neutro → Какое?
+0563	книги plural → Какие?
+0564	Телевизор es inanimado → Что?
+0565	словарь es MASCULINO en -ь → мой.
+0566	пианино es INVARIABLE.
+0567	кухня es femenino → наша.
+0568	дверь es FEMENINO en -ь → новая.
+0569	Tras г nunca ы → и.
+0570	имя es NEUTRO (-мя) → твоё.
+0571	El plural de мать es матери (con -ер-).
+0572	ночь es FEMENINO en -ь → эта.
+0573	профессия es femenino SINGULAR → какая.
+0574	дедушка es MASCULINO aunque acabe en -а.
+0575	завод masculino.
+0576	книга femenino.
+0577	море neutro.
+0578	пальто neutro (invariable el sustantivo, no el adjetivo).
+0579	блюда plural.
+0580	фильм masculino.

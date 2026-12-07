@@ -1,0 +1,290 @@
+0871	Masc. animate -ч: ваш → вашего + врача (stressed).
+0872	Fem.: ваша → вашу + -у.
+0873	его invariable + fem. -я → -ю.
+0874	их invariable + masc. inanim: Acc = Nom.
+0875	её invariable + irregular animate plural: друзей.
+0876	его invariable + fem. -а → -у.
+0877	её invariable + animate plural: +ов.
+0878	их invariable + animate plural: -ей.
+0879	её invariable + fem. -а → -у.
+0880	Fem. in -ь: наша → нашу + мебель.
+0881	его invariable + masc. animate: +а.
+0882	Masc. animate in -а: possessive моего + дедушку (not дедушка). ⚠️ "зовут" requires the accusative.
+0883	Fem. in -ь: accusative = nominative (обувь). "-ью" is instrumental.
+0884	Fem. animate plural: drop -а → insert -е- after ч.
+0885	Masc. animate: твой → твоего (not твою, which is fem.).
+0886	Neut. -е: Acc = Nom (воскресенье). "-ью" doesn't exist.
+0887	Sports: играть В + accusative (not на).
+0888	Irregular: сын → сыновья → сыновей (accusative plural).
+0889	Fem.: моё (neut.) → мою (fem. accusative).
+0890	Before voiceless consonant clusters: во вторник (not в).
+0891	Irregular fem. in -ь: accusative = nominative (дочь).
+0892	Masc.: cons.+у. Indirect object: Кому?
+0893	Masc.: cons.+у.
+0894	Fem. -а → -е. ⚠️ After ш → е (not ы).
+0895	Fem. -а → -е. After г → е (not ы).
+0896	Fem. -а → -е (the stress shifts).
+0897	Fem. -я → -е.
+0898	Masc.: cons.+у. по + dative (Где?).
+0899	Masc. -ч: +у. к + dative (Куда?).
+0900	Fem. -ия → -ии (trap: not -ие).
+0901	Fem. -ь → -и.
+0902	Masc.: cons.+у. ⚠️ г→з in the root.
+0903	Fem. -а → -е.
+0904	Masc.: +у. The person liked goes in the dative.
+0905	Masc. -ь → -ю.
+0906	Masc.: +у.
+0907	Fem. -а → -е. ⚠️ Plural "нравятся".
+0908	словарь (m) → нужен (masc.).
+0909	футболка (f) → нужна (fem.).
+0910	клиенты (pl) → нужны (plural).
+0911	пальто (n) → нужно (neut.).
+0912	лекарства (pl) → нужны.
+0913	шапка (f) → нужна.
+0914	компьютер (m) → нужен.
+0915	билеты (pl) → нужны.
+0916	платье (n) → нужно.
+0917	машина (f) → нужна.
+0918	Irregular: мать → матери → матерям.
+0919	Fem. -а → -ам.
+0920	Masc.: +ам.
+0921	Irregular: друг → друзья → друзьям.
+0922	Masc. -ь → -ям.
+0923	Irregular: брат → братья → братьям.
+0924	Irregular: человек → люди → людям.
+0925	Fem. -я → -ям, final stress.
+0926	Irregular: ребёнок → дети → детям.
+0927	Fem. -я → -ям.
+0928	Neut. -о → -ам.
+0929	Irregular: дети → детям (dative plural).
+0930	ты → тебе (dative).
+0931	я → мне (dative).
+0932	вы → вам (dative).
+0933	ты → тебе. к + dative.
+0934	она → ей (dative).
+0935	мы → нам (dative).
+0936	он → ему (dative).
+0937	она → ей (without a preposition).
+0938	они → им (without a preposition).
+0939	вы → вам.
+0940	The person goes in the dative: Бабушке + нравится + infinitive.
+0941	Masc.: отец → отцу (irregular).
+0942	Irregular: мать → матери. Plural: нравятся.
+0943	Irregular: дочь → дочери.
+0944	Fem. -а → -е (after ш).
+0945	Masc. in -я → -е. Plural: нравятся.
+0946	Masc.: +у. Plural: нравятся.
+0947	Distributive movement: по + dative plural.
+0948	Going to see a person: к + dative.
+0949	Fixed phrase: по профессии.
+0950	Communication: по телефону.
+0951	Fixed phrase: по национальности.
+0952	Through the TV: по + dative.
+0953	Masc./neut.: моему.
+0954	Masc./neut.: нашему.
+0955	⚠️ 3rd-person possessive: ALWAYS invariable.
+0956	он → ему (without a preposition).
+0957	Fem.: ваша → вашей.
+0958	⚠️ Possessive: ALWAYS invariable.
+0959	Plural: наши → нашим.
+0960	Fem.: моя → моей.
+0961	ты → тебе.
+0962	Masc.: мой → моему + друг → другу.
+0963	Plural: мои → моим + -ам.
+0964	Fem.: моя → моей + -е.
+0965	Masc. in -а: моему (not моей) + дедушке.
+0966	Irregular plural: мои → моим + сыновьям.
+0967	Irregular fem.: моя → моей + дочери.
+0968	Masc.: мой → моему + саду.
+0969	Fem.: моя → моей + фирме.
+0970	Irregular plural: мои → моим + друзьям.
+0971	Fem.: твоя → твоей + бабушке.
+0972	Masc.: твой → твоему + -у.
+0973	Fem. plural: твои → твоим + -ам.
+0974	Plural: твои → твоим + -ам.
+0975	Fem.: твоя → твоей + жене.
+0976	Fem.: твоя → твоей + улице.
+0977	Neut. -ие: твой → твоему + зданию.
+0978	Fem.: наша → нашей + собаке.
+0979	Fem. plural: наши → нашим + -ам.
+0980	Plural: наши → нашим + -ам.
+0981	Masc.: наш → нашему + -у.
+0982	Fem.: наша → нашей + деревне.
+0983	Masc. -ь: наш → нашему + -ю.
+0984	Neut.: наш → нашему + вину.
+0985	Masc. in -я: наш → нашему (not нашей) + дяде.
+0986	Irregular fem.: наша → нашей + матери.
+0987	Fem.: ваша → вашей + стране.
+0988	Masc.: ваш → вашему + -у.
+0989	Plural: ваши → вашим + -ям.
+0990	Fem.: ваша → вашей + внучке.
+0991	Masc. -ч: ваш → вашему + врачу.
+0992	Fem.: ваша → вашей + машине.
+0993	Plural: ваши → вашим + -ам.
+0994	Fem.: ваша → вашей + девочке.
+0995	Irregular fem. plural: ваши → вашим + дочерям.
+0996	Indirect object → Кому?
+0997	The liked thing is the subject → Что?
+0998	Age → Сколько лет + dative?
+0999	Place (without movement) → Где?
+1000	Liked person → Кому?
+1001	Movement to see a person → Куда?
+1002	Needed thing → Что?
+1003	Fixed phrase: по профессии (not "па").
+1004	Dative: сестра → сестре (not accusative "сестру").
+1005	Singular "чай" → нравится (not plural).
+1006	Masc. in -я: дядя → дяде (dative).
+1007	машина (f) → нужна (not нужен).
+1008	Going to see a person: к + dative (not по).
+1009	Age question: Сколько лет (not "во сколько").
+1010	Fem. -ь → -и (not -е).
+1011	зеркало (n) → нужно (not нужна).
+1012	нравиться requires the nominative (not the accusative): зима.
+1013	Masc.: cons.+ом. с + instrumental = company.
+1014	Neut. -о: +ом (fixed stress).
+1015	Fem. -а → -ой.
+1016	Fem. -а → -ой. ⚠️ After ш → ой (not ом).
+1017	Neut. -е → -ем.
+1018	Masc.: cons.+ом.
+1019	Masc. -ь → -ем.
+1020	Fem. -а → -ой (the stress shifts).
+1021	Masc. in -а: -ой (like fem.).
+1022	Masc. -я → -ей.
+1023	Fem. -а → -ой. WITHOUT a preposition (instrument).
+1024	Masc. -ш: +ом (final stress).
+1025	Fem. -а → -ой. WITHOUT a preposition (I use the spoon).
+1026	Neut. -о → -ом. Time: Когда?
+1027	Masc.: +ом. Time.
+1028	Fem. -ь → +ью. ⚠️ Irregular stress.
+1029	Masc. -ь → +ём (stress). Irregular.
+1030	Fem. -а → -ой. Season.
+1031	Neut. -о → -ом.
+1032	Fem. -ь → +ью.
+1033	Masc.: +ом. To be/profession.
+1034	Masc. -ч: +ом (final stress).
+1035	Masc. -ь → +ём (final stress).
+1036	Masc.: +ом.
+1037	Neut. -о → -ом. под = under.
+1038	Masc.: +ом. перед = in front of.
+1039	Masc. -ф: +ом. за = behind.
+1040	Fem. -а → -ой. рядом с = next to.
+1041	Fem. -ь → +ью. за = behind.
+1042	Fem. -я → -ей.
+1043	Irregular: мать → матерью + ью.
+1044	Masc.: +ом (final stress).
+1045	Irregular: дочь → дочери → дочерьми.
+1046	Masc. -щ: +ами (final stress).
+1047	Masc.: +ами.
+1048	Irregular: брат → братья → братьями.
+1049	Masc. -ь → -ями.
+1050	Irregular: друг → друзья → друзьями.
+1051	Masc. in -а: +ами.
+1052	Irregular: человек → люди → людьми.
+1053	Fem. -а → +ами.
+1054	Irregular: мать → матери → матерями.
+1055	Neut. -е → -ями.
+1056	Masc. in -я → -ями.
+1057	Irregular: сын → сыновья → сыновьями.
+1058	Fem. -я → -ями.
+1059	Masc. -щ: +ами.
+1060	Masc. -ш: +ами.
+1061	Irregular.
+1062	Irregular: дерево → деревья → деревьями.
+1063	Neut. -о → +ами.
+1064	ты → тобой (instrumental).
+1065	мы → нами.
+1066	он → им → ним (after a preposition).
+1067	она → ей → ней (after a preposition).
+1068	я → мной → мной (after "со"). ⚠️ Stress.
+1069	вы → вами.
+1070	они → ими → ними (after a preposition).
+1071	он → им (without a preposition).
+1072	они → ими (without a preposition).
+1073	Instrument (I use the pencil): WITHOUT a preposition.
+1074	Company (plays with the son): WITH с.
+1075	Instrument (I use the dictionary): WITHOUT a preposition.
+1076	Company: WITH с.
+1077	"рядом с" = fixed phrase.
+1078	Instrument: WITHOUT a preposition.
+1079	"with milk" = company/ingredients: WITH с.
+1080	"in autumn" = time: WITHOUT a preposition.
+1081	Profession: WITHOUT a preposition.
+1082	Instrument → Чем?
+1083	Time → Когда?
+1084	Company → С кем?
+1085	Place → Где?
+1086	Company → С чем?
+1087	Profession → Кем?
+1088	Fem.: моя → моей + подругой.
+1089	Fem.: моя → моей + ручкой. ⚠️ Instrument WITHOUT с.
+1090	Irregular fem. plural: мои → моими + дочерьми.
+1091	Fem. -ь: моя → моей + кроватью.
+1092	Irregular masc.: мой → моим + отцом.
+1093	Masc.: мой → моим + домом.
+1094	Plural: мои → моими + карандашами. ⚠️ WITHOUT с (instrument).
+1095	Masc.: мой → моим + братом.
+1096	Fem.: моя → моей + фирмой.
+1097	Masc.: мой → моим + концертом.
+1098	Irregular fem.: твоя → твоей + матерью.
+1099	Fem.: твоя → твоей + вилкой. ⚠️ WITHOUT с (instrument).
+1100	Masc.: твой → твоим + магазином.
+1101	Irregular plural: твои → твоими + друзьями.
+1102	Neut.: твоё → твоим + креслом.
+1103	Masc. -ь: твой → твоим + спектаклем.
+1104	Irregular plural: твои → твоими + сыновьями.
+1105	Fem.: твоя → твоей + собакой.
+1106	Masc.: твой → твоим + соседом.
+1107	Fem. -а: твоя → твоей + сестрой.
+1108	Masc.: наш → нашим + городом.
+1109	Plural: наши → нашими + партнёрами.
+1110	Masc. -ь: наш → нашим + преподавателем.
+1111	Masc.: наш → нашим + соусом.
+1112	Masc.: наш → нашим + холодильником.
+1113	Irregular plural: наши → нашими + детьми.
+1114	Fem.: наша → нашей + выставкой.
+1115	Neut.: наше → нашим + зеркалом.
+1116	Plural: наши → нашими + инструментами. ⚠️ WITHOUT с (instrument).
+1117	Masc. in -я: наш → нашим + дядей.
+1118	Masc. in -а: ваш → вашим + дедушкой.
+1119	Masc.: ваш → вашим + гидом.
+1120	Fem.: ваша → вашей + картиной.
+1121	Masc. -ь: ваш → вашим + секретарём.
+1122	Plural: ваши → вашими + мотоциклами.
+1123	Irregular fem.: ваша → вашей + дочерью.
+1124	Fem.: ваша → вашей + газетой.
+1125	Fem. plural: ваши → вашими + ручками. ⚠️ WITHOUT с (instrument).
+1126	Masc.: ваш → вашим + племянником.
+1127	Plural: ваши → вашими + переводчиками.
+1128	его invariable + Masc. -ч: врачом.
+1129	Time: both in the instrumental. день → днём, ночь → ночью.
+1130	её invariable + Fem. -а → -ой.
+1131	их invariable + plural +ами.
+1132	Time: both in the instrumental.
+1133	вы → вами (instrumental).
+1134	её invariable + irregular masc.: отцом.
+1135	Masc.: твой → твоим + велосипедом.
+1136	их invariable + irregular fem. plural: матерями.
+1137	Possession: masc. cons.+а. Question: Чья это машина?
+1138	Masc. -ь → я. Question: Чья это ручка?
+1139	Fem. -а → ы (final stress). Question: Чей это дом?
+1140	Masc.: +а. Question: Чей это велосипед?
+1141	Masc. -ь → я. Question: Чьи это документы?
+1142	Masc. in -я → и. Question: Чей это ресторан?
+1143	Masc. in -а → и. Question: Чьи это часы?
+1144	Irregular: мать → матери. Question: Чьё это платье?
+1145	Masc.: +а. Question: Чья это картина?
+1146	Masc.: +а. Question: Чья это библиотека?
+1147	Fem. -а → ы. Question: Чьё это зеркало?
+1148	Irregular: дочь → дочери. Question: Чьи это сапоги?
+1149	Fem. -а → и. After ч → и.
+1150	Masc.: +а.
+1151	Fem. -а → ы.
+1152	Masc. -й → я.
+1153	Masc. -ь → я.
+1154	Neut. -е → я.
+1155	Fem. -ь → и.
+1156	Neut. -о → а (final stress).
+1157	Fem. -а → и. After ш → и.
+1158	Fem. -а → ы (final stress).
+1159	Neut. -о → а.
+1160	Num. in 2,3,4 → gen. SINGULAR.

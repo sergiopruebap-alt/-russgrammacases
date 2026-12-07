@@ -1,0 +1,51 @@
+ru: 0 error(es), 0 aviso(s)
+ru: 12 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+   1208 | Para quién → Для кого?
+      antes: Для кого → Для кого?
+      ahora: кому → Для кого?
+      motivo: "Para quién" es la pista española; en la versión rusa la pista es «кому»: quedaba tautológico «Для кого → Для кого?»
+   1248 | Posesión: "de" = genitivo.
+      antes: Принадлежность: "de" = родительный.
+      ahora: Принадлежность: родительный без предлога.
+      motivo: La palabra española "de" quedó sin traducir; definición breve en ruso (la posesión se expresa con genitivo sin preposición)
+   1256 | Tras 1 (implícito) → nominativo. Si es "una amiga" → подруга.
+      antes: После 1 (подразумевается) → именительный. Если это "подруга" → подруга.
+      ahora: После 1 (подразумевается) → именительный. Если "одна подруга" → подруга.
+      motivo: «Si es "una amiga"» se volvió tautológico («Если это "подруга" → подруга»); glosa con la cantidad: «одна подруга»
+   1472 | "sobre" (coloquial) → про + Ac.
+      antes: "sobre" (разговорное) → про + В. п.
+      ahora: "о" (разговорное) → про + В. п.
+      motivo: "sobre" quedó sin traducir; sustituido por su equivalente ruso «о» (coloquial)
+   1477 | "sobre" → про + Ac.
+      antes: "sobre" → про + В. п.
+      ahora: "о" → про + В. п.
+      motivo: "sobre" quedó sin traducir; sustituido por «о»
+   1479 | "про" + prep.: она → её → неё.
+      antes: "про" + П. п.: она → её → неё.
+      ahora: "про" + предлог: она → её → неё.
+      motivo: "prep." significaba «con preposición», no preposicional: про rige el acusativo (В. п.), no el preposicional
+   1482 | "за" + prep.: он → его → него.
+      antes: "за" + П. п.: он → его → него.
+      ahora: "за" + предлог: он → его → него.
+      motivo: "prep." = preposición; за rige el acusativo, no П. п.
+   1485 | "на" + prep. (movimiento): она → её → неё.
+      antes: "на" + П. п. (движение): она → её → неё.
+      ahora: "на" + предлог (движение): она → её → неё.
+      motivo: "prep." = preposición; «на неё» es acusativo de dirección, no П. п.
+   1486 | "в" + prep.: она → её → неё.
+      antes: "в" + П. п.: она → её → неё.
+      ahora: "в" + предлог: она → её → неё.
+      motivo: "prep." = preposición; «в неё» es acusativo (играть в неё), no П. п.
+   1490 | "на" + prep.: он → его → него.
+      antes: "на" + П. п.: он → его → него.
+      ahora: "на" + предлог: он → его → него.
+      motivo: "prep." = preposición; «на него» es acusativo, no П. п.
+   1491 | "про" + prep.: он → его → него.
+      antes: "про" + П. п.: он → его → него.
+      ahora: "про" + предлог: он → его → него.
+      motivo: "prep." = preposición; про rige el acusativo, no П. п.
+   1493 | "sobre" persona → Про кого?
+      antes: "sobre" человек → Про кого?
+      ahora: о + человек → Про кого?
+      motivo: "sobre" quedó sin traducir; definición breve en ruso («о + человек»)
+Guardado en build\i18n\overrides\ru.tsv (25 correcciones para ru)

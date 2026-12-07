@@ -1,0 +1,24 @@
+aviso  1812 posibles palabras en español (SINGULAR): Num. ending in 2 → gen. SINGULAR.
+en: 0 error(es), 1 aviso(s)
+en: 5 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+   1812 | Num. en 2 → gen. SINGULAR.
+      antes: Num. in 2 → gen. SINGULAR.
+      ahora: Num. ending in 2 → gen. SINGULAR.
+      motivo: "Num. en 2" = numeral terminado en 2; "in 2" no transmite ese sentido en inglés
+   1813 | Num. en 7 → gen. PLURAL.
+      antes: Num. in 7 → gen. PLURAL.
+      ahora: Num. ending in 7 → gen. PLURAL.
+      motivo: "Num. en 7" = terminado en 7; "in 7" es ambiguo en inglés
+   1814 | Num. en 2 → gen. sing.
+      antes: Num. in 2 → gen. sg.
+      ahora: Num. ending in 2 → gen. sg.
+      motivo: "Num. en 2" = terminado en 2; "in 2" es ambiguo en inglés
+   1816 | Num. en 2 → gen. sing. -ь → я.
+      antes: Num. in 2 → gen. sg. -ь → я.
+      ahora: Num. ending in 2 → gen. sg. -ь → я.
+      motivo: "Num. en 2" = terminado en 2; "in 2" es ambiguo en inglés
+   1817 | Num. en 3 → gen. sing.
+      antes: Num. in 3 → gen. sg.
+      ahora: Num. ending in 3 → gen. sg.
+      motivo: "Num. en 3" = terminado en 3; "in 3" es ambiguo en inglés
+Guardado en build\i18n\overrides\en.tsv (30 correcciones para en)

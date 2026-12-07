@@ -1,0 +1,120 @@
+628  A1PREP[1].7 «Ej 2 · Femeninos y neutros» (fill)
+     Твой брат живёт в ___ (Москва)?
+     ⇒ Москве   trampas ["Москва","Москву","Москвой"]
+     why: -а → -е con acento desplazado.
+649  A1PREP[4].7 «Ej 5 · Tema (О чём?)» (fill)
+     Девушка спрашивает о ___ (друг).
+     ⇒ друге   trampas ["друг","другу","другом"]
+     why: ⚠️ г→з en la raíz: друге.
+650  A1PREP[4].8 «Ej 5 · Tema (О чём?)» (fill)
+     Мы говорим о ___ (книга).
+     ⇒ книге   trampas ["книга","книгу","книгой"]
+     why: ⚠️ г→з: книге.
+667  A1PREP[6].9 «Ej 7 · Transporte e instrumentos» (fill)
+     Я еду на ___ (поезд).
+     ⇒ поезде   trampas ["поезд","поезду","поездом"]
+     why: ⚠️ Acento fijo: поезде (no поезде).
+680  A1PREP[8].2 «Ej 9 · Preposicional plural» (fill)
+     деревня → в ___
+     ⇒ деревнях   trampas ["деревням","деревень"]
+     why: -я → -ях, acento al final.
+752  A1PREP[14].6 «Ej 15 · Posesivo + sustantivo (femenino)» (fill)
+     Книга лежит в ___ (твоя сумка).
+     ⇒ твоей сумке   trampas ["твоём сумке","твоя сумка","твоей сумки"]
+     why: Femenino → -е (сумке, г→з).
+772  A1ACC[1].2 «Ej 2 · Animado (persona o animal)» (fill)
+     Мы ждём ___ (друг).
+     ⇒ друга   trampas ["друг","другу","друге"]
+     why: Masc. animado: cons.+а. ⚠️ г→з en la raíz.
+787  A1ACC[3].2 «Ej 4 · Días de la semana y deportes» (fill)
+     Врач не работает во ___ (вторник).
+     ⇒ вторник   trampas ["вторника","вторнику","вторнике"]
+     why: ⚠️ во + vocal. Ac = Nom.
+825  A1ACC[7].12 «Ej 8 · Plural (todas las formas)» (fill)
+     официантка → Я вижу ___
+     ⇒ официанток   trampas ["официантки","официантк","официантков"]
+     why: Fem. animado: quita -а → inserta -о-.
+825  A1ACC[7].16 «Ej 8 · Plural (todas las formas)» (fill)
+     девочка → Я вижу ___
+     ⇒ девочек   trampas ["девочки","девочк","девочков"]
+     why: Fem. animado: quita -а → inserta -о-.
+844  A1ACC[8].22 «Ej 9 · Mixto (singular y plural)» (fill)
+     Мальчики ждут ___ (девочки) в парке.
+     ⇒ девочек   trampas ["девочки","девочк","девочков"]
+     why: Fem. animado plural: inserta -о-.
+902  A1DAT[1].5 «Ej 2 · Preposiciones по / к» (fill)
+     Я иду в гости к ___ (друг).
+     ⇒ другу   trampas ["друг","друга","друге"]
+     why: Masc.: cons.+у. ⚠️ г→з en la raíz.
+925  A1DAT[4].9 «Ej 5 · Plural (todas las formas)» (fill)
+     деревня → по ___
+     ⇒ деревням   trampas ["деревень","деревнях"]
+     why: Fem. -я → -ям, acento final.
+1479  B1ACC[2].1 «Ej 3 · Pronombres personales» (fill)
+     Это известная певица. Я читал про ___ (она).
+     ⇒ неё   trampas ["она","её","ей"]
+     why: "про" + prep.: она → её → неё.
+1508  B1ACC[5].4 «Ej 6 · Forma correcta (irregulares)» (fill)
+     Ты знаешь моих ___ (тётей / тёт / тёть)?
+     ⇒ тёть   trampas ["тётей","тёт"]
+     why: Masc.-like fem. -я: plural -ь (no -ей).
+844  B1ACC[5].7 «Ej 6 · Forma correcta (irregulares)» (fill)
+     Мальчики ждут ___ (девочк / девочок / девочек).
+     ⇒ девочек   trampas ["девочк","девочок","девочка"]
+     why: Fem. animado plural: inserta -о-.
+844  B1ACC[7].8 «Ej 8 · Femenino plural animado» (fill)
+     Она спрашивает про ___ (студентки).
+     ⇒ студенток   trampas ["студентки","студенткам","студентках"]
+     why: Fem. animado plural: inserta -о-.
+1765  B1INS[9].3 «Ej 10 · Responde con las palabras» (ask)
+     Чем он режет мясо? (его острый нож)
+     ⇒ Он режет мясо его острым ножном.   trampas ["Он режет мясо его острый нож","Он режет мясо его острого ножа","Он режет мясо его остром ноже"]
+     why: Instr. (instrumento). Masc. -ж: ый→ым + ножом.
+1997  B1REV[3].13 «Repaso 4 · Mezcla (todos los casos)» (fill)
+     У меня есть три ___ (старшие сёстры).
+     ⇒ старшие сёстры   trampas ["старших сестёр","старшим сёстрам","старшими сёстрами"]
+     why: Acus. plural inanimado... ⚠️ NO: animado pero irregular. Tras 3 → gen. sing: ые→их + сёстры.
+TEORÍA acc @839: …шую обувь</td></tr> <tr><td>Neutro</td><td colspan="3"><b>Acusativo = Nominativo</b> → большое окно</td></tr> <tr><td>Pl. animado</td><td>cons.+ов<br>й→ев · ь→ей<br>а→∅ · я→ь</td><td>ые→ых<br>ие→их</td><td>новых клиентов<br>больших героев<br>гостей · подруг · тёть</td></tr> <tr><td>Pl. inanim.</td><td colspan="3"><b>Acusativo = Nominativo</b> → новые книги</td></tr></table> <div class="exc"><b>Plurales irregulares (animados)</b><span class="ru">дочери→дочерей · матери→матерей · сыновья→сыновей · друзья→друзей · братья→братьев · дети→детей · люди→людей · сёстры→сестёр · врач→врачей</s…
+TEORÍA acc @1895: …<td>моих / мои<br>твоих / твои<br>его / его<br>её / её<br>наших / наши<br>ваших / ваши<br>их / их</td></tr></table> <p class="ru"><b>«этот»:</b> этого (m.anim) · этот (m.inanim) · эту (f) · это (n) · этих (pl.anim) · эти (pl.inanim)</p> <div class="note"><b>3 reglas críticas</b><br> 1. El plural se forma desde el nominativo <b>SINGULAR</b>.<br> 2. Masculino que acaba en <span class="ru">ж ч ш щ</span> → plural <b>-ей</b>, no -ов: <span class="ru">врач → врачей</span>.<br> 3. Femenino animado plural: quita la -а. Si queda un <b>grupo de consonantes</b>, inserta <b>о</b> o <b>е</b> (е …
+TEORÍA gen @3893: …en <b>5–9, 0</b> → <b>Gen. PLURAL</b><br>пять столов, шестьдесят столов</div></div> <p style="margin-top:8px">⚠️ Con <b>2,3,4</b> los <b>adjetivos</b> van en <b>genitivo PLURAL</b>: <span class="ru">два новых стола</span>.<br>⚠️ <b>11–14</b> son la excepción: apesar de acabar en 1-4, llevan <b>genitivo plural</b>: <span class="ru">11 мальчиков, 12 яблок, 14 рассказов</span>.</p></div> <div class="fn"><b>5. Preposiciones</b> <div class="cols2"><div class="chip"><b>без</b> · Я ем суп без хлеба.</div><div class="chip"><b>для</b> · Подарок для моей бабушки.</div><div class="chip"><b>из</…
+TEORÍA ins @4454: …ежали за креслом.</div><div class="chip"><b>рядом с</b> · Рядом с окном стоит ТВ.</div><div class="chip"><b>вместе с</b> · Я еду вместе с другом.</div><div class="chip"><b>между</b> · Наш дом между парком и аптекой.</div></div> <p style="margin-top:8px">⚠️ <b>за + Instr</b> = detrás (estático). <b>за + Acus</b> = "a por / a buscar": <span class="ru">Я иду в магазин за свежим хлебом</span> → Instr.</p></div>…
+TEORÍA ins @4493: …"><b>рядом с</b> · Рядом с окном стоит ТВ.</div><div class="chip"><b>вместе с</b> · Я еду вместе с другом.</div><div class="chip"><b>между</b> · Наш дом между парком и аптекой.</div></div> <p style="margin-top:8px">⚠️ <b>за + Instr</b> = detrás (estático). <b>за + Acus</b> = "a por / a buscar": <span class="ru">Я иду в магазин за свежим хлебом</span> → Instr.</p></div>…
+ITEM B1DAT[9].0 «Ej 10 · Adjetivo + sustantivo (banco de palabras)» (pick) cols null
+     Мне нравиться гулять по ___ улицам.
+     ⇒ узким  alts ["узким"]  trampas ["русским","слабым","трудолюбивым"]
+     why: Fem. plural: ым + улицам.
+ITEM B1ACC[7].6 «Ej 8 · Femenino plural animado» (fill) cols null
+     ___ (Мужчины) зовут Иван и Дмитрий.
+     ⇒ Мужчин  alts ["Мужчин"]  trampas ["Мужчины","Мужчинам","Мужчинах"]
+     why: Masc. en -а (como fem. animado): quita -а.
+ITEM B1ACC[5].4 «Ej 6 · Forma correcta (irregulares)» (fill) cols null
+     Ты знаешь моих ___ (тётей / тёт / тёть)?
+     ⇒ тёть  alts ["тёть"]  trampas ["тётей","тёт"]
+     why: Masc.-like fem. -я: plural -ь (no -ей).
+### Чем он режет мясо? (его острый нож)  → 1 línea(s)
+   Чем он режет мясо? (его острый нож)|Он режет мясо его острым ножном.|Он режет мясо его острый нож;Он режет мясо его острого ножа;Он режет мясо его остром ноже|Instr. (instrumento). Masc. -ж: ый→ым + ножом.
+### Мне нравиться гулять  → 1 línea(s)
+   Мне нравиться гулять по ___ улицам.|узким|русским;слабым;трудолюбивым|Fem. plural: ым + улицам.
+### У меня есть три ___ (старшие  → 1 línea(s)
+   У меня есть три ___ (старшие сёстры).|старшие сёстры|старших сестёр;старшим сёстрам;старшими сёстрами|Acus. plural inanimado... ⚠️ NO: animado pero irregular. Tras 3 → gen. sing: ые→их + сёстры.
+### Ты знаешь моих ___ (тёт  → 1 línea(s)
+   Ты знаешь моих ___ (тётей / тёт / тёть)?|тёть|тётей;тёт|Masc.-like fem. -я: plural -ь (no -ей).
+### Мужчины) зовут Иван  → 0 línea(s)
+### Она спрашивает о ___ (друг)  → 0 línea(s)
+### Мы говорим о ___ (книга)  → 1 línea(s)
+   Мы говорим о ___ (книга).|книге|книга;книгу;книгой|⚠️ г→з: книге.
+### Книга лежит в ___ (твоя сумка)  → 1 línea(s)
+   Книга лежит в ___ (твоя сумка).|твоей сумке|твоём сумке;твоя сумка;твоей сумки|Femenino → -е (сумке, г→з).
+### Врач не работает во ___  → 1 línea(s)
+   Врач не работает во ___ (вторник).|вторник|вторника;вторнику;вторнике|⚠️ во + vocal. Ac = Nom.
+### деревня → в деревнях  → 0 línea(s)
+### деревня → по деревням  → 0 línea(s)
+### Твой брат живёт в ___ (Москва)  → 1 línea(s)
+   Твой брат живёт в ___ (Москва)?|Москве|Москва;Москву;Москвой|-а → -е con acento desplazado.
+### Я иду ___ поезде  → 0 línea(s)
+### Мы ждём ___ (друг)  → 1 línea(s)
+   Мы ждём ___ (друг).|друга|друг;другу;друге|Masc. animado: cons.+а. ⚠️ г→з en la raíz.
+### Я иду в гости к ___ (друг)  → 1 línea(s)
+   Я иду в гости к ___ (друг).|другу|друг;друга;друге|Masc.: cons.+у. ⚠️ г→з en la raíz.
+### официантка → ___  → 0 línea(s)
+### девочка → ___  → 0 línea(s)

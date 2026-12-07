@@ -1,0 +1,30 @@
+back:
+  es · ← Árbol
+  en · ← Tree
+  ru · ← Дерево
+  ar · → الشجرة
+  usos: 2
+toTree:
+  es · Volver al árbol
+  en · Back to the tree
+  ru · К дереву
+  ar · العودة إلى الشجرة
+  usos: 1
+libSub:
+  es · Los casos gramaticales del nivel, cada uno con su teoría y sus ejercicios, para práctica libre; lo que practiques aquí también cuenta para el árbol. Los repasos no van aparte: entran solos dentro de cada lección de la ruta.
+  en · The grammar cases of the level, each with its theory and exercises, for free practice; what you practise here also counts towards the tree. Reviews are not kept apart: they come up on their own inside each lesson of the path.
+  ru · Грамматические падежи уровня, каждый со своей теорией и упражнениями, для свободной практики; прогресс здесь тоже считается в дереве. Отдельных повторов нет: они сами входят в каждый урок на пути.
+  ar · الحالات النحوية في المستوى، كل واحدة مع نظريتها وتمارينها، للتدريب الحرّ؛ وما تتدرب عليه هنا يُحتسب أيضًا في الشجرة. المراجعات ليست منفصلة: تدخل تلقائيًا داخل كل درس في المسار.
+  usos: 1
+resetQ:
+  es · Se borrarán las cajas de memoria, el progreso del árbol y los desbloqueos de los dos niveles. ¿Continuar?
+  en · This deletes the memory boxes, tree progress and unlocks in both levels. Continue?
+  ru · Будут удалены ящики памяти, прогресс дерева и открытые уроки обоих уровней. Продолжить?
+  ar · سيُحذف الصناديق وتقدم الشجرة والدروس المفتوحة في المستويين. هل تريد المتابعة؟
+  usos: 1
+nav_home:
+  es · Ruta
+  en · Path
+  ru · Путь
+  ar · المسار
+  usos: 0

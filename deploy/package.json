@@ -1,0 +1,6 @@
+{
+  "name": "padeji-trainer",
+  "private": true,
+  "type": "module",
+  "description": "Падежи·Trainer de Kalinka: la app (index.html) y la función de perfiles (api/prof.js). Sin dependencias."
+}

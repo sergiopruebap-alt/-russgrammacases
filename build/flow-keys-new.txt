@@ -1,0 +1,350 @@
+begin:
+  es · Empezar
+  en · Start
+  ru · Начать
+  ar · ابدأ
+startGo:
+  es · ¡Empieza aquí!
+  en · Start here!
+  ru · Начните здесь!
+  ar · ابدأ من هنا!
+mixT:
+  es · Repaso del día
+  en · Daily review
+  ru · Повтор дня
+  ar · مراجعة اليوم
+sesPlan:
+  es · Esta sesión:
+  en · This session:
+  ru · Эта сессия:
+  ar · هذه الجلسة:
+tagNw:
+  es · 🆕 Nuevo
+  en · 🆕 New
+  ru · 🆕 Новое
+  ar · 🆕 جديد
+tagRv:
+  es · 🔄 Repaso
+  en · 🔄 Review
+  ru · 🔄 Повтор
+  ar · 🔄 مراجعة
+tagSp:
+  es · 🔄 Repaso adelantado
+  en · 🔄 Early review
+  ru · 🔄 Досрочный повтор
+  ar · 🔄 مراجعة مبكرة
+tagFx:
+  es · 🎯 Refuerzo
+  en · 🎯 Reinforce
+  ru · 🎯 Усиление
+  ar · 🎯 تعزيز
+tagRt:
+  es · 🎯 Otra vez
+  en · 🎯 Again
+  ru · 🎯 Ещё раз
+  ar · 🎯 مرة أخرى
+retPending:
+  es · vuelven más adelante: {0}
+  en · coming back later: {0}
+  ru · вернутся позже: {0}
+  ar · ستعود لاحقًا: {0}
+wasX:
+  es · la fallaste antes
+  en · you missed it before
+  ru · раньше была ошибка
+  ar · أخطأت فيها سابقًا
+wasS:
+  es · la última vez te costó
+  en · last time it took you a while
+  ru · в прошлый раз вы мешкали
+  ar · في المرة السابقة استغرق الأمر وقتًا
+rtX:
+  es · la fallaste en esta sesión
+  en · you missed it in this session
+  ru · вы ошиблись в ней в этой сессии
+  ar · أخطأت فيها في هذه الجلسة
+rtS:
+  es · salió con dudas: hazla con soltura
+  en · it was hesitant: do it fluently
+  ru · ответ был неуверенным: ответьте бегло
+  ar · خرجت مترددة: أجب عنها بطلاقة
+justNow:
+  es · hace un momento
+  en · a moment ago
+  ru · только что
+  ar · قبل قليل
+ago:
+  es · hace {0}
+  en · {0} ago
+  ru · {0} назад
+  ar · قبل {0}
+fromLes:
+  es · De la lección
+  en · From lesson
+  ru · Из урока
+  ar · من الدرس
+rtWill:
+  es · Vuelve en unos ejercicios, hasta que la aciertes.
+  en · It comes back in a few questions, until you get it right.
+  ru · Вернётся через несколько вопросов, пока не ответите верно.
+  ar · ستعود بعد بضع أسئلة حتى تجيبها صحيحًا.
+rtNext:
+  es · Sigue costando: será de las primeras en tu próxima sesión.
+  en · Still tricky: it will be among the first in your next session.
+  ru · Пока трудно: будет в начале следующей сессии.
+  ar · ما زالت صعبة: ستكون من أول أسئلة جلستك القادمة.
+rtSlow:
+  es · Correcta, pero con dudas ({0} s): vuelve más adelante.
+  en · Correct, but hesitant ({0} s): it comes back later.
+  ru · Верно, но неуверенно ({0} с): вернётся позже.
+  ar · صحيحة لكن مترددة ({0} ث): ستعود لاحقًا.
+rtSlowN:
+  es · Correcta, pero con dudas ({0} s): queda para tu próxima sesión.
+  en · Correct, but hesitant ({0} s): it stays for your next session.
+  ru · Верно, но неуверенно ({0} с): останется для следующей сессии.
+  ar · صحيحة لكن مترددة ({0} ث): ستبقى لجلستك القادمة.
+rtFixed:
+  es · ✓ Corregida: ya no queda pendiente.
+  en · ✓ Fixed: nothing pending now.
+  ru · ✓ Исправлено: больше не ждёт усиления.
+  ar · ✓ صُححت: لم تعد معلَّمة.
+tMin:
+  es · min
+  en · min
+  ru · мин
+  ar · دقائق
+tHr:
+  es · h
+  en · h
+  ru · ч
+  ar · ساعات
+tDay:
+  es · d
+  en · d
+  ru · д
+  ar · أيام
+fxL:
+  es · Por reforzar
+  en · To reinforce
+  ru · К усилению
+  ar · للتعزيز
+stNew:
+  es · Sin empezar
+  en · Not started
+  ru · Не начат
+  ar · لم يبدأ
+stProg:
+  es · En curso
+  en · In progress
+  ru · В процессе
+  ar · قيد التقدم
+ansMode:
+  es · Responder
+  en · Answer
+  ru · Отвечать
+  ar · الإجابة
+rule1:
+  es · 80 % aprendido y 80 % de aciertos
+  en · 80 % learned and 80 % correct
+  ru · 80 % выучено и 80 % верных
+  ar · 80 % متعلَّمًا و80 % صحيحًا
+rule2:
+  es · 80 % de la lección firme: cada palabra acertada dos veces
+  en · 80 % of the lesson solid: every word right twice
+  ru · 80 % урока прочно: каждое слово верно дважды
+  ar · 80 % من الدرس راسخ: كل كلمة صحيحة مرتين
+rule3:
+  es · todo firme y nada pendiente de refuerzo
+  en · everything solid and nothing left to reinforce
+  ru · всё прочно и ничего не ждёт усиления
+  ar · كل شيء راسخ ولا شيء ينتظر التعزيز
+goal:
+  es · objetivo {0}
+  en · target {0}
+  ru · цель {0}
+  ar · الهدف {0}
+acc:
+  es · aciertos
+  en · correct
+  ru · верных
+  ar · إجابات صحيحة
+missN:
+  es · Para {0}: {1}.
+  en · For {0}: {1}.
+  ru · Для {0}: {1}.
+  ar · للحصول على {0}: {1}.
+allStars:
+  es · Lección dominada: tienes las tres estrellas.
+  en · Lesson mastered: you have all three stars.
+  ru · Урок освоен: у вас три звезды.
+  ar · الدرس متقَن: لديك النجوم الثلاثة.
+noStars:
+  es · Sin estrellas todavía
+  en · No stars yet
+  ru · Звёзд пока нет
+  ar · لا نجوم بعد
+thT:
+  es · 📖 Teoría de la lección
+  en · 📖 Lesson theory
+  ru · 📖 Теория урока
+  ar · 📖 نظرية الدرس
+sesDone:
+  es · Sesión completada
+  en · Session complete
+  ru · Сессия завершена
+  ar · اكتملت الجلسة
+gNw:
+  es · Nuevas aprendidas
+  en · New words learned
+  ru · Новые слова выучены
+  ar · كلمات جديدة متعلَّمة
+rRv:
+  es · Repasos acertados
+  en · Reviews answered right
+  ru · Повторы верно
+  ar · مراجعات صحيحة
+rFixedL:
+  es · Corregidas ahora
+  en · Fixed now
+  ru · Исправлено сейчас
+  ar · صُححت الآن
+rStillL:
+  es · Siguen pendientes
+  en · Still pending
+  ru · Остались
+  ar · ما زالت معلَّمة
+rStill:
+  es · Las pendientes vuelven al inicio de tu próxima sesión.
+  en · Pending ones come back at the start of your next session.
+  ru · Оставшиеся вернутся в начале следующей сессии.
+  ar · المعلَّمة تعود في بداية جلستك القادمة.
+errT:
+  es · Lo que hay que reforzar
+  en · What needs reinforcing
+  ru · Что нужно усилить
+  ar · ما يحتاج إلى تعزيز
+errFixT:
+  es · Corregidas en esta sesión
+  en · Fixed during this session
+  ru · Исправлено в этой сессии
+  ar · صُححت خلال هذه الجلسة
+reviewW:
+  es · Repasar
+  en · Review
+  ru · Повторить
+  ar · راجع
+fbL1:
+  es · Aprendida: vuelve en {0}
+  en · Learned: it comes back in {0}
+  ru · Выучена: вернётся через {0}
+  ar · تعلَّمتها: تعود بعد {0}
+fbL2:
+  es · ¡Firme! La acertaste dos veces: vuelve en {0}
+  en · Solid! You got it right twice: it comes back in {0}
+  ru · Прочно! Дважды верно: вернётся через {0}
+  ar · راسخة! أجبتها صحيحًا مرتين: تعود بعد {0}
+fbL3:
+  es · Afianzada: vuelve en {0}
+  en · Well established: it comes back in {0}
+  ru · Укрепляется: вернётся через {0}
+  ar · متنقّرة: تعود بعد {0}
+fbL4:
+  es · Consolidada: vuelve en {0}
+  en · Consolidated: it comes back in {0}
+  ru · Закреплена: вернётся через {0}
+  ar · مثبَّتة: تعود بعد {0}
+fbTop:
+  es · Consolidada: vuelve en {0}
+  en · Consolidated: it comes back in {0}
+  ru · Закреплена: вернётся через {0}
+  ar · مثبَّتة: تعود بعد {0}
+fbCap:
+  es · Ya está firme. Para que dure más, practícala escribiendo
+  en · It is solid now. To make it last longer, practise it by typing
+  ru · Теперь она прочно. Чтобы помнилась дольше, тренируйте её вводом
+  ar · أصبحت راسخة. لتبقى أطول، تدرّب عليها بالكتابة
+fbDown:
+  es · ↓ La conocías, pero se te ha escapado: baja de nivel.
+  en · ↓ You knew it, but it slipped: it moves down a level.
+  ru · ↓ Вы это знали, но забылось: слово понижается.
+  ar · ↓ كنت تعرفها لكنها أفلتت: تنزل درجة.
+fbNew:
+  es · Es nueva: queda marcada para reforzar.
+  en · It is new: it stays marked for reinforcement.
+  ru · Она новая: остаётся отмеченной для усиления.
+  ar · هي جديدة: تُعلَّم للتعزيز.
+fbStay:
+  es · Todavía no tocaba repasarla: queda como está y vuelve en {0}
+  en · Not due yet: it stays as it is and comes back in {0}
+  ru · Повторять пока не пора: остаётся как есть и вернётся через {0}
+  ar · لم يحن موعدها بعد: تبقى كما هي وتعود بعد {0}
+moreNw:
+  es · Quedan {0} palabras nuevas por estrenar en esta lección.
+  en · {0} new words are still to be introduced in this lesson.
+  ru · В этом уроке ещё {0} новых слов ждут первого показа.
+  ar · ما زال في هذا الدرس {0} كلمات جديدة لم تُعرض بعد.
+moreNw1:
+  es · Queda 1 palabra nueva por estrenar en esta lección.
+  en · 1 new word is still to be introduced in this lesson.
+  ru · В этом уроке ждёт первого показа ещё 1 новое слово.
+  ar · ما زالت في هذا الدرس كلمة جديدة واحدة لم تُعرض بعد.
+itemUp:
+  es · Memoria: suben de nivel {0} · bajan {1}
+  en · Memory: {0} moved up a level · {1} moved down
+  ru · Память: поднялись на уровень {0} · опустились {1}
+  ar · الذاكرة: ارتقى {0} درجة · انزل {1}
+star3:
+  es · Dominada
+  en · Mastered
+  ru · Освоен
+  ar · متقَن
+s2:
+  es · 2 · Practica con una sesión
+  en · 2 · Practice with a session
+  ru · 2 · Тренируйтесь в сессии
+  ar · ٢ · تدرّب في جلسة
+s2d:
+  es · Cada sesión mezcla tres cosas: las palabras nuevas, el repaso de lo ya visto y el refuerzo de lo que fallaste o te costó. Lo anterior vuelve aunque no le toque: es la espiral.
+  en · Each session mixes three things: new words, reviews of what you have already seen and reinforcement of what you missed or found hard. Earlier material comes back even when it is not due: that is the spiral.
+  ru · Каждая сессия смешивает три вещи: новые слова, повтор уже виденного и усиление того, где вы ошибались или мешкали. Пройденное возвращается, даже если ещё не пора: это и есть спираль.
+  ar · كل جلسة تمزج ثلاثة أشياء: الكلمات الجديدة، ومراجعة ما رأيته، وتعزيز ما أخطأت فيه أو وجدته صعبًا. ويعود ما سبق حتى لو لم يحن موعده: هذه هي اللولبية.
+s3:
+  es · 3 · Corrige hasta que quede claro
+  en · 3 · Fix it until it sticks
+  ru · 3 · Исправляйте, пока не закрепится
+  ar · ٣ · صحِّح حتى يرسخ
+s3d:
+  es · Si fallas o tardas, esa pregunta vuelve en la misma sesión hasta acertarla; si sigue costando, te espera al inicio de la siguiente.
+  en · If you miss one or answer slowly, it comes back in the same session until you get it right; if it still resists, it waits at the start of the next one.
+  ru · Если вы ошиблись или ответили медленно, вопрос вернётся в той же сессии, пока не ответите верно; если всё ещё трудно — ждёт в начале следующей.
+  ar · إن أخطأت أو أبطأت، تعود تلك المسألة في الجلسة نفسها حتى تجيبها صحيحًا؛ وإن بقيت صعبة فستنتظرك في بداية الجلسة التالية.
+howT:
+  es · La ruta se recorre de arriba abajo: cada nodo es una lección y se abre al superar la anterior. Una lección queda superada con 80 % aprendido y 80 % de aciertos (★), firme cuando el 80 % de sus palabras están aprendidas dos veces (★★) y dominada cuando todo está firme y no queda nada por reforzar (★★★). Lo que aprendes vuelve a los 7 min, al día siguiente, a los 3 días y a los 7 días: cada acierto a tiempo lo hace durar más; un fallo lo baja y lo marca para reforzar. Y todas las sesiones traen un poco de las lecciones anteriores, aunque todavía no les toque: por eso lo visto no se olvida. Esa vuelta constante es el aprendizaje espiralado. Al completar un nivel se desbloquea el siguiente: no hace falta elegirlo.
+  en · The path runs from top to bottom: each node is a lesson and opens when you pass the one before. A lesson is passed with 80 % learned and 80 % correct (★), solid when 80 % of its words have been right twice (★★) and mastered when everything is solid and nothing is left to reinforce (★★★). What you learn comes back after 7 min, the next day, after 3 days and after 7 days: each correct answer on time makes it last longer; a miss moves it down and marks it for reinforcement. And every session brings a little from earlier lessons, even when it is not due yet: that is why nothing you have seen is forgotten. That constant return is spiral learning. Completing a level unlocks the next one; there is nothing to choose.
+  ru · Путь проходится сверху вниз: каждый узел — это урок, который открывается после предыдущего. Урок пройден, когда 80 % выучено и 80 % верных ответов (★); прочно — когда 80 % его слов дважды отвечены верно (★★); освоен — когда всё прочно и ничего не ждёт усиления (★★★). Выученное возвращается через 7 мин, на следующий день, через 3 дня и через 7 дней: каждый верный ответ вовремя продлевает память; ошибка понижает слово и отмечает его для усиления. И каждая сессия приносит немного из прошлых уроков, даже если ещё не пора: поэтому пройденное не забывается. Это постоянное возвращение и есть спиральное обучение. Пройдя уровень, вы открываете следующий: выбирать ничего не нужно.
+  ar · يُقطع المسار من الأعلى إلى الأسفل: كل عقدة درس يُفتح باجتياز الذي قبله. يُجتاز الدرس بـ80 % متعلَّمًا و80 % إجابات صحيحة (★)، ويصبح راسخًا عندما تُجاب 80 % من كلماته صحيحًا مرتين (★★)، ومتقَنًا عندما يكون كل شيء راسخًا ولا يبقى ما ينتظر التعزيز (★★★). يعود ما تتعلمه بعد 7 دقائق، ثم في اليوم التالي، ثم بعد 3 أيام، ثم بعد 7 أيام: كل إجابة صحيحة في وقتها تجعله يبقى أطول؛ والخطأ ينزله ويعلّمه للتعزيز. وكل جلسة تجلب قليلًا من الدروس السابقة حتى لو لم يحن موعده: لذلك لا يُنسى ما رأيته. هذا العود الدائم هو التعلّم اللولبي. بإكمال المستوى يُفتح الذي يليه؛ لا حاجة لاختياره.
+modeOpt:
+  es · Opciones: eliges la respuesta entre varias.
+  en · Choices: you pick the answer from options.
+  ru · Варианты: вы выбираете ответ из предложенных.
+  ar · اختيار: تختار الإجابة من خيارات.
+modeTyp:
+  es · Escribir: escribes la respuesta. Lo aprendido dura más.
+  en · Typing: you write the answer. What you learn lasts longer.
+  ru · Ввод: вы пишете ответ сами. Выученное держится дольше.
+  ar · كتابة: تكتب الإجابة بنفسك. ما تتعلمه يبقى أطول.
+nav_lib:
+  es · Ejercicios
+  en · Exercises
+  ru · Упражнения
+  ar · تمارين
+libTitle:
+  es · Ejercicios
+  en · Exercises
+  ru · Упражнения
+  ar · التمارين
+libSub:
+  es · Los casos gramaticales del nivel, cada uno con su teoría y sus ejercicios, para practicar libremente; lo que practiques aquí también cuenta para la ruta.
+  en · The grammar cases of the level, each with its theory and exercises, for free practice; what you practise here also counts towards the path.
+  ru · Грамматические падежи уровня, каждый со своей теорией и упражнениями, для свободной практики; прогресс здесь тоже засчитывается на пути.
+  ar · الحالات النحوية في المستوى، كل واحدة مع نظريتها وتمارينها، للتدريب الحرّ؛ وما تتدرب عليه هنا يُحتسب أيضًا في المسار.

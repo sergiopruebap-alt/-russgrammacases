@@ -1,0 +1,290 @@
+1161	Masc.: cons.+а.
+1162	Num. en 5-9,0 → gen. PLURAL.
+1163	Fem. -а → и.
+1164	Masc. plural: +ов.
+1165	Num. en 2 → gen. singular.
+1166	Fem. -а → ∅ (gen. plural).
+1167	Masc.: +а (gen. sing. tras 3).
+1168	Masc.: +а (gen. sing. tras 2).
+1169	Num. en 2 → gen. sing. ⚠️ Irregular acento.
+1170	Fem. -я → и (gen. sing. tras 4).
+1171	Fem. -а → ∅ (gen. plural tras 5).
+1172	Num. en 1 → NOMINATIVO.
+1173	Fem. -а → и (gen. sing. tras 3).
+1174	Fem. -я → и.
+1175	Masc.: +а (gen. sing.).
+1176	Fem. -ь → и (gen. sing. tras 2).
+1177	Neutro -о → а (gen. sing.).
+1178	Neutro -о → ∅ (gen. plural irregular).
+1179	Masc. -ж: +а (gen. sing.).
+1180	Fem. -а → и (gen. sing.).
+1181	Masc. -ш: +а (gen. sing.).
+1182	Fem. -ь → и (gen. sing.).
+1183	Masc. -ь → я (gen. sing.).
+1184	Fem. -а → ∅ (gen. plural). ⚠️ Doble мм.
+1185	Fem. -а → ы (gen. sing.).
+1186	3ª persona + preposición: его → него.
+1187	я → меня.
+1188	3ª persona + preposición: её → неё.
+1189	3ª persona + preposición: их → них. ⚠️ Pero aquí sin "у".
+1190	ты → тебя.
+1191	Tras нет: ella → её (genitivo).
+1192	мы → нас.
+1193	вы → вас.
+1194	Tras нет: él → его.
+1195	3ª persona + preposición: их → них.
+1196	Tras не было: ты → тебя.
+1197	Tras "много": él → его.
+1198	Masc. plural -ь → -ей.
+1199	Fem. -ия → -ии.
+1200	Fem. -а → и (gen. sing.) + Fem. -ь → и.
+1201	Fem. -а → и + Masc. plural +ов.
+1202	Fem. -а → и (ambas).
+1203	Masc. en -а → и + Irregular: время → времени.
+1204	Fem. -а → и + Fem. plural: inserta -е- tras ш.
+1205	Fem. -а → и + Fem. plural -ь → -ей.
+1206	Masc. en -а → и + Fem. plural: ∅.
+1207	Concuerda con "собака" (f) → Чья?
+1208	Para quién → Для кого?
+1209	Cantidad → Сколько?
+1210	Concuerda con "компьютер" (m) → Чей?
+1211	Ausencia → Чего?
+1212	Concuerda con "зеркало" (n) → Чьё?
+1213	Ausencia (animado plural masculino) → Чего?
+1214	Concuerda con "туфли" (pl) → Чьи?
+1215	Fem. -а → и. Сколько + gen.
+1216	Fem. plural -ы → ∅ (gen. plural).
+1217	Irregular: деньги → денег.
+1218	Fem. plural -ы → ∅ (gen. plural). Tras ц.
+1219	Irregular: люди → людей.
+1220	Masc. -ч: plural -ей.
+1221	Plural: твои → твоих + Masc. plural +ов.
+1222	Masc.: наш → нашего + города.
+1223	Neutro: моё → моего + дерева.
+1224	Masc. irregular: твой → твоего + мужа.
+1225	его invariable + plural irregular: друзей.
+1226	Fem. plural: наши → наших + соседок.
+1227	Masc.: ваш → вашего + адреса.
+1228	Fem.: моя → моей + жены.
+1229	Plural: наши → наших + +ов.
+1230	Masc. -ь: ваш → вашего + -я.
+1231	его invariable + Fem. -я → и.
+1232	Masc. plural -ь: наши → наших + секретарей.
+1233	Plural irregular: мои → моих + детей.
+1234	его invariable + Masc. -ь → я.
+1235	Masc. irregular: наш → нашего + отца.
+1236	Masc. -ь: ваш → вашего + словаря.
+1237	Fem. plural: мои → моих + книг.
+1238	Masc. plural: твои → твоих + +ов.
+1239	Masc.: твой → твоего + телефона.
+1240	их invariable + Masc.: +а.
+1241	его invariable + Masc. plural +ов.
+1242	Masc. -ч: наш → нашего + врача.
+1243	Masc. plural: ваши → ваших + +ов.
+1244	"У" + gen + "нет" + gen.
+1245	Сколько + gen.pl + у + gen.
+1246	"У" + gen.pl + "есть" + "много" + gen.pl.
+1247	Сколько + gen.pl + gen.sg (sustancia).
+1248	Posesión: "de" = genitivo.
+1249	Tras 2 → gen. SINGULAR: сына (no plural).
+1250	Tras preposición "у": их → них.
+1251	Fem. -ь → -и (genitivo). "соля" no existe.
+1252	"часы" es solo plural → Чьи? (no Чей).
+1253	Fem. animado plural: quita -а → inserta -е- tras ш.
+1254	"дедушка" es MASCULINO → моего (no моей).
+1255	Masc. -ч: plural -ей (no -ов).
+1256	Tras 1 (implícito) → nominativo. Si es "una amiga" → подруга.
+1257	Fem. -а → -и (genitivo). Tras к → и (no ы).
+1258	Tras 7 → gen. PLURAL: аптек (no singular аптеки).
+1259	Instrumental con preposición: он → им → ним.
+1260	Acusativo: мы → нас.
+1261	Acusativo: они → их (sin preposición).
+1262	Dativo (edad): она → ей.
+1263	Instrumental con preposición: я → мной → мной (acento).
+1264	Acusativo (зовут): вы → вас.
+1265	Dativo (edad): ты → тебе.
+1266	Preposicional con preposición: он → нём.
+1267	Acusativo: вы → вас.
+1268	Genitivo con preposición: его → него.
+1269	Dativo (edad): они → им.
+1270	Genitivo con preposición: вы → вас.
+1271	Dativo: я → мне.
+1272	Acusativo (зовут): она → её.
+1273	Instrumental con preposición: мы → нами.
+1274	Preposicional: ты → тебе.
+1275	Instrumental SIN preposición: он → им.
+1276	Genitivo con preposición: мы → нас.
+1277	Instrumental con preposición: вы → вами.
+1278	Dativo (нравится): ты → тебе.
+1279	Dativo (нужен): он → ему.
+1280	Preposicional con "обо": я → мне.
+1281	Genitivo (около): Fem. -а → и.
+1282	Acusativo: Fem. -а → у.
+1283	Preposicional: Masc. cons.+е.
+1284	Dativo (нравится): Fem. -а → е.
+1285	Acusativo (día): -а → у.
+1286	Preposicional: Fem. -я → е.
+1287	Acusativo: Masc. inanimado = Nom.
+1288	Dativo: Irregular дочь → дочери.
+1289	Instrumental: Masc. +ом.
+1290	Dativo (к): Fem. -а → е.
+1291	Preposicional (transporte): -й → е.
+1292	Acusativo: Masc. animado +а.
+1293	Genitivo (у): Masc. -ь → я.
+1294	Dativo: Irregular мать → матери.
+1295	Preposicional: Fem. -ия → -ии.
+1296	Dativo (по): Masc. +у.
+1297	Genitivo (для): Masc. +а.
+1298	Acusativo (movimiento): -а → у.
+1299	Instrumental (с): Fem. -а → ой.
+1300	Genitivo (без): Masc. -ь → я.
+1301	Genitivo (нет): Fem. -а → и.
+1302	Instrumental (tiempo): Neutro +ом.
+1303	Instrumental (instrumento): Fem. -а → ой. SIN preposición.
+1304	Instrumental (быть): Masc. -ь → ем.
+1305	Dativo plural irregular: дети → детям.
+1306	Preposicional plural: +ах.
+1307	Genitivo plural: +ов.
+1308	Instrumental plural: +ами.
+1309	Genitivo plural: Fem. -ы → ∅.
+1310	Genitivo plural irregular: братья → братьев.
+1311	Dativo plural: Fem. -а → ам.
+1312	Preposicional plural irregular: люди → людях.
+1313	Dativo plural: Masc. -ь → ям.
+1314	Acusativo plural inanimado = Nom.
+1315	Genitivo plural: Fem. animado → inserta -е- tras ш.
+1316	Dativo plural irregular: матери → матерям.
+1317	Preposicional plural: Fem. -и → ах.
+1318	Preposicional plural: Neutro -ия → иях.
+1319	Genitivo plural irregular: друзья → друзей.
+1320	Dativo plural: Masc. -ч → +ам (acento final).
+1321	Preposicional plural: Fem. -ы → ах.
+1322	Genitivo plural: Neutro -а → ∅.
+1323	Genitivo plural (у): +ов.
+1324	Instrumental plural (перед): +ами.
+1325	Dativo plural: +ам.
+1326	Genitivo plural (сколько): Fem. -ы → ∅.
+1327	Acusativo plural animado irregular: моих + друзей.
+1328	Genitivo: твой → твоего + брата.
+1329	Acusativo animado: ваш → вашего + дедушку.
+1330	Genitivo: его invariable + матери (irregular).
+1331	Preposicional plural: их invariable + ах.
+1332	Dativo plural: нашим + ам.
+1333	Dativo: ваш → вашему + врачу.
+1334	Preposicional: её invariable + деревне.
+1335	Genitivo: твоя → твоей + ручки.
+1336	Genitivo: мой → моего + компьютера.
+1337	Preposicional: наша → нашей + улице.
+1338	Dativo (edad): её invariable + дочери (irregular).
+1339	Instrumental: наш → нашим + ем.
+1340	Genitivo plural: ваших + книг.
+1341	Dativo plural irregular: её invariable + сыновьям.
+1342	Acusativo (зовут): мой → моего + мужа.
+1343	Instrumental: твоя → твоей + сестрой.
+1344	Instrumental: ваш → вашим + столом.
+1345	Dativo: наш → нашему + городу.
+1346	Preposicional: его invariable + квартире.
+1347	Acusativo plural animado: её invariable + подруг.
+1348	Dativo plural: вашим + ам.
+1349	Instrumental (instrumento): моя → моей + ложкой. SIN preposición.
+1350	Genitivo: ваш → вашего + экономиста.
+1351	Masc. cons.+е. Lugar (Где?).
+1352	Masc. cons.+е.
+1353	Masc. cons.+е. ⚠️ Tras к → е (no ы).
+1354	Fem. -а → -е. Excepción: SIEMPRE на улице.
+1355	Masc. -ж: +е (no о átona).
+1356	Fem. -а → -е. Tras ц → е.
+1357	Espacio cerrado → в.
+1358	Excepción fija: SIEMPRE на заводе.
+1359	деревня → в деревне.
+1360	Excepción fija: SIEMPRE на улице.
+1361	Excepción fija: SIEMPRE на площади.
+1362	Edificio → в.
+1363	Excepción fija: SIEMPRE на почте.
+1364	в + lugar (Где?) → 2º preposicional -у. "о лесе" sería -е.
+1365	о + tema (О чём?) → -е normal. Solo в/на + lugar usa -у.
+1366	в + lugar → -у.
+1367	Irregular: мать → матери (prep/dat/gen).
+1368	в + lugar → углу.
+1369	Masc. -ь → -е (no -и).
+1370	о + tema → -е normal (no -у).
+1371	Neutro -ие → -ии.
+1372	Fem. -а → -е. о + tema.
+1373	Masc. cons.+е. "об" ante vocal.
+1374	Fem. -ия → -ии (trampa).
+1375	Masc. -й → -е (doble е).
+1376	Irregular: мать → матери.
+1377	Masc. -й → -е. Transporte.
+1378	Masc. -ь → -е. Mes.
+1379	Instrumento musical → prep. con на.
+1380	Ropa → prep. con в.
+1381	Masc. -й → -е (acento en la raíz: мае).
+1382	Ropa → prep.
+1383	Masc. -ь → -е. Transporte.
+1384	⚠️ такси es INVARIABLE.
+1385	Tema → О чём?
+1386	Instrumento → На чём?
+1387	Ropa → В чём?
+1388	Transporte/juego → На чём?
+1389	Tema persona → О ком?
+1390	Prep. con prep.: он → нём.
+1391	Prep. con "обо": я → мне.
+1392	Prep. con prep.: они → них.
+1393	Prep. con prep.: она → ней.
+1394	Prep. con prep.: оно → нём.
+1395	Prep.: мы → нас.
+1396	Prep.: вы → вас.
+1397	Prep.: ты → тебе.
+1398	Masc. plural -ь → -ях.
+1399	Fem. plural -и → -ах.
+1400	Masc. plural +ах (acento final).
+1401	Masc. plural +ах.
+1402	Fem. plural +ах.
+1403	Masc. plural -й → -ях.
+1404	Neutro plural -ия → -иях.
+1405	Fem. plural -ь → -ях.
+1406	Mes → Cuando?
+1407	Tiempo → Cuando?
+1408	Transporte invariable → На чём?
+1409	Tema persona/animal → О ком?
+1410	Ropa invariable → В чём?
+1411	Fem.: моя → моей + квартире.
+1412	Masc.: наш → нашем + этаже. ⚠️ Acento этаже.
+1413	Neutro -ие: нашем + предложении.
+1414	Neutro: моё → моём + платье.
+1415	его invariable + гитаре.
+1416	их invariable + жизни (Fem. -ь → -и).
+1417	Fem.: твоя → твоей + машине.
+1418	её invariable + сестре.
+1419	Fem.: ваша → вашей + скрипке.
+1420	Masc. -ф: твой → твоём + шкафу (2º prep. -у).
+1421	Plural: ваши → ваших + магазинах.
+1422	Plural irregular: моих + братьях.
+1423	⚠️ пианино invariable: solo el posesivo cambia.
+1424	Plural: твои → твоих + туфлях.
+1425	их invariable + самолётах.
+1426	Plural: наших + блюдах.
+1427	его invariable + plural irregular: сыновьях.
+1428	её invariable + уроках.
+1429	их invariable + пациентах.
+1430	Plural: ваших + газетах.
+1431	Neutro: это → этом + платье.
+1432	Fem.: эта → этой + гитаре.
+1433	Fem.: эта → этой + неделе.
+1434	Fem.: эта → этой + деревне.
+1435	Masc.: этот → этом + мосту (2º prep.).
+1436	Plural: эти → этих + актёрах.
+1437	Neutro -ие: этом + путешествии.
+1438	Fem.: эта → этой + одежде.
+1439	Plural: эти → этих + вертолётах.
+1440	Masc.: этот → этом + году (2º prep.).
+1441	Masc.: ый→ом, cons.+е.
+1442	Masc. -ий: ий→ем (tras ш/ж/ч/щ), cons.+е.
+1443	Plural: ые→ых + ах.
+1444	Masc.: ый→ом + е.
+1445	Fem.: ая→ой + е.
+1446	⚠️ Neutro invariable: adjetivo ый→ом, пальто no cambia.
+1447	Masc. -ий: ий→ем + е.
+1448	Plural: ие→их + ях.
+1449	Transporte: на + prep. Fem. ая→ой.
+1450	Lugar: на + prep. Masc. ый→ом + е. Excepción: на заводе.

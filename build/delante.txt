@@ -1,0 +1,44 @@
+== delante / antes / detrás
+   252 | Delante de vocal
+        ⇒ قبل حرف متحرك
+   253 | Delante de consonante
+        ⇒ قبل حرف ساكن
+   255 | Delante de ж
+        ⇒ قبل ж
+   258 | Delante de "мне"
+        ⇒ قبل "мне"
+   259 | Delante de "тебе"
+        ⇒ قبل "тебе"
+   260 | Delante de "нём"
+        ⇒ قبل "нём"
+   261 | Delante de plural
+        ⇒ قبل الجمع
+   327 | за + acus = "por / a cambio de". за + instr = "detrás de".
+        ⇒ за + المفعولي = "من أجل / مقابل". за + الأدواتي = "خلف".
+   329 | за + instrumental = posición detrás de algo (estático).
+        ⇒ за + الأدواتي = وضعية خلف شيء (ثابتة).
+   1038 | Masc.: +ом. перед = antes de.
+        ⇒ مذكر: +ом. перед = قبل.
+   1039 | Masc. -ф: +ом. за = detrás de.
+        ⇒ مذكر -ф: +ом. за = خلف.
+   1041 | Fem. -ь → +ью. за = detrás de.
+        ⇒ مؤنث -ь → +ью. за = خلف.
+   1704 | Fem. -ь → +ью. за = detrás.
+        ⇒ مؤنث -ь → +ью. за = خلف.
+== AR usos de قبل (muestra)
+   669 | Preposicional de я = мне. "обо" es obligatorio ante мне.
+        ⇒ الجاري لـ я = мне. "обо" إلزامي قبل мне.
+   890 | Ante consonante sorda clusters: во вторник (no в).
+        ⇒ قبل مجموعة حروف ساكنة مهموسة: во вторник (وليس в).
+   1373 | Masc. cons.+е. "об" ante vocal.
+        ⇒ مذكر حرف ساكن+е. "об" قبل حرف متحرك.
+== AR usos de أمام
+== fuentes 213-219 y AR/RU/EN
+   213 | Preposiciones y preguntas  ⇒  حروف الجر والأسئلة
+   214 | Plural con adjetivos  ⇒  الجمع مع الصفات
+   215 | Repaso mixto 1  ⇒  مراجعة مختلطة ١
+   216 | Repaso mixto 2  ⇒  مراجعة مختلطة ٢
+   217 | Repaso mixto 3  ⇒  مراجعة مختلطة ٣
+   218 | Repaso mixto 4  ⇒  مراجعة مختلطة ٤
+   219 | ¿Cuántos casos tiene el ruso?  ⇒  كم حالة إعرابية في اللغة الروسية؟
+fin

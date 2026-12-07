@@ -1,0 +1,150 @@
+0881	EXPLICACIÓN tras responder	Врач ждёт ___ (его пациент).  →  его пациента	его invariable + masc. animado: +а.	его invariable + masc. animate: +а.
+0882	EXPLICACIÓN tras responder	Моего дедушка зовут Антон.  →  дедушку	Masc. animado en -а: posesivo моего + дедушку (no дедушка). ⚠️ "зовут" exige acusativo.	Masc. animate in -а: possessive моего + дедушку (not дедушка). ⚠️ "зовут" requires the accusative.
+0883	EXPLICACIÓN tras responder	Я покупаю обувью в магазине.  →  обувь	Fem. en -ь: acusativo = nominativo (обувь). "-ью" es instrumental.	Fem. in -ь: accusative = nominative (обувь). "-ью" is instrumental.
+0884	EXPLICACIÓN tras responder	Как зовут твоих внучок?  →  внучек	Fem. animado plural: quita -а → inserta -е- tras ч.	Fem. animate plural: drop -а → insert -е- after ч.
+0885	EXPLICACIÓN tras responder	Вчера я видел твою брата.  →  твоего	Masc. animado: твой → твоего (no твою que es fem.).	Masc. animate: твой → твоего (not твою, which is fem.).
+0886	EXPLICACIÓN tras responder	В воскресенью мы отдыхаем.  →  воскресенье	Neutro -е: Ac = Nom (воскресенье). "-ью" no existe.	Neut. -е: Acc = Nom (воскресенье). "-ью" doesn't exist.
+0887	EXPLICACIÓN tras responder	Дети играют на футбол.  →  в	Deportes: играть В + acusativo (no на).	Sports: играть В + accusative (not на).
+0888	EXPLICACIÓN tras responder	Я люблю моих сынов.  →  сыновей	Irregular: сын → сыновья → сыновей (acusativo plural).	Irregular: сын → сыновья → сыновей (accusative plural).
+0889	EXPLICACIÓN tras responder	Завтра мы едем в моё деревню.  →  мою	Fem.: моё (neutro) → мою (fem. acusativo).	Fem.: моё (neut.) → мою (fem. accusative).
+0890	EXPLICACIÓN tras responder	Он идёт на выставку в вторник.  →  во	Ante consonante sorda clusters: во вторник (no в).	Before voiceless consonant clusters: во вторник (not в).
+0891	EXPLICACIÓN tras responder	Ты знаешь мою дочерю?  →  дочь	Fem. irregular en -ь: acusativo = nominativo (дочь).	Irregular fem. in -ь: accusative = nominative (дочь).
+0892	EXPLICACIÓN tras responder	Мы дарим подарок ___ (брат).  →  брату	Masc.: cons.+у. Objeto indirecto: Кому?	Masc.: cons.+у. Indirect object: Кому?
+0893	EXPLICACIÓN tras responder	Продавец даёт деньги ___ (клиент).  →  клиенту  ‖  Преподаватель объясняет правило ___ (студент).  →  студенту	Masc.: cons.+у.	Masc.: cons.+у.
+0894	EXPLICACIÓN tras responder	Я дарю ___ (бабушка) шарф.  →  бабушке	Fem. -а → -е. ⚠️ Tras ш → е (no ы).	Fem. -а → -е. ⚠️ After ш → е (not ы).
+0895	EXPLICACIÓN tras responder	Я показываю ___ (подруга) новые сапоги.  →  подруге	Fem. -а → -е. Tras г → е (no ы).	Fem. -а → -е. After г → е (not ы).
+0896	EXPLICACIÓN tras responder	Муж дарит ___ (жена) цветы.  →  жене  ‖  Картина висит на ___ (стена).  →  стене	Fem. -а → -е (acento desplazado).	Fem. -а → -е (the stress shifts).
+0897	EXPLICACIÓN tras responder	Мы помогаем ___ (тётя) готовить обед.  →  тёте  ‖  ___ (Тётя) нравится смотреть телевизор.  →  Тёте	Fem. -я → -е.	Fem. -я → -е.
+0898	EXPLICACIÓN tras responder	Дети гуляют по ___ (парк).  →  парку	Masc.: cons.+у. по + dativo (Где?).	Masc.: cons.+у. по + dative (Где?).
+0899	EXPLICACIÓN tras responder	Завтра она идёт к ___ (врач).  →  врачу	Masc. -ч: +у. к + dativo (Куда?).	Masc. -ч: +у. к + dative (Куда?).
+0900	EXPLICACIÓN tras responder	Кто вы по ___ (профессия)?  →  профессии  ‖  Мои студенты из ___ (Италия).  →  Италии	Fem. -ия → -ии (trampa: no -ие).	Fem. -ия → -ии (trap: not -ие).
+0901	EXPLICACIÓN tras responder	Он по ___ (национальность) немец.  →  национальности  ‖  Туристы гуляют по ___ (площадь).  →  площади	Fem. -ь → -и.	Fem. -ь → -и.
+0902	EXPLICACIÓN tras responder	Я иду в гости к ___ (друг).  →  другу	Masc.: cons.+у. ⚠️ г→з en la raíz.	Masc.: cons.+у. ⚠️ г→з in the root.
+0903	EXPLICACIÓN tras responder	Автобус едет по ___ (улица).  →  улице  ‖  ___ (Студентка) нравится изучать русский язык.  →  Студентке	Fem. -а → -е.	Fem. -а → -е.
+0904	EXPLICACIÓN tras responder	___ (Мальчик) нравится кататься на велосипеде.  →  Мальчику	Masc.: +у. La persona que gusta va en dativo.	Masc.: +у. The person liked goes in the dative.
+0905	EXPLICACIÓN tras responder	___ (Преподаватель) нравится давать уроки.  →  Преподавателю  ‖  ___ (Писатель) нравится писать рассказы.  →  Писателю	Masc. -ь → -ю.	Masc. -ь → -ю.
+0906	EXPLICACIÓN tras responder	___ (Пенсионер) нравится гулять в парке.  →  Пенсионеру  ‖  ___ (Художник) нравится рисовать картины.  →  Художнику	Masc.: +у.	Masc.: +у.
+0907	EXPLICACIÓN tras responder	___ (Девочка) нравятся кошки.  →  Девочке	Fem. -а → -е. ⚠️ Plural "нравятся".	Fem. -а → -е. ⚠️ Plural "нравятся".
+0908	EXPLICACIÓN tras responder	Переводчику ___ словарь.  →  нужен	словарь (m) → нужен (masc.).	словарь (m) → нужен (masc.).
+0909	EXPLICACIÓN tras responder	Мне ___ футболка.  →  нужна	футболка (f) → нужна (fem.).	футболка (f) → нужна (fem.).
+0910	EXPLICACIÓN tras responder	Бизнесмену ___ клиенты.  →  нужны	клиенты (pl) → нужны (plural).	клиенты (pl) → нужны (plural).
+0911	EXPLICACIÓN tras responder	Ему ___ пальто.  →  нужно	пальто (n) → нужно (neutro).	пальто (n) → нужно (neut.).
+0912	EXPLICACIÓN tras responder	Врачу ___ лекарства.  →  нужны	лекарства (pl) → нужны.	лекарства (pl) → нужны.
+0913	EXPLICACIÓN tras responder	Наташе ___ шапка.  →  нужна	шапка (f) → нужна.	шапка (f) → нужна.
+0914	EXPLICACIÓN tras responder	Им ___ новый компьютер.  →  нужен	компьютер (m) → нужен.	компьютер (m) → нужен.
+0915	EXPLICACIÓN tras responder	Туристу ___ билеты в театр.  →  нужны	билеты (pl) → нужны.	билеты (pl) → нужны.
+0916	EXPLICACIÓN tras responder	Ей ___ красивое платье.  →  нужно	платье (n) → нужно.	платье (n) → нужно.
+0917	EXPLICACIÓN tras responder	Нам ___ машина.  →  нужна	машина (f) → нужна.	машина (f) → нужна.
+0918	EXPLICACIÓN tras responder	мать → по ___  →  матерям	Irregular: мать → матери → матерям.	Irregular: мать → матери → матерям.
+0919	EXPLICACIÓN tras responder	улица → по ___  →  улицам  ‖  актриса → к ___  →  актрисам	Fem. -а → -ам.	Fem. -а → -ам.
+0920	EXPLICACIÓN tras responder	магазин → к ___  →  магазинам  ‖  ресторан → к ___  →  ресторанам	Masc.: +ам.	Masc.: +ам.
+0921	EXPLICACIÓN tras responder	друг → к ___  →  друзьям	Irregular: друг → друзья → друзьям.	Irregular: друг → друзья → друзьям.
+0922	EXPLICACIÓN tras responder	писатель → к ___  →  писателям  ‖  учитель → к ___  →  учителям	Masc. -ь → -ям.	Masc. -ь → -ям.
+0923	EXPLICACIÓN tras responder	брат → к ___  →  братьям	Irregular: брат → братья → братьям.	Irregular: брат → братья → братьям.
+0924	EXPLICACIÓN tras responder	человек → к ___  →  людям	Irregular: человек → люди → людям.	Irregular: человек → люди → людям.
+0925	EXPLICACIÓN tras responder	деревня → по ___  →  деревням	Fem. -я → -ям, acento final.	Fem. -я → -ям, final stress.
+0926	EXPLICACIÓN tras responder	ребёнок → ___ нравится  →  детям	Irregular: ребёнок → дети → детям.	Irregular: ребёнок → дети → детям.
+0927	EXPLICACIÓN tras responder	кухня → по ___  →  кухням  ‖  история → по ___  →  историям	Fem. -я → -ям.	Fem. -я → -ям.
+0928	EXPLICACIÓN tras responder	кресло → по ___  →  креслам	Neutro -о → -ам.	Neut. -о → -ам.
+0929	EXPLICACIÓN tras responder	___ (Дети) нравится играть на улице.  →  Детям	Irregular: дети → детям (dativo plural).	Irregular: дети → детям (dative plural).
+0930	EXPLICACIÓN tras responder	Сколько ___ (ты) лет?  →  тебе	ты → тебе (dativo).	ты → тебе (dative).
+0931	EXPLICACIÓN tras responder	___ (Я) нравится рисовать.  →  Мне  ‖  я → ___  →  мне	я → мне (dativo).	я → мне (dative).
+0932	EXPLICACIÓN tras responder	___ (Вы) нужен новый дом?  →  Вам	вы → вам (dativo).	вы → вам (dative).
+0933	EXPLICACIÓN tras responder	Завтра я иду к ___ (ты) в гости.  →  тебе	ты → тебе. к + dativo.	ты → тебе. к + dative.
+0934	EXPLICACIÓN tras responder	___ (Она) 25 лет.  →  Ей	она → ей (dativo).	она → ей (dative).
+0935	EXPLICACIÓN tras responder	___ (Мы) нравится русская кухня.  →  Нам	мы → нам (dativo).	мы → нам (dative).
+0936	EXPLICACIÓN tras responder	___ (Он) нужны перчатки.  →  Ему	он → ему (dativo).	он → ему (dative).
+0937	EXPLICACIÓN tras responder	Это наша дочь. Мы дарим ___ (она) подарок.  →  ей  ‖  Это моя ложка. Я ___ (она) ем.  →  ей	она → ей (sin preposición).	она → ей (without a preposition).
+0938	EXPLICACIÓN tras responder	Это твои дети? Сколько ___ (они) лет?  →  им  ‖  они → ___  →  им	они → им (sin preposición).	они → им (without a preposition).
+0939	EXPLICACIÓN tras responder	___ (Вы) нравится Москва?  →  Вам	вы → вам.	вы → вам.
+0940	EXPLICACIÓN tras responder	Бабушка / нравиться / гулять  →  Бабушке нравится гулять.	La persona va en dativo: Бабушке + нравится + infinitivo.	The person goes in the dative: Бабушке + нравится + infinitive.
+0941	EXPLICACIÓN tras responder	Отец / нравиться / готовить  →  Отцу нравится готовить.	Masc.: отец → отцу (irregular).	Masc.: отец → отцу (irregular).
+0942	EXPLICACIÓN tras responder	Мать / нравиться / цветы  →  Матери нравятся цветы.	Irregular: мать → матери. Plural: нравятся.	Irregular: мать → матери. Plural: нравятся.
+0943	EXPLICACIÓN tras responder	Дочь / нравиться / учиться  →  Дочери нравится учиться.  ‖  Я готовлю торт для ___ (дочь).  →  дочери	Irregular: дочь → дочери.	Irregular: дочь → дочери.
+0944	EXPLICACIÓN tras responder	Кошка / нравиться / спать  →  Кошке нравится спать.	Fem. -а → -е (tras ш).	Fem. -а → -е (after ш).
+0945	EXPLICACIÓN tras responder	Дядя / нравиться / конфеты  →  Дяде нравятся конфеты.	Masc. en -я → -е. Plural: нравятся.	Masc. in -я → -е. Plural: нравятся.
+0946	EXPLICACIÓN tras responder	Внук / нравиться / видеоигры  →  Внуку нравятся видеоигры.	Masc.: +у. Plural: нравятся.	Masc.: +у. Plural: нравятся.
+0947	EXPLICACIÓN tras responder	Туристы гуляют ___ улицам.  →  по	Movimiento distributivo: по + dativo plural.	Distributive movement: по + dative plural.
+0948	EXPLICACIÓN tras responder	Завтра мы идём ___ дантисту.  →  к  ‖  Студенты идут ___ преподавателю.  →  к	Ir a ver a una persona: к + dativo.	Going to see a person: к + dative.
+0949	EXPLICACIÓN tras responder	Кто вы ___ профессии?  →  по	Expresión fija: по профессии.	Fixed phrase: по профессии.
+0950	EXPLICACIÓN tras responder	На работе он говорит ___ телефону.  →  по	Comunicación: по телефону.	Communication: по телефону.
+0951	EXPLICACIÓN tras responder	Кто она ___ национальности?  →  по	Expresión fija: по национальности.	Fixed phrase: по национальности.
+0952	EXPLICACIÓN tras responder	Мы смотрим новости ___ телевизору.  →  по	Por el televisor: по + dativo.	Through the TV: по + dative.
+0953	EXPLICACIÓN tras responder	мой → ___  →  моему	Masc./neutro: моему.	Masc./neut.: моему.
+0954	EXPLICACIÓN tras responder	наш → ___  →  нашему	Masc./neutro: нашему.	Masc./neut.: нашему.
+0955	EXPLICACIÓN tras responder	его → ___  →  его	⚠️ Posesivo de 3ª persona: SIEMPRE invariable.	⚠️ 3rd-person possessive: ALWAYS invariable.
+0956	EXPLICACIÓN tras responder	он → ___  →  ему	он → ему (sin preposición).	он → ему (without a preposition).
+0957	EXPLICACIÓN tras responder	ваша → ___  →  вашей	Fem.: ваша → вашей.	Fem.: ваша → вашей.
+0958	EXPLICACIÓN tras responder	её → ___  →  её  ‖  их → ___  →  их	⚠️ Posesivo: SIEMPRE invariable.	⚠️ Possessive: ALWAYS invariable.
+0959	EXPLICACIÓN tras responder	наши → ___  →  нашим	Plural: наши → нашим.	Plural: наши → нашим.
+0960	EXPLICACIÓN tras responder	моя → ___  →  моей	Fem.: моя → моей.	Fem.: моя → моей.
+0961	EXPLICACIÓN tras responder	ты → ___  →  тебе	ты → тебе.	ты → тебе.
+0962	EXPLICACIÓN tras responder	___ (Мой друг) нравится танцевать.  →  Моему другу	Masc.: мой → моему + друг → другу.	Masc.: мой → моему + друг → другу.
+0963	EXPLICACIÓN tras responder	Я объясняю правило ___ (мои студенты).  →  моим студентам  ‖  Я показываю книги ___ (мои клиенты).  →  моим клиентам	Plural: мои → моим + -ам.	Plural: мои → моим + -ам.
+0964	EXPLICACIÓN tras responder	___ (Моя подруга) нужны часы.  →  Моей подруге	Fem.: моя → моей + -е.	Fem.: моя → моей + -е.
+0965	EXPLICACIÓN tras responder	Вы знаете, сколько лет ___ (мой дедушка)?  →  моему дедушке	Masc. en -а: моему (no моей) + дедушке.	Masc. in -а: моему (not моей) + дедушке.
+0966	EXPLICACIÓN tras responder	___ (Мои сыновья) нравится играть в футбол.  →  Моим сыновьям	Plural irregular: мои → моим + сыновьям.	Irregular plural: мои → моим + сыновьям.
+0967	EXPLICACIÓN tras responder	___ (Моя дочь) нужно делать упражнения.  →  Моей дочери	Fem. irregular: моя → моей + дочери.	Irregular fem.: моя → моей + дочери.
+0968	EXPLICACIÓN tras responder	Кто гуляет по ___ (мой сад)?  →  моему саду	Masc.: мой → моему + саду.	Masc.: мой → моему + саду.
+0969	EXPLICACIÓN tras responder	___ (Моя фирма) уже много лет.  →  Моей фирме	Fem.: моя → моей + фирме.	Fem.: моя → моей + фирме.
+0970	EXPLICACIÓN tras responder	Мы идём в гости к ___ (мои друзья).  →  моим друзьям	Plural irregular: мои → моим + друзьям.	Irregular plural: мои → моим + друзьям.
+0971	EXPLICACIÓN tras responder	Сколько лет ___ (твоя бабушка)?  →  твоей бабушке	Fem.: твоя → твоей + бабушке.	Fem.: твоя → твоей + бабушке.
+0972	EXPLICACIÓN tras responder	___ (Твой пациент) нужно отдыхать.  →  Твоему пациенту  ‖  В пятницу мы идём к ___ (твой юрист).  →  твоему юристу	Masc.: твой → твоему + -у.	Masc.: твой → твоему + -у.
+0973	EXPLICACIÓN tras responder	Что нравится ___ (твои студентки)?  →  твоим студенткам	Fem. plural: твои → твоим + -ам.	Fem. plural: твои → твоим + -ам.
+0974	EXPLICACIÓN tras responder	Я даю ___ (твои официанты) чаевые.  →  твоим официантам  ‖  Я иду к ___ (твои племянники).  →  твоим племянникам	Plural: твои → твоим + -ам.	Plural: твои → твоим + -ам.
+0975	EXPLICACIÓN tras responder	Он помогает ___ (твоя жена).  →  твоей жене	Fem.: твоя → твоей + жене.	Fem.: твоя → твоей + жене.
+0976	EXPLICACIÓN tras responder	Автобус едет по ___ (твоя улица).  →  твоей улице	Fem.: твоя → твоей + улице.	Fem.: твоя → твоей + улице.
+0977	EXPLICACIÓN tras responder	___ (Твой здание) уже 100 лет.  →  Твоему зданию	Neutro -ие: твой → твоему + зданию.	Neut. -ие: твой → твоему + зданию.
+0978	EXPLICACIÓN tras responder	___ (Наша собака) не нравится наш сосед.  →  Нашей собаке	Fem.: наша → нашей + собаке.	Fem.: наша → нашей + собаке.
+0979	EXPLICACIÓN tras responder	___ (Наши актрисы) нужен новый режиссёр.  →  Нашим актрисам	Fem. plural: наши → нашим + -ам.	Fem. plural: наши → нашим + -ам.
+0980	EXPLICACIÓN tras responder	Мы дарим подарки ___ (наши коллеги).  →  нашим коллегам  ‖  Они дарят словари ___ (наши переводчики).  →  нашим переводчикам	Plural: наши → нашим + -ам.	Plural: наши → нашим + -ам.
+0981	EXPLICACIÓN tras responder	___ (Наш пилот) нужна практика.  →  Нашему пилоту	Masc.: наш → нашему + -у.	Masc.: наш → нашему + -у.
+0982	EXPLICACIÓN tras responder	Я люблю гулять по ___ (наша деревня).  →  нашей деревне	Fem.: наша → нашей + деревне.	Fem.: наша → нашей + деревне.
+0983	EXPLICACIÓN tras responder	___ (Наш секретарь) нужен новый стол.  →  Нашему секретарю	Masc. -ь: наш → нашему + -ю.	Masc. -ь: наш → нашему + -ю.
+0984	EXPLICACIÓN tras responder	___ (Наше вино) уже 30 лет.  →  Нашему вину	Neutro: наш → нашему + вину.	Neut.: наш → нашему + вину.
+0985	EXPLICACIÓN tras responder	___ (Наш дядя) 45 лет.  →  Нашему дяде	Masc. en -я: наш → нашему (no нашей) + дяде.	Masc. in -я: наш → нашему (not нашей) + дяде.
+0986	EXPLICACIÓN tras responder	___ (Наша мать) нравится готовить суп.  →  Нашей матери	Fem. irregular: наша → нашей + матери.	Irregular fem.: наша → нашей + матери.
+0987	EXPLICACIÓN tras responder	Я путешествую по ___ (ваша страна).  →  вашей стране	Fem.: ваша → вашей + стране.	Fem.: ваша → вашей + стране.
+0988	EXPLICACIÓN tras responder	Мы идём к ___ (ваш экономист).  →  вашему экономисту	Masc.: ваш → вашему + -у.	Masc.: ваш → вашему + -у.
+0989	EXPLICACIÓN tras responder	Сколько лет ___ (ваши родители)?  →  вашим родителям  ‖  Мы помогаем ___ (ваши писатели).  →  вашим писателям	Plural: ваши → вашим + -ям.	Plural: ваши → вашим + -ям.
+0990	EXPLICACIÓN tras responder	___ (Ваша внучка) нравится наш подарок?  →  Вашей внучке	Fem.: ваша → вашей + внучке.	Fem.: ваша → вашей + внучке.
+0991	EXPLICACIÓN tras responder	Я говорю "спасибо" ___ (ваш врач).  →  вашему врачу	Masc. -ч: ваш → вашему + врачу.	Masc. -ч: ваш → вашему + врачу.
+0992	EXPLICACIÓN tras responder	___ (Ваша машина) нужен новый мотор.  →  Вашей машине	Fem.: ваша → вашей + машине.	Fem.: ваша → вашей + машине.
+0993	EXPLICACIÓN tras responder	По ___ (ваши парки) гуляют дети.  →  вашим паркам	Plural: ваши → вашим + -ам.	Plural: ваши → вашим + -ам.
+0994	EXPLICACIÓN tras responder	Она покупает платье ___ (ваша девочка).  →  вашей девочке	Fem.: ваша → вашей + девочке.	Fem.: ваша → вашей + девочке.
+0995	EXPLICACIÓN tras responder	Мы читаем сказки ___ (ваши дочери).  →  вашим дочерям	Fem. plural irregular: ваши → вашим + дочерям.	Irregular fem. plural: ваши → вашим + дочерям.
+0996	EXPLICACIÓN tras responder	Я дарю книгу другу. (a quién)  →  Кому ты даришь книгу?  ‖  Мы дарим футболку брату. (a quién)  →  Кому вы дарите футболку?	Objeto indirecto → Кому?	Indirect object → Кому?
+0997	EXPLICACIÓN tras responder	Актёру нравится фильм. (qué cosa)  →  Что нравится актёру?  ‖  Мальчику нравится теннис. (qué cosa)  →  Что нравится мальчику?	La cosa gustada es el sujeto → Что?	The liked thing is the subject → Что?
+0998	EXPLICACIÓN tras responder	Дедушке 86 лет. (cuántos años)  →  Сколько лет дедушке?	Edad → Сколько лет + dativo?	Age → Сколько лет + dative?
+0999	EXPLICACIÓN tras responder	Мальчик гуляет по парку. (dónde)  →  Где мальчик гуляет?  ‖  Мы гуляем по зоопарку. (dónde)  →  Где вы гуляете?	Lugar (sin movimiento) → Где?	Place (without movement) → Где?
+1000	EXPLICACIÓN tras responder	Детям нравится шоколад. (a quién)  →  Кому нравится шоколад?	Persona que gusta → Кому?	Liked person → Кому?
+1001	EXPLICACIÓN tras responder	Они идут к подруге. (hacia dónde)  →  Куда они идут?	Movimiento a ver a persona → Куда?	Movement to see a person → Куда?
+1002	EXPLICACIÓN tras responder	Нам нужен новый шкаф. (qué cosa)  →  Что нам нужно?	Cosa necesitada → Что?	Needed thing → Что?
+1003	EXPLICACIÓN tras responder	Кто вы па профессии?  →  по	Expresión fija: по профессии (no "па").	Fixed phrase: по профессии (not "па").
+1004	EXPLICACIÓN tras responder	Я дарю шапку сестру.  →  сестре	Dativo: сестра → сестре (no acusativo "сестру").	Dative: сестра → сестре (not accusative "сестру").
+1005	EXPLICACIÓN tras responder	Нам нравятся чай.  →  нравится	Singular "чай" → нравится (no plural).	Singular "чай" → нравится (not plural).
+1006	EXPLICACIÓN tras responder	Моему дядю 47 лет.  →  дяде	Masc. en -я: дядя → дяде (dativo).	Masc. in -я: дядя → дяде (dative).
+1007	EXPLICACIÓN tras responder	Им нужен машина.  →  нужна	машина (f) → нужна (no нужен).	машина (f) → нужна (not нужен).
+1008	EXPLICACIÓN tras responder	Завтра я иду по брату.  →  к	Ir a ver a persona: к + dativo (no по).	Going to see a person: к + dative (not по).
+1009	EXPLICACIÓN tras responder	Во сколько тебе лет?  →  Сколько	Pregunta de edad: Сколько лет (no "во сколько").	Age question: Сколько лет (not "во сколько").
+1010	EXPLICACIÓN tras responder	Я гуляю по площаде.  →  площади  ‖  Философ думает о ___ (жизнь).  →  жизни	Fem. -ь → -и (no -е).	Fem. -ь → -и (not -е).
+1011	EXPLICACIÓN tras responder	Нам нужна зеркало.  →  нужно	зеркало (n) → нужно (no нужна).	зеркало (n) → нужно (not нужна).
+1012	EXPLICACIÓN tras responder	Мне нравится зиму.  →  зима	нравиться exige nominativo (no acusativo): зима.	нравиться requires the nominative (not the accusative): зима.
+1013	EXPLICACIÓN tras responder	Она идёт в кино с ___ (друг).  →  другом	Masc.: cons.+ом. с + instrumental = compañía.	Masc.: cons.+ом. с + instrumental = company.
+1014	EXPLICACIÓN tras responder	Он всегда пьёт кофе с ___ (молоко).  →  молоком	Neutro -о: +ом (acento fijo).	Neut. -о: +ом (fixed stress).
+1015	EXPLICACIÓN tras responder	Я смотрю фильм с ___ (подруга).  →  подругой  ‖  Вы хотите салат с ___ (ветчина)?  →  ветчиной	Fem. -а → -ой.	Fem. -а → -ой.
+1016	EXPLICACIÓN tras responder	Повар готовит мясо с ___ (картошка).  →  картошкой	Fem. -а → -ой. ⚠️ Tras ш → ой (no ом).	Fem. -а → -ой. ⚠️ After ш → ой (not ом).
+1017	EXPLICACIÓN tras responder	Утром они пьют кофе с ___ (печенье).  →  печеньем	Neutro -е → -ем.	Neut. -е → -ем.
+1018	EXPLICACIÓN tras responder	Я гуляю в парке с ___ (племянник).  →  племянником  ‖  Директор говорит с ___ (инженер).  →  инженером	Masc.: cons.+ом.	Masc.: cons.+ом.
+1019	EXPLICACIÓN tras responder	Студент разговаривает с ___ (преподаватель).  →  преподавателем  ‖  Лев Толстой был ___ (писатель).  →  писателем	Masc. -ь → -ем.	Masc. -ь → -ем.
+1020	EXPLICACIÓN tras responder	На завтрак мы едим хлеб с ___ (колбаса).  →  колбасой  ‖  ___ (Весна) часто идёт дождь.  →  Весной	Fem. -а → -ой (acento desplazado).	Fem. -а → -ой (the stress shifts).
+1021	EXPLICACIÓN tras responder	Ты часто разговариваешь с ___ (дедушка)?  →  дедушкой	Masc. en -а: -ой (como fem.).	Masc. in -а: -ой (like fem.).
+1022	EXPLICACIÓN tras responder	Мы разговариваем с ___ (дядя).  →  дядей	Masc. -я → -ей.	Masc. -я → -ей.
+1023	EXPLICACIÓN tras responder	Я пишу ___ (ручка).  →  ручкой	Fem. -а → -ой. SIN preposición (instrumento).	Fem. -а → -ой. WITHOUT a preposition (instrument).
+1024	EXPLICACIÓN tras responder	Художник рисует ___ (карандаш).  →  карандашом	Masc. -ш: +ом (acento final).	Masc. -ш: +ом (final stress).
+1025	EXPLICACIÓN tras responder	Он ест суп ___ (ложка).  →  ложкой	Fem. -а → -ой. SIN preposición (uso la cuchara).	Fem. -а → -ой. WITHOUT a preposition (I use the spoon).
+1026	EXPLICACIÓN tras responder	___ (Утро) я завтракаю и иду на работу.  →  Утром	Neutro -о → -ом. Tiempo: Когда?	Neut. -о → -ом. Time: Когда?
+1027	EXPLICACIÓN tras responder	Что ты делаешь ___ (вечер)?  →  вечером  ‖  Мы смотрим телевизор ___ (вечер).  →  вечером	Masc.: +ом. Tiempo.	Masc.: +ом. Time.
+1028	EXPLICACIÓN tras responder	___ (Ночь) мы спим.  →  Ночью  ‖  ___ (Ночь) мы всегда спим.  →  Ночью	Fem. -ь → +ью. ⚠️ Irregular acento.	Fem. -ь → +ью. ⚠️ Irregular stress.
+1029	EXPLICACIÓN tras responder	Он занимается спортом ___ (день).  →  днём  ‖  Что ты обычно делаешь ___ (день)?  →  днём	Masc. -ь → +ём (acento). Irregular.	Masc. -ь → +ём (stress). Irregular.
+1030	EXPLICACIÓN tras responder	___ (Зима) в Москве холодная погода.  →  Зимой	Fem. -а → -ой. Estación.	Fem. -а → -ой. Season.

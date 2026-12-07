@@ -1,0 +1,2 @@
+  else nx='<div class="kick">'+U('nextUp')+'</div><h2>'+(nxt?nxt.n+' \u00b7 '+U(nxt.u):U('allDone'))+'</h2><p>'+(nxt?U('lvDone'):U('allDoneD'))+'</p><div class="btns">'
+      +(nxt?'<button class="btn pri big" onclick="setLevel(\''+nxt.k+'\')">'+U('cont')+' \u203a</button>':'')

@@ -1,0 +1,87 @@
+en: 0 error(es), 0 aviso(s)
+en: 21 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+   904 | Masc.: +у. La persona que gusta va en dativo.
+      antes: Masc.: +у. The person liked goes in the dative.
+      ahora: Masc.: +у. The person who likes goes in the dative.
+      motivo: «la persona que gusta» es quien experimenta el gusto (dativo), no «la persona gustada»
+   911 | пальто (n) → нужно (neutro).
+      antes: пальто (n) → нужно (neut.).
+      ahora: пальто (n) → нужно (neuter).
+      motivo: terminología: «neutro» completo → neuter (glosario; el mismo bloque usa Neuter en B1/B2)
+   928 | Neutro -о → -ам.
+      antes: Neut. -о → -ам.
+      ahora: Neuter -о → -ам.
+      motivo: terminología: «Neutro» completo → Neuter (glosario), no la abreviatura Neut.
+   953 | Masc./neutro: моему.
+      antes: Masc./neut.: моему.
+      ahora: Masc./neuter: моему.
+      motivo: terminología: «neutro» completo → neuter (glosario)
+   954 | Masc./neutro: нашему.
+      antes: Masc./neut.: нашему.
+      ahora: Masc./neuter: нашему.
+      motivo: terminología: «neutro» completo → neuter (glosario)
+   977 | Neutro -ие: твой → твоему + зданию.
+      antes: Neut. -ие: твой → твоему + зданию.
+      ahora: Neuter -ие: твой → твоему + зданию.
+      motivo: terminología: «Neutro» completo → Neuter (glosario)
+   984 | Neutro: наш → нашему + вину.
+      antes: Neut.: наш → нашему + вину.
+      ahora: Neuter: наш → нашему + вину.
+      motivo: terminología: «Neutro» completo → Neuter (glosario)
+   1000 | Persona que gusta → Кому?
+      antes: Liked person → Кому?
+      ahora: Person who likes → Кому?
+      motivo: «persona que gusta» = quien gusta (experimentador), no el gustado
+   1014 | Neutro -о: +ом (acento fijo).
+      antes: Neut. -о: +ом (fixed stress).
+      ahora: Neuter -о: +ом (fixed stress).
+      motivo: terminología: «Neutro» completo → Neuter (glosario)
+   1017 | Neutro -е → -ем.
+      antes: Neut. -е → -ем.
+      ahora: Neuter -е → -ем.
+      motivo: terminología: «Neutro» completo → Neuter (glosario)
+   1026 | Neutro -о → -ом. Tiempo: Когда?
+      antes: Neut. -о → -ом. Time: Когда?
+      ahora: Neuter -о → -ом. Time: Когда?
+      motivo: terminología: «Neutro» completo → Neuter (glosario)
+   1031 | Neutro -о → -ом.
+      antes: Neut. -о → -ом.
+      ahora: Neuter -о → -ом.
+      motivo: terminología: «Neutro» completo → Neuter (glosario)
+   1037 | Neutro -о → -ом. под = debajo de.
+      antes: Neut. -о → -ом. под = under.
+      ahora: Neuter -о → -ом. под = under.
+      motivo: terminología: «Neutro» completo → Neuter (glosario)
+   1038 | Masc.: +ом. перед = antes de.
+      antes: Masc.: +ом. перед = in front of.
+      ahora: Masc.: +ом. перед = before.
+      motivo: «antes de» es temporal (перед завтраком = before breakfast), no «delante de»
+   1055 | Neutro -е → -ями.
+      antes: Neut. -е → -ями.
+      ahora: Neuter -е → -ями.
+      motivo: terminología: «Neutro» completo → Neuter (glosario)
+   1063 | Neutro -о → +ами.
+      antes: Neut. -о → +ами.
+      ahora: Neuter -о → +ами.
+      motivo: terminología: «Neutro» completo → Neuter (glosario)
+   1102 | Neutro: твоё → твоим + креслом.
+      antes: Neut.: твоё → твоим + креслом.
+      ahora: Neuter: твоё → твоим + креслом.
+      motivo: terminología: «Neutro» completo → Neuter (glosario)
+   1115 | Neutro: наше → нашим + зеркалом.
+      antes: Neut.: наше → нашим + зеркалом.
+      ahora: Neuter: наше → нашим + зеркалом.
+      motivo: terminología: «Neutro» completo → Neuter (glosario)
+   1154 | Neutro -е → я.
+      antes: Neut. -е → я.
+      ahora: Neuter -е → я.
+      motivo: terminología: «Neutro» completo → Neuter (glosario)
+   1156 | Neutro -о → а (acento final).
+      antes: Neut. -о → а (final stress).
+      ahora: Neuter -о → а (final stress).
+      motivo: terminología: «Neutro» completo → Neuter (glosario)
+   1159 | Neutro -о → а.
+      antes: Neut. -о → а.
+      ahora: Neuter -о → а.
+      motivo: terminología: «Neutro» completo → Neuter (glosario)
+Guardado en build\i18n\overrides\en.tsv (21 correcciones para en)

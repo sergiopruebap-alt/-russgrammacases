@@ -1,0 +1,11 @@
+ru: 0 error(es), 0 aviso(s)
+ru: 2 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+   2012 | Genitivo (у + estado): я → меня.
+      antes: Родительный (у + был): я → меня.
+      ahora: Родительный (у + состояние): я → меня.
+      motivo: "estado" (situación) se tradujo como el verbo "был"; debe ser "состояние" (у меня болит голова = estado)
+   2019 | Genitivo (у + estado): ты → тебя.
+      antes: Родительный (у + был): ты → тебя.
+      ahora: Родительный (у + состояние): ты → тебя.
+      motivo: "estado" (situación) se tradujo como el verbo "был"; debe ser "состояние" (у тебя красные глаза = estado)
+Guardado en build\i18n\overrides\ru.tsv (27 correcciones para ru)

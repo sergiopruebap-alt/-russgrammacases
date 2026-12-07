@@ -1,0 +1,23 @@
+ru: 0 error(es), 0 aviso(s)
+ru: 5 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+   1037 | Neutro -о → -ом. под = debajo de.
+      antes: Ср.р. -о → -ом. под = под.
+      ahora: Ср.р. -о → -ом. под = внизу чего-либо.
+      motivo: El original glossa «debajo de»; «под = под» era tautología → definición breve en ruso
+   1038 | Masc.: +ом. перед = antes de.
+      antes: М.р.: +ом. перед = перед.
+      ahora: М.р.: +ом. перед = раньше чего-либо.
+      motivo: El original glossa «antes de» (temporal); «перед = перед» era tautología
+   1039 | Masc. -ф: +ом. за = detrás de.
+      antes: М.р. -ф: +ом. за = за.
+      ahora: М.р. -ф: +ом. за = позади чего-либо.
+      motivo: El original glossa «detrás de»; «за = за» era tautología
+   1040 | Fem. -а → -ой. рядом с = al lado de.
+      antes: Ж.р. -а → -ой. рядом с = рядом с.
+      ahora: Ж.р. -а → -ой. рядом с = возле чего-либо.
+      motivo: El original glossa «al lado de»; «рядом с = рядом с» era tautología
+   1041 | Fem. -ь → +ью. за = detrás de.
+      antes: Ж.р. -ь → +ью. за = за.
+      ahora: Ж.р. -ь → +ью. за = позади чего-либо.
+      motivo: El original glossa «detrás de»; «за = за» era tautología
+Guardado en build\i18n\overrides\ru.tsv (13 correcciones para ru)

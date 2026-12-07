@@ -1,0 +1,12 @@
+pfPinNote	en	If you forget the PIN, it cannot be recovered: you would need a new profile.	Coma tras la condicional («If you forget the PIN, …»); sin ella la frase queda mal puntuada.
+pfEName	en	Enter a name of 2 to 24 letters or numbers.	«numbers» es lo natural en una app de consumo para un nombre; «digits» suena técnico (reservado al PIN).
+pfESrv	en	Cloud saving is not available right now. Try again later.	La fórmula habitual es «Try again later»; «Try later» a secas no suena natural.
+pfEMany	en	Too many profiles were created from this connection today. Try again later.	Ídem: «Try again later» en vez de «Try later».
+syAnonPop	en	Your progress is only on this device. Create a profile so you don’t lose it.	Contracción «don’t», como en el resto de la app (howT usa «don’t»); «do not» resulta rígido.
+syErr	en	Offline: it will save as soon as you’re back online	El ruso y el árabe entienden «vuelva» como la vuelta de la conexión; «back online» recoge ese sentido y es natural. Sin punto final, como el original.
+syLost	en	Your session ended. Sign in to your profile to keep saving in the cloud.	«Your session ended» es más natural que el pasivo «was closed» en un aviso de caducidad.
+cfCloud	en	The one in the cloud	«The cloud one» no es idiomático como etiqueta de botón; queda paralelo con «The one on this device».
+cfLocal	en	The one on this device	«This device’s one» no es idiomático; queda paralelo con «The one in the cloud».
+pfELock	ar	محاولات كثيرة جدًا. انتظر {0} من الدقائق ثم حاول مجددًا.	{0} puede ser 10 o 15: «دقيقة» solo concuerda con 11–99 y «دقائق» con 3–10; la construcción partitiva «من الدقائق» es correcta con cualquier cifra. «جدًا» añade el matiz de «demasiados».
+outLose	ar	آخر التغييرات لم تُحفظ في السحابة بعد. هل تريد الخروج على أي حال؟ ستضيع.	«أتخرج رغمًا عن ذلك؟» pregunta en primera persona, poco habitual en interfaz; se usa la fórmula de la app «هل تريد + sustantivo verbal» (cf. resetQ «هل تريد المتابعة؟») y «على أي حال» por «de todos modos».
+resetQ2	ar	ستُحذف الصناديق وتقدم المسار والدروس المفتوحة في المستويين، هنا وفي ملفك. هل تريد المتابعة؟	Sigue el vocabulario y la fórmula final del resetQ existente: «الصناديق» (no «صناديق الذاكرة»), «تقدم المسار» y «هل تريد المتابعة؟» en vez de «أتتابع؟». Se mantiene «ستُحذف», concordancia correcta con plural no humano.

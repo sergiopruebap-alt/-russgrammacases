@@ -1,0 +1,79 @@
+ru: 0 error(es), 0 aviso(s)
+ru: 19 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+   628 | -а → -е (Москве: acento en la última sílaba).
+      antes: -а → -е с переходом ударения.
+      ahora: -а → -е (Москве: ударение на последнем слоге).
+      motivo: original corregido: el acento no se desplaza (sigue en la última sílaba)
+   649 | ⚠️ La г se conserva: друге.
+      antes: ⚠️ г→з в корне: друге.
+      ahora: ⚠️ г сохраняется: друге.
+      motivo: original corregido: no hay alternancia г→з en друге
+   650 | ⚠️ -а → -е, la г se conserva: книге.
+      antes: ⚠️ г→з: книге.
+      ahora: ⚠️ -а → -е, г сохраняется: книге.
+      motivo: original corregido: no hay alternancia г→з en книге
+   667 | ⚠️ Acento fijo: по́езде (no поезде́).
+      antes: ⚠️ Фиксированное ударение: поезде (не поезде).
+      ahora: ⚠️ Ударение не меняется: по́езде (не поезде́).
+      motivo: original corregido: se habían perdido las marcas de acento
+   680 | -я → -ях, acento en la raíz.
+      antes: -я → -ях, ударение на конце.
+      ahora: -я → -ях, ударение на корне.
+      motivo: original corregido: деревнях lleva el acento en la raíz
+   752 | Femenino → -е (сумке).
+      antes: Женский род → -е (сумке, г→з).
+      ahora: Женский род → -е (сумке).
+      motivo: original corregido: nota falsa eliminada
+   772 | Masc. animado: cons.+а. ⚠️ La г se conserva: друга.
+      antes: М.р. одушевл.: согл.+а. ⚠️ г→з в корне.
+      ahora: М.р. одушевл.: согл.+а. ⚠️ г сохраняется: друга.
+      motivo: original corregido: no hay alternancia en друга
+   787 | ⚠️ во + grupo de consonantes. Ac = Nom.
+      antes: ⚠️ во + гласная. В. п. = И. п.
+      ahora: ⚠️ во + группа согласных. В. п. = И. п.
+      motivo: original corregido: во va ante grupo de consonantes, no ante vocal
+   825 | Fem. animado: quita -а → inserta -о- (o -е- tras ш/ж/ч/щ).
+      antes: Ж.р. одушевл.: уберите -а → вставьте -о-.
+      ahora: Ж.р. одушевл.: уберите -а → вставьте -о- (или -е- после ш/ж/ч/щ).
+      motivo: original corregido: vocal de apoyo -е- tras ш/ж/ч/щ (девочек)
+   902 | Masc.: cons.+у. ⚠️ La г se conserva: другу.
+      antes: М.р.: согл.+у. ⚠️ г→з в корне.
+      ahora: М.р.: согл.+у. ⚠️ г сохраняется: другу.
+      motivo: original corregido: no hay alternancia en другу
+   925 | Fem. -я → -ям, acento en la raíz.
+      antes: Ж.р. -я → -ям, ударение на конце.
+      ahora: Ж.р. -я → -ям, ударение на корне.
+      motivo: original corregido: деревням lleva el acento en la raíz
+   1479 | Tras "про": она → её → неё.
+      antes: "про" + предлог: она → её → неё.
+      ahora: После "про": она → её → неё.
+      motivo: original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+   1482 | Tras "за": он → его → него.
+      antes: "за" + предлог: он → его → него.
+      ahora: После "за": он → его → него.
+      motivo: original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+   1485 | Tras "на" (movimiento): она → её → неё.
+      antes: "на" + предлог (движение): она → её → неё.
+      ahora: После "на" (движение): она → её → неё.
+      motivo: original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+   1486 | Tras "в": она → её → неё.
+      antes: "в" + предлог: она → её → неё.
+      ahora: После "в": она → её → неё.
+      motivo: original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+   1490 | Tras "на": он → его → него.
+      antes: "на" + предлог: он → его → него.
+      ahora: После "на": он → его → него.
+      motivo: original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+   1491 | Tras "про": он → его → него.
+      antes: "про" + предлог: он → его → него.
+      ahora: После "про": он → его → него.
+      motivo: original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+   1508 | Fem. en -я → -ей: тётей (como ь → -ей).
+      antes: Ж.р. как М.р. -я: мн. ч. -ь (не -ей).
+      ahora: Ж.р. на -я → -ей: тётей (как ь → -ей).
+      motivo: original corregido: тётя → тётей (no existe «тёть» ni la regla «я → ь»)
+   1997 | Numeral 3 → adjetivo en gen. plural + sustantivo en gen. singular: ые→их + сестры.
+      antes: В. п. мн. ч. неодушевл.... ⚠️ НЕТ: одушевл., но неправильная форма. После 3 → Р. п. ед. ч.: ые→их + сёстры.
+      ahora: Числительное 3 → прилагательное в Р. п. мн. ч. + существительное в Р. п. ед. ч.: ые→их + сестры.
+      motivo: original corregido: tras 3 el sustantivo va en genitivo singular (сестры, sin ё)
+Guardado en build\i18n\overrides\ru.tsv (40 correcciones para ru)

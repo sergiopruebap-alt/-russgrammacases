@@ -1,0 +1,11 @@
+1451	Tema: о + prep. Masc. ый→ом + е.
+1452	Tiempo: в + prep. Masc. ый→ом + году (2º prep.).
+1453	Instrumento: на + prep. Plural ие→их + ах.
+1479	"про" + prep.: она → её → неё.
+1482	"за" + prep.: он → его → него.
+1485	"на" + prep. (movimiento): она → её → неё.
+1486	"в" + prep.: она → её → неё.
+1490	"на" + prep.: он → его → него.
+1491	"про" + prep.: он → его → него.
+1449	Transporte: на + prep. Fem. ая→ой.
+1450	Lugar: на + prep. Masc. ый→ом + е. Excepción: на заводе.

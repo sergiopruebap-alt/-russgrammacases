@@ -1,0 +1,12 @@
+pfHas	ru	У меня уже есть профиль, но его нет здесь	pfETaken cita el enlace como «У меня уже есть профиль»; el texto debe empezar igual para que el usuario reconozca el enlace (en es/en sí coincide).
+pfHas	ar	لي ملف بالفعل ولا يظهر هنا	pfETaken cita el enlace como «لي ملف بالفعل»; el enlace debe empezar igual (así ocurre en es y en).
+pfPinNote	en	Forgot your PIN or can’t open your profile? Ask whoever shared the app with you: they will give you a new one.	«or will your profile not open?» es rígido y poco natural; «can’t open your profile» es la forma propia de una app de consumo.
+pfPinNote	ar	نسيت رقمك السري أو لا يُفتح ملفك؟ اطلب ممن أرسل لك التطبيق: سيضع لك رقمًا جديدًا.	لم يُفتح es pasado («no se abrió»); el original es presente («no entra»), como en en y ru: لا يُفتح ملفك.
+outLose	ar	آخر التغييرات لم تُحفظ في السحابة بعد. هل تريد تغيير الملف على أي حال؟ ستضيع.	أتغيّر pregunta en primera persona; las confirmaciones de la app usan «هل تريد» (resetQ, resetQ2).
+adHow	en	These are all the profiles. If someone forgets their PIN, renew it and share it with them another way.	«pass it on another way» no es idiomático (falta by/in y falta el destinatario); «share it with them another way» es natural y breve.
+adOut	en	Exit admin mode	«Leave administrator» se lee como «dejar al administrador» (persona); «salir del modo admin» es lo natural para salir del panel.
+adOut	ar	الخروج من لوحة المسؤول	«الخروج من المسؤول» se lee como «salir de la persona responsable»; se añade لوحة (panel), como ya hace el ruso (панель).
+adDelQ	ar	هل تريد حذف ملف {0} بكل تقدّمه؟ لا يمكن التراجع عن ذلك.	أتحذف pregunta en primera persona; el estilo de confirmación de la app es «هل تريد» (resetQ2).
+adDone	ru	PIN-код обновлён. Новый PIN-код для {0}: {1}	«Сообщите {0}» exige dativo (imposible de garantizar con el marcador) y «его» falla con nombres femeninos; patrón «для {0}» ya usado en adNewPin.
+adDone	ar	تم تجديد الرقم السري. الرقم السري الجديد لـ {0}: {1}	«رقمه» falla con nombres femeninos y «أعطِ {0}» exigiría acusativo; se usa el patrón de adNewPin, sin pronombre.
+adPublic	en	Show every profile at startup	«at start» no es idiomático para el arranque de la app; «at startup» es la fórmula habitual en ajustes.

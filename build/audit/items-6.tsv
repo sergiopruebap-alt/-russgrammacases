@@ -1,0 +1,272 @@
+B1ACC[3].0	CLASIFICAR en: Куда? / За что? / Про кого? / Когда? / Как часто? / Кого? / Как долго? / Во что?	Вечером люди идут домой.	Куда?		Movimiento → Куда?	B1ACC[3] «Ej 4 · Encuentra la pregunta correcta»
+B1ACC[3].1	CLASIFICAR en: Куда? / За что? / Про кого? / Когда? / Как часто? / Кого? / Как долго? / Во что?	Мы говорим спасибо за вкусный ужин.	За что?		"gracias por" → За что?	B1ACC[3] «Ej 4 · Encuentra la pregunta correcta»
+B1ACC[3].2	CLASIFICAR en: Куда? / За что? / Про кого? / Когда? / Как часто? / Кого? / Как долго? / Во что?	Учитель рассказывает про президента.	Про кого?		"sobre" persona → Про кого?	B1ACC[3] «Ej 4 · Encuentra la pregunta correcta»
+B1ACC[3].3	CLASIFICAR en: Куда? / За что? / Про кого? / Когда? / Как часто? / Кого? / Как долго? / Во что?	Он начинает работать в субботу.	Когда?		Día → Когда?	B1ACC[3] «Ej 4 · Encuentra la pregunta correcta»
+B1ACC[3].4	CLASIFICAR en: Куда? / За что? / Про кого? / Когда? / Как часто? / Кого? / Как долго? / Во что?	Пациент принимает лекарство каждый час.	Как часто?		Frecuencia → Как часто?	B1ACC[3] «Ej 4 · Encuentra la pregunta correcta»
+B1ACC[3].5	CLASIFICAR en: Куда? / За что? / Про кого? / Когда? / Как часто? / Кого? / Как долго? / Во что?	Вчера я видел бабушку в магазине.	Кого?		Objeto directo animado → Кого?	B1ACC[3] «Ej 4 · Encuentra la pregunta correcta»
+B1ACC[3].6	CLASIFICAR en: Куда? / За что? / Про кого? / Когда? / Как часто? / Кого? / Как долго? / Во что?	Мы катались на велосипеде целый день.	Как долго?		Duración → Как долго?	B1ACC[3] «Ej 4 · Encuentra la pregunta correcta»
+B1ACC[3].7	CLASIFICAR en: Куда? / За что? / Про кого? / Когда? / Как часто? / Кого? / Как долго? / Во что?	Мальчик любит играть в видеоигры.	Во что?		Juego → Во что?	B1ACC[3] «Ej 4 · Encuentra la pregunta correcta»
+B1ACC[4].0	ESCRIBIR	Мы занимаемся спортом в ___ (пятница).	пятницу	пятница  ✗  пятницы  ✗  пятнице	Día → Ac. -а → -у.	B1ACC[4] «Ej 5 · каждый / целый / весь + tiempo»
+B1ACC[4].1	ESCRIBIR	Дедушка гуляет в парке ___ (каждое утро).	каждое утро	каждая утро  ✗  каждый утро  ✗  каждый утра	Neutro: каждое + утро (Ac = Nom).	B1ACC[4] «Ej 5 · каждый / целый / весь + tiempo»
+B1ACC[4].2	ESCRIBIR	Они были в отпуске ___ (вся неделя).	всю неделю	вся неделя  ✗  всю недели  ✗  всей неделе	Fem.: вся → всю + неделю.	B1ACC[4] «Ej 5 · каждый / целый / весь + tiempo»
+B1ACC[4].3	ESCRIBIR	Девушка ждала автобус ___ (целый час).	целый час	целая час  ✗  целую час  ✗  целым часом	Masc.: целый + час (Ac = Nom).	B1ACC[4] «Ej 5 · каждый / целый / весь + tiempo»
+B1ACC[4].4	ESCRIBIR	В ___ (среда) начинаются каникулы.	среду	среда  ✗  среды  ✗  среде	Día → Ac. -а → -у.	B1ACC[4] «Ej 5 · каждый / целый / весь + tiempo»
+B1ACC[4].5	ESCRIBIR	Он смотрит на часы ___ (каждая минута).	каждую минуту	каждая минуту  ✗  каждая минута  ✗  каждой минуте	Fem.: каждая → каждую + минуту.	B1ACC[4] «Ej 5 · каждый / целый / весь + tiempo»
+B1ACC[4].6	ESCRIBIR	Я не был на родине ___ (целый год).	целый год	целая год  ✗  целую год  ✗  целым годом	Masc.: целый + год (Ac = Nom).	B1ACC[4] «Ej 5 · каждый / целый / весь + tiempo»
+B1ACC[4].7	ESCRIBIR	Он ___ (всё время) сидит в интернете.	всё время	вся время  ✗  всем временем	Neutro: всё + время (Ac = Nom).	B1ACC[4] «Ej 5 · каждый / целый / весь + tiempo»
+B1ACC[4].8	ESCRIBIR	Друзья встречаются в ___ (воскресенье).	воскресенье	воскресенья  ✗  воскресенью  ✗  воскресеньи	Día neutro: Ac = Nom.	B1ACC[4] «Ej 5 · каждый / целый / весь + tiempo»
+B1ACC[4].9	ESCRIBIR	Мы не видели друг друга ___ (целый месяц)!	целый месяц	целая месяц  ✗  целую месяц  ✗  целым месяцем	Masc.: целый + месяц (Ac = Nom).	B1ACC[4] «Ej 5 · каждый / целый / весь + tiempo»
+B1ACC[5].0	ESCRIBIR	Я приглашаю ___ (врачов / врачей) на конференцию.	врачей	врачов  ✗  врачи  ✗  врач	Masc. -ч: plural -ей (no -ов).	B1ACC[5] «Ej 6 · Forma correcta (irregulares)»
+B1ACC[5].1	ESCRIBIR	Она давно не видела ___ (братьев / братей).	братьев	братей  ✗  братов  ✗  братев	Irregular: братья → братьев.	B1ACC[5] «Ej 6 · Forma correcta (irregulares)»
+B1ACC[5].2	ESCRIBIR	Он много знает про русских ___ (царев / царей).	царей	царев  ✗  цар	Masc. -й: plural -ей.	B1ACC[5] «Ej 6 · Forma correcta (irregulares)»
+B1ACC[5].3	ESCRIBIR	Как зовут твою ___ (матю / мать / матери)?	мать	матю  ✗  матери  ✗  матерью	Fem. -ь: Ac = Nom (мать).	B1ACC[5] «Ej 6 · Forma correcta (irregulares)»
+B1ACC[5].4	ESCRIBIR	Ты знаешь моих ___ (тётей / тёт / тёть)?	тёть	тётей  ✗  тёт	Masc.-like fem. -я: plural -ь (no -ей).	B1ACC[5] «Ej 6 · Forma correcta (irregulares)»
+B1ACC[5].5	ESCRIBIR	Ребёнок хочет новую ___ (игрушку / игрушек).	игрушку	игрушек  ✗  игрушка  ✗  игрушки	Fem. -а → -у (singular).	B1ACC[5] «Ej 6 · Forma correcta (irregulares)»
+B1ACC[5].6	ESCRIBIR	Жёны любят ___ (мужьёв / мужей / мужов).	мужей	мужьёв  ✗  мужов  ✗  муж	Masc. -ж: plural -ей.	B1ACC[5] «Ej 6 · Forma correcta (irregulares)»
+B1ACC[5].7	ESCRIBIR	Мальчики ждут ___ (девочк / девочок / девочек).	девочек	девочк  ✗  девочок  ✗  девочка	Fem. animado plural: inserta -о-.	B1ACC[5] «Ej 6 · Forma correcta (irregulares)»
+B1ACC[5].8	ESCRIBIR	Как зовут твоего ___ (отца / отеца / отеця)?	отца	отеца  ✗  отеця  ✗  отец	Irregular: отец → отца.	B1ACC[5] «Ej 6 · Forma correcta (irregulares)»
+B1ACC[5].9	ESCRIBIR	Она носит удобную ___ (обувью / обувю / обувь).	обувь	обувью  ✗  обувю  ✗  обувя	Fem. -ь: Ac = Nom (обувь).	B1ACC[5] «Ej 6 · Forma correcta (irregulares)»
+B1ACC[6].0	ESCRIBIR	Директор встречает ___ (клиенты).	клиентов	клиенты  ✗  клиентам  ✗  клиентах	Masc. animado plural: +ов.	B1ACC[6] «Ej 7 · Plural animado»
+B1ACC[6].1	ESCRIBIR	Врач спрашивает про ___ (пациенты).	пациентов	пациенты  ✗  пациентам  ✗  пациентах	Masc. animado plural: +ов.	B1ACC[6] «Ej 7 · Plural animado»
+B1ACC[6].2	ESCRIBIR	Мы приглашаем ___ (гости).	гостей	гости  ✗  гостям	Masc. -ь: plural -ей.	B1ACC[6] «Ej 7 · Plural animado»
+B1ACC[6].3	ESCRIBIR	Девушка редко ходит на ___ (дискотеки).	дискотеки	дискотек  ✗  дискотекам  ✗  дискотеках	Fem. plural inanimado: Ac = Nom.	B1ACC[6] «Ej 7 · Plural animado»
+B1ACC[6].4	ESCRIBIR	Все уважают ___ (врачи).	врачей	врачи  ✗  врачов  ✗  врач	Masc. -ч: plural -ей.	B1ACC[6] «Ej 7 · Plural animado»
+B1ACC[6].5	ESCRIBIR	Президент поздравляет ___ (герои).	героев	герои  ✗  героям	Masc. -й: plural -ев.	B1ACC[6] «Ej 7 · Plural animado»
+B1ACC[6].6	ESCRIBIR	На улице я вижу ___ (дети).	детей	дети  ✗  детям	Irregular: дети → детей.	B1ACC[6] «Ej 7 · Plural animado»
+B1ACC[6].7	ESCRIBIR	На уроке мы говорим про ___ (писатели).	писателей	писатели  ✗  писателов  ✗  писатель	Masc. -ь: plural -ей.	B1ACC[6] «Ej 7 · Plural animado»
+B1ACC[6].8	ESCRIBIR	Преподаватель хорошо знает ___ (студенты).	студентов	студенты  ✗  студентам  ✗  студентах	Masc. animado plural: +ов.	B1ACC[6] «Ej 7 · Plural animado»
+B1ACC[6].9	ESCRIBIR	В школе дети делают ___ (упражнения).	упражнения	упражнений  ✗  упражнениям  ✗  упражнениях	Neutro plural inanimado: Ac = Nom.	B1ACC[6] «Ej 7 · Plural animado»
+B1ACC[7].0	ESCRIBIR	Ветеринар лечит ___ (собаки).	собак	собаки  ✗  собакам  ✗  собаках	Fem. animado plural: quita -а.	B1ACC[7] «Ej 8 · Femenino plural animado»
+B1ACC[7].1	ESCRIBIR	Она часто встречает ___ (подруги).	подруг	подруги  ✗  подругам  ✗  подругах	Fem. animado plural: quita -а.	B1ACC[7] «Ej 8 · Femenino plural animado»
+B1ACC[7].2	ESCRIBIR	Он приглашает ___ (девушки) в кино.	девушек	девушки  ✗  девушкам  ✗  девушках	Fem. animado plural: inserta -е- tras ш.	B1ACC[7] «Ej 8 · Femenino plural animado»
+B1ACC[7].3	ESCRIBIR	Маленькая девочка любит ___ (кошки).	кошек	кошки  ✗  кошкам  ✗  кошках	Fem. animado plural: inserta -е- tras ш.	B1ACC[7] «Ej 8 · Femenino plural animado»
+B1ACC[7].4	ESCRIBIR	Мы читаем статью про ___ (актрисы).	актрис	актрисы  ✗  актрисам  ✗  актрисах	Fem. animado plural: quita -а.	B1ACC[7] «Ej 8 · Femenino plural animado»
+B1ACC[7].5	ESCRIBIR	Родители платят за ___ (дочери).	дочерей	дочери  ✗  дочерям	Irregular: дочери → дочерей.	B1ACC[7] «Ej 8 · Femenino plural animado»
+B1ACC[7].6	ESCRIBIR	___ (Мужчины) зовут Иван и Дмитрий.	Мужчин	Мужчины  ✗  Мужчинам  ✗  Мужчинах	Masc. en -а (como fem. animado): quita -а.	B1ACC[7] «Ej 8 · Femenino plural animado»
+B1ACC[7].7	ESCRIBIR	Внуки не забывают про ___ (бабушки).	бабушек	бабушки  ✗  бабушкам  ✗  бабушках	Fem. animado plural: inserta -е- tras ш.	B1ACC[7] «Ej 8 · Femenino plural animado»
+B1ACC[7].8	ESCRIBIR	Она спрашивает про ___ (студентки).	студенток	студентки  ✗  студенткам  ✗  студентках	Fem. animado plural: inserta -о-.	B1ACC[7] «Ej 8 · Femenino plural animado»
+B1ACC[7].9	ESCRIBIR	Вечером я часто ем ___ (конфеты).	конфеты	конфет  ✗  конфетам  ✗  конфетах	Fem. plural inanimado: Ac = Nom.	B1ACC[7] «Ej 8 · Femenino plural animado»
+B1ACC[8].0	ESCRIBIR	Я не помню, как зовут ___ (твой брат).	твоего брата	твой брата  ✗  твоему брату  ✗  твоём брате	Masc. animado: твой → твоего + брата.	B1ACC[8] «Ej 9 · Posesivo + sustantivo»
+B1ACC[8].1	ESCRIBIR	Они спрашивают про ___ (наш переводчик).	нашего переводчика	наш переводчика  ✗  нашему переводчику  ✗  нашем переводчике	Masc. animado: наш → нашего + переводчика.	B1ACC[8] «Ej 9 · Posesivo + sustantivo»
+B1ACC[8].2	ESCRIBIR	Я уважаю ___ (твоё мнение).	твоё мнение	твоего мнения  ✗  твоему мнению  ✗  твоём мнении	Neutro: Ac = Nom.	B1ACC[8] «Ej 9 · Posesivo + sustantivo»
+B1ACC[8].3	ESCRIBIR	В выходные мы идём на ___ (ваша выставка).	вашу выставку	ваша выставка  ✗  вашей выставки  ✗  вашей выставке	Fem.: ваша → вашу + выставку.	B1ACC[8] «Ej 9 · Posesivo + sustantivo»
+B1ACC[8].4	ESCRIBIR	Она никогда не видела ___ (мой внук).	моего внука	мой внука  ✗  моему внуку  ✗  моём внуке	Masc. animado: мой → моего + внука.	B1ACC[8] «Ej 9 · Posesivo + sustantivo»
+B1ACC[8].5	ESCRIBIR	Вы хотите играть в ___ (наша игра)?	нашу игру	наша игра  ✗  нашей игры  ✗  нашей игре	Fem.: наша → нашу + игру.	B1ACC[8] «Ej 9 · Posesivo + sustantivo»
+B1ACC[8].6	ESCRIBIR	Мы читали про ___ (её дочь) в газете.	её дочь	её дочерю  ✗  её дочери  ✗  её дочерью	Fem. irregular -ь: Ac = Nom (дочь). её invariable.	B1ACC[8] «Ej 9 · Posesivo + sustantivo»
+B1ACC[8].7	ESCRIBIR	Как зовут ___ (их племянник)?	их племянника	их племяннику  ✗  их племяннике	Masc. animado: их invariable + племянника.	B1ACC[8] «Ej 9 · Posesivo + sustantivo»
+B1ACC[8].8	ESCRIBIR	Большое спасибо за ___ (твой совет).	твой совет	твоего совета  ✗  твоему совету  ✗  твоём совете	Masc. inanimado: Ac = Nom.	B1ACC[8] «Ej 9 · Posesivo + sustantivo»
+B1ACC[8].9	ESCRIBIR	Их сын - актёр. Мы идём на ___ (его спектакль).	его спектакль	его спектакля  ✗  ему спектаклю  ✗  нем спектакле	Masc. inanimado -ь: Ac = Nom. его invariable.	B1ACC[8] «Ej 9 · Posesivo + sustantivo»
+B1ACC[9].0	ESCRIBIR	Вся страна знает про ___ (наши спортсмены).	наших спортсменов	наши спортсмены  ✗  нашим спортсменам  ✗  нашими спортсменами	Masc. plural animado: наших + +ов.	B1ACC[9] «Ej 10 · Posesivo + sustantivo plural»
+B1ACC[9].1	ESCRIBIR	Я не хочу платить за ___ (ваши друзья).	ваших друзей	ваши друзья  ✗  вашим друзьям  ✗  вашими друзьями	Plural irregular: ваших + друзей.	B1ACC[9] «Ej 10 · Posesivo + sustantivo plural»
+B1ACC[9].2	ESCRIBIR	Мы знаем ___ (её сыновья).	её сыновей	её сыновья  ✗  её сынов  ✗  её сыновьям	Plural irregular: её + сыновей.	B1ACC[9] «Ej 10 · Posesivo + sustantivo plural»
+B1ACC[9].3	ESCRIBIR	Я часто вижу здесь ___ (мои подруги).	моих подруг	мои подруги  ✗  моим подругам  ✗  моими подругами	Fem. plural animado: моих + подруг.	B1ACC[9] «Ej 10 · Posesivo + sustantivo plural»
+B1ACC[9].4	ESCRIBIR	Этот врач лечит ___ (наши дети).	наших детей	наши дети  ✗  нашим детям  ✗  нашими детьми	Plural irregular: наших + детей.	B1ACC[9] «Ej 10 · Posesivo + sustantivo plural»
+B1ACC[9].5	ESCRIBIR	Я никогда не слышал про ___ (ваши художники).	ваших художников	ваши художники  ✗  вашим художникам  ✗  вашими художниками	Masc. plural animado: ваших + +ов.	B1ACC[9] «Ej 10 · Posesivo + sustantivo plural»
+B1ACC[9].6	ESCRIBIR	Она плохо понимает ___ (твои студенты).	твоих студентов	твои студенты  ✗  твоим студентам  ✗  твоими студентами	Masc. plural animado: твоих + +ов.	B1ACC[9] «Ej 10 · Posesivo + sustantivo plural»
+B1ACC[9].7	ESCRIBIR	Вы помните ___ (мои братья)?	моих братьев	мои братья  ✗  моим братьям  ✗  моими братьями	Plural irregular: моих + братьев.	B1ACC[9] «Ej 10 · Posesivo + sustantivo plural»
+B1ACC[9].8	ESCRIBIR	Я люблю ходить на ___ (его концерты).	его концерты	его концертов  ✗  ему концертам  ✗  нем концертами	Masc. plural inanimado: Ac = Nom. его invariable.	B1ACC[9] «Ej 10 · Posesivo + sustantivo plural»
+B1ACC[9].9	ESCRIBIR	Мы хорошо знаем ___ (их матери).	их матерей	их матери  ✗  их матерям  ✗  их матерями	Irregular: их + матерей.	B1ACC[9] «Ej 10 · Posesivo + sustantivo plural»
+B1ACC[10].0	ESCRIBIR	В ___ (эта суббота) я буду отдыхать.	эту субботу	эта суббота  ✗  этой субботы  ✗  этой субботе	Fem.: эта → эту + субботу.	B1ACC[10] «Ej 11 · Этот + sustantivo»
+B1ACC[10].1	ESCRIBIR	Я читал про ___ (этот пилот).	этого пилота	этот пилота  ✗  этому пилоту  ✗  этом пилоте	Masc. animado: этот → этого + пилота.	B1ACC[10] «Ej 11 · Этот + sustantivo»
+B1ACC[10].2	ESCRIBIR	В ___ (эти выходные) мы едем в деревню.	эти выходные	этих выходных  ✗  этим выходным  ✗  этими выходными	Plural inanimado: Ac = Nom.	B1ACC[10] «Ej 11 · Этот + sustantivo»
+B1ACC[10].3	ESCRIBIR	Он редко ходит в ___ (эта библиотека).	эту библиотеку	эта библиотека  ✗  этой библиотеки  ✗  этой библиотеке	Fem.: эта → эту + библиотеку.	B1ACC[10] «Ej 11 · Этот + sustantivo»
+B1ACC[10].4	ESCRIBIR	Туристы любят ___ (этот гид).	этого гида	этот гида  ✗  этому гиду  ✗  этом гиде	Masc. animado: этот → этого + гида.	B1ACC[10] «Ej 11 · Этот + sustantivo»
+B1ACC[10].5	ESCRIBIR	Ты знаешь ___ (эти люди)?	этих людей	эти люди  ✗  этим людям  ✗  этими людьми	Plural animado irregular: этих + людей.	B1ACC[10] «Ej 11 · Этот + sustantivo»
+B1ACC[10].6	ESCRIBIR	Мы не хотим есть ___ (это блюдо).	это блюдо	этого блюда  ✗  этому блюду  ✗  этом блюде	Neutro: Ac = Nom.	B1ACC[10] «Ej 11 · Этот + sustantivo»
+B1ACC[10].7	ESCRIBIR	Где она покупает ___ (эта одежда)?	эту одежду	эта одежда  ✗  этой одежды  ✗  этой одежде	Fem.: эта → эту + одежду.	B1ACC[10] «Ej 11 · Этот + sustantivo»
+B1ACC[10].8	ESCRIBIR	Как зовут ___ (этот мужчина)?	этого мужчину	этот мужчину  ✗  этому мужчине  ✗  этом мужчине	Masc. animado en -а: этот → этого + мужчину.	B1ACC[10] «Ej 11 · Этот + sustantivo»
+B1ACC[10].9	ESCRIBIR	Ты знаешь, как играть в ___ (эта игра)?	эту игру	эта игра  ✗  этой игры  ✗  этой игре	Fem.: эта → эту + игру.	B1ACC[10] «Ej 11 · Этот + sustantivo»
+B1ACC[11].0	ESCRIBIR	Гид рассказывает про ___ (русский царь).	русского царя	русский царя  ✗  русскому царю  ✗  русском царе	Masc. animado: ый→ого + царя.	B1ACC[11] «Ej 12 · Adjetivo + sustantivo»
+B1ACC[11].1	ESCRIBIR	Переводчик не знает ___ (трудное слово).	трудное слово	трудного слова  ✗  трудному слову  ✗  трудном слове	Neutro: Ac = Nom.	B1ACC[11] «Ej 12 · Adjetivo + sustantivo»
+B1ACC[11].2	ESCRIBIR	Девушка покупает ___ (синяя юбка).	синюю юбку	синяя юбка  ✗  синей юбки  ✗  синей юбке	Fem.: яя→юю + -у.	B1ACC[11] «Ej 12 · Adjetivo + sustantivo»
+B1ACC[11].3	ESCRIBIR	Мы слушаем ___ (умный человек).	умного человека	умный человека  ✗  умному человеку  ✗  умном человеке	Masc. animado: ый→ого + человека.	B1ACC[11] «Ej 12 · Adjetivo + sustantivo»
+B1ACC[11].4	ESCRIBIR	Ресторан ищет ___ (хороший повар).	хорошего повара	хороший повара  ✗  хорошему повару  ✗  хорошем поваре	Masc. animado: ий→его + повара.	B1ACC[11] «Ej 12 · Adjetivo + sustantivo»
+B1ACC[11].5	ESCRIBIR	Завтра они едут в ___ (родная деревня).	родную деревню	родная деревня  ✗  родной деревни  ✗  родной деревне	Fem.: ая→ую + я→ю.	B1ACC[11] «Ej 12 · Adjetivo + sustantivo»
+B1ACC[11].6	ESCRIBIR	Полиция ищет ___ (опасный преступник).	опасного преступника	опасный преступника  ✗  опасному преступнику  ✗  опасном преступнике	Masc. animado: ый→ого + преступника.	B1ACC[11] «Ej 12 · Adjetivo + sustantivo»
+B1ACC[11].7	ESCRIBIR	Ветеринар лечит ___ (старый кот).	старого кота	старый кота  ✗  старому коту  ✗  старом коте	Masc. animado: ый→ого + кота.	B1ACC[11] «Ej 12 · Adjetivo + sustantivo»
+B1ACC[11].8	ESCRIBIR	Дети играют в ___ (интересная игра).	интересную игру	интересная игра  ✗  интересной игры  ✗  интересной игре	Fem.: ая→ую + -у.	B1ACC[11] «Ej 12 · Adjetivo + sustantivo»
+B1ACC[11].9	ESCRIBIR	Туристы фотографируют ___ (красивое место).	красивое место	красивого места  ✗  красивому месту  ✗  красивом месте	Neutro: Ac = Nom.	B1ACC[11] «Ej 12 · Adjetivo + sustantivo»
+B1ACC[12].0	ESCRIBIR	Художник рисует ___ (незнакомые люди).	незнакомых людей	незнакомые люди  ✗  незнакомым людям  ✗  незнакомыми людьми	Plural animado irregular: ые→ых + людей.	B1ACC[12] «Ej 13 · Plural con adjetivos»
+B1ACC[12].1	ESCRIBIR	Я смотрю передачу про ___ (белые медведи).	белых медведей	белые медведи  ✗  белым медведям  ✗  белыми медведями	Plural animado: ые→ых + -ей.	B1ACC[12] «Ej 13 · Plural con adjetivos»
+B1ACC[12].2	ESCRIBIR	Мы платим деньги за ___ (свежие продукты).	свежие продукты	свежих продуктов  ✗  свежим продуктам  ✗  свежими продуктами	Plural inanimado: Ac = Nom.	B1ACC[12] «Ej 13 · Plural con adjetivos»
+B1ACC[12].3	ESCRIBIR	Как зовут ___ (новые инженеры)?	новых инженеров	новые инженеры  ✗  новым инженерам  ✗  новыми инженерами	Plural animado: ые→ых + +ов.	B1ACC[12] «Ej 13 · Plural con adjetivos»
+B1ACC[12].4	ESCRIBIR	На пляже я вижу ___ (красивые девушки).	красивых девушек	красивые девушки  ✗  красивым девушкам  ✗  красивыми девушками	Fem. plural animado: ые→ых + девушек.	B1ACC[12] «Ej 13 · Plural con adjetivos»
+B1ACC[12].5	ESCRIBIR	Больница ищет ___ (опытные врачи).	опытных врачей	опытные врачи  ✗  опытным врачам  ✗  опытными врачами	Masc. -ч: ые→ых + врачей.	B1ACC[12] «Ej 13 · Plural con adjetivos»
+B1ACC[12].6	ESCRIBIR	Студенты читают про ___ (известные писатели).	известных писателей	известные писатели  ✗  известным писателям  ✗  известными писателями	Masc. -ь: ые→ых + писателей.	B1ACC[12] «Ej 13 · Plural con adjetivos»
+B1ACC[12].7	ESCRIBIR	Он давно не видел ___ (старшие братья).	старших братьев	старшие братья  ✗  старшим братьям  ✗  старшими братьями	Plural irregular: ые→ых + братьев.	B1ACC[12] «Ej 13 · Plural con adjetivos»
+B1ACC[12].8	ESCRIBIR	Мы любим слушать ___ (современные песни).	современные песни	современных песен  ✗  современным песням  ✗  современными песнями	Fem. plural inanimado: Ac = Nom.	B1ACC[12] «Ej 13 · Plural con adjetivos»
+B1ACC[12].9	ESCRIBIR	Спасибо за ___ (добрые слова).	добрые слова	добрых слов  ✗  добрым словам  ✗  добрыми словами	Neutro plural inanimado: Ac = Nom.	B1ACC[12] «Ej 13 · Plural con adjetivos»
+B1ACC[13].0	CONSTRUIR PREGUNTA	Мой лучший друг / звать / Антон	Моего лучшего друга зовут Антон.	Мой лучший друг зовут Антон  ✗  Моего лучшего друга зовут Антона  ✗  Моему лучшему другу зовут Антон	зовут + Acus. Masc. animado: ый→ого + друга.	B1ACC[13] «Ej 14 · Crea frases»
+B1ACC[13].1	CONSTRUIR PREGUNTA	Он / ехать / родная страна / следующая суббота	Он едет в родную страну в следующую субботу.	Он едет в родная страна в следующая суббота  ✗  Он едет в родную страну в следующая суббота  ✗  Он едет в родной страну в следующую субботу	Movimiento: Fem. ая→ую + -у.	B1ACC[13] «Ej 14 · Crea frases»
+B1ACC[13].2	CONSTRUIR PREGUNTA	Учитель / рассказывать / известный поэт / целый час	Учитель рассказывает про известного поэта целый час.	Учитель рассказывает про известный поэт целый час  ✗  Учитель рассказывает про известного поэта целая час  ✗  Учитель рассказывает известного поэта целый час	про + Acus. Masc. animado: ый→ого.	B1ACC[13] «Ej 14 · Crea frases»
+B1ACC[13].3	CONSTRUIR PREGUNTA	Гид / приглашать / иностранные туристы / выставка	Гид приглашает иностранных туристов на выставку.	Гид приглашает иностранные туристы на выставка  ✗  Гид приглашает иностранных туристов на выставка  ✗  Гид приглашает иностранных туристам на выставку	Plural animado: ые→ых + +ов. Movimiento: на + Acus.	B1ACC[13] «Ej 14 · Crea frases»
+B1ACC[13].4	CONSTRUIR PREGUNTA	Наш сын / играть / футбол / каждая пятница	Наш сын играет в футбол каждую пятницу.	Наш сын играет в футбол каждая пятница  ✗  Наш сын играет в футбол каждой пятницы  ✗  Наш сын играет в футбол каждую пятница	Deporte: Ac = Nom. Frecuencia: Fem. ая→ую + -у.	B1ACC[13] «Ej 14 · Crea frases»
+B1ACC[14].0	ESCRIBIR	___ (Мой младший брат) зовут Андрей.	Моего младшего брата	Мой младший брат  ✗  Моему младшему брату  ✗  Моём младшем брате	Masc. animado: ый→ого + брата. зовут + Ac.	B1ACC[14] «Ej 15 · Texto: Andrei y su semana»
+B1ACC[14].1	ESCRIBIR	___ (Каждое утро) он встаёт рано.	Каждое утро	Каждая утро  ✗  Каждый утро  ✗  Каждой утро	Neutro: каждое + утро (Ac = Nom).	B1ACC[14] «Ej 15 · Texto: Andrei y su semana»
+B1ACC[14].2	ESCRIBIR	...и идёт на ___ (фабрика).	фабрику	фабрика  ✗  фабрики  ✗  фабрике	Movimiento: Fem. -а → -у.	B1ACC[14] «Ej 15 · Texto: Andrei y su semana»
+B1ACC[14].3	ESCRIBIR	Но в ___ (суббота) и в ___ (воскресенье) он не работает.	субботу;воскресенье	суббота  ✗  воскресенья	Días → Ac.	B1ACC[14] «Ej 15 · Texto: Andrei y su semana»
+B1ACC[14].4	ESCRIBIR	___ (Каждые выходные) Андрей идёт в ___ (спортклуб).	Каждые выходные;спортклуб	Каждые выходных  ✗  спортклуба	Plural: Ac = Nom. Masc. inanim: Ac = Nom.	B1ACC[14] «Ej 15 · Texto: Andrei y su semana»
+B1ACC[14].5	ESCRIBIR	...встречает ___ (его старые друзья).	его старых друзей	его старые друзья  ✗  ему старых друзей  ✗  нем старых друзей	Plural animado irregular: ые→ых + друзей.	B1ACC[14] «Ej 15 · Texto: Andrei y su semana»
+B1ACC[14].6	ESCRIBIR	...играют в ___ (баскетбол).	баскетбол	баскетбола  ✗  баскетболу  ✗  баскетболе	Deporte: Ac = Nom.	B1ACC[14] «Ej 15 · Texto: Andrei y su semana»
+B1ACC[14].7	ESCRIBIR	...идут в ___ (столовая).	столовую	столовая  ✗  столовой  ✗  столовые	Fem. -ая → -ую (movimiento).	B1ACC[14] «Ej 15 · Texto: Andrei y su semana»
+B1ACC[14].8	ESCRIBIR	...разговаривают про ___ (работа, семья и дети).	работу, семью и детей	работа, семья и дети  ✗  работы, семьи и детей	Fem. -а→-у; -я→-ю; irregular: детей.	B1ACC[14] «Ej 15 · Texto: Andrei y su semana»
+B1ACC[14].9	ESCRIBIR	...обедают. Андрей обычно заказывает ___ (рыба и жареная картошка).	рыбу и жареную картошку	рыба и жареная картошка  ✗  рыбы и жареной картошки	Fem. -а→-у; ая→ую.	B1ACC[14] «Ej 15 · Texto: Andrei y su semana»
+B1ACC[14].10	ESCRIBIR	Вечером Андрей и его жена идут в ___ (театр) на ___ (опера).	театр;оперу	театра  ✗  опера	Masc. inanim: Ac = Nom. Fem. -а → -у.	B1ACC[14] «Ej 15 · Texto: Andrei y su semana»
+B1ACC[14].11	ESCRIBIR	Его жена очень любит ___ (классические композиторы).	классических композиторов	классические композиторы  ✗  классическим композиторам  ✗  классическими композиторами	Plural animado: ые→ых + +ов.	B1ACC[14] «Ej 15 · Texto: Andrei y su semana»
+B1DAT[0].0	ESCRIBIR	Бабушка рассказывает ___ (внучка) сказку.	внучке	внучка  ✗  внучку  ✗  внучкой	Fem. -а → -е. Objeto indirecto.	B1DAT[0] «Ej 1 · Objeto indirecto (Кому?)»
+B1DAT[0].1	ESCRIBIR	Анна помогает ___ (сестра) изучать английский.	сестре	сестра  ✗  сестру  ✗  сестрой	Fem. -а → -е (acento desplazado).	B1DAT[0] «Ej 1 · Objeto indirecto (Кому?)»
+B1DAT[0].2	ESCRIBIR	Врач говорит ___ (пациент), что всё хорошо.	пациенту	пациент  ✗  пациента  ✗  пациенте	Masc.: cons.+у.	B1DAT[0] «Ej 1 · Objeto indirecto (Кому?)»
+B1DAT[0].3	ESCRIBIR	Мать не разрешает ___ (сын) есть сладкое.	сыну	сын  ✗  сына  ✗  сыне	Masc.: cons.+у.	B1DAT[0] «Ej 1 · Objeto indirecto (Кому?)»
+B1DAT[0].4	ESCRIBIR	Художник показывает картину ___ (подруга).	подруге	подруга  ✗  подругу  ✗  подругой	Fem. -а → -е. Tras г → е.	B1DAT[0] «Ej 1 · Objeto indirecto (Кому?)»
+B1DAT[0].5	ESCRIBIR	Муж обещает ___ (жена) новую квартиру.	жене	жена  ✗  жену  ✗  женой	Fem. -а → -е (acento desplazado).	B1DAT[0] «Ej 1 · Objeto indirecto (Кому?)»
+B1DAT[0].6	ESCRIBIR	Продавец даёт ___ (покупатель) свежий хлеб.	покупателю	покупатель  ✗  покупателя  ✗  покупателе	Masc. -ь → -ю.	B1DAT[0] «Ej 1 · Objeto indirecto (Кому?)»
+B1DAT[0].7	ESCRIBIR	Мужчина дарит ___ (женщина) цветы.	женщине	женщина  ✗  женщину  ✗  женщиной	Fem. -а → -е.	B1DAT[0] «Ej 1 · Objeto indirecto (Кому?)»
+B1DAT[0].8	ESCRIBIR	Мы разрешаем ___ (собака) спать на диване.	собаке	собака  ✗  собаку  ✗  собакой	Fem. -а → -е.	B1DAT[0] «Ej 1 · Objeto indirecto (Кому?)»
+B1DAT[1].0	OPCIONES	Я изучаю языки. Мне очень ___ испанский язык.	нравится	нельзя  ✗  нужна  ✗  скучно	Gusto → нравится (singular sujeto).	B1DAT[1] «Ej 2 · Rellena con la palabra correcta»
+B1DAT[1].1	OPCIONES	Мой брат болеет. Ему ___ есть мороженое.	нельзя	нравится  ✗  нужна  ✗  скучно	Prohibición → нельзя + infinitivo.	B1DAT[1] «Ej 2 · Rellena con la palabra correcta»
+B1DAT[1].2	OPCIONES	Я ничего не вижу. Мне ___ очки.	нужны	нужен  ✗  нужна  ✗  нужно	"очки" (pl) → нужны (plural).	B1DAT[1] «Ej 2 · Rellena con la palabra correcta»
+B1DAT[1].3	OPCIONES	Детям ___ на уроке. Они не хотят учиться.	скучно	нравится  ✗  нельзя  ✗  нужно	Estado emocional → скучно.	B1DAT[1] «Ej 2 · Rellena con la palabra correcta»
+B1DAT[1].4	OPCIONES	Можешь открыть окно? Мне очень ___.	жарко	нравится  ✗  нельзя  ✗  скучно	Estado físico → жарко.	B1DAT[1] «Ej 2 · Rellena con la palabra correcta»
+B1DAT[1].5	OPCIONES	Эта ручка не пишет. Мне ___ новая ручка.	нужна	нужен  ✗  нужно  ✗  нужны	"ручка" (f) → нужна.	B1DAT[1] «Ej 2 · Rellena con la palabra correcta»
+B1DAT[1].6	OPCIONES	Их друзья по ___ американцы.	национальности	профессии  ✗  нравится  ✗  скучно	Expresión fija: по + dat.	B1DAT[1] «Ej 2 · Rellena con la palabra correcta»
+B1DAT[1].7	OPCIONES	Сколько девочке ___ ?	лет	год  ✗  нужно  ✗  нравится	Edad: Сколько + dat + лет?	B1DAT[1] «Ej 2 · Rellena con la palabra correcta»
+B1DAT[2].0	ESCRIBIR	Мы смотрим новости по ___ (телевизор).	телевизору	телевизор  ✗  телевизора  ✗  телевизоре	Masc.: cons.+у. по + dat.	B1DAT[2] «Ej 3 · к / по + dativo singular»
+B1DAT[2].1	ESCRIBIR	Сколько лет ___ (мальчик)?	мальчику	мальчик  ✗  мальчика  ✗  мальчике	Masc.: cons.+у. Edad.	B1DAT[2] «Ej 3 · к / по + dativo singular»
+B1DAT[2].2	ESCRIBIR	Сегодня я иду в гости к ___ (дядя).	дяде	дядя  ✗  дядю  ✗  дядей	Masc. en -я → -е. к + dat.	B1DAT[2] «Ej 3 · к / по + dativo singular»
+B1DAT[2].3	ESCRIBIR	___ (Переводчик) нужен новый словарь.	Переводчику	Переводчик  ✗  Переводчика  ✗  Переводчике	Masc.: cons.+у. нужен + dat.	B1DAT[2] «Ej 3 · к / по + dativo singular»
+B1DAT[2].4	ESCRIBIR	Она показывает фотографии ___ (мать).	матери	мать  ✗  матерью	Irregular: мать → матери.	B1DAT[2] «Ej 3 · к / по + dativo singular»
+B1DAT[2].5	ESCRIBIR	___ (Водитель) нравится новая машина.	Водителю	Водитель  ✗  Водителя  ✗  Водителе	Masc. -ь → -ю.	B1DAT[2] «Ej 3 · к / по + dativo singular»
+B1DAT[2].6	ESCRIBIR	Продавец советует ___ (девушка) хорошую книгу.	девушке	девушка  ✗  девушку  ✗  девушкой	Fem. -а → -е. Tras ш → е.	B1DAT[2] «Ej 3 · к / по + dativo singular»
+B1DAT[2].7	ESCRIBIR	___ (Кошка) нравится свежая рыба.	Кошке	Кошка  ✗  Кошку  ✗  Кошкой	Fem. -а → -е.	B1DAT[2] «Ej 3 · к / по + dativo singular»
+B1DAT[2].8	ESCRIBIR	Отец помогает ___ (дочь) делать упражнение.	дочери	дочь  ✗  дочерью	Irregular: дочь → дочери.	B1DAT[2] «Ej 3 · к / по + dativo singular»
+B1DAT[2].9	ESCRIBIR	Корабль плывёт по ___ (море).	морю	море  ✗  моря  ✗  морем	Neutro -е → -ю.	B1DAT[2] «Ej 3 · к / по + dativo singular»
+B1DAT[3].0	ESCRIBIR	Машины и автобусы едут по ___ (улицы).	улицам	улицы  ✗  улиц  ✗  улицах	Fem. -ы → -ам.	B1DAT[3] «Ej 4 · Dativo plural»
+B1DAT[3].1	ESCRIBIR	Моя сестра идёт в гости к ___ (подруги).	подругам	подруги  ✗  подруг  ✗  подругах	Fem. -и → -ам.	B1DAT[3] «Ej 4 · Dativo plural»
+B1DAT[3].2	ESCRIBIR	___ (Пилоты) нравится летать.	Пилотам	Пилоты  ✗  Пилотов  ✗  Пилотах	Masc.: +ам.	B1DAT[3] «Ej 4 · Dativo plural»
+B1DAT[3].3	ESCRIBIR	Преподаватель объясняет правило ___ (студенты).	студентам	студенты  ✗  студентов  ✗  студентах	Masc.: +ам.	B1DAT[3] «Ej 4 · Dativo plural»
+B1DAT[3].4	ESCRIBIR	___ (Девушки) 20 лет.	Девушкам	Девушки  ✗  Девушек  ✗  Девушках	Fem. -и → -ам. Edad.	B1DAT[3] «Ej 4 · Dativo plural»
+B1DAT[3].5	ESCRIBIR	Дети дают хлеб ___ (птицы) в парке.	птицам	птицы  ✗  птиц  ✗  птицах	Fem. -ы → -ам.	B1DAT[3] «Ej 4 · Dativo plural»
+B1DAT[3].6	ESCRIBIR	Я не работаю по ___ (субботы).	субботам	субботы  ✗  суббот  ✗  субботах	Fem. -ы → -ам. по + días.	B1DAT[3] «Ej 4 · Dativo plural»
+B1DAT[3].7	ESCRIBIR	Мы любим дарить подарки ___ (родители).	родителям	родители  ✗  родителей  ✗  родителях	Masc. -ь → -ям.	B1DAT[3] «Ej 4 · Dativo plural»
+B1DAT[3].8	ESCRIBIR	Они дают чаевые ___ (официанты).	официантам	официанты  ✗  официантов  ✗  официантах	Masc.: +ам.	B1DAT[3] «Ej 4 · Dativo plural»
+B1DAT[3].9	ESCRIBIR	Мы предлагаем ___ (гости) вкусный салат.	гостям	гости  ✗  гостей  ✗  гостях	Masc. -ь → -ям.	B1DAT[3] «Ej 4 · Dativo plural»
+B1DAT[4].0	ESCRIBIR	Они помогают ___ (друзья) делать покупки.	друзьям	другам  ✗  друзей  ✗  друзьях	Irregular: друзья → друзьям.	B1DAT[4] «Ej 5 · Más dativo plural»
+B1DAT[4].1	ESCRIBIR	Иностранцы ходят по ___ (музеи).	музеям	музеи  ✗  музеев  ✗  музеях	Masc. -й → -ям.	B1DAT[4] «Ej 5 · Más dativo plural»
+B1DAT[4].2	ESCRIBIR	___ (Братья) нравится работать вместе.	Братьям	Братья  ✗  Братов  ✗  Братьях	Irregular: братья → братьям.	B1DAT[4] «Ej 5 · Más dativo plural»
+B1DAT[4].3	ESCRIBIR	Иногда мой отец не может спать по ___ (ночи).	ночам	ночи  ✗  ноч  ✗  ночах	Fem. -и → -ам.	B1DAT[4] «Ej 5 · Más dativo plural»
+B1DAT[4].4	ESCRIBIR	___ (Дети) нельзя долго играть в видеоигры.	Детям	Дети  ✗  Детей  ✗  Детях	Irregular: дети → детям.	B1DAT[4] «Ej 5 · Más dativo plural»
+B1DAT[4].5	ESCRIBIR	Врач ездит по ___ (деревни) и лечит людей.	деревням	деревни  ✗  деревень  ✗  деревнях	Fem. -и → -ям (acento final).	B1DAT[4] «Ej 5 · Más dativo plural»
+B1DAT[4].6	ESCRIBIR	Политики обещают ___ (люди) хорошую жизнь.	людям	люди  ✗  людей  ✗  людях	Irregular: люди → людям.	B1DAT[4] «Ej 5 · Más dativo plural»
+B1DAT[4].7	ESCRIBIR	По ___ (вечера) девушка изучает китайский язык.	вечерам	вечера  ✗  вечеров  ✗  вечерах	Masc.: +ам (acento final).	B1DAT[4] «Ej 5 · Más dativo plural»
+B1DAT[4].8	ESCRIBIR	Солдаты пишут письма ___ (матери).	матерям	матери  ✗  матерей  ✗  матерях	Irregular: матери → матерям.	B1DAT[4] «Ej 5 · Más dativo plural»
+B1DAT[4].9	ESCRIBIR	Я часто занимаются спортом по ___ (утра).	утрам	утра  ✗  утро  ✗  утрах	Neutro plural: +ам (acento final).	B1DAT[4] «Ej 5 · Más dativo plural»
+B1DAT[5].0	CONSTRUIR PREGUNTA	Моему мужу 36 лет. (cuántos años)	Сколько лет твоему мужу?	Что твоему мужу?  ✗  Где твоему мужу?  ✗  Кто твоему мужу?	Edad → Сколько лет + dat?	B1DAT[5] «Ej 6 · Construye la pregunta»
+B1DAT[5].1	CONSTRUIR PREGUNTA	Повару нужны свежие овощи. (a quién)	Кому нужны свежие овощи?	Что нужны?  ✗  Где нужны?  ✗  Как нужны?	Necesidad → Кому?	B1DAT[5] «Ej 6 · Construye la pregunta»
+B1DAT[5].2	CONSTRUIR PREGUNTA	Завтра мы идём к бабушке. (hacia dónde)	Куда вы идёте завтра?	Где вы идёте?  ✗  Что вы идёте?  ✗  Как вы идёте?	Movimiento a ver persona → Куда?	B1DAT[5] «Ej 6 · Construye la pregunta»
+B1DAT[5].3	CONSTRUIR PREGUNTA	Отец читает сказку дочерям. (a quién)	Кому отец читает сказку?	Что отец читает?  ✗  Где отец читает?  ✗  Как отец читает?	Objeto indirecto → Кому?	B1DAT[5] «Ej 6 · Construye la pregunta»
+B1DAT[5].4	CONSTRUIR PREGUNTA	Мы гуляем по зоопарку. (dónde)	Где вы гуляете?	Куда вы гуляете?  ✗  Что вы гуляете?  ✗  Как вы гуляете?	Lugar (sin movimiento) → Где?	B1DAT[5] «Ej 6 · Construye la pregunta»
+B1DAT[5].5	CONSTRUIR PREGUNTA	Мальчику нравится теннис. (qué cosa)	Что нравится мальчику?	Кому нравится?  ✗  Где нравится?  ✗  Как нравится?	La cosa gustada es el sujeto → Что?	B1DAT[5] «Ej 6 · Construye la pregunta»
+B1DAT[5].6	CONSTRUIR PREGUNTA	Он по профессии почтальон. (qué prof.)	Кто он по профессии?	Что он по профессии?  ✗  Где он по профессии?  ✗  Как он по профессии?	Expresión fija: Кто по профессии?	B1DAT[5] «Ej 6 · Construye la pregunta»
+B1DAT[5].7	CONSTRUIR PREGUNTA	Спортсменам нужны новые лыжи. (a quién)	Кому нужны новые лыжи?	Что нужны  ✗  Где нужны  ✗  Как нужны	Necesidad → Кому?	B1DAT[5] «Ej 6 · Construye la pregunta»
+B1DAT[5].8	CONSTRUIR PREGUNTA	Этому дому уже 1000 лет. (cuántos años)	Сколько лет этому дому?	Что этому дому?  ✗  Где этому дому?  ✗  Кто этому дому?	Edad → Сколько лет + dat?	B1DAT[5] «Ej 6 · Construye la pregunta»
+B1DAT[5].9	CONSTRUIR PREGUNTA	Пациенту больно смотреть на свет. (a quién)	Кому больно смотреть на свет?	Что больно  ✗  Где больно  ✗  Как больно	Estado físico → Кому?	B1DAT[5] «Ej 6 · Construye la pregunta»
+B1DAT[6].0	ESCRIBIR	Меня зовут Саша. ___ (Я) 25 лет.	Мне	Я  ✗  Меня  ✗  Мной	Dativo (edad): я → мне.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].1	ESCRIBIR	Мой брат - музыкант. ___ (Он) нравится играть на гитаре.	Ему	Он  ✗  Его  ✗  Нему	Dativo: он → ему.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].2	ESCRIBIR	Это река. По ___ (она) плывут корабли.	ней	она  ✗  её  ✗  ей	Prep. con prep.: она → ней.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].3	ESCRIBIR	Мой друг живёт далеко. Завтра я еду к ___ (он) в гости.	нему	он  ✗  его  ✗  им	Dativo con prep.: он → ему → нему.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].4	ESCRIBIR	___ (Вы) интересно на уроке?	Вам	Вы  ✗  Вас  ✗  Вами	Dativo: вы → вам.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].5	ESCRIBIR	Это хорошие дороги. По ___ (они) ездят машины.	ним	они  ✗  их  ✗  ними	Dativo con prep.: они → им → ним.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].6	ESCRIBIR	Сегодня будет дождь. ___ (Мы) нужен зонт.	Нам	Мы  ✗  Нас  ✗  Нами	Dativo: мы → нам.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].7	ESCRIBIR	Я разрешаю ___ (ты) брать мою машину, когда хочешь.	тебе	ты  ✗  тебя  ✗  тобой	Dativo: ты → тебе.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].8	ESCRIBIR	Катя - балерина. ___ (Она) нравится танцевать.	Ей	Она  ✗  Её  ✗  Неё	Dativo: она → ей.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].9	ESCRIBIR	Родители покупают ___ (я) новый велосипед.	мне	я  ✗  меня  ✗  мной	Dativo: я → мне.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].10	ESCRIBIR	Дети играют в парке. ___ (Они) очень весело.	Им	Они  ✗  Их  ✗  Ними	Dativo (estado): они → им.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].11	ESCRIBIR	Преподаватель даёт ___ (мы) сложное задание.	нам	мы  ✗  нас  ✗  нами	Dativo: мы → нам.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].12	ESCRIBIR	Что ___ (ты) обычно дарят твои сёстры?	тебе	ты  ✗  тебя  ✗  тобой	Dativo: ты → тебе.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].13	ESCRIBIR	Это главная площадь. По ___ (она) гуляют туристы.	ней	она  ✗  её  ✗  ей	Dativo con prep.: она → ней.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].14	ESCRIBIR	Извините, сколько ___ (вы) лет?	вам	вы  ✗  вас  ✗  вами	Dativo (edad): вы → вам.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].15	ESCRIBIR	___ (Мы) нельзя пить пиво.	Нам	Мы  ✗  Нас  ✗  Нами	Dativo (нельзя): мы → нам.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].16	ESCRIBIR	Что ___ (ты) нравится?	тебе	ты  ✗  тебя  ✗  тобой	Dativo (нравится): ты → тебе.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].17	ESCRIBIR	Где живёт твоя бабушка? Ты часто ходишь к ___ (она)?	ней	она  ✗  её  ✗  ей	Dativo con prep.: она → ней.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].18	ESCRIBIR	Это ленивые студенты. ___ (Они) не нравится учиться.	Им	Они  ✗  Их  ✗  Ними	Dativo: они → им.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].19	ESCRIBIR	___ (Вы) можно смотреть телевизор каждый вечер?	Вам	Вы  ✗  Вас  ✗  Вами	Dativo (можно): вы → вам.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].20	ESCRIBIR	Я советую ___ (ты) принимать это лекарство по утрам.	тебе	ты  ✗  тебя  ✗  тобой	Dativo: ты → тебе.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[6].21	ESCRIBIR	Эти часы не идут. ___ (Я) нужны новые часы.	Мне	Я  ✗  Меня  ✗  Мной	Dativo (нужны): я → мне.	B1DAT[6] «Ej 7 · Pronombres personales»
+B1DAT[7].0	ESCRIBIR	Сколько лет ___ (твой сын)?	твоему сыну	твой сыну  ✗  твоего сына  ✗  твоём сыне	Masc.: твой → твоему + сыну.	B1DAT[7] «Ej 8 · Posesivo + sustantivo»
+B1DAT[7].1	ESCRIBIR	___ (Мой отец) не нравится работать на заводе.	Моему отцу	Мой отцу  ✗  Моего отца  ✗  Моём отце	Masc. irregular: мой → моему + отцу.	B1DAT[7] «Ej 8 · Posesivo + sustantivo»
+B1DAT[7].2	ESCRIBIR	Мы любим гулять по ___ (наш город).	нашему городу	наш городу  ✗  нашего города  ✗  нашем городе	Masc.: наш → нашему + городу.	B1DAT[7] «Ej 8 · Posesivo + sustantivo»
+B1DAT[7].3	ESCRIBIR	___ (Его дочь) грустно сидеть дома по вечерам.	Его дочери	Его дочь  ✗  Его дочерью	Fem. irregular: его invariable + дочери.	B1DAT[7] «Ej 8 · Posesivo + sustantivo»
+B1DAT[7].4	ESCRIBIR	___ (Наша семья) нравится отдыхать на юге.	Нашей семье	Нашу семью  ✗  Нашего семью	Fem.: наша → нашей + семье.	B1DAT[7] «Ej 8 · Posesivo + sustantivo»
+B1DAT[7].5	ESCRIBIR	Студенты идут в гости к ___ (их преподаватель).	их преподавателю	их преподаватель  ✗  их преподавателя  ✗  их преподавателе	Masc. -ь: их invariable + преподавателю.	B1DAT[7] «Ej 8 · Posesivo + sustantivo»
+B1DAT[7].6	ESCRIBIR	___ (Мой дедушка) холодно. Он надевает пальто.	Моему дедушке	Мой дедушке  ✗  Моего дедушку  ✗  Моём дедушке	Masc. en -а: мой → моему (no моей) + дедушке.	B1DAT[7] «Ej 8 · Posesivo + sustantivo»
+B1DAT[7].7	ESCRIBIR	___ (Ваша квартира) нужен ремонт.	Вашей квартире	Вашу квартиру  ✗  Вашего квартиру	Fem.: ваша → вашей + квартире.	B1DAT[7] «Ej 8 · Posesivo + sustantivo»
+B1DAT[7].8	ESCRIBIR	Что нравится делать ___ (её дядя)?	её дяде	её дядя  ✗  её дядю  ✗  её дядей	Masc. en -я: её invariable + дяде.	B1DAT[7] «Ej 8 · Posesivo + sustantivo»
+B1DAT[7].9	ESCRIBIR	Я даю ___ (твоя собака) только свежую еду.	твоей собаке	твою собаку  ✗  твоего собаку	Fem.: твоя → твоей + собаке.	B1DAT[7] «Ej 8 · Posesivo + sustantivo»
+B1DAT[8].0	ESCRIBIR	___ (Наши инженеры) надо работать в субботу.	Нашим инженерам	Наши инженеры  ✗  Наших инженеров  ✗  Нашими инженерами	Masc. plural: нашим + ам.	B1DAT[8] «Ej 9 · Posesivo + sustantivo plural»
+B1DAT[8].1	ESCRIBIR	Он рассказывает ___ (мои внуки) о России.	моим внукам	моих внуков  ✗  моими внуками  ✗  мои внуки	Masc. plural: мои → моим + ам.	B1DAT[8] «Ej 9 · Posesivo + sustantivo plural»
+B1DAT[8].2	ESCRIBIR	___ (Их официанты) нельзя курить.	Их официантам	Их официанты  ✗  Их официантов  ✗  Их официантами	Masc. plural: их invariable + официантам.	B1DAT[8] «Ej 9 · Posesivo + sustantivo plural»
+B1DAT[8].3	ESCRIBIR	Что вы предлагаете ___ (ваши покупатели)?	вашим покупателям	ваших покупателей  ✗  вашими покупателями	Masc. plural: вашим + ам.	B1DAT[8] «Ej 9 · Posesivo + sustantivo plural»
+B1DAT[8].4	ESCRIBIR	___ (Её сыновья) плохо. Они болеют.	Её сыновьям	Её сыновья  ✗  Её сыновей  ✗  Её сыновьями	Plural irregular: её + сыновьям.	B1DAT[8] «Ej 9 · Posesivo + sustantivo plural»
+B1DAT[8].5	ESCRIBIR	Я не знаю, сколько лет ___ (его дочери).	его дочерям	его дочери  ✗  его дочерьми	Fem. plural irregular: его + дочерям.	B1DAT[8] «Ej 9 · Posesivo + sustantivo plural»
+B1DAT[8].6	ESCRIBIR	Мы часто ходим по ___ (ваши рестораны).	вашим ресторанам	ваших ресторанов  ✗  вашими ресторанами	Masc. plural: вашим + ам.	B1DAT[8] «Ej 9 · Posesivo + sustantivo plural»
+B1DAT[8].7	ESCRIBIR	Во сколько ты идёшь к ___ (твои подруги)?	твоим подругам	твоих подруг  ✗  твоими подругами	Fem. plural: твои → твоим + ам.	B1DAT[8] «Ej 9 · Posesivo + sustantivo plural»
+B1DAT[8].8	ESCRIBIR	___ (Наши фирмы) уже много лет.	Нашим фирмам	Наши фирмы  ✗  Наших фирм  ✗  Нашими фирмами	Fem. plural: нашим + ам.	B1DAT[8] «Ej 9 · Posesivo + sustantivo plural»
+B1DAT[8].9	ESCRIBIR	___ (Их магазины) нужны новые продавцы.	Их магазинам	Их магазины  ✗  Их магазинами	Masc. plural: их invariable + магазинам (acento final).	B1DAT[8] «Ej 9 · Posesivo + sustantivo plural»
+B1DAT[9].0	OPCIONES	Мне нравиться гулять по ___ улицам.	узким	русским  ✗  слабым  ✗  трудолюбивым	Fem. plural: ым + улицам.	B1DAT[9] «Ej 10 · Adjetivo + sustantivo (banco de palabras)»
+B1DAT[9].1	OPCIONES	Врач идёт домой к ___ пациентке.	больной	русской  ✗  младшей  ✗  смелой	Fem.: ой + пациентке.	B1DAT[9] «Ej 10 · Adjetivo + sustantivo (banco de palabras)»
+B1DAT[9].2	OPCIONES	___ студенту нравится делать упражнения.	Трудолюбивому	Русскому  ✗  Слабому  ✗  Младшему	Masc.: ому + студенту.	B1DAT[9] «Ej 10 · Adjetivo + sustantivo (banco de palabras)»
+B1DAT[9].3	OPCIONES	Сколько лет твоей ___ дочери?	младшей	русской  ✗  смелой  ✗  узкой	Fem.: ой + дочери.	B1DAT[9] «Ej 10 · Adjetivo + sustantivo (banco de palabras)»
+B1DAT[9].4	OPCIONES	Завтра начинаются уроки по ___ языку.	русскому	слабому  ✗  узкому  ✗  младшему	Masc.: ому + языку.	B1DAT[9] «Ej 10 · Adjetivo + sustantivo (banco de palabras)»
+B1DAT[9].5	OPCIONES	___ солдату ничего не страшно.	Смелому	Русскому  ✗  Слабому  ✗  Младшему	Masc.: ому + солдату.	B1DAT[9] «Ej 10 · Adjetivo + sustantivo (banco de palabras)»
+B1DAT[9].6	OPCIONES	___ ребёнку нужно больше заниматься спортом.	Слабому	Русскому  ✗  Смелому  ✗  Младшему	Masc.: ому + ребёнку.	B1DAT[9] «Ej 10 · Adjetivo + sustantivo (banco de palabras)»
+B1DAT[9].7	OPCIONES	Туристы ходят по ___ площади.	главной	Русской  ✗  Смелой  ✗  Узкой	Fem.: ой + площади.	B1DAT[9] «Ej 10 · Adjetivo + sustantivo (banco de palabras)»
+B1DAT[10].0	ESCRIBIR	___ (Известный писатель) 50 лет.	Известному писателю	Известный писателю  ✗  Известного писателя  ✗  Известном писателе	Masc. animado: ый→ому + писателю.	B1DAT[10] «Ej 11 · Adjetivo + sustantivo»
+B1DAT[10].1	ESCRIBIR	Автобусы ездят по ___ (широкая улица).	широкой улице	широкую улицу  ✗  широкого улицу	Fem.: ая→ой + улице.	B1DAT[10] «Ej 11 · Adjetivo + sustantivo»
+B1DAT[10].2	ESCRIBIR	___ (Маленькая девочка) нравится петь.	Маленькой девочке	Маленькую девочку  ✗  Маленького девочку	Fem.: ая→ой + девочке.	B1DAT[10] «Ej 11 · Adjetivo + sustantivo»
+B1DAT[10].3	ESCRIBIR	В субботу они идут в гости к ___ (старый друг).	старому другу	старый другу  ✗  старого друга  ✗  старом друге	Masc.: ый→ому + другу.	B1DAT[10] «Ej 11 · Adjetivo + sustantivo»
+B1DAT[10].4	ESCRIBIR	___ (Белый медведь) скучно в зоопарке.	Белому медведю	Белый медведю  ✗  Белого медведя  ✗  Белом медведе	Masc.: ый→ому + медведю.	B1DAT[10] «Ej 11 · Adjetivo + sustantivo»
+B1DAT[10].5	ESCRIBIR	___ (Опытный инженер) легко работать.	Опытному инженеру	Опытный инженеру  ✗  Опытного инженера  ✗  Опытном инженере	Masc.: ый→ому + инженеру.	B1DAT[10] «Ej 11 · Adjetivo + sustantivo»
+B1DAT[10].6	ESCRIBIR	___ (Древний собор) тысяча лет.	Древнему собору	Древний собору  ✗  Древнего собора  ✗  Древнем соборе	Masc. -ий: ий→ему + собору.	B1DAT[10] «Ej 11 · Adjetivo + sustantivo»
+B1DAT[10].7	ESCRIBIR	Люди гуляют по ___ (высокий мост).	высокому мосту	высокий мосту  ✗  высокого моста  ✗  высоком мосте	Masc.: ый→ому + мосту.	B1DAT[10] «Ej 11 · Adjetivo + sustantivo»
+B1DAT[10].8	ESCRIBIR	Бизнесмен говорит по ___ (мобильный телефон).	мобильному телефону	мобильный телефону  ✗  мобильного телефона  ✗  мобильном телефоне	Masc.: ый→ому + телефону.	B1DAT[10] «Ej 11 · Adjetivo + sustantivo»
+B1DAT[10].9	ESCRIBIR	Вечером он звонит ___ (старый приятель).	старому приятелю	старый приятелю  ✗  старого приятеля  ✗  старом приятеле	Masc.: ый→ому + приятелю.	B1DAT[10] «Ej 11 · Adjetivo + sustantivo»
+B1DAT[11].0	ESCRIBIR	Я никогда не езжу по ___ (этот проспект).	этому проспекту	этот проспекту  ✗  этого проспекта  ✗  этом проспекте	Masc.: этот → этому + проспекту.	B1DAT[11] «Ej 12 · Этот + sustantivo»
+B1DAT[11].1	ESCRIBIR	___ (Эта женщина) нужна наша помощь.	Этой женщине	Эту женщину  ✗  Этого женщину	Fem.: эта → этой + женщине.	B1DAT[11] «Ej 12 · Этот + sustantivo»
+B1DAT[11].2	ESCRIBIR	По ___ (это озеро) плавают лодки.	этому озеру	это озеру  ✗  этого озера  ✗  этом озере	Neutro: это → этому + озеру.	B1DAT[11] «Ej 12 · Этот + sustantivo»
+B1DAT[11].3	ESCRIBIR	___ (Эта деревня) нужны молодые специалисты.	Этой деревне	Эту деревню  ✗  Этого деревню	Fem.: эта → этой + деревне.	B1DAT[11] «Ej 12 · Этот + sustantivo»
+B1DAT[11].4	ESCRIBIR	___ (Эти здания) уже много лет.	Этим зданиям	Эти здания  ✗  Этих зданий  ✗  Этими зданиями	Neutro plural: эти → этим + зданиям.	B1DAT[11] «Ej 12 · Этот + sustantivo»
+B1DAT[11].5	ESCRIBIR	Какие блюда нравятся ___ (этот официант)?	этому официанту	этот официанту  ✗  этого официанта  ✗  этом официанте	Masc.: этот → этому + официанту.	B1DAT[11] «Ej 12 · Этот + sustantivo»
+B1DAT[11].6	ESCRIBIR	___ (Эти люди) нужно есть овощи.	Этим людям	Эти люди  ✗  Этих людей  ✗  Этими людьми	Plural irregular: эти → этим + людям.	B1DAT[11] «Ej 12 · Этот + sustantivo»
+B1DAT[11].7	ESCRIBIR	___ (Этот слон) нравится купаться в реке.	Этому слону	этот слону  ✗  этого слона  ✗  этом слоне	Masc.: этот → этому + слону.	B1DAT[11] «Ej 12 · Этот + sustantivo»
+B1DAT[11].8	ESCRIBIR	___ (Это посольство) нужны переводчики.	Этому посольству	это посольству  ✗  этого посольства  ✗  этом посольстве	Neutro -о: это → этому + посольству.	B1DAT[11] «Ej 12 · Этот + sustantivo»
+B1DAT[11].9	ESCRIBIR	Он часто ходит к ___ (этот юрист).	этому юристу	этот юристу  ✗  этого юриста  ✗  этом юристе	Masc.: этот → этому + юристу.	B1DAT[11] «Ej 12 · Этот + sustantivo»
+B1DAT[12].0	ESCRIBIR	Он покупает подарки ___ (младшие братья).	младшим братьям	младшие братья  ✗  младших братьев  ✗  младшими братьями	Masc. plural irregular: ые→ым + братьям.	B1DAT[12] «Ej 13 · Plural con adjetivos»
+B1DAT[12].1	ESCRIBIR	Сколько стоит учебник по ___ (русский язык)?	русскому языку	русский языку  ✗  русского языка  ✗  русском языке	Masc.: ый→ому + языку.	B1DAT[12] «Ej 13 · Plural con adjetivos»
+B1DAT[12].2	ESCRIBIR	___ (Зелёный попугай) нравится говорить.	Зелёному попугаю	Зелёный попугаю  ✗  Зелёного попугая  ✗  Зелёном попугае	Masc.: ый→ому + попугаю.	B1DAT[12] «Ej 13 · Plural con adjetivos»
+B1DAT[12].3	ESCRIBIR	Президент даёт медаль ___ (смелые герои).	смелым героям	смелые герои  ✗  смелых героев  ✗  смелыми героями	Masc. plural: ые→ым + героям.	B1DAT[12] «Ej 13 · Plural con adjetivos»
+B1DAT[12].4	ESCRIBIR	___ (Строгий учитель) не нравится этот ученик.	Строгому учителю	Строгий учителю  ✗  Строгого учителя  ✗  Строгом учителе	Masc.: ий→ему + учителю.	B1DAT[12] «Ej 13 · Plural con adjetivos»
+B1DAT[12].5	ESCRIBIR	Они показывают город ___ (иностранные гости).	иностранным гостям	иностранные гости  ✗  иностранных гостей  ✗  иностранными гостями	Masc. plural -ь: ые→ым + гостям.	B1DAT[12] «Ej 13 · Plural con adjetivos»
+B1DAT[12].6	ESCRIBIR	___ (Маленькие дети) страшно смотреть фильм.	Маленьким детям	Маленькие дети  ✗  Маленьких детей  ✗  Маленькими детьми	Plural irregular: ые→ым + детям.	B1DAT[12] «Ej 13 · Plural con adjetivos»
+B1DAT[12].7	ESCRIBIR	Мы гуляем по ___ (длинные аллеи).	длинным аллеям	длинные аллеи  ✗  длинных аллей  ✗  длинными аллеями	Fem. plural: ые→ым + аллеям.	B1DAT[12] «Ej 13 · Plural con adjetivos»
+B1DAT[12].8	ESCRIBIR	Он много путешествовал по ___ (русские города).	русским городам	русские города  ✗  русских городов  ✗  русскими городами	Masc. plural: ые→ым + городам.	B1DAT[12] «Ej 13 · Plural con adjetivos»
+B1DAT[12].9	ESCRIBIR	Туристы ходят по ___ (интересные музеи).	интересным музеям	интересные музеи  ✗  интересных музеев  ✗  интересными музеями	Masc. plural -й: ые→ым + музеям.	B1DAT[12] «Ej 13 · Plural con adjetivos»
+B1DAT[13].0	CONSTRUIR PREGUNTA	Наш старший сын / 27 / лет	Нашему старшему сыну 27 лет.	Наш старший сын 27 лет  ✗  Нашего старшего сына 27 лет  ✗  Нашем старшем сыне 27 лет	Edad: dat + Сколько лет. Masc. ий→ему.	B1DAT[13] «Ej 14 · Crea frases»
+B1DAT[13].1	CONSTRUIR PREGUNTA	Эти бедные люди / нужна / наша помощь	Этим бедным людям нужна наша помощь.	Эти бедные люди нужна помощь  ✗  Этих бедных людей нужна помощь  ✗  Этим бедным людям нужен помощь	Dat plural irregular: ым + людям. нужна (f).	B1DAT[13] «Ej 14 · Crea frases»
+B1DAT[13].2	CONSTRUIR PREGUNTA	Туристы / нравиться / гулять / по / главная площадь	Туристам нравится гулять по главной площади.	Туристы нравится гулять главная площадь  ✗  Туристам нравится гулять по главную площадь  ✗  Туристам нравится гулять главной площади	Dat plural: ам. по + dat. Fem. ая→ой.	B1DAT[13] «Ej 14 · Crea frases»
+B1DAT[13].3	CONSTRUIR PREGUNTA	Я / нужно / идти / к / мой лучший друг	Мне нужно идти к моему лучшему другу.	Я нужно идти к мой лучший друг  ✗  Мне нужно идти к моего лучшего друга  ✗  Мне нужно идти моему лучшему другу	нужно + dat. к + dat. Masc. ий→ему.	B1DAT[13] «Ej 14 · Crea frases»
+B1DAT[13].4	CONSTRUIR PREGUNTA	Его маленькие сыновья / нравиться / мультфильмы	Его маленьким сыновьям нравятся мультфильмы.	Его маленькие сыновья нравятся мультфильмы  ✗  Его маленьких сыновей нравятся мультфильмы  ✗  Его маленьким сыновьям нравится мультфильм	Dat plural irregular: ым + сыновьям. Plural sujeto: нравятся.	B1DAT[13] «Ej 14 · Crea frases»
+B1DAT[14].0	ESCRIBIR	Я гуляю по ___ (магазины).	магазинам	магазины  ✗  магазинов  ✗  магазинах	Masc. plural: +ам.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»
+B1DAT[14].1	ESCRIBIR	...и выбираю подарки ___ (мои родственники и друзья).	моим родственникам и друзьям	мои родственники и друзья  ✗  моих родственников и друзей  ✗  моими родственниками и друзьями	Dat plural: мои → моим + ам. Irregular: друзьям.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»
+B1DAT[14].2	ESCRIBIR	"Что ___ (вы) нужно?" - спрашивает продавец.	вам	вы  ✗  вас  ✗  вами	Dativo: вы → вам.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»
+B1DAT[14].3	ESCRIBIR	"___ (Я) нужна красивая футболка," - говорю я.	Мне	Я  ✗  Меня  ✗  Мной	Dativo: я → мне.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»
+B1DAT[14].4	ESCRIBIR	___ (Мой лучший друг) нравится модная одежда.	Моему лучшему другу	Мой лучший другу  ✗  Моего лучшего друга  ✗  Моём лучшем друге	Masc.: ый→ому + другу.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»
+B1DAT[14].5	ESCRIBIR	...хожу по ___ (книжный магазин).	книжному магазину	книжный магазину  ✗  книжного магазина  ✗  книжном магазине	Masc.: ый→ому + магазину.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»
+B1DAT[14].6	ESCRIBIR	___ (Моя хорошая подруга Таня) нравятся языки.	Моей хорошей подруге Тане	Мою хорошую подругу  ✗  Моей хорошей подруге  ✗  Моего хорошую подругу	Fem.: ая→ой + подруге.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»
+B1DAT[14].7	ESCRIBIR	...покупаю ___ (она) большой словарь.	ей	она  ✗  её  ✗  ней	Dativo: она → ей.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»
+B1DAT[14].8	ESCRIBIR	Я не знаю, что дарить ___ (мои родители).	моим родителям	мои родители  ✗  моих родителей  ✗  моими родителями	Dat plural: мои → моим + ям.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»
+B1DAT[14].9	ESCRIBIR	Интересно, что ___ (они) нужно?	им	они  ✗  их  ✗  ними	Dativo: они → им.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»
+B1DAT[14].10	ESCRIBIR	___ (Мой отец) нравится рисовать.	Моему отцу	Мой отцу  ✗  Моего отца  ✗  Моём отце	Masc. irregular: моему + отцу.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»
+B1DAT[14].11	ESCRIBIR	...покупаю ___ (он) краски.	ему	он  ✗  его  ✗  нему	Dativo sin prep.: он → ему.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»
+B1DAT[14].12	ESCRIBIR	А ___ (моя мать) нравится музыка.	моей матери	мою матерь  ✗  моего матерь	Fem. irregular: моя → моей + матери.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»
+B1DAT[14].13	ESCRIBIR	...покупаю ___ (она) музыкальный диск.	ей	она  ✗  её  ✗  ней	Dativo: она → ей.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»
+B1DAT[14].14	ESCRIBIR	Сегодня я иду к ___ (они) в гости.	ним	они  ✗  их  ✗  ними	Dativo con prep.: они → им → ним.	B1DAT[14] «Ej 15 · Texto: compras de Año Nuevo»

@@ -1,0 +1,970 @@
+/* ══════════════════════════════════════════════════════════
+   v6 · RUTA DE APRENDIZAJE
+   Un único motor de aprendizaje (sustituye a las tres capas de las versiones
+   anteriores): ruta de lecciones que se abren en orden, cajas de memoria con
+   refuerzo de lo fallado, espiral con lo visto antes y un progreso que no
+   retrocede.
+   ══════════════════════════════════════════════════════════ */
+
+/* ── Traducción de contenido ──
+   TXSRC es la lista maestra en español y TX[idioma] va alineada por posición.
+   Lo que todavía no tenga traducción se muestra en español. */
+const TXI=new Map(TXSRC.map((s,i)=>[s,i]));
+function tr(s){ if(!s) return s; const i=TXI.get(s); if(i===undefined) return s; const d=TX[S.lang]; return (d&&d[i])||s; }
+const HINT=/\(([^()]*[^()\s][^()]*)\)\s*$/;
+/* Las preguntas «Construye la pregunta» llevan una pista en español entre paréntesis */
+function trPrompt(p){ const m=String(p).match(HINT);
+  if(!m||/[\u0400-\u04FF]/.test(m[1])||/^\d+$/.test(m[1])) return tr(p);
+  return tr(p.slice(0,m.index))+'('+tr(m[1])+')'; }
+function theoryHTML(cid){ const d=THTR[S.lang]; return (d&&d[cid])||THEORY[cid].html; }
+
+/* ── Textos de interfaz [es, en, ru, ar] ── */
+const LANGS=['es','en','ru','ar'];
+const li=()=>Math.max(0,LANGS.indexOf(S.lang));
+const U=(k,...a)=>{ const e=UI[k]||[k]; let s=e[li()]||e[0]; a.forEach((x,i)=>{ s=String(s).split('{'+i+'}').join(x); }); return String(s); };
+const UI={
+tMin1:['min','min','мин','دقيقة'],tMin2:['min','min','мин','دقيقتين'],tHr1:['h','h','ч','ساعة'],tHr2:['h','h','ч','ساعتين'],tDay1:['d','d','д','يوم'],tDay2:['d','d','д','يومين'],
+fbL1:['Aprendida: vuelve en {0}','Learned: it comes back in {0}','Выучено: вернётся через {0}','تعلَّمتها: تعود بعد {0}'],
+fbL2:['¡Firme! La acertaste dos veces: vuelve en {0}','Solid! You got it right twice: it comes back in {0}','Прочно! Дважды верно: вернётся через {0}','راسخة! أجبت عنها صحيحًا مرتين: تعود بعد {0}'],
+fbL3:['Afianzada: vuelve en {0}','Well established: it comes back in {0}','Укреплено: вернётся через {0}','مُرسَّخة: تعود بعد {0}'],
+fbL4:['Consolidada: vuelve en {0}','Consolidated: it comes back in {0}','Закреплено: вернётся через {0}','مثبَّتة: تعود بعد {0}'],
+moreNw:['Quedan {0} palabras nuevas por estrenar en esta lección.','{0} new words are still to be introduced in this lesson.','В этом уроке ещё {0} новых слов ждут первого показа.','ما زالت في هذا الدرس {0} كلمات جديدة لم تُعرض بعد.'],
+moreNw1:['Queda 1 palabra nueva por estrenar en esta lección.','1 new word is still to be introduced in this lesson.','В этом уроке ждёт первого показа ещё 1 новое слово.','ما زالت في هذا الدرس كلمة جديدة واحدة لم تُعرض بعد.'],
+reviewW:['Repasar','Review','Повторить','راجع'],
+/* sesión: qué lleva, grupos, refuerzo y estrellas */
+begin:['Empezar','Start','Начать','ابدأ'],
+startGo:['¡Empieza aquí!','Start here!','Начните здесь!','ابدأ من هنا!'],
+mixT:['Repaso del día','Daily review','Повтор дня','مراجعة اليوم'],
+sesPlan:['Esta sesión:','This session:','Эта сессия:','هذه الجلسة:'],
+tagNw:['\ud83c\udd95 Nuevo','\ud83c\udd95 New','\ud83c\udd95 Новое','\ud83c\udd95 جديد'],
+tagRv:['\ud83d\udd04 Repaso','\ud83d\udd04 Review','\ud83d\udd04 Повтор','\ud83d\udd04 مراجعة'],
+tagSp:['\ud83d\udd04 Repaso adelantado','\ud83d\udd04 Early review','\ud83d\udd04 Досрочный повтор','\ud83d\udd04 مراجعة مبكرة'],
+tagFx:['🎯 Refuerzo','🎯 Reinforcement','🎯 Усиление','🎯 تعزيز'],
+tagRt:['\ud83c\udfaf Otra vez','\ud83c\udfaf Again','\ud83c\udfaf Ещё раз','\ud83c\udfaf مرة أخرى'],
+retPending:['vuelven más adelante: {0}','coming back later: {0}','вернутся позже: {0}','ستعود لاحقًا: {0}'],
+wasX:['la fallaste antes','you missed it before','раньше была ошибка','أخطأت فيها سابقًا'],
+wasS:['la última vez te costó','last time it took you a while','в прошлый раз давалось труднее','في المرة السابقة استغرق الأمر وقتًا'],
+rtX:['la fallaste en esta sesión','you missed it in this session','вы ошиблись в нём в этой сессии','أخطأت فيها في هذه الجلسة'],
+rtS:['salió con dudas: hazla con soltura','it was hesitant: do it fluently','ответ был неуверенным: ответьте бегло','خرجت مترددة: أجب عنها بطلاقة'],
+justNow:['hace un momento','a moment ago','только что','قبل قليل'],
+ago:['hace {0}','{0} ago','{0} назад','قبل {0}'],
+fromLes:['De la lección','From lesson','Из урока','من الدرس'],
+rtWill:['Vuelve en unos ejercicios, hasta que la aciertes.','It comes back in a few questions, until you get it right.','Вернётся через несколько вопросов, пока не ответите верно.','ستعود بعد بضع أسئلة حتى تجيب عنها صحيحًا.'],
+rtNext:['Sigue costando: será de las primeras en tu próxima sesión.','Still tricky: it will be among the first in your next session.','Пока трудно: будет в начале следующей сессии.','ما زالت صعبة: ستكون من أول أسئلة جلستك القادمة.'],
+rtSlow:['Correcta, pero con dudas ({0} s): vuelve más adelante.','Correct, but hesitant ({0} s): it comes back later.','Верно, но неуверенно ({0} с): вернётся позже.','صحيحة لكن مترددة ({0} ث): ستعود لاحقًا.'],
+rtSlowN:['Correcta, pero con dudas ({0} s): queda para tu próxima sesión.','Correct, but hesitant ({0} s): it stays for your next session.','Верно, но неуверенно ({0} с): останется для следующей сессии.','صحيحة لكن مترددة ({0} ث): ستبقى لجلستك القادمة.'],
+rtFixed:['\u2713 Corregida: ya no queda pendiente.','\u2713 Fixed: nothing pending now.','\u2713 Исправлено: больше не ждёт усиления.','\u2713 صُححت: لم تعد معلَّمة.'],
+tMin:['min','min','мин','دقائق'],tHr:['h','h','ч','ساعات'],tDay:['d','d','д','أيام'],
+fxL:['Por reforzar','To reinforce','Для усиления','للتعزيز'],
+stNew:['Sin empezar','Not started','Не начат','لم يبدأ'],
+stProg:['En curso','In progress','В процессе','قيد التقدم'],
+ansMode:['Responder','Answer','Отвечать','الإجابة'],
+rule1:['80 % aprendido y 80 % de aciertos','80 % learned and 80 % correct','80 % выучено и 80 % верных','80 % متعلَّمًا و80 % صحيحًا'],
+rule2:['80 % de la lección firme: cada palabra acertada dos veces','80 % of the lesson solid: every word right twice','80 % урока прочно: каждое слово верно дважды','80 % من الدرس راسخ: كل كلمة صحيحة مرتين'],
+rule3:['todo firme y nada pendiente de refuerzo','everything solid and nothing left to reinforce','всё прочно и ничего не ждёт усиления','كل شيء راسخ ولا شيء ينتظر التعزيز'],
+goal:['objetivo {0}','target {0}','цель {0}','الهدف {0}'],
+acc:['aciertos','correct','верных','إجابات صحيحة'],
+missN:['Para {0}: {1}.','For {0}: {1}.','Для {0}: {1}.','للحصول على {0}: {1}.'],
+allStars:['Lección dominada: tienes las tres estrellas.','Lesson mastered: you have all three stars.','Урок освоен: у вас три звезды.','الدرس متقَن: لديك النجوم الثلاثة.'],
+noStars:['Sin estrellas todavía','No stars yet','Звёзд пока нет','لا نجوم بعد'],
+thT:['\ud83d\udcd6 Teoría de la lección','\ud83d\udcd6 Lesson theory','\ud83d\udcd6 Теория урока','\ud83d\udcd6 نظرية الدرس'],
+sesDone:['Sesión completada','Session complete','Сессия завершена','اكتملت الجلسة'],
+gNw:['Nuevas aprendidas','New words learned','Новые слова выучены','كلمات جديدة متعلَّمة'],
+rRv:['Repasos acertados','Reviews answered right','Верные повторы','مراجعات صحيحة'],
+rFixedL:['Corregidas ahora','Fixed now','Исправлено сейчас','صُححت الآن'],
+rStillL:['Siguen pendientes','Still pending','Остались','ما زالت معلَّمة'],
+rStill:['Las pendientes vuelven al inicio de tu próxima sesión.','Pending ones come back at the start of your next session.','Оставшиеся вернутся в начале следующей сессии.','المعلَّمة تعود في بداية جلستك القادمة.'],
+errT:['Lo que hay que reforzar','What needs reinforcing','Что нужно усилить','ما يحتاج إلى تعزيز'],
+errFixT:['Corregidas en esta sesión','Fixed during this session','Исправлено в этой сессии','صُححت خلال هذه الجلسة'],
+/* mapa del nivel */
+guide:['Guía','Guide','Справка','الدليل'],
+lvlN:['Nivel {0}','Level {0}','Уровень {0}','المستوى {0}'],levels:['Niveles','Levels','Уровни','المستويات'],
+nextUp:['Siguiente','Next','Далее','التالي'],
+goOn:['¡Continuar!','Continue!','Продолжаем!','تابع!'],
+starsL:['Estrellas','Stars','Звёзды','نجوم'],
+streakL:['Racha','Streak','Серия','سلسلة'],
+
+
+/* niveles: se abren en orden, no se eligen */
+lvDone:['Nivel completado 🎉','Level completed 🎉','Уровень пройден 🎉','اكتمل المستوى 🎉'],
+
+lvLocked:['Se abre al completar {0}: te quedan {1} lecciones.','It opens when you complete {0}: {1} lessons to go.','Откроется, когда вы пройдёте {0}: осталось уроков — {1}.','يُفتح عند إكمال {0}: الدروس المتبقية: {1}.'],
+lvNote:['🎉 Nivel completado: se ha desbloqueado {0}.','🎉 Level completed: {0} is unlocked.','🎉 Уровень пройден: открыт {0}.','🎉 اكتمل المستوى: فُتح {0}.'],
+lvNext:['Se abre al completar {0}.','Opens when you complete {0}.','Откроется после прохождения {0}.','يُفتح عند إكمال {0}.'],
+/* descanso de tomate */
+brkT:['Descanso de tomate','Tomato break','Перерыв Помодоро','استراحة بومودورو'],
+brkSub:['Lo que acabas de acertar vuelve dentro de {0} para afianzarlo.','What you just got right comes back in {0} to make it stick.','То, что вы только что ответили верно, вернётся через {0}, для закрепления.','ما أجبت عنه صحيحًا للتو يعود خلال {0} ليترسّخ.'],
+brkReady:['¡Toca repasar! Ya puedes continuar.','Time to review! You can go on now.','Пора повторять! Можно продолжать.','حان وقت المراجعة! يمكنك المتابعة الآن.'],
+brkGo:['Repasar ahora','Review now','Повторить сейчас','راجع الآن'],
+brkOut:['Salir del descanso','Leave the break','Выйти из перерыва','الخروج من الاستراحة'],
+brkErrT:['Errores de tu última sesión','Mistakes from your last session','Ошибки прошлой сессии','أخطاء جلستك الأخيرة'],
+brkErrH:['Léelos con calma: en el próximo repaso te toca acertarlos.','Read them calmly: in the next review they are yours to get right.','Прочитайте их не спеша: в следующем повторе отвечайте на них верно.','اقرأها على مهل: في المراجعة القادمة عليك الإجابة عنها صحيحًا.'],
+brkNoErr:['Sin errores en la última sesión.','No mistakes in your last session.','В прошлой сессии ошибок нет.','لا أخطاء في جلستك الأخيرة.'],
+brkMore:['+{0} más','+{0} more','ещё {0}','+{0} أخرى'],
+brkNoAns:['(sin respuesta)','(no answer)','(без ответа)','(بلا إجابة)'],
+brkHowT:['Cómo vas','How you are doing','Как идёт прогресс','كيف يسير تقدّمك'],
+brkLessons:['{0} de {1} lecciones superadas','{0} of {1} lessons passed','Пройдено уроков: {0} из {1}','الدروس المجتازة {0} من {1}'],
+brkAcc:['Aciertos','Accuracy','Верных ответов','الدقة'],
+brkFast:['Rápidas','Fast','Быстрых','إجابات سريعة'],
+tomato:['Los aciertos de esta sesión vuelven en {1} (son {0}): descansa y pásalos a «{2}».','The correct answers from this session come back in {1} ({0} of them): take a break and move them to «{2}».','Верные ответы этой сессии вернутся через {1} (их {0}): отдохните и переведите их в «{2}».','إجاباتك الصحيحة في هذه الجلسة تعود خلال {1} (عددها {0}): استرح لتنقلها إلى «{2}».'],
+tomatoGo:['Empezar descanso','Start the break','Начать перерыв','ابدأ الاستراحة'],
+motA:['¡Finísimo! Aciertas y además con soltura: así se consolida un caso.','Sharp! You get it right and fast: that is how a case gets consolidated.','Отлично! Верно и быстро — именно так закрепляется падеж.','ممتاز! تُجيب صحيحًا وبسرعة: هكذا تترسّخ الحالة.'],
+motB:['Muy bien: vas seguro. Repasa los errores de abajo y este caso es tuyo.','Well done: you are on solid ground. Look at the mistakes below and this case is yours.','Очень хорошо: вы уверенно идёте. Посмотрите на ошибки ниже — и этот падеж ваш.','أحسنت: تمضي بثقة. ألقِ نظرة على الأخطاء أدناه وستملك هذه الحالة.'],
+motC:['Vas por buen camino. Mira los errores de abajo: ahí está justo lo que te falta.','You are on the right track. Look at the mistakes below: that is exactly what is missing.','Вы на верном пути. Посмотрите на ошибки ниже: там как раз то, чего не хватает.','أنت على الطريق الصحيح. انظر إلى الأخطاء أدناه: هناك ما ينقصك بالضبط.'],
+motD:['Hoy ha costado, y es normal. Lee los errores con calma: el siguiente repaso sale mejor.','It was hard today, and that is normal. Read the mistakes calmly: the next review goes better.','Сегодня было трудно, и это нормально. Прочитайте ошибки спокойно: в следующий раз получится лучше.','كان اليوم صعبًا، وهذا طبيعي. اقرأ الأخطاء على مهل: في المراجعة القادمة سيكون أداؤك أفضل.'],
+mot0:['Descansa: en {0} te esperan tus primeros repasos.','Rest: your first reviews are waiting in {0}.','Отдохните: через {0} вас ждут первые повторы.','استرح: أول مراجعاتك تنتظرك خلال {0}.'],
+nav_home:['Ruta','Path','Путь','المسار'],nav_lib:['Ejercicios','Exercises','Упражнения','تمارين'],
+nav_theory:['Teoría','Theory','Теория','النظرية'],nav_exam:['Examen','Exam','Экзамен','اختبار'],
+set:['Ajustes','Settings','Настройки','الإعدادات'],setMode:['Modo de práctica','Practice mode','Режим практики','وضع التدريب'],
+setLang:['Idioma','Language','Язык','اللغة'],setTheme:['Tema','Theme','Тема','المظهر'],
+modeOpt:['Opciones: eliges la respuesta entre varias.','Choices: you pick the answer from options.','Варианты: вы выбираете ответ из предложенных.','اختيار: تختار الإجابة من خيارات.'],
+modeTyp:['Escribir: escribes la respuesta. Lo aprendido dura más.','Typing: you write the answer. What you learn lasts longer.','Ввод: вы пишете ответ сами. Выученное держится дольше.','كتابة: تكتب الإجابة بنفسك. ما تتعلمه يبقى أطول.'],
+basic:['Básico','Basic','Базовый','مبتدئ'],inter:['Intermedio','Intermediate','Средний','متوسط'],
+hTitle:['Camino del nivel','Level path','Путь уровня','مسار المستوى'],
+
+cont:['Continuar','Continue','Продолжить','تابع'],startHere:['Empieza aquí','Start here','Начните здесь','ابدأ من هنا'],
+allDone:['Nivel completado','Level completed','Уровень пройден','اكتمل المستوى'],
+allDoneD:['Has superado todas las lecciones. Sigue con los repasos para consolidarlas.','You have passed every lesson. Keep reviewing to consolidate them.','Вы прошли все уроки. Продолжайте повторять, чтобы закрепить.','اجتزت كل الدروس. واصل المراجعة لتثبيتها.'],
+ofTrunk:['Tronco · Lección {0}/{1}','Trunk · Lesson {0}/{1}','Ствол · Урок {0}/{1}','الجذع · الدرس {0}/{1}'],
+ofBranch:['Rama {0} de {1} · Lección {2}/{3}','Branch {0} of {1} · Lesson {2}/{3}','Ветвь {0} из {1} · Урок {2}/{3}','الفرع {0} من {1} · الدرس {2}/{3}'],
+ofCrown:['Copa · Lección {0}/{1}','Crown · Lesson {0}/{1}','Крона · Урок {0}/{1}','التاج · الدرس {0}/{1}'],
+revDay:['Repaso del día ({0})','Daily review ({0})','Повтор дня ({0})','مراجعة اليوم ({0})'],
+allUp:['Repasos al día ✓','Reviews up to date ✓','Повторов нет ✓','المراجعات محدّثة ✓'],
+
+s1:['1 · Lee la teoría puntual','1 · Read the focused theory','1 · Прочитайте теорию','١ · اقرأ النظرية الموجزة'],
+s1d:['Cada lección explica solo lo que vas a usar.','Each lesson explains only what you will use.','Каждый урок объясняет только нужное.','كل درس يشرح ما ستستخدمه فقط.'],
+s2:['2 · Practica con una sesión','2 · Practice with a session','2 · Пройдите одну сессию','٢ · تدرّب في جلسة'],
+s2d:['Cada sesión mezcla tres cosas: las palabras nuevas, el repaso de lo ya visto y el refuerzo de lo que fallaste o te costó. Lo anterior vuelve aunque no le toque: es la espiral.','Each session mixes three things: new words, reviews of what you have already seen and reinforcement of what you missed or found hard. Earlier material comes back even when it is not due: that is the spiral.','Каждая сессия смешивает три вещи: новые слова, повтор уже виденного и усиление того, в чём вы ошибались или что давалось с трудом. Пройденное возвращается, даже если ещё не пора: это и есть спираль.','كل جلسة تمزج ثلاثة أشياء: الكلمات الجديدة، ومراجعة ما رأيته، وتعزيز ما أخطأت فيه أو وجدته صعبًا. ويعود ما سبق حتى لو لم يحن موعده: هذه هي اللولبية.'],
+s3:['3 · Corrige hasta que quede claro','3 · Fix it until it sticks','3 · Исправляйте, пока не закрепится','٣ · صحِّح حتى يرسخ'],
+s3d:['Si fallas o tardas, esa pregunta vuelve en la misma sesión hasta acertarla; si sigue costando, te espera al inicio de la siguiente.','If you miss one or answer slowly, it comes back in the same session until you get it right; if it still resists, it waits at the start of the next one.','Если вы ошиблись или ответили медленно, вопрос вернётся в той же сессии, пока не ответите верно; если всё ещё трудно — ждёт в начале следующей.','إن أخطأت أو أبطأت، يعود ذلك السؤال في الجلسة نفسها حتى تجيب عنه صحيحًا؛ وإن بقي صعبًا فسينتظرك في بداية الجلسة التالية.'],
+trunk:['Tronco','Trunk','Ствол','الجذع'],branch:['Rama','Branch','Ветвь','الفرع'],
+crown:['Copa · Repaso mixto','Crown · Mixed review','Крона · Смешанное повторение','التاج · مراجعة مختلطة'],
+
+
+
+done:['hecha','done','пройдено','مكتمل'],
+toReinf:['por reforzar','to reinforce','повторить','للتقوية'],
+learned:['Aprendido','Learned','Выучено','متعلَّم'],solid:['Firme','Solid','Прочно','راسخ'],consol:['Consolidado','Consolidated','Закреплено','مثبَّت'],dueT:['Repasos hoy','Reviews due','Повторов сегодня','مراجعات اليوم'],
+how:['¿Cómo funciona?','How it works','Как это работает','كيف يعمل؟'],
+howT:['La ruta se recorre de arriba abajo: cada nodo es una lección y se abre al superar la anterior. Una lección queda superada con 80 % aprendido y 80 % de aciertos (★), firme cuando el 80 % de sus palabras están aprendidas dos veces (★★) y dominada cuando todo está firme y no queda nada por reforzar (★★★). Lo que aprendes vuelve a los 7 min, al día siguiente, a los 3 días y a los 7 días: cada acierto a tiempo lo hace durar más; un fallo lo baja y lo marca para reforzar. Y todas las sesiones traen un poco de las lecciones anteriores, aunque todavía no les toque: por eso lo visto no se olvida. Esa vuelta constante es el aprendizaje espiralado. Al completar un nivel se desbloquea el siguiente: no hace falta elegirlo.','The path runs from top to bottom: each node is a lesson and opens when you pass the one before. A lesson is passed with 80 % learned and 80 % correct (★), solid when 80 % of its words have been right twice (★★) and mastered when everything is solid and nothing is left to reinforce (★★★). What you learn comes back after 7 min, the next day, after 3 days and after 7 days: each correct answer on time makes it last longer; a miss moves it down and marks it for reinforcement. And every session brings a little from earlier lessons, even when it is not due yet: that is why nothing you have seen is forgotten. That constant return is spiral learning. Completing a level unlocks the next one; there is nothing to choose.','Путь проходится сверху вниз: каждый узел — это урок, который открывается после предыдущего. Урок пройден, когда 80 % выучено и 80 % верных ответов (★); прочно — когда 80 % его слов дважды отвечены верно (★★); освоен — когда всё прочно и ничего не ждёт усиления (★★★). Выученное возвращается через 7 мин, на следующий день, через 3 дня и через 7 дней: каждый верный ответ вовремя продлевает память; ошибка понижает слово и отмечает его для усиления. И каждая сессия приносит немного из прошлых уроков, даже если ещё не пора: поэтому пройденное не забывается. Это постоянное возвращение и есть спиральное обучение. Пройдя уровень, вы открываете следующий: выбирать ничего не нужно.','يُقطع المسار من الأعلى إلى الأسفل: كل عقدة درس يُفتح باجتياز الذي قبله. يُجتاز الدرس بـ80 % متعلَّمًا و80 % إجابات صحيحة (★)، ويصبح راسخًا عندما تُجاب 80 % من كلماته صحيحًا مرتين (★★)، ومتقَنًا عندما يكون كل شيء راسخًا ولا يبقى ما ينتظر التعزيز (★★★). يعود ما تتعلمه بعد 7 دقائق، ثم في اليوم التالي، ثم بعد 3 أيام، ثم بعد 7 أيام: كل إجابة صحيحة في وقتها تجعله يبقى أطول؛ والخطأ ينزله ويعلّمه للتعزيز. وكل جلسة تجلب قليلًا من الدروس السابقة حتى لو لم يحن موعده: لذلك لا يُنسى ما رأيته. هذا العود الدائم هو التعلّم اللولبي. بإكمال المستوى يُفتح الذي يليه؛ لا حاجة لاختياره.'],
+requires:['Requiere: {0}','Requires: {0}','Требуется: {0}','يتطلب: {0}'],
+lockedT:['Todavía bloqueada','Still locked','Пока закрыт','ما زال مقفلًا'],
+trunkDone:['tronco completo','the whole trunk','весь ствол','الجذع كاملًا'],
+branchesDone:['las {0} ramas completas','all {0} branches','все {0} ветви','الفروع الـ{0} كاملة'],
+unlockN:['🔓 Lecciones abiertas: {0}','🔓 Lessons opened: {0}','🔓 Открыты уроки: {0}','🔓 دروس فُتحت: {0}'],
+lessonPass:['✓ Lección superada: {0}','✓ Lesson passed: {0}','✓ Урок пройден: {0}','✓ اجتزت الدرس: {0}'],
+star1:['Superada','Passed','Пройден','مجتاز'],star2:['Firme','Solid','Прочно','راسخ'],star3:['Dominada','Mastered','Освоен','متقَن'],
+lesson:['Lección','Lesson','Урок','الدرس'],
+back:['← Ruta','← Path','← Путь','→ المسار'],prev:['‹ Anterior','‹ Previous','‹ Назад','› السابق'],next:['Siguiente ›','Next ›','Далее ›','‹ التالي'],
+
+keyI:['Idea clave','Key idea','Главное','الفكرة الأساسية'],teoLink:['Teoría completa','Full theory','Полная теория','النظرية الكاملة'],
+
+
+
+
+multiBlank:['Dos huecos: escribe las dos formas separadas por un espacio.','Two gaps: type both forms separated by a space.','Два пропуска: напишите обе формы через пробел.','فراغان: اكتب الصيغتين مفصولتين بمسافة.'],
+docTitle:['Падежи · Trainer de Casos Rusos','Падежи · Russian Cases Trainer','Падежи · Тренажёр падежей','Падежи · مدرّب الحالات الروسية'],
+
+
+
+
+
+nextIs:['Se abre después: ','Opens next: ','Дальше откроется: ','يُفتح بعده: '],nextsIs:['Se abren después: ','Open next: ','Дальше откроются: ','يُفتح بعده: '],
+
+free:['Ejercicios de esta lección (práctica libre)','Exercises in this lesson (free practice)','Упражнения урока (свободная практика)','تمارين هذا الدرس (تدريب حر)'],
+noneDue:['Nada pendiente ahora. Próximo repaso en {0}.','Nothing due now. Next review in {0}.','Сейчас повторять нечего. Следующее через {0}.','لا شيء مستحق الآن. المراجعة التالية بعد {0}.'],
+
+itemUp:['Memoria: suben de nivel {0} · bajan {1}','Memory: {0} moved up a level · {1} moved down','Память: на уровень выше — {0} · на уровень ниже — {1}','الذاكرة: ارتقى {0} درجة · انخفض {1}'],
+nextLes:['Siguiente lección','Next lesson','Следующий урок','الدرس التالي'],
+toTree:['Volver a la ruta','Back to the path','Назад к пути','العودة إلى المسار'],
+
+fbStay:['Todavía no tocaba repasarla: queda como está y vuelve en {0}','Not due yet: it stays as it is and comes back in {0}','Повторять пока не пора: остаётся как есть и вернётся через {0}','لم يحن موعدها بعد: تبقى كما هي وتعود بعد {0}'],
+fbTop:['Consolidada: vuelve en {0}','Consolidated: it comes back in {0}','Закреплено: вернётся через {0}','مثبَّتة: تعود بعد {0}'],
+fbDown:['↓ La conocías, pero se te ha escapado: baja de nivel.','↓ You knew it, but it slipped: it moves down a level.','↓ Вы это знали, но забылось: слово понижается.','↓ كنت تعرفها لكنها أفلتت: تنزل درجة.'],
+fbNew:['Es nueva: queda marcada para reforzar.','It is new: it stays marked for reinforcement.','Оно новое: остаётся отмеченным для усиления.','هي جديدة: تُعلَّم للتعزيز.'],
+fbCap:['Ya está firme. Para que dure más, practícala escribiendo','It is solid now. To make it last longer, practise it by typing','Теперь оно прочно. Чтобы оно помнилось дольше, тренируйте его вводом','أصبحت راسخة. لتبقى أطول، تدرّب عليها بالكتابة'],
+fast:['rápido','fast','быстро','سريع'],slow:['lento ({0} s)','slow ({0} s)','медленно ({0} с)','بطيء ({0} ث)'],
+dontKnow:['No lo sé','I don\u2019t know','Не знаю','لا أعرف'],
+libTitle:['Ejercicios','Exercises','Упражнения','التمارين'],
+libSub:['Los casos gramaticales del nivel, cada uno con su teoría y sus ejercicios, para practicar libremente; lo que practiques aquí también cuenta para la ruta.','The grammar cases of the level, each with its theory and exercises, for free practice; what you practise here also counts towards the path.','Грамматические падежи уровня, каждый со своей теорией и упражнениями, для свободной практики; прогресс здесь тоже засчитывается на пути.','الحالات النحوية في المستوى، كل واحدة مع نظريتها وتمارينها، للتدريب الحرّ؛ وما تتدرب عليه هنا يُحتسب أيضًا في المسار.'],
+reset:['Restablecer progreso…','Reset progress…','Сбросить прогресс…','إعادة ضبط التقدم…'],
+resetQ:['Se borrarán las cajas de memoria, el progreso de la ruta y los desbloqueos de los dos niveles. ¿Continuar?','This deletes the memory boxes, path progress and unlocks in both levels. Continue?','Будут удалены ящики памяти, прогресс по пути и открытые уроки обоих уровней. Продолжить?','سيُحذف الصناديق وتقدم المسار والدروس المفتوحة في المستويين. هل تريد المتابعة؟']
+};
+/* Idea clave y ejemplo de cada caso */
+const KEY={
+nom:['Es el sujeto: quién hace la acción, y la forma del diccionario. Preguntas: Кто? Что?','The subject: who does the action; the dictionary form. Questions: Кто? Что?','Подлежащее и словарная форма. Кто? Что?','الفاعل: من يقوم بالفعل، وهو الصيغة الموجودة في القاموس. الأسئلة: Кто? Что?'],
+prep:['Dónde está algo (в/на) y de qué se habla (о). Siempre lleva preposición. Preguntas: Где? О чём?','Where something is (в/на) and what you talk about (о). Always with a preposition. Где? О чём?','Где (в/на) и о чём говорят (о). Всегда с предлогом.','أين يوجد الشيء (в/на) وعمّ نتحدث (о). يأتي دائمًا مع حرف جر. الأسئلة: Где? О чём?'],
+acc:['El objeto directo (lo que ves, lees, compras) y la dirección. Preguntas: Кого? Что? Куда?','The direct object (what you see, read, buy) and direction. Кого? Что? Куда?','Прямое дополнение и направление. Кого? Что? Куда?','المفعول به المباشر (ما تراه أو تقرؤه أو تشتريه) والاتجاه. الأسئلة: Кого? Что? Куда?'],
+dat:['A quién le das algo o le pasa algo: destinatario, edad, gustos. Pregunta: Кому?','To whom you give something or it happens: recipient, age, likes. Кому?','Адресат, возраст, вкусы. Кому?','لمن تعطي شيئًا أو يحدث له شيء: المتلقّي والعمر والإعجاب. السؤال: Кому?'],
+ins:['Con qué haces algo (sin preposición), con quién (с) y la profesión. Preguntas: Чем? С кем? Кем?','What you do it with (no preposition), with whom (с), and profession. Чем? С кем? Кем?','Чем (без предлога), с кем (с), профессия.','بماذا تفعل شيئًا (بدون حرف جر) ومع من (с) والمهنة. الأسئلة: Чем? С кем? Кем?'],
+gen:['De quién es algo, lo que falta y las cantidades. Preguntas: Чей? Кого/Чего нет? Сколько?','Whose it is, what is missing, quantities. Чей? Кого/Чего нет? Сколько?','Принадлежность, отсутствие, количество.','لمن الشيء (الملكية) وما هو مفقود والكميات. الأسئلة: Чей? Кого/Чего нет? Сколько?'],
+rev:['Todos los casos mezclados: deduce el caso a partir del contexto.','All cases mixed: deduce the case from context.','Все падежи вместе: определяйте по контексту.','كل الحالات مختلطة: استنتج الحالة من السياق.']};
+const EX={nom:'Это мой дом.',prep:'Я живу в Москве.',acc:'Я вижу брата.',dat:'Я дарю брату книгу.',ins:'Я пишу ручкой.',gen:'У меня нет брата.'};
+
+/* ── Utilidades ── */
+const $=s=>document.querySelector(s);
+const app=document.getElementById('app');
+const T=s=>esc(String(s));
+const pct=(a,b)=>b?Math.round(a/b*100):0;
+/* En árabe la unidad concuerda con el número: 1 → singular (…1), 2 → dual (…2), 3–10 → plural, 11 o más → singular */
+const uT=(n,k)=>S.lang!=='ar'?U(k):U(n%1||n===1||n>=11?k+'1':n===2?k+'2':k);
+const fmt=ms=>{ if(!isFinite(ms)) return '—'; const m=Math.ceil(ms/6e4);
+  return m<60?m+' '+uT(m,'tMin'):m<1440?Math.round(m/60)+' '+uT(Math.round(m/60),'tHr'):m<7200?Math.round(m/144)/10+' '+uT(Math.round(m/144)/10,'tDay'):Math.round(m/1440)+' '+uT(Math.round(m/1440),'tDay'); };
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.random()*(i+1)|0; [a[i],a[j]]=[a[j],a[i]]; } return a; }
+let toastT,brkT=0;
+function toast(msg,ms){ let el=$('#toast'); if(!el){ el=document.createElement('div'); el.id='toast';
+    el.style.cssText='position:fixed;bottom:24px;left:50%;transform:translateX(-50%);max-width:min(92vw,560px);text-align:center;background:var(--bg3);border:1px solid var(--line);padding:12px 20px;border-radius:12px;z-index:99;font-size:14px;box-shadow:var(--sh);transition:opacity .3s';
+    document.body.appendChild(el); }
+  el.textContent=msg; el.style.opacity=1; clearTimeout(toastT); toastT=setTimeout(()=>{ el.style.opacity=0; },ms||2400); }
+
+/* ══════════════════════════════════════════════════════════
+   PLAN DE ESTUDIOS
+   Plan: [caso, [[título, ejercicios, teoría puntual]]]
+   (teoría: i=intro, h1/h2/h3=secciones, f0..=funciones, n=notas)
+   ══════════════════════════════════════════════════════════ */
+const PL={a1:[
+ ['nom',[['Género: masculino, femenino y neutro','0','i,h1'],['Plural de los sustantivos','1,3','h1'],['Animado e inanimado','2','n'],['Pronombres personales','4','h3'],['Este / esta / esto / estos','6,7','h3'],['Posesivos (mi, tu, nuestro…)','5','h3'],['Adjetivos y concordancia','10,11','h2'],['Preguntas: Кто? Что? Какой?','8','i'],['Caza el error','9','n']]],
+ ['prep',[['Sustantivos masculinos en -е','0','i,h1'],['Femeninos y neutros (-ия → -ии)','1','h1'],['Lugar: в o на (Где?)','2','f0'],['Meses y tiempo (Когда?)','3','f1'],['Tema: о / об / обо (О чём?)','4,11','f2'],['Excepciones en -у (в лесу / о лесе)','5','h1'],['Transporte, instrumentos y ropa','6','f3,f4,f5'],['Plural preposicional','8,9,10','h1'],['Pronombres personales','7,12','h2'],['Posesivo + sustantivo','13,14,15','h2']]],
+ ['acc',[['Objeto directo (Кого? Что?)','0','i,h1'],['Animado vs inanimado','1','h1'],['Dirección: в/на + acusativo (Куда?)','2','f1'],['Días de la semana y deportes','3','f2,f4'],['Plural animado y formas especiales','6,7,8','h1'],['Pronombres personales','5','h2'],['Preguntas y «зовут»','4','f0'],['Posesivo + sustantivo','9,10,11,12,13','h2'],['Caza el error','14','n']]],
+ ['dat',[['Objeto indirecto (Кому?)','0','i,h1,f0'],['Preposiciones по / к','1,8','f5'],['Gustos con нравиться','2,7','f2'],['Necesidad: нужен / нужна / нужно / нужны','3','f3'],['Plural dativo','4,5','h1'],['Pronombres personales','6,9','h2'],['Posesivo + sustantivo','10,11,12,13','h2'],['Edad, estados y errores','14,15','f1,f4']]],
+ ['ins',[['Compañía: с + instrumental','0,1','i,h1'],['Instrumento y tiempo (Чем? Когда?)','2','f0,f1'],['Profesiones y verbos con instrumental','3','f3'],['Preposiciones de lugar (под, над, перед…)','4','f4'],['¿Lleva с o no?','8','f0'],['Plural instrumental','5,6','h1'],['Pronombres personales','7','h2'],['Preguntas','9','f2'],['Posesivo + sustantivo','10,11,12,13,14','h2']]],
+ ['gen',[['Posesión (Чей?)','0','i,h1'],['Ausencia: нет / не было / не будет','1','f1'],['Cantidad: много, мало, сколько…','2,9','f2'],['Después de números','3,4','f3'],['У + pronombre / sustantivo','5,7','h2'],['Preposiciones (без, для, из, до…)','6','f4'],['Posesivo + sustantivo','10','h2'],['Preguntas y errores','8,11,12','n']]],
+ ['rev',[['Repaso: pronombres en todos los casos','0','i,n'],['Repaso: sustantivos en todos los casos','1','i'],['Repaso: plurales en todos los casos','2','i'],['Repaso: posesivo + sustantivo','3','i']]]],
+b1:[
+ ['prep',[['Formas, lugar y excepciones','0,1,2','i,h1'],['Funciones: tema, transporte, ropa, meses','3,4,5','f0,f1,f2,f3,f4,f5'],['Pronombres personales','6','h2'],['Plural y clasificación','7,8','h1'],['Posesivos y «этот»','9,10,11','h2'],['Adjetivos','12','h1'],['Frases y texto','13,14','n']]],
+ ['acc',[['Objeto directo y preposiciones','0,1,3,4','i,h1,f0,f1,f2,f3,f4,f5'],['Pronombres personales','2','h2'],['Irregulares y plural animado','5,6,7','h1'],['Posesivos y «этот»','8,9,10','h2'],['Adjetivos','11,12','h1'],['Frases y texto','13,14','n']]],
+ ['dat',[['Objeto indirecto, estados y к/по','0,1,2,5','i,h1,f0,f1,f2,f3,f4,f5'],['Plural dativo','3,4','h1'],['Pronombres personales','6','h2'],['Posesivos y «этот»','7,8,11','h2'],['Adjetivos','9,10,12','h1'],['Frases y texto','13,14','n']]],
+ ['ins',[['Instrumento, tiempo y preposiciones','0,1,2,5','i,h1,f0,f1,f4'],['с + sustantivo y verbos','3,4','f2,f3'],['Pronombres y preguntas','6,7','h2'],['Posesivos y «этот»','8,11','h2'],['Adjetivos y tiempo','9,10,12','h1'],['Frases y texto','13,14','n']]],
+ ['gen',[['Ausencia y cantidad','0,1','i,h1,f1,f2'],['Números','2','f3'],['Posesión y У + sustantivo','3,4','f0,h2'],['Pronombres','5','h2'],['Preposiciones y preguntas','6,7,8,9','f4'],['Plural con adjetivos','10','h1'],['Frases y texto','11,12','n']]],
+ ['rev',[['Repaso mixto 1','0','i,n'],['Repaso mixto 2','1','i'],['Repaso mixto 3','2','i'],['Repaso mixto 4','3','i']]]]};
+
+/* Capas de la espiral: cada capa vuelve a aparecer en todas las ramas */
+function layerOf(t){
+  if(/^(Preguntas|Caza el error|Frases y texto|Responde con las palabras|Completa pregunta)/.test(t)||/errores$/.test(t)) return 'prod';
+  if(/^(Pronombres|Posesiv|Este \/)/.test(t)) return 'pro';
+  if(/^(Adjetiv|Plural con adjetivos|Tiempo con adjetivos|Posesión con adjetivo)/.test(t)) return 'adj';
+  if(/^(Plural|Género|Animado|Sustantivos|Femeninos y neutros|Excepciones|Formas|Irregulares|Números|Después de números)/.test(t)) return 'form';
+  return 'use';
+}
+const LES={},OF={};
+['a1','b1'].forEach(v=>{ LES[v]=[]; PL[v].forEach((st,s)=>{ st[1].forEach((ls,j)=>{ const cid=st[0],i=LES[v].length,items=[],
+    refs=ls[1].split(',').map(Number).filter(e=>DB[v].cases[cid]&&DB[v].cases[cid].ex[e]);
+    refs.forEach(e=>{ OF[v+'.'+cid+'.'+e]={v,i}; DB[v].cases[cid].ex[e].items.forEach((it,k)=>items.push({it,id:v+'.'+cid+'.'+e+'.'+k,v,i})); });
+    LES[v].push({v,i,s,j,m:st[1].length,cid,title:ls[0],th:ls[2],refs,items,layer:layerOf(ls[0])}); }); }); });
+
+/* ── Forma del árbol ──
+   A1: tronco (nominativo) → 5 ramas (un caso cada una) → copa (repaso).
+   B1: no hay tronco; las 5 ramas nacen abiertas.
+   Cada lección pide la anterior de su columna. Además:
+   · las ramas nacen de «Género»;
+   · pronombres / posesivos / plurales / animado de una rama piden su base del tronco;
+   · la copa pide el tronco y todas las ramas completos. */
+const TREE={a1:{trunk:0,branches:[1,2,3,4,5],crown:6},b1:{trunk:-1,branches:[0,1,2,3,4],crown:5}};
+/* Niveles: no se eligen, se abren en orden. El siguiente se desbloquea al completar el actual
+   (o si la versión 5 ya lo tenía abierto). */
+const LVS=[{k:'a1',n:'A1\u2013A2',u:'basic'},{k:'b1',n:'B1\u2013B2',u:'inter'}];
+const lvName=k=>{ const o=LVS.find(x=>x.k===k); return o.n+' \u00b7 '+U(o.u); };
+const levelDone=v=>nextLesson(v,allInfo(v),LES[v].map((_,i)=>isOpen(v,i)))<0;
+const lvUnlocked=k=>{ const p=LVS.findIndex(o=>o.k===k); return p<=0||S.legacy[k]>=0||levelDone(LVS[p-1].k); };
+const FIRST='Género: masculino, femenino y neutro';
+const BASES=[[/^Pronombres/,'Pronombres personales'],[/^Posesiv/,'Posesivos (mi, tu, nuestro…)'],[/^Plural/,'Plural de los sustantivos'],
+  [/^Animado/,'Animado e inanimado'],[/^Adjetiv/,'Adjetivos y concordancia']];
+const trunkLesson=(v,title)=>LES[v].findIndex(x=>x.s===TREE[v].trunk&&x.title===title);
+function lastOf(v,s){ let k=-1; LES[v].forEach((x,i)=>{ if(x.s===s) k=i; }); return k; }
+function reqs(v,i){
+  const l=LES[v][i],t=TREE[v],out=[];
+  if(l.s===t.trunk){ if(l.j>0) out.push(i-1); return out; }
+  if(t.branches.indexOf(l.s)>=0){
+    if(l.j===0){ if(t.trunk>=0) out.push(trunkLesson(v,FIRST)); return out; }
+    out.push(i-1);
+    const b=BASES.find(x=>x[0].test(l.title));
+    if(b&&t.trunk>=0){ const k=trunkLesson(v,b[1]); if(k>=0) out.push(k); }
+    return out;
+  }
+  if(l.j>0) out.push(i-1);
+  else { if(t.trunk>=0) LES[v].forEach((x,k)=>{ if(x.s===t.trunk) out.push(k); }); t.branches.forEach(s=>out.push(lastOf(v,s))); }
+  return out;
+}
+
+/* ══════════════════════════════════════════════════════════
+   ESTADO
+   ══════════════════════════════════════════════════════════ */
+const STORE6='padezi6',STORE5='padezi',MIN=6e4,DAY=864e5;
+let S={view:'home',lvl:'a1',mode:'easy',lang:'es',theme:'dark',cid:null,ei:0,lesI:0,q:[],qi:0,ok:0,answered:false,
+  mem:{},rec:{},log:[],streak:0,best:0,cur:null,mix:false,free:null,exam:false,thTab:'nom',last:{a1:-1,b1:-1},legacy:{a1:-1,b1:-1},fails:[],res:null,brk:null,b1:0,b1at:0};
+
+function save(){ try{ localStorage.setItem(STORE6,JSON.stringify({lvl:S.lvl,mode:S.mode,lang:S.lang,theme:S.theme,mem:S.mem,rec:S.rec,
+  log:S.log.slice(-100),best:S.best,last:S.last,legacy:S.legacy,fails:S.fails||[],res:S.res||null,brk:S.brk||null})); }catch(e){} }
+function load(){
+  let raw=null,mig=false;
+  try{ raw=localStorage.getItem(STORE6); }catch(e){}
+  if(!raw){ mig=true; try{ raw=localStorage.getItem(STORE5); }catch(e){} }
+  if(raw){ try{ const d=JSON.parse(raw);
+    ['lvl','mode','lang','theme','best'].forEach(k=>{ if(d[k]!==undefined) S[k]=d[k]; });
+    S.mem=d.mem||{}; S.log=(d.log||[]).map(x=>({c:x.c?1:0,f:x.f?1:0})); S.rec=d.rec||{};
+    S.last=Object.assign({a1:-1,b1:-1},d.last||{}); S.legacy=Object.assign({a1:-1,b1:-1},d.legacy||{});
+    S.fails=Array.isArray(d.fails)?d.fails:[]; S.res=d.res&&d.res.tot?d.res:null; S.brk=d.brk&&isFinite(d.brk.until)?d.brk:null;
+    if(mig){ /* primera vez en v6: se hereda el progreso de la versión anterior */
+      const up=d.up||{};
+      if(up.a1!==undefined) S.legacy.a1=Math.max(0,+up.a1||0);
+      if(up.b1!==undefined) S.legacy.b1=Math.max(0,+up.b1||0);
+      (d.log||[]).forEach(x=>{ if(x.v===undefined||x.s===undefined) return; const k=x.v+'.'+x.s,a=S.rec[k]||(S.rec[k]=[]); a.push({c:x.c?1:0,f:x.f?1:0}); if(a.length>30) a.shift(); });
+    }
+  }catch(e){} }
+  /* Cajas heredadas con fecha inválida (la v5 calculaba NaN al superar la caja 4) */
+  const now=Date.now();
+  Object.keys(S.mem).forEach(id=>{ const m=S.mem[id];
+    if(m.d===null||m.d===undefined||!isFinite(m.d)){ m.d=now+7*DAY; if(m.b>4) m.b=4; }
+    m.b=+m.b||0; m.x=+m.x||0; m.r=+m.r||0; m.s=+m.s||0; m.t=+m.t||0; });
+  Object.keys(S.rec).forEach(k=>{ if(S.rec[k].length>30) S.rec[k]=S.rec[k].slice(-30); });
+  if(!DB[S.lvl]||!lvUnlocked(S.lvl)) S.lvl='a1';
+  if(LANGS.indexOf(S.lang)<0) S.lang='es';
+  if(S.mode!=='hard') S.mode='easy';
+  if(S.theme!=='light') S.theme='dark';
+}
+
+/* ══════════════════════════════════════════════════════════
+   MEDIDAS POR LECCIÓN
+   Aprendido = acertado al menos una vez · Firme = caja ≥2 · Consolidado = caja 4.
+   «Por reforzar» = con un fallo o una respuesta con dudas sin resolver. Estrellas: ★ superada · ★★ 80 % firme ·
+   ★★★ todo firme y nada por reforzar.
+   Se supera la lección con ≥80 % aprendido y ≥80 % de aciertos en las últimas
+   respuestas. El historial se guarda por lección: el progreso no retrocede.
+   ══════════════════════════════════════════════════════════ */
+function info(v,i){
+  const its=LES[v][i].items,now=Date.now(); let lrn=0,fir=0,con=0,du=0,fail=0,slow=0,seen=0,nx=Infinity;
+  its.forEach(o=>{ const m=S.mem[o.id]; if(!m) return; seen++;
+    if(m.b>=1) lrn++; if(m.b>=2) fir++; if(m.b>=4) con++; if(m.x) fail++; if(m.s) slow++; if(m.d<=now) du++; else nx=Math.min(nx,m.d-now); });
+  const r=(S.rec[v+'.'+i]||[]).slice(-30),n=r.length,ok=r.filter(x=>x.c).length,tot=its.length||1,lp=Math.round(lrn/tot*100),A=pct(ok,n);
+  const pass=lp>=80&&n>=Math.min(8,tot)&&A>=80;
+  const fx=fail+slow,firm=fir/tot;
+  const stars=!pass?0:firm>=1&&fx===0?3:firm>=.8?2:1;   // superada · 80 % firme · todo firme y nada por reforzar
+  return {tot,seen,du,fail,slow,fx,nx,n,A,F:pct(r.filter(x=>x.c&&x.f).length,ok),lp,fp:Math.round(fir/tot*100),cp:Math.round(con/tot*100),pass,stars,firm,
+    weak:fx>0};
+}
+const allInfo=v=>LES[v].map((_,i)=>info(v,i));
+/* Una lección está abierta si sus requisitos están superados (o ya lo estaba en la v5) */
+const isOpenSI=(v,i,SI)=>i<=S.legacy[v]||reqs(v,i).every(k=>SI[k].pass);
+const isOpen=(v,i)=>isOpenSI(v,i,allInfo(v));
+const openSet=v=>{ const SI=allInfo(v); return LES[v].map((_,i)=>i).filter(i=>isOpenSI(v,i,SI)); };
+const passedSet=v=>allInfo(v).map((x,i)=>x.pass?i:-1).filter(i=>i>=0);
+function nextLesson(v,SI,open){
+  const A=LES[v],L=S.last[v],st=L>=0&&A[L]?A[L].s:0,tr=TREE[v].trunk,order=[];
+  A.forEach((x,i)=>{ if(x.s===st&&i>L) order.push(i); });   // sigue por la rama actual
+  A.forEach((x,i)=>{ if(x.s===tr) order.push(i); });        // luego el tronco
+  A.forEach((x,i)=>{ if(x.s!==st&&x.s!==tr) order.push(i); });
+  for(const i of order) if(open[i]&&!SI[i].pass) return i;
+  return -1;
+}
+/* Lecciones que se abren gracias a esta */
+function nextAfter(v,i,SI,open){ const k=LES[v].map((_,j)=>j).filter(j=>j!==i&&reqs(v,j).indexOf(i)>=0&&open[j]&&!SI[j].pass); return k.length?k[0]:-1; }
+
+/* ══════════════════════════════════════════════════════════
+   CAJAS DE MEMORIA (repaso espaciado)
+   Caja 0 nueva · 1 aprendida · 2 firme · 3 afianzada · 4 consolidada.
+   Sube con un acierto cuando ya tocaba repasar; baja con un fallo. En modo
+   Opciones, lo que no es elección/classificación no pasa de la caja 2.
+   Además de la caja, cada palabra recuerda si dejó un fallo (x) o una respuesta
+   con dudas (s) sin resolver: eso es lo que hay que reforzar. t = última vez vista.
+   ══════════════════════════════════════════════════════════ */
+const IV=[0,7*MIN,1*DAY,3*DAY,7*DAY],TOP=[7*DAY,14*DAY,30*DAY,60*DAY],BRK=IV[1];   // BRK: primer repaso = descanso de tomate
+const THR={fill:12000,pick:8000,sort:8000,ask:25000,fix:18000};   // tiempo-límite (ms) para considerar fluida la respuesta
+const RT_MAX=2,RT_GAP=3;   // lo que falla vuelve como mucho 2 veces por sesión y nunca pegado a su intento anterior
+function grade(q,good,dt){
+  const id=q.id; if(id.indexOf('exam.')===0) return null;
+  const m=S.mem[id]||(S.mem[id]={b:0,d:0,n:0,x:0,r:0,s:0,t:0}),now=Date.now(),o=ofId(id),lim=THR[q.k]||1e4,
+    fast=good&&dt<=lim,slow=good&&dt>lim*2&&dt<=lim*20;      // el doble de lenta = con dudas; irse de la pantalla no cuenta
+  if(o){ const k=o.v+'.'+o.i,a=S.rec[k]||(S.rec[k]=[]); a.push({c:good?1:0,f:fast?1:0}); if(a.length>30) a.shift();
+    S.log.push({c:good?1:0,f:fast?1:0}); if(S.log.length>100) S.log.shift(); }
+  m.n++; m.t=now;
+  const g={fast,slow,from:m.b,to:m.b,promoted:false,demoted:false,capped:false,top:false,next:m.d};
+  if(good){ m.x=0; m.s=slow?1:0;
+    if(m.b===0||now>=m.d){                                   // tocaba repasar: sube de caja
+      const cap=S.mode==='easy'&&q.k!=='pick'&&q.k!=='sort'?2:4;
+      if(m.b<cap){ m.b++; m.d=now+IV[m.b]; g.promoted=true; }
+      else if(m.b<4){ m.d=now+IV[3]; g.capped=true; }        // en Opciones no pasa de la caja 2
+      else { m.r=Math.min(3,m.r+1); m.d=now+TOP[m.r]; g.top=true; }
+    }
+  } else { m.x=1; m.s=0; g.demoted=m.b>0; m.b=m.b>=3?m.b-2:0; m.d=now; m.r=0; }
+  g.to=m.b; g.next=m.d-now; return g;
+}
+
+/* ══════════════════════════════════════════════════════════
+   SESIONES
+   Toda sesión lleva tres grupos, que se ven en pantalla:
+   · Refuerzo (fx): palabras que dejaron un fallo o una respuesta con dudas sin resolver,
+     de esta lección o de cualquier otra abierta. Van primero.
+   · Repaso (rv): lo ya aprendido que vuelve: porque le toca por su caja (rev = de la
+     lección, pr = de otras lecciones) o porque la espiral lo trae aunque aún no le toque
+     (sp = de otras lecciones, own = de la propia, para rematar una lección no superada).
+   · Nuevo (nw): lo que se estrena.
+   Dentro de la sesión, lo fallado o lo acertado con dudas vuelve unas preguntas más
+   adelante (hasta RT_MAX veces), hasta que sale bien.
+   ══════════════════════════════════════════════════════════ */
+const ofId=id=>{ const p=id.split('.'); return OF[p[0]+'.'+p[1]+'.'+p[2]]; };
+const isDue=id=>{ const m=S.mem[id]; return !m||m.d<=Date.now(); };
+const lName=(v,i)=>tn(LES[v][i].cid)+' · '+tr(LES[v][i].title);
+function dueOf(v,j){ return LES[v][j].items.filter(o=>S.mem[o.id]&&isDue(o.id))
+  .sort((a,b)=>(S.mem[b.id].x-S.mem[a.id].x)||(S.mem[a.id].b-S.mem[b.id].b)); }
+/* Las lecciones que alimentan una sesión: todas las de los niveles anteriores y las abiertas del
+   nivel actual (la propia solo si withCur), de la más cercana a la más lejana. Así la espiral sigue
+   al cambiar de nivel y no deja fuera lo visto en otra rama. */
+function pool(v,i,withCur){ const out=[];
+  LVS.slice(0,LVS.findIndex(o=>o.k===v)).forEach(o=>LES[o.k].forEach((_,j)=>out.push([o.k,j])));
+  const SI=allInfo(v),idx=LES[v].map((_,j)=>j).filter(j=>(withCur||j!==i)&&isOpenSI(v,j,SI));
+  idx.sort((a,b)=>Math.abs(a-i)-Math.abs(b-i)); idx.forEach(j=>out.push([v,j])); return out; }
+/* Repasos pendientes y próximo vencimiento en todo lo abierto */
+function dueIn(v,last){ let due=0,nx=Infinity; pool(v,last,last>=0).forEach(p=>{ const x=info(p[0],p[1]); due+=x.du; nx=Math.min(nx,x.nx); }); return {due,nx}; }
+const inA=(a,o)=>a.some(x=>x.id===o.id);
+/* De varias listas, una por vuelta: reparte las preguntas entre todas las lecciones */
+const roundRobin=(by,max)=>{ const out=[]; for(let k=0;out.length<max&&by.some(a=>a[k]);k++) by.forEach(a=>{ if(a[k]&&out.length<max) out.push(a[k]); }); return out; };
+/* Repasos pendientes de otras lecciones, los fallos antes */
+function prior(v,i,max){ const by=pool(v,i,false).map(p=>dueOf(p[0],p[1])).filter(a=>a.length);
+  by.sort((a,b)=>(S.mem[b[0].id].x-S.mem[a[0].id].x)||(S.mem[a[0].id].b-S.mem[b[0].id].b)); return roundRobin(by,max); }
+/* Refuerzo pendiente: palabras con un fallo (x) o con dudas (s) sin resolver, de cualquier lección abierta.
+   La lección propia y las más cercanas van antes; dentro de cada una, los fallos antes que las dudas. */
+function flagged(v,i,max){ const by=pool(v,i,true).map(p=>LES[p[0]][p[1]].items.filter(o=>{ const m=S.mem[o.id]; return m&&(m.x||m.s); })
+    .sort((a,b)=>S.mem[b.id].x-S.mem[a.id].x||S.mem[a.id].b-S.mem[b.id].b)).filter(a=>a.length); return roundRobin(by,max); }
+/* Espiral: aunque todavía no le toque, cada sesión trae un poco de lo ya aprendido en otras lecciones
+   (las más cercanas primero, y de cada una lo más próximo a tocar repaso). Así lo visto no se enfría. */
+function spiral(v,i,max,skip){ if(max<=0) return [];
+  const by=pool(v,i,false).map(p=>LES[p[0]][p[1]].items.filter(o=>{ const m=S.mem[o.id]; return m&&m.b>=1&&!m.x&&!m.s&&m.d>Date.now()&&!inA(skip,o); })
+    .sort((a,b)=>S.mem[a.id].d-S.mem[b.id].d)).filter(a=>a.length); return roundRobin(by,max); }
+/* Qué lleva la sesión de una lección:
+   fx = refuerzo pendiente (hasta 8) · rev = repasos de la propia lección (hasta 8; 16 si ya no le quedan palabras nuevas) · pr = repasos pendientes de
+   otras lecciones (hasta 8) · sp = espiral (hasta 4 contando pr) · nw = nuevo (12 palabras: una lección típica
+   se estrena en una sesión; menos si toca mucho repaso) · own = repaso adelantado de la propia lección cuando
+   no queda otra cosa y sigue sin superarse (para rematarla).
+   Con mucho repaso atrasado (más de BACKLOG pendientes de antes) la sesión se dedica a él: hasta 30 y nada nuevo. */
+const BACKLOG=16;
+function planLes(v,i){ const its=LES[v][i].items,x=info(v,i),fresh=its.filter(o=>!S.mem[o.id]),fx=flagged(v,i,8),
+    rev=dueOf(v,i).filter(o=>!inA(fx,o)).slice(0,fresh.length?8:16),pend=prior(v,i,999).filter(o=>!inA(fx,o)&&!inA(rev,o)),late=pend.length>BACKLOG,
+    pr=pend.slice(0,late?Math.max(0,30-rev.length-fx.length):8),
+    sp=late?[]:spiral(v,i,Math.max(0,Math.min(4,pr.length+2)-pr.length),fx.concat(rev,pr)),
+    nw=late?[]:its.filter(o=>!S.mem[o.id]).slice(0,rev.length>=8?6:pr.length+sp.length>=6?10:12),
+    own=late||x.pass||nw.length||rev.length?[]:its.filter(o=>{ const m=S.mem[o.id]; return m&&m.b>=1&&!m.x&&!m.s&&!inA(fx,o)&&!inA(rev,o); })
+      .sort((a,b)=>S.mem[a.id].b-S.mem[b.id].b||S.mem[a.id].d-S.mem[b.id].d).slice(0,10);
+  return {fx,rev,pr,sp,nw,own,pend:pend.length+rev.length}; }
+/* ¿Hay sesión que hacer ya? La espiral sola no cuenta: es acompañamiento, no tarea (la propia lección, sí). */
+const hasNow=p=>!!p&&p.nw.length+p.fx.length+p.rev.length+p.pr.length+p.own.length>0;
+/* Grupo de cada pregunta al entrar en la sesión: nueva (nunca vista), refuerzo (con fallo o dudas pendientes) o repaso */
+const sgOf=o=>{ const m=S.mem[o.id]; return !m?'nw':(m.x||m.s)?'fx':'rv'; };
+/* El título de cada pregunta se calcula al dibujar (así cambia con el idioma):
+   exam = examen · ft = título del ejercicio en práctica libre · lv/li = lección de origen */
+/* Nunca dos opciones que se lean igual: la clave compara como el corrector y, además, sin distinguir
+   ё/е («нем» junto a «нём» es la respuesta repetida). Los datos ya vienen limpios; esto es la red. */
+const optKey=s=>norm(String(s)).replace(/\u0308/g,'');
+/* Respuesta con varias partes («а;б»): el ítem tiene dos huecos y sus trampas son partes sueltas,
+   así que no se ofrecen como opciones: siempre se escribe. */
+const multi=s=>String(s||'').includes(';');
+function mkQ(arr,v,cur){ return arr.map(o=>{ const it=o.it,m=S.mem[o.id]; let opts=null,cols=null;
+  if(it.k==='sort'){ const p=o.id.split('.'),e=DB[p[0]].cases[p[1]].ex[+p[2]]; cols=(e&&e.cols)||[]; opts=cols.map((c,i)=>({txt:c,val:i})); }
+  else if(!multi(it.answer)&&(it.k==='pick'||S.mode==='easy')){ const seen=new Set([optKey(it.answer)]);
+    opts=shuffle([it.answer,...it.traps.filter(x=>{ const k=optKey(x); if(seen.has(k)) return false; seen.add(k); return true; })]);
+    opts=opts.length>1?opts.map(x=>({txt:x,val:x})):null; }   // sin ningún distractor → se escribe
+  const exam=o.id.indexOf('exam.')===0;
+  return Object.assign({},it,{id:o.id,opts,cols,exam,lv:o.v||v,li:o.i===undefined?-1:o.i,curLes:o.i===cur,ft:o.ft||'',src:o,
+    sg:exam?'':sgOf(o),ret:0,retWhy:'',was:m?{x:!!m.x,s:!!m.s,ago:m.t?Date.now()-m.t:0}:null}); }); }
+function begin(arr,v,cur,mix){
+  S.q=mkQ(arr,v,cur); if(!S.q.length) return toast(U('noneDue','—'));
+  S.qi=0; S.ok=0; S.answered=false; S.ans=null; S.pk=''; S.qLog=[]; S.fails=[]; S.b1=0; S.b1at=0; S.sessUp=0; S.sessDn=0; S.mix=!!mix; S.exam=false; S.free=null;
+  /* refuerzo dentro de la sesión: lo que vuelve (rt), cuántas veces ha vuelto cada palabra (rtN), lo corregido (fixed),
+     el reparto de la sesión (comp) y las preguntas de relleno para no ver una palabra pegada a su intento (fill) */
+  S.rt=[]; S.rtN={}; S.fixed=[]; S.wrong={}; S.comp={fx:0,rv:0,nw:0};
+  S.q.forEach(q=>{ if(q.sg) S.comp[q.sg==='nw'?'nw':q.sg==='fx'?'fx':'rv']++; });
+  S.fill=cur>=0?spiral(v,cur,10,arr):[];
+  S.cur=cur>=0?{v,i:cur}:null; S.pass0=passedSet(v); S.open0=openSet(v);
+  if(cur>=0){ S.last[v]=cur; S.lesI=cur; } go('practice'); }
+/* Nada pendiente: si lo próximo vence enseguida (como mucho, un descanso) se abre el descanso con cuenta atrás */
+const none=(x,kind,i)=>x<=BRK&&isFinite(x)?startBreak(Date.now()+Math.max(0,x),kind,i):toast(U('noneDue',fmt(x)));
+function startLes(i){ const v=S.lvl,A=LES[v]; if(!A||!A[i]) return;
+  if(i>S.legacy[v]&&!isOpen(v,i)) return lockInfo(i);
+  /* primero lo que hay que reforzar (como mucho 4 seguidas); el resto, mezclado */
+  const p=planLes(v,i),lead=p.fx.slice(0,4),rest=p.fx.slice(4).concat(p.rev,p.pr,p.sp,p.own,p.nw);
+  if(!lead.length&&!rest.length) return none(dueIn(v,i).nx,'les',i);
+  begin(lead.concat(shuffle(rest)),v,i); }
+function startMix(){ const v=S.lvl,A=LES[v],a=prior(v,A.length,30);
+  if(!a.length) return none(dueIn(v,-1).nx,'mix');
+  begin(shuffle(a),v,-1,true); }
+/* Práctica libre de un ejercicio entero (desde la lección o desde Ejercicios) */
+function startEx(ei){ const v=S.lvl,cid=S.cid,e=DB[v].cases[cid]&&DB[v].cases[cid].ex[ei]; if(!e) return go('lib');
+  const items=e.items.map((it,k)=>({it,id:v+'.'+cid+'.'+ei+'.'+k}));
+  S.q=mkQ(items,v,-1); S.q.forEach(q=>{ q.ft=e.t; }); S.qi=0; S.ok=0; S.answered=false; S.ans=null; S.pk=''; S.qLog=[]; S.fails=[]; S.b1=0; S.b1at=0; S.sessUp=0; S.sessDn=0; S.mix=true; S.exam=false;
+  S.rt=[]; S.rtN={}; S.fixed=[]; S.wrong={}; S.comp=null; S.fill=[];
+  S.cur=null; S.free={v,cid,ei}; S.pass0=passedSet(v); S.open0=openSet(v); go('practice'); }
+function startExam(){ S.q=shuffle(mkQ(EXAM.items.map((it,k)=>({it,id:'exam.'+k})),S.lvl,-1)).slice(0,25);
+  S.qi=0; S.ok=0; S.answered=false; S.ans=null; S.pk=''; S.qLog=[]; S.fails=[]; S.b1=0; S.b1at=0; S.sessUp=0; S.sessDn=0; S.rt=[]; S.rtN={}; S.fixed=[]; S.wrong={}; S.comp=null; S.fill=[]; S.mix=true; S.exam=true; S.cur=null; S.free=null; go('practice'); }
+
+/* ══════════════════════════════════════════════════════════
+   NAVEGACIÓN Y CABECERA
+   ══════════════════════════════════════════════════════════ */
+function go(w,arg){ clearInterval(brkT); S.view=w; S.jump=w==='home'; document.body.classList.remove('hstuck'); if(arg!==undefined) S.cid=arg; render(); window.scrollTo(0,0); }
+function setLevel(l){ if(!lvUnlocked(l)){ const p=LVS[LVS.findIndex(o=>o.k===l)-1];
+    return toast(U('lvLocked',lvName(p.k),LES[p.k].filter((_,i)=>!info(p.k,i).pass).length),4200); }
+  S.lvl=l; save(); go('home'); }
+function setMode(m){ S.mode=m; save(); render(); }
+function toggleTheme(){ S.theme=S.theme==='dark'?'light':'dark'; save(); render(); }
+function openLes(i){ const v=S.lvl; if(i<0||!LES[v][i]) return;
+  if(i>S.legacy[v]&&!isOpen(v,i)) return lockInfo(i); S.lesI=i; S.last[v]=i; go('lesson'); }
+let hlT;
+function hl(i,on){ reqs(S.lvl,i).forEach(k=>{ const n=document.querySelector('.nd[data-n="'+k+'"]'); if(n) n.classList.toggle('src',!!on); }); }
+function nodeClick(i){ const v=S.lvl; if(i>S.legacy[v]&&!isOpen(v,i)) lockInfo(i); else openLes(i); }
+function lockInfo(i){ const v=S.lvl,A=LES[v],SI=allInfo(v),l=A[i]; if(!l) return;
+  const t=TREE[v],need=reqs(v,i).filter(k=>!SI[k].pass);
+  const msg=(l.s===t.crown&&l.j===0)
+    ?U('requires',(t.trunk>=0?U('trunkDone')+' · ':'')+U('branchesDone',t.branches.length))
+    :U('requires',need.slice(0,3).map(k=>lName(v,k)).join(' · ')+(need.length>3?' +'+(need.length-3):''));
+  toast(U('lockedT')+' · '+msg,4200); hl(i,true); clearTimeout(hlT); hlT=setTimeout(()=>hl(i,false),3200); }
+function syncTop(){
+  document.body.dataset.theme=S.theme;
+  document.documentElement.dir=S.lang==='ar'?'rtl':'ltr'; document.documentElement.lang=S.lang; document.title=U('docTitle');
+  const on={home:'home',lesson:'home',practice:'home',result:'home',lib:'lib',case:'lib',theory:'theory',exam:'exam'}[S.view]||'home';
+  document.querySelectorAll('#nav button').forEach(b=>{ b.classList.toggle('on',b.dataset.n===on); b.textContent=U('nav_'+b.dataset.n); });
+  document.querySelectorAll('#modeSeg button').forEach(b=>{ b.classList.toggle('on',b.dataset.m===S.mode); b.textContent=t(b.dataset.m==='easy'?'mode_easy':'mode_hard'); });
+  document.querySelectorAll('#langSeg button').forEach(b=>b.classList.toggle('on',b.dataset.lg===S.lang));
+  $('#themeBtn').textContent=S.theme==='dark'?'🌙':'☀️';
+  $('#themeBtn').title=U('setTheme'); $('#gear').title=U('set');
+  $('#lbM').textContent=U('setMode'); $('#lbL').textContent=U('setLang'); $('#lbT').textContent=U('setTheme');
+  $('#tipM').textContent=U(S.mode==='easy'?'modeOpt':'modeTyp'); $('#resetBtn').textContent=U('reset');
+}
+function render(){
+  syncTop();
+  if(S.view==='home') return renderHome();
+  if(S.view==='lesson') return renderLesson();
+  if(S.view==='practice') return renderPractice();
+  if(S.view==='result') return renderResult();
+  if(S.view==='break') return renderBreak();
+  if(S.view==='lib') return renderLib();
+  if(S.view==='case') return renderCase();
+  if(S.view==='theory') return renderTheory();
+  if(S.view==='exam') return renderExam();
+  return renderHome();
+}
+
+/* ══════════════════════════════════════════════════════════
+   MAPA DEL NIVEL (SVG)
+   Un solo camino que va de un lado a otro, capítulo a capítulo (tronco → ramas →
+   copa), con un nodo grande por lección y su título al lado: el actual lleva
+   «¡Continuar!», los superados la ✓ y sus estrellas, los cerrados el candado.
+   Se lee de arriba abajo, sin leyenda.
+   ══════════════════════════════════════════════════════════ */
+const LICO={form:'\ud83d\udcdd',use:'\ud83e\udde9',adj:'\ud83c\udfa8',pro:'\ud83d\udc65',prod:'\u2753',rev:'\ud83d\udd04'};
+function mapSVG(v,SI,open,up){
+  const A=LES[v],t=TREE[v],C=window.innerWidth<700?{W:380,N:64,P:112,X:[50,330],L:196,PAD:48}:{W:760,N:88,P:118,X:[96,664],L:300,PAD:52},f=n=>Math.round(n*10)/10;
+  const stOf=i=>!open[i]?'lock':SI[i].pass?'done':i===up?'now':'open';
+  let y=0,road='',cas='',fo='',prev=null,k=0;
+  A.forEach((l,i)=>{
+    /* capítulo: una tarjeta ancha al empezar cada caso; el camino pasa por debajo */
+    if(l.j===0){ if(k) y+=52;
+      const ids=A.map((x,q)=>x.s===l.s?q:-1).filter(q=>q>=0),dn=ids.filter(q=>SI[q].pass).length,st=!open[i]?'lock':dn>=ids.length?'done':'open';
+      fo+='<foreignObject x="14" y="'+f(y)+'" width="'+(C.W-28)+'" height="92"><div class="chb st-'+st+'"><span class="em">'+THEORY[l.cid].em+'</span><div class="t"><b>'+T(tn(l.cid))+'</b><span>'+T(U(l.s===t.trunk?'trunk':l.s===t.crown?'crown':'branch'))+' \u00b7 '+dn+'/'+ids.length+'</span><div class="bar"><i style="width:'+pct(dn,ids.length)+'%"></i></div></div></div></foreignObject>';
+      y+=108; }
+    /* en los idiomas de derecha a izquierda el camino empieza por la derecha */
+    const r=(k%2===1)!==(document.documentElement.dir==='rtl'),cx=C.X[r?1:0],cy=y+C.PAD+C.N/2,st=stOf(i),x=SI[i],lay=l.s===t.crown?'rev':l.layer; k++;
+    if(prev){ const my=f((prev[1]+cy)/2),d='M'+prev[0]+' '+prev[1]+' C'+prev[0]+' '+my+' '+cx+' '+my+' '+cx+' '+cy;
+      cas+='<path d="'+d+'" class="rd cas"/>'; road+='<path d="'+d+'" class="rd '+(st==='lock'?'off':st==='open'?'mid':'on')+'"/>'; }
+    prev=[cx,cy];
+    const sub=x.pass?'<span class="stars">'+'\u2605'.repeat(x.stars)+'\u2606'.repeat(3-x.stars)+'</span>':st==='lock'?'':'<span class="lp">'+x.lp+' %</span>',
+      chk=st==='done'?(x.weak?'!':x.stars>=3?'\u2605':'\u2713'):st==='lock'?'\ud83d\udd12':'',
+      tip='title="'+T(lName(v,i)+' \u00b7 '+U('learned')+' '+x.lp+'% \u00b7 '+U('solid')+' '+x.fp+'%')+'" onclick="nodeClick('+i+')"';
+    /* una fila: el nodo en su columna y el título entre las dos columnas */
+    fo+='<foreignObject x="0" y="'+f(y)+'" width="'+C.W+'" height="'+(C.PAD*2+C.N)+'"><div class="ndw st-'+st+'" style="--n:'+C.N+'px">'
+      +'<div class="nbx" style="left:'+(cx-C.N/2)+'px;top:'+C.PAD+'px">'
+      +(st==='now'?'<div class="bub">'+U(x.seen?'goOn':'startGo')+'</div>':'')
+      +'<button type="button" class="nd '+st+(x.weak&&st!=='lock'?' wk':'')+(st==='done'&&x.stars>=3?' gold':'')+'" data-n="'+i+'" '+tip+' onmouseenter="hl('+i+',1)" onmouseleave="hl('+i+',0)"><span class="ic">'+LICO[lay]+'</span><span class="chk">'+chk+'</span></button></div>'
+      +'<div class="nl '+(r?'sr':'sl')+'" style="left:'+(r?cx-C.N/2-14-C.L:cx+C.N/2+14)+'px;top:'+C.PAD+'px;width:'+C.L+'px;height:'+C.N+'px" '+tip+'><b>'+T(tr(l.title))+'</b>'+sub+'</div></div></foreignObject>';
+    y+=C.P;
+  });
+  return '<svg class="mapsvg'+(C.W<400?' narrow':'')+'" viewBox="0 0 '+C.W+' '+f(y-C.P+C.PAD*2+C.N+8)+'" role="img" aria-label="'+T(U('hTitle'))+'">'+cas+road+fo+'</svg>';
+}
+
+function where(v,l){ const t=TREE[v];
+  return l.s===t.trunk?U('ofTrunk',l.j+1,l.m):l.s===t.crown?U('ofCrown',l.j+1,l.m):U('ofBranch',t.branches.indexOf(l.s)+1,t.branches.length,l.j+1,l.m); }
+
+/* ══════════════════════════════════════════════════════════
+   INICIO: cabecera del nivel + mapa
+   Arriba, la cabecera dice dónde estás (nivel y progreso) y qué sigue; debajo, el
+   camino se recorre de arriba abajo; al lado, cómo vas.
+   ══════════════════════════════════════════════════════════ */
+function renderHome(){
+  const v=S.lvl,A=LES[v]; if(!A) return;
+  const SI=allInfo(v),open=A.map((_,i)=>isOpenSI(v,i,SI)),up=nextLesson(v,SI,open);
+  const doneN=SI.filter(x=>x.pass).length,fresh=SI.every(x=>!x.seen),k=LVS.findIndex(o=>o.k===v),nxt=LVS[k+1],pc=pct(doneN,A.length),
+    tot=SI.reduce((a,x)=>a+x.tot,0)||1,lrn=Math.round(SI.reduce((a,x)=>a+x.lp*x.tot,0)/tot),fir=Math.round(SI.reduce((a,x)=>a+x.fp*x.tot,0)/tot),
+    stars=SI.reduce((a,x)=>a+x.stars,0),d=dueIn(v,-1),fails=SI.reduce((a,x,i)=>a+(open[i]?x.fx:0),0);
+
+  /* qué sigue: la próxima lección con lo que lleva su sesión o, con el nivel completo, el nivel siguiente */
+  let nx,ses='';
+  if(up>=0){ const l=A[up],x=SI[up],p=planLes(v,up),nxx=dueIn(v,up).nx;
+    if(!hasNow(p)) ses=nxx<=BRK?'<button class="btn" onclick="startBreak(Date.now()+'+nxx+',\'les\','+up+')">\ud83c\udf45 '+U('brkT')+' \u00b7 '+mmss(nxx)+'</button>':U('noneDue',fmt(nxx));
+    else ses='<span class="pl">'+U('sesPlan')+'</span>'+compN(p.fx.length,p.rev.length+p.pr.length+p.sp.length+p.own.length,p.nw.length);
+    nx='<div class="kick">'+U(fresh?'startHere':'nextUp')+'</div><h2>'+T(tr(l.title))+'</h2><p>'+T(tn(l.cid)+' \u00b7 '+where(v,l))+'</p><div class="sess cstrip">'+ses+'</div><div class="btns"><button class="btn pri big" onclick="openLes('+up+')">\u25b6 '+(x.seen?U('cont'):U('begin'))+'</button></div>'; }
+  else nx='<div class="kick">'+U('nextUp')+'</div><h2>'+(nxt?nxt.n+' \u00b7 '+U(nxt.u):U('allDone'))+'</h2><p>'+(nxt?U('lvDone'):U('allDoneD'))+'</p><div class="btns">'
+      +(nxt?'<button class="btn pri big" onclick="setLevel(\''+nxt.k+'\')">'+U('cont')+' \u203a</button>':'')
+      +(d.due?'<button class="btn big'+(nxt?'':' pri')+'" onclick="startMix()">\ud83d\udd01 '+U('revDay',d.due)+'</button>':'<button class="btn big" disabled>'+U('allUp')+'</button>')+'</div>'
+      +(d.due?'':'<div class="sess">'+U('noneDue',fmt(d.nx))+'</div>');
+
+  /* los niveles no se eligen: se abren en orden al completar el anterior; la lista va en «Cómo vas» */
+  const lvSteps=LVS.map((o,q)=>{ const un=lvUnlocked(o.k),done=levelDone(o.k),here=o.k===v;
+    return '<button class="lvst '+(here?'on':done?'done':un?'open':'lock')+'" onclick="setLevel(\''+o.k+'\')"><b>'+(q+1)+'</b><span>'+o.n+'</span><i>'+(done?'\u2713':here?'\u25cf':un?'\u25cb':'\ud83d\udd12')+'</i></button>'; }).join('');
+  const head='<div class="lh"><div class="lh-top"><div><div class="lh-kick">'+U('lvlN',k+1)+'</div><h1>'+LVS[k].n+' \u00b7 '+U(LVS[k].u)+'</h1></div><button class="lhb" onclick="guide(1)">\ud83d\udcda '+U('guide')+'</button></div>'
+    +'<div class="lh-bar"><i style="width:'+pc+'%"></i></div><div class="lh-meta"><span>'+U('brkLessons',doneN,A.length)+'</span><b>'+pc+' %</b></div><div class="lh-next">'+nx+'</div></div>';
+  /* barra fina que se queda fija al bajar por el camino: nivel, progreso y seguir */
+  const mini='<div class="lhm"><span class="t"><b>'+U('lvlN',k+1)+'</b>'+LVS[k].n+'</span><span class="bar"><i style="width:'+pc+'%"></i></span><b class="pc">'+pc+' %</b>'
+    +(up>=0?'<button class="btn pri" onclick="openLes('+up+')">\u25b6 '+U('cont')+'</button>':nxt?'<button class="btn pri" onclick="setLevel(\''+nxt.k+'\')">'+U('cont')+' \u203a</button>':d.due?'<button class="btn pri" onclick="startMix()">\ud83d\udd01 '+U('revDay',d.due)+'</button>':'<button class="btn" disabled>'+U('allUp')+'</button>')+'</div>';
+  const tile=(ic,v,l)=>'<div class="tile"><div class="v">'+(ic?'<span class="ti">'+ic+'</span>':'')+v+'</div><div class="l">'+l+'</div></div>';
+  const side='<div class="side-in"><h3>'+U('brkHowT')+'</h3><div class="tiles">'+tile('\u2b50',stars,U('starsL'))+tile('\ud83d\udd25',S.best,U('streakL'))+tile('',lrn+' %',U('learned'))+tile('',fir+' %',U('solid'))+'</div>'
+    +'<div class="srows"><div class="srow"><span>'+U('dueT')+'</span><b>'+d.due+'</b></div><div class="srow"><span>'+U('fxL')+'</span><b class="'+(fails?'bad':'')+'">'+fails+'</b></div></div>'
+    +'<h3 class="lvh">'+U('levels')+'</h3><div class="lvls">'+lvSteps+'</div></div>';
+  const step=(a,b)=>'<div class="step"><b>'+a+'</b><span>'+b+'</span></div>';
+
+  app.innerHTML='<div class="hmap">'+head+mini+'<aside class="haside">'+side+'</aside><div class="map" id="map">'+mapSVG(v,SI,open,up)+'</div></div>'
+    +'<div class="modal" id="guide" onclick="if(event.target===this)guide(0)"><div class="gcard"><button class="btn gx" onclick="guide(0)">\u2715</button><h3>'+U('how')+'</h3>'
+    +'<div class="steps">'+step(U('s1'),U('s1d'))+step(U('s2'),U('s2d'))+step(U('s3'),U('s3d'))+'</div><p>'+U('howT')+'</p></div></div>';
+
+  /* al llegar a la portada, si la lección actual no cabe en la primera pantalla, el camino se coloca a su altura */
+  if(S.jump){ S.jump=false; const nd=app.querySelector('.nd[data-n="'+up+'"]');
+    if(nd) setTimeout(()=>{ const b=nd.getBoundingClientRect(); if(b.bottom<70||b.top>innerHeight-60) nd.scrollIntoView({block:'center'}); },0); }
+}
+function guide(on){ const g=document.getElementById('guide'); if(g) g.classList.toggle('open',!!on); }
+
+/* ══════════════════════════════════════════════════════════
+   LECCIÓN: estado, un solo botón, teoría y ejercicios
+   ══════════════════════════════════════════════════════════ */
+/* Recorta de la teoría completa solo lo que toca en la lección */
+function thHTML(cid,spec){ const d=document.createElement('div'); d.innerHTML=theoryHTML(cid); const secs=[[]];
+  [...d.children].forEach(k=>{ if(k.tagName==='H3') secs.push([k]); else secs[secs.length-1].push(k); });
+  const fns=[...d.querySelectorAll('.fn')],nts=[...d.querySelectorAll('.note,.exc')],o=[];
+  spec.split(',').forEach(p=>{ if(p==='i') o.push(secs[0].map(e=>e.outerHTML).join(''));
+    else if(p[0]==='h') o.push((secs[+p[1]]||[]).map(e=>e.outerHTML).join(''));
+    else if(p[0]==='f'&&fns[+p[1]]) o.push(fns[+p[1]].outerHTML);
+    else if(p==='n') o.push(nts.map(e=>e.outerHTML).join('')); });
+  return o.join(''); }
+const KINDS={fill:()=>t('type_fill'),pick:()=>t('type_pick'),sort:()=>t('type_sort'),ask:()=>t('type_ask'),fix:()=>t('type_fix')};
+function renderLesson(){
+  const v=S.lvl,i=S.lesI,A=LES[v],l=A&&A[i]; if(!l) return go('home');
+  const SI=allInfo(v),x=SI[i],open=A.map((_,k)=>isOpenSI(v,k,SI)),p=planLes(v,i),now=hasNow(p),nxx=dueIn(v,i).nx,
+    nx=nextAfter(v,i,SI,open),dep=A.map((_,k)=>k).filter(k=>k!==i&&reqs(v,k).indexOf(i)>=0&&!open[k]);
+  /* el único botón principal: seguir con esta lección o, ya superada, pasar a la que se abre.
+     Si el próximo repaso cae enseguida, se ofrece al lado el descanso que lo espera */
+  const tom=nxx<=BRK&&isFinite(nxx)?'<button class="btn big" onclick="startBreak(Date.now()+'+nxx+',\'les\','+i+')">\ud83c\udf45 '+U('brkT')+' \u00b7 '+mmss(nxx)+'</button>':'';
+  let act;
+  if(now) act='<button class="btn pri big" onclick="startLes('+i+')">\u25b6 '+(x.pass?U('reviewW'):x.seen?U('cont'):U('begin'))+'</button>';
+  else if(x.pass&&nx>=0) act='<button class="btn pri big" onclick="openLes('+nx+')">\u25b6 '+U('nextLes')+' \u203a</button>';
+  else if(tom) act=tom;
+  else act='<button class="btn big" disabled>'+U('noneDue',fmt(nxx))+'</button>';
+  const rows=l.refs.map(e=>{ const ex=DB[v].cases[l.cid].ex[e],n=ex.items.length; let a=0,f=0,w=0;
+    ex.items.forEach((_,k)=>{ const m=S.mem[v+'.'+l.cid+'.'+e+'.'+k]; if(m){ if(m.b>=1) a++; if(m.b>=2) f++; if(m.x) w++; } });
+    return '<div class="exrow '+(a===n?'done':'')+'" onclick="S.cid=\''+l.cid+'\';startEx('+e+')"><div class="exnum">'+(a===n?'\u2713':e+1)+'</div><div class="t"><b>'+T(tr(ex.t))+'</b><span>'+U('learned')+' '+a+'/'+n+' \u00b7 '+U('solid')+' '+f+(w?' \u00b7 <span style="color:var(--no)">'+w+' '+U('toReinf')+'</span>':'')+'</span></div><div class="pill">'+pct(a,n)+'%</div></div>'; }).join('');
+  const stars='<div class="lc-stars">'+[1,2,3].map(n=>'<span class="'+(x.stars>=n?'on':'')+'">\u2605</span>').join('')+'</div>',
+    rules='<div class="rules">'+[1,2,3].map(n=>'<div class="rule '+(x.stars===n-1?'next':x.stars>=n?'on':'')+'"><b><span class="s">\u2605</span>'+U('star'+n)+'</b><span>'+U('rule'+n)+'</span></div>').join('')+'</div>',
+    nb=(k,j)=>'<button class="btn" '+(j<0||j>=A.length||!open[j]?'disabled':'onclick="openLes('+j+')"')+'>'+U(k)+'</button>';
+  app.innerHTML='<button class="back" onclick="go(\'home\')">'+U('back')+'</button>'
+    +'<div class="lh lc"><div class="lh-top"><div><div class="lh-kick">'+U(x.pass?'star'+x.stars:x.seen?'stProg':'stNew')+'</div><h1>'+T(tr(l.title))+'</h1><p>'+T(tn(l.cid)+' \u00b7 '+where(v,l))+'</p></div>'+stars+'</div>'
+    +'<div class="lh-bar"><i style="width:'+Math.min(100,Math.round(x.lp/80*100))+'%"></i></div>'
+    +'<div class="lh-meta"><span>'+U('solid')+' '+x.fp+' % \u00b7 '+U('consol')+' '+x.cp+' % \u00b7 '+U('fxL')+' '+x.fx+'</span><b>'+U('learned')+' '+x.lp+' %</b></div>'
+    +(now?'<div class="cstrip"><span class="pl">'+U('sesPlan')+'</span>'+compN(p.fx.length,p.rev.length+p.pr.length+p.sp.length+p.own.length,p.nw.length)+'</div>':'')
+    +'<div class="lc-act">'+act+(act!==tom?tom:'')+'<div class="mrow"><b>'+U('ansMode')+'</b><div class="seg"><button class="'+(S.mode==='easy'?'on':'')+'" onclick="setMode(\'easy\')">'+t('mode_easy')+'</button><button class="'+(S.mode==='hard'?'on':'')+'" onclick="setMode(\'hard\')">'+t('mode_hard')+'</button></div></div></div>'
+    +'<div class="lc-tip">'+U(S.mode==='easy'?'modeOpt':'modeTyp')+'</div>'
+    +'<div class="lc-miss">'+missTxt(x)+(!x.pass&&x.tot-x.seen>0?' '+(x.tot-x.seen===1?U('moreNw1'):U('moreNw',x.tot-x.seen)):'')+'</div></div>'
+    +rules
+    +'<details class="th lth"'+(x.seen?'':' open')+'><summary>'+U('thT')+'</summary>'
+    +'<div class="note" style="margin-top:14px"><b>'+U('keyI')+'</b><br>'+KEY[l.cid][li()]+(EX[l.cid]?'<br><span class="ru">'+EX[l.cid]+'</span>':'')+'</div>'+thHTML(l.cid,l.th)
+    +'<div style="margin-top:4px">'+(GRAM.indexOf(l.cid)>=0?'<button class="btn" onclick="S.thTab=\''+l.cid+'\';go(\'theory\')">\ud83d\udcd6 '+U('teoLink')+'</button>':'')+'</div></details>'
+    +(dep.length?'<p class="opens">'+U(dep.length>1?'nextsIs':'nextIs')+'<b>'+dep.slice(0,3).map(k=>T(tr(A[k].title))).join('</b>, <b>')+'</b>'+(dep.length>3?' +'+(dep.length-3):'')+'</p>':'')
+    +'<h3 style="margin:18px 0 8px">'+U('free')+'</h3><div class="exlist">'+rows+'</div>'
+    +'<div class="lnav">'+nb('prev',i-1)+nb('next',i+1)+'</div>';
+}
+
+/* ══════════════════════════════════════════════════════════
+   PRÁCTICA
+   Arriba, qué sesión es y qué lleva; en cada pregunta, de qué grupo es (nueva, repaso,
+   refuerzo u «otra vez»); tras responder, qué le ha pasado a esa palabra y si vuelve.
+   ══════════════════════════════════════════════════════════ */
+const chip=(k,n)=>n?'<span class="cs '+k+'">'+U(k==='fx'?'tagFx':k==='rv'?'tagRv':'tagNw')+' <b>'+n+'</b></span>':'';
+const compN=(fx,rv,nw)=>chip('fx',fx)+chip('rv',rv)+chip('nw',nw);
+const seenAgo=ms=>ms<MIN*1.5?U('justNow'):U('ago',fmt(ms));
+/* Etiqueta de grupo de cada pregunta */
+function qTag(q){ if(!q.sg) return ''; const w=q.was||{};
+  if(q.ret) return '<span class="qt ag">'+U('tagRt')+'</span><span class="qd">'+U(q.retWhy==='slow'?'rtS':'rtX')+'</span>';
+  if(q.sg==='nw') return '<span class="qt nw">'+U('tagNw')+'</span>';
+  if(q.sg==='fx') return '<span class="qt fx">'+U('tagFx')+'</span><span class="qd">'+U(w.x?'wasX':'wasS')+'</span>';
+  if(q.sg==='sp') return '<span class="qt rv">'+U('tagSp')+'</span>';
+  return '<span class="qt rv">'+U('tagRv')+'</span>'+(w.ago?'<span class="qd">'+seenAgo(w.ago)+'</span>':''); }
+function renderPractice(){
+  const q=S.q[S.qi]; if(!q) return go('result');
+  const key=S.qi+':'+q.id; if(S.pk!==key){ S.qStartTime=Date.now(); S.pk=key; }
+  const isInput=!q.opts,types={fill:t('type_fill'),pick:t('type_pick'),sort:t('type_sort'),ask:t('type_ask'),fix:t('type_fix')},
+    hints={fill:t('hint_fill'),pick:t('hint_pick'),ask:t('hint_ask'),fix:t('hint_fix'),sort:t('hint_sort')},
+    title=q.exam?t('exam_title'):q.ft?tr(q.ft):S.cur?lName(S.cur.v,S.cur.i):U('mixT'),
+    from=q.li>=0&&!q.curLes&&!q.ft&&!q.exam?'<div class="qfrom">'+U('fromLes')+': <b>'+T(lName(q.lv,q.li))+'</b></div>':'',
+    strip=S.comp&&!S.exam&&!S.free&&compN(S.comp.fx,S.comp.rv,S.comp.nw)?'<div class="cstrip">'+compN(S.comp.fx,S.comp.rv,S.comp.nw)
+      +(S.rt.length?'<span class="cs rt">\ud83c\udfaf '+U('retPending',S.rt.length)+'</span>':'')+'</div>':'';
+  const promptHtml=q.k==='sort'?'<div class="qtext ru">'+T(q.prompt)+'</div><div class="qhint">'+t('hint_sort')+'</div>'
+    :'<div class="qtext ru">'+T(trPrompt(q.prompt)).replace(/___/g,'<span class="gap">&nbsp;</span>')+'</div>';
+  app.innerHTML='<div class="pr"><button class="back" onclick="quit()">'+t('exit')+'</button>'
+    +'<div class="pr-head"><div class="t"><b>'+T(title)+'</b><span>'+t('item_of',{i:S.qi+1,n:S.q.length,ok:S.ok})+'</span></div>'
+    +'<div class="pill" style="'+(S.streak>=5?'background:var(--ac);color:#fff':'')+'">\ud83d\udd25 '+S.streak+'</div></div>'
+    +strip
+    +'<div class="pr-bar"><i style="width:'+Math.round(S.qi/S.q.length*100)+'%"></i></div>'
+    +'<div class="qcard" id="qc"><div class="qtags"><span class="qtag">'+types[q.k]+(S.mode==='hard'&&isInput?' \u00b7 '+t('easy_mode'):'')+'</span>'+qTag(q)+'</div>'+from+promptHtml
+    +(isInput?'<div class="inp-wrap"><input class="inp" id="inp" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+hints[q.k]+'\u2026"></div>'+(multi(q.answer)&&!q.exam?'<div class="qhint" id="multi">'+U('multiBlank')+'</div>':'')
+      :'<div class="opts" id="opts">'+q.opts.map((o,i)=>'<button class="opt" data-i="'+i+'" onclick="answer('+i+')"><span class="k">'+(i+1)+'</span><span class="'+(q.k==='sort'||q.exam?'':'ru')+'">'+T(q.k==='sort'?tc(String(o.txt)):tr(String(o.txt)))+'</span></button>').join('')+'</div>')
+    +'<div id="fb"></div></div>'
+    +'<div class="pr-foot" id="foot"><button class="btn" onclick="skip()">'+U('dontKnow')+'</button>'
+    +(isInput?'<button class="btn pri" onclick="answerInput()">'+t('check')+'</button>':'<div style="flex:1"></div>')
+    +'<div class="kbd">'+(isInput?t('kbd_enter'):t('kbd_nums'))+' \u00b7 '+t('kbd_esc')+'</div></div></div>';
+  const inp=$('#inp'); if(isInput&&inp) inp.focus();
+  /* al re-dibujar (p. ej. cambiar de idioma) se conserva la respuesta y el cronómetro */
+  if(S.answered&&S.ans&&S.ans.key===key){ S.qStartTime=Date.now()-S.ans.dt; paintAnswer(q); showFeedback(q); }
+}
+const solutionOf=q=>q.k==='sort'?tc(String((q.cols||[])[q.answer]||'')):(q.exam?tr(q.answer):String(q.answer).replace(/;/g,', '));
+/* En las respuestas de varias partes («а;б») el separador da igual: espacio, coma o punto y coma. */
+const sep=s=>String(s).replace(/[,;]+/g,' ');
+function judge(q,val){ if(q.k==='sort') return val===q.answer;
+  const cands=[q.answer,...(q.alts||[]).slice(1)], v=String(val);
+  return cands.some(a=>norm(sep(a))===norm(sep(v))||(q.exam&&norm(tr(a))===norm(v))); }
+function answer(i){ const q=S.q[S.qi]; if(S.answered||!q||!q.opts||!q.opts[i]) return;
+  resolve(q,judge(q,q.opts[i].val),q.opts[i].val,!judge(q,q.opts[i].val)?q.opts[i].txt:null); }
+function answerInput(){ const q=S.q[S.qi],inp=$('#inp'); if(S.answered||!q||!inp) return; const v=inp.value.trim(); if(!v) return inp.focus();
+  resolve(q,judge(q,v),v,null); }
+/* «No lo sé» muestra la solución y cuenta como fallo: la palabra queda para reforzar */
+function skip(){ const q=S.q[S.qi],inp=$('#inp'); if(S.answered||!q) return; resolve(q,false,inp?inp.value.trim():'',null); }
+/* Lo que falla o sale con dudas vuelve: se apunta aquí y la cuela next() unas preguntas más adelante */
+function requeue(q,why){ const n=(S.rtN[q.id]||0)+1;
+  if(n>RT_MAX) return false;                                   // sigue costando: se refuerza al inicio de la próxima sesión
+  S.rtN[q.id]=n;
+  const fresh=mkQ([q.src],S.lvl,S.cur?S.cur.i:-1)[0]; fresh.ret=n; fresh.retWhy=why;
+  S.rt=S.rt.filter(r=>r.id!==q.id); S.rt.push({id:q.id,q:fresh,at:S.qi}); return true; }
+function resolve(q,good,given,trapTxt){
+  const dt=Date.now()-S.qStartTime,m0=S.mem[q.id],wasFx=!!(m0&&(m0.x||m0.s)),live=!S.exam&&!S.free;
+  S.answered=true;
+  const g=grade(q,good,dt); if(g){ if(g.promoted){ S.sessUp++; if(g.to===1){ S.b1++; if(!S.b1at) S.b1at=Date.now(); } } if(g.demoted) S.sessDn++; }
+  /* refuerzo: lo fallado o lo acertado con dudas vuelve en la sesión; lo que sale bien deja de estar pendiente */
+  let back=0,fix=false;   // back: 0 no vuelve · 1 vuelve más adelante · 2 se queda para la próxima sesión
+  if(live&&g){
+    if(!good||g.slow) back=requeue(q,good?'slow':'fail')?1:2;
+    else if(wasFx){ fix=true; S.fixed.push({id:q.id,wrong:S.wrong[q.id]||''}); } }
+  if(!good) S.wrong[q.id]=trapTxt||String(given||'');
+  /* lo que sigue fallando se guarda para el resultado y el descanso: es lo que toca mirar antes de seguir */
+  if(!good&&g) S.fails=S.fails.filter(f=>f.id!==q.id).concat([{id:q.id,wrong:S.wrong[q.id]}]); else if(good&&g) S.fails=S.fails.filter(f=>f.id!==q.id);
+  S.qLog.push({t:dt,c:!!good,f:!!good&&dt<=(THR[q.k]||1e4),id:q.id,sg:q.sg,ret:q.ret||0});
+  if(good){ S.ok++; S.streak++; S.best=Math.max(S.best,S.streak); } else S.streak=0;
+  S.ans={key:S.qi+':'+q.id,good:!!good,given:String(given||''),trapTxt:trapTxt||null,g,dt,back,fix};
+  save(); paintAnswer(q); showFeedback(q); }
+function paintAnswer(q){ const a=S.ans;
+  if(q.opts) document.querySelectorAll('.opt').forEach((b,j)=>{ const o=q.opts[j],v=String(o.val); b.disabled=true;
+    if(q.k==='sort'?o.val===q.answer:norm(v)===norm(q.answer)) b.classList.add('good');
+    else if(v===a.given) b.classList.add('bad'); else b.classList.add('dim'); });
+  else { const inp=$('#inp'); if(inp){ inp.value=a.given; inp.disabled=true; inp.classList.add(a.good?'good':'bad'); } }
+  if(!a.good) $('#qc').classList.add('shake'); }
+/* Lo que le pasa a la memoria de la palabra: se dice siempre, en el idioma activo */
+function srsLine(a){ const g=a.g; if(!g) return ''; const sec=(a.dt/1000).toFixed(1); let m;
+  if(!a.good) m=g.demoted?U('fbDown'):U('fbNew');
+  else if(g.capped) m=U('fbCap');
+  else if(g.promoted) m=U('fbL'+Math.min(4,g.to),fmt(IV[g.to]));
+  else if(g.top) m=U('fbTop',fmt(g.next));
+  else m=U('fbStay',fmt(g.next));
+  const spd=a.good?(g.fast?'<span class="spd f">\u26a1 '+U('fast')+'</span>':g.slow?'':'<span class="spd s">'+U('slow',sec)+'</span>'):'';
+  const rt=a.back===1?'<span class="rt w">'+U(a.good?'rtSlow':'rtWill',sec)+'</span>'
+    :a.back===2?'<span class="rt n">'+U(a.good?'rtSlowN':'rtNext',sec)+'</span>'
+    :a.fix?'<span class="rt ok">'+U('rtFixed')+'</span>':'';
+  return '<div class="srs"><span>'+m+'</span>'+spd+rt+'</div>'; }
+function showFeedback(q){ const a=S.ans,good=a.good;
+  let h='<div class="fb '+(good?'ok':'no')+'"><b>'+(good?t('correct'):t('incorrect'))+'</b>';
+  if(!good) h+='<div class="sol">'+T(solutionOf(q))+'</div>';
+  if(q.why) h+='<div class="why">'+tr(q.why)+'</div>';
+  /* la palabra elegida va en línea y con su grafía original (el <b> del título la ponía en mayúsculas) */
+  if(!good&&a.trapTxt) h+='<div class="trap">'+t('trap_warn',{w:T(q.k==='sort'?tc(a.trapTxt):q.exam?tr(a.trapTxt):a.trapTxt)}).replace('<b>','<span class="tw">').replace('</b>','</span>')+'</div>';
+  h+=srsLine(a)+'</div>';
+  $('#fb').innerHTML=h;
+  $('#foot').innerHTML='<button class="btn" onclick="quit()">'+t('exit')+'</button><button class="btn pri" onclick="next()">'+(S.qi+1<S.q.length||S.rt.length?t('next'):t('see_results'))+'</button><div class="kbd">'+t('kbd_cont')+'</div>';
+  const inp=$('#inp'); if(inp) inp.blur(); }
+function next(){
+  /* lo que falló o salió con dudas vuelve: se cuela como siguiente pregunta cuando ya han pasado RT_GAP
+     preguntas desde su intento; si la sesión se acaba y todavía no han pasado, se pone una de repaso
+     (espiral) por medio para no verla pegada a la que acaba de fallar */
+  const pos=S.qi+1;
+  if(S.rt.length&&!S.exam&&!S.free){
+    const k=S.rt.findIndex(r=>r.at+RT_GAP<=pos);
+    if(k>=0){ S.q.splice(pos,0,S.rt[k].q); S.rt.splice(k,1); }
+    else if(pos>=S.q.length){ const f=S.fill.length?mkQ([S.fill.shift()],S.lvl,S.cur?S.cur.i:-1)[0]:null;
+      if(f){ f.sg='sp'; S.q.splice(pos,0,f); } else { S.q.splice(pos,0,S.rt[0].q); S.rt.splice(0,1); } } }
+  S.qi=pos; S.answered=false; S.ans=null;
+  if(S.qi>=S.q.length){ S.res={tot:S.qLog.length,nOk:S.qLog.filter(x=>x.c).length,fast:S.qLog.filter(x=>x.c&&x.f).length,v:S.lvl,i:S.cur?S.cur.i:-1,
+      fixed:(S.fixed||[]).length,still:[...new Set(S.qLog.map(x=>x.id))].filter(id=>{ const m=S.mem[id]; return m&&(m.x||m.s); }).length}; save(); go('result'); }
+  else renderPractice(); }
+function quit(){ const to=S.exam?'exam':S.free?'case':S.cur?'lesson':'home'; S.exam=false; go(to); }
+
+/* ══════════════════════════════════════════════════════════
+   RESULTADO
+   Cómo fue la sesión (qué se aprendió, qué repasos, qué se corrigió y qué sigue
+   pendiente), cómo queda la lección y qué se hace ahora: un solo botón principal.
+   ══════════════════════════════════════════════════════════ */
+/* Fila de error: qué se preguntó, qué se respondió y qué era correcto (id = nivel.caso.ejercicio.palabra) */
+function errRows(list,noAns){ return list.map(f=>{ const p=f.id.split('.'),e=DB[p[0]].cases[p[1]]&&DB[p[0]].cases[p[1]].ex[+p[2]];
+    if(!e||!e.items[+p[3]]) return ''; const it=e.items[+p[3]],sol=it.k==='sort'?tc(String(((e.cols)||[])[it.answer]||'')):String(it.answer).replace(/;/g,', ');
+    return '<div class="be"><div class="be-q ru">'+(it.k==='sort'?T(it.prompt):T(trPrompt(it.prompt)).replace(/___/g,'<span class="gap">&nbsp;</span>'))+'</div>'
+      +'<div class="be-a">'+(f.wrong?'<span class="w">\u2717 '+T(tr(String(f.wrong)))+'</span>':noAns?'<span class="w">\u2717 '+U('brkNoAns')+'</span>':'')+'<span class="r">\u2713 '+T(tr(sol))+'</span></div>'+(it.why?'<div class="why">'+tr(it.why)+'</div>':'')+'</div>'; }).join(''); }
+const starStr=n=>'<span class="stars">'+'\u2605'.repeat(n)+'\u2606'.repeat(3-n)+'</span>';
+/* Qué falta para la siguiente estrella: siempre en números, con el objetivo al lado */
+function missTxt(x){ const g=(a,b)=>a+' ('+U('goal',b)+')',num=n=>Math.round(n*100)+' %';
+  if(x.stars>=3) return U('allStars');
+  if(!x.pass) return U('missN','\u2605',g(U('learned')+' '+x.lp+' %','80 %')+' \u00b7 '+g(U('acc')+' '+x.A+' %','80 %'));
+  if(x.firm<.8) return U('missN','\u2605\u2605',g(U('solid')+' '+num(x.firm),'80 %'));
+  return U('missN','\u2605\u2605\u2605',g(U('solid')+' '+num(x.firm),'100 %')+' \u00b7 '+g(U('fxL'),0)); }
+function renderResult(){
+  const v=S.lvl,A=LES[v],SI=allInfo(v),cnt=S.q.length,okN=S.qLog.filter(x=>x.c).length,p=pct(okN,cnt),em=p===100?'\ud83c\udfc6':p>=80?'\ud83c\udf89':p>=50?'\ud83d\udcaa':'\ud83d\udcda';
+  const okA=(S.qLog||[]).filter(x=>x.c),avgT=okA.length?Math.round(okA.reduce((s,x)=>s+x.t,0)/okA.length/100)/10:0;
+  const msg=p===100?t('res_perfect'):p>=80?t('res_great'):p>=50?t('res_ok'):t('res_bad');
+  const live=!S.exam&&!S.free,openNow=openSet(v),op=A.map((_,i)=>openNow.indexOf(i)>=0);
+  const opened=S.open0?openNow.filter(i=>S.open0.indexOf(i)<0):[],passedNow=S.pass0?passedSet(v).filter(i=>S.pass0.indexOf(i)<0):[];
+  const cur=S.cur,cx=cur?SI[cur.i]:null,na=cur&&cx.pass?nextAfter(v,cur.i,SI,op):-1,nl=cur&&cx.pass?nextLesson(v,SI,op):-1,nx=na>=0?na:nl;
+  const dueN=dueIn(v,-1).due,nxt=LVS[LVS.findIndex(o=>o.k===v)+1],just=!!nxt&&levelDone(v)&&!!S.pass0&&A.some((_,i)=>S.pass0.indexOf(i)<0),tom=S.b1&&S.b1at&&!S.exam&&!S.free;
+  /* cómo fue la sesión: palabras nuevas aprendidas, repasos, refuerzo corregido y pendiente */
+  const ids=r=>[...new Set(r.map(x=>x.id))],last=S.qLog.reduce((a,x)=>(a[x.id]=x,a),{}),nwAll=ids(S.qLog.filter(x=>x.sg==='nw')),nwOk=nwAll.filter(id=>last[id].c),
+    rvIds=ids(S.qLog.filter(x=>x.sg==='rv'||x.sg==='sp')),rvOk=rvIds.filter(id=>last[id].c),
+    fixed=live?(S.fixed||[]):[],stillN=S.res?S.res.still:0;
+  const row=(a,b)=>'<div class="rrow"><span>'+a+'</span><b>'+b+'</b></div>';
+  let notes='';
+  passedNow.forEach(i=>{ notes+='<div class="note" style="text-align:center"><b>'+U('lessonPass',lName(v,i))+'</b></div>'; });
+  if(opened.length) notes+='<div class="note" style="text-align:center"><b>'+U('unlockN',opened.slice(0,4).map(i=>lName(v,i)).join(' \u00b7 ')+(opened.length>4?' +'+(opened.length-4):''))+'</b></div>';
+  if(just) notes+='<div class="note" style="text-align:center"><b>'+U('lvNote',lvName(nxt.k))+'</b></div>';
+  /* qué se hace ahora: un solo botón principal */
+  let btns='';
+  if(cur){ const more=hasNow(planLes(v,cur.i)),nxx=dueIn(v,cur.i).nx;
+    if(cx.pass&&nx>=0){ btns+='<button class="btn pri" onclick="openLes('+nx+')">'+U('nextLes')+' \u203a</button>';
+      if(more) btns+='<button class="btn" onclick="startLes('+cur.i+')">\u25b6 '+(cx.pass?U('reviewW'):U('cont'))+'</button>'; }
+    else if(more) btns+='<button class="btn pri" onclick="startLes('+cur.i+')">\u25b6 '+(cx.pass?U('reviewW'):U('cont'))+'</button>';
+    else if(nxx<=BRK&&isFinite(nxx)) btns+='<button class="btn pri" onclick="startBreak(Date.now()+'+nxx+',\'les\','+cur.i+')">\ud83c\udf45 '+U('brkT')+' \u00b7 '+mmss(nxx)+'</button>';
+    else btns+='<span class="none">'+U('noneDue',fmt(nxx))+'</span>'; }
+  else if(dueN&&live) btns+='<button class="btn pri" onclick="startMix()">\ud83d\udd01 '+U('revDay',dueN)+'</button>';
+  if(S.exam) btns+='<button class="btn" onclick="startExam()">'+t('repeat')+'</button>';
+  if(S.free) btns+='<button class="btn" onclick="quit()">'+t('back_to')+'</button>';
+  if(just) btns+='<button class="btn pri" onclick="setLevel(\''+nxt.k+'\')">'+nxt.n+' \u00b7 '+U(nxt.u)+' \u203a</button>';
+  btns+='<button class="btn" onclick="go(\'home\')">'+U('toTree')+'</button>';
+  app.innerHTML='<div class="pr"><div class="qcard res"><div class="ring">'+em+'</div>'
+    +'<div class="big" style="color:'+(p>=80?'var(--ok)':p>=50?'var(--warn)':'var(--no)')+'">'+p+'%</div>'
+    +'<div class="lbl">'+t('of_correct',{ok:S.ok,t:cnt,msg})+'</div>'
+    +'<div style="text-align:center;font-size:13px;color:var(--tx2);margin:10px 0 16px">'+t('caf_avg')+': '+avgT+'s</div>'
+    /* cómo fue la sesión */
+    +(live&&S.qLog.length?'<div class="rsec"><h4>'+U('sesDone')+'</h4>'
+      +(nwAll.length?row(U('gNw'),nwOk.length+' / '+nwAll.length):'')
+      +(rvIds.length?row(U('rRv'),rvOk.length+' / '+rvIds.length):'')
+      +(fixed.length?row(U('rFixedL'),fixed.length):'')
+      +(stillN?row(U('rStillL'),stillN)+'<p class="hint">'+U('rStill')+'</p>':'')+'</div>':'')
+    /* cómo queda la lección */
+    +(cx?'<div class="rsec"><h4>'+T(tr(A[cur.i].title))+'</h4>'
+      +row(U('learned')+' \u00b7 '+U('solid'),cx.lp+' % \u00b7 '+cx.fp+' %')
+      +row(starStr(cx.stars),U(cx.stars?'star'+cx.stars:'noStars'))
+      +'<p class="hint">'+missTxt(cx)+(!cx.pass&&cx.tot-cx.seen>0?' '+(cx.tot-cx.seen===1?U('moreNw1'):U('moreNw',cx.tot-cx.seen)):'')+'</p></div>':'')
+    /* los que siguen fallando, para mirarlos; debajo, los corregidos */
+    +(live&&(S.fails.length||fixed.length)?'<div class="rsec"><h4>'+U(S.fails.length?'errT':'errFixT')+'</h4>'
+      +(S.fails.length?'<p class="hint">'+U('brkErrH')+'</p>'+errRows(S.fails.slice(0,6),true)+(S.fails.length>6?'<div class="more">'+U('brkMore',S.fails.length-6)+'</div>':''):'')
+      +(fixed.length?(S.fails.length?'<h4 class="fxh">'+U('errFixT')+'</h4>':'')+errRows(fixed.slice(0,4))+(fixed.length>4?'<div class="more">'+U('brkMore',fixed.length-4)+'</div>':''):'')+'</div>':'')
+    +(S.sessUp||S.sessDn?'<div style="text-align:center;font-size:13px;color:var(--tx2);margin-bottom:8px">'+U('itemUp',S.sessUp,S.sessDn)+'</div>':'')
+    /* los aciertos de la sesión vuelven a los BRK minutos: se ofrece el descanso para afianzarlos */
+    +(tom?'<div class="tomato"><div>\ud83c\udf45 '+U('tomato',S.b1,fmt(S.b1at+BRK-Date.now()),U('solid'))+'</div><button class="btn" onclick="startBreak(S.b1at+BRK,'+(cur?"'les',"+cur.i:"'mix'")+')">'+U('tomatoGo')+'</button></div>':'')
+    +notes+'<div class="res-btns">'+btns+'</div></div></div>';
+  S.exam=false;
+}
+
+/* ══════════════════════════════════════════════════════════
+   BIBLIOTECA (práctica libre) · TEORÍA · EXAMEN
+   ══════════════════════════════════════════════════════════ */
+/* ══════════════════════════════════════════════════════════
+   DESCANSO DE TOMATE
+   El primer repaso de cada ítem llega a los BRK minutos. Cuando no queda nada que
+   practicar hasta entonces, en lugar de un aviso se abre este descanso: cuenta
+   atrás hasta el repaso, cómo fue la última sesión (aciertos y fluidez), sus
+   errores —que es lo que toca detectar— y cómo va el avance, nivel a nivel.
+   ══════════════════════════════════════════════════════════ */
+const mmss=ms=>{ const s=Math.max(0,Math.ceil(ms/1000)); return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'); };
+function startBreak(until,kind,i){ S.brk={until:+until||Date.now(),kind:kind==='mix'?'mix':'les',i:+i||0}; save(); go('break'); }
+function brkGo(){ const b=S.brk||{kind:'les',i:Math.max(0,S.last[S.lvl])}; S.brk=null; save(); return b.kind==='mix'?startMix():startLes(b.i); }
+function brkTick(){ const left=(S.brk?S.brk.until:Date.now())-Date.now(),el=document.getElementById('brkTime');
+  if(!el) return clearInterval(brkT); el.textContent=mmss(left); if(left<=0){ clearInterval(brkT); render(); } }
+/* La última sesión, en dos números: aciertos y fluidez (aciertos por debajo del tiempo umbral) */
+function sessInfo(){ const r=S.res; if(!r||!r.tot) return null; return {acc:pct(r.nOk,r.tot),flu:pct(r.fast,r.nOk),nOk:r.nOk,fast:r.fast}; }
+/* Lo fallado en la última sesión: qué se respondió, qué era correcto y por qué (id = nivel.caso.ejercicio.ítem) */
+function brkErrors(){ const of=f=>{ const p=f.id.split('.'),e=DB[p[0]].cases[p[1]]&&DB[p[0]].cases[p[1]].ex[+p[2]]; return e&&e.items[+p[3]]?{ex:e,it:e.items[+p[3]]}:null; };
+  const all=(S.fails||[]).filter(f=>of(f));
+  const rows=errRows(all.slice(0,8),true);
+  return {rows,more:Math.max(0,all.length-8)}; }
+/* El avance, nivel a nivel; el que sigue bloqueado dice qué lo abre */
+function brkLevels(){ return LVS.map((o,k)=>{ const un=lvUnlocked(o.k),SI=allInfo(o.k),n=SI.filter(x=>x.pass).length,tot=SI.reduce((a,x)=>a+x.tot,0)||1;
+    return '<div class="bl"><div class="bl-t"><b>'+(k+1)+' \u00b7 '+o.n+' \u00b7 '+U(o.u)+'</b><span>'+(n>=SI.length?'\u2713 '+U('done'):un?U('brkLessons',n,SI.length):'\ud83d\udd12 '+U('lvNext',lvName(LVS[k-1].k)))+'</span></div>'
+      +'<div class="bar"><i style="width:'+pct(n,SI.length)+'%"></i></div>'+(un?'<div class="bl-s">'+U('learned')+' '+Math.round(SI.reduce((a,x)=>a+x.lp*x.tot,0)/tot)+' % \u00b7 '+U('solid')+' '+Math.round(SI.reduce((a,x)=>a+x.fp*x.tot,0)/tot)+' %</div>':'')+'</div>'; }).join(''); }
+function renderBreak(){ clearInterval(brkT);
+  const left=(S.brk?S.brk.until:Date.now())-Date.now(),ready=left<=0,r=sessInfo(),e=r?brkErrors():{rows:'',more:0};
+  /* el mensaje según cómo fue la sesión: ≥90 % con soltura · ≥80 % · ≥50 % · menos */
+  const tier=!r?['mot0',fmt(left),'mid']:r.acc>=90&&r.flu>=60?['motA','','ok']:r.acc>=80?['motB','','ok']:r.acc>=50?['motC','','mid']:['motD','','low'];
+  app.innerHTML='<div class="pr"><div class="qcard brk"><div class="qtag">\ud83c\udf45 '+U('brkT')+'</div>'
+    +'<div class="brk-time'+(ready?' ok':'')+'" id="brkTime">'+mmss(left)+'</div>'
+    +'<p class="brk-sub">'+(ready?U('brkReady'):U('brkSub',fmt(left)))+'</p>'
+    +(r?'<div class="brk-kpi">'+U('brkAcc')+' <b>'+r.acc+' %</b> \u00b7 '+U('brkFast')+' <b>'+r.fast+' / '+r.nOk+'</b></div>':'')
+    +'<div class="brk-mot '+tier[2]+'">'+U(tier[0],tier[1])+'</div>'
+    +(r?'<div class="brk-sec"><h3>'+U('brkErrT')+'</h3>'+(e.rows?'<p class="hint">'+U('brkErrH')+'</p>'+e.rows+(e.more?'<div class="more">'+U('brkMore',e.more)+'</div>':''):'<p class="hint">'+U('brkNoErr')+'</p>')+'</div>':'')
+    +'<div class="brk-sec"><h3>'+U('brkHowT')+'</h3>'+brkLevels()+'</div>'
+    +'<div class="res-btns"><button class="btn pri" onclick="brkGo()"'+(ready?'':' disabled')+'>\u25b6 '+U('brkGo')+'</button><button class="btn" onclick="S.brk=null;go(\'home\')">'+U('brkOut')+'</button></div></div></div>';
+  if(!ready) brkT=setInterval(brkTick,1000); }
+
+const caseItems=(v,cid)=>{ let a=0,n=0; const c=DB[v].cases[cid];
+  c.ex.forEach((e,i)=>e.items.forEach((_,k)=>{ n++; const m=S.mem[v+'.'+cid+'.'+i+'.'+k]; if(m&&m.b>=1) a++; })); return [a,n]; };
+/* La biblioteca y la teoría solo recogen casos: el repaso mixto no es un caso, vive en la copa del árbol */
+const GRAM=ORDER.filter(c=>c!=='rev');
+function renderLib(){ const cs=DB[S.lvl].cases;
+  const cards=GRAM.filter(cid=>cs[cid]&&cs[cid].ex).map(cid=>{ const [a,n]=caseItems(S.lvl,cid),p=pct(a,n);
+    return '<div class="card" onclick="go(\'case\',\''+cid+'\')"><span class="em">'+THEORY[cid].em+'</span><h3>'+tn(cid)+'</h3><div class="sub ru">'+T(THEORY[cid].ru)+'</div>'
+      +'<div class="meta"><span>'+t('ex_exercises',{n:cs[cid].ex.length,m:n})+'</span><span>'+p+'%</span></div><div class="bar"><i style="width:'+p+'%"></i></div></div>'; }).join('');
+  app.innerHTML='<button class="back" onclick="go(\'home\')">'+U('back')+'</button><div class="hero"><h1>'+U('libTitle')+'</h1><p>'+U('libSub')+'</p></div><div class="grid">'+cards+'</div>'; }
+function renderCase(){ const v=S.lvl,c=DB[v].cases[S.cid]; if(!c||S.cid==='rev') return go('lib');
+  let learned=0,total=0;
+  const rows=c.ex.map((e,i)=>{ const n=e.items.length; let a=0,f=0,w=0;
+    e.items.forEach((_,k)=>{ const m=S.mem[v+'.'+S.cid+'.'+i+'.'+k]; if(m){ if(m.b>=1) a++; if(m.b>=2) f++; if(m.x) w++; } });
+    learned+=a; total+=n;
+    return '<div class="exrow '+(a===n?'done':'')+'" onclick="startEx('+i+')"><div class="exnum">'+(a===n?'✓':i+1)+'</div><div class="t"><b>'+T(tr(e.t))+'</b><span>'+KINDS[e.k]()+' · '+U('learned')+' '+a+'/'+n+' · '+U('solid')+' '+f+(w?' · <span style="color:var(--no)">'+w+' '+U('toReinf')+'</span>':'')+'</span></div><div class="pill">'+pct(a,n)+'%</div></div>'; }).join('');
+  app.innerHTML='<button class="back" onclick="go(\'lib\')">'+t('back_to')+'</button>'
+    +'<div class="hero"><h1>'+THEORY[S.cid].em+' '+tn(S.cid)+' <span class="ru" style="font-size:16px;color:var(--ac2);font-weight:400">'+T(THEORY[S.cid].ru)+'</span></h1><p>'+U('learned')+' '+learned+'/'+total+'</p></div>'
+    +'<div style="display:flex;gap:9px;margin-bottom:18px;flex-wrap:wrap"><button class="btn" onclick="S.thTab=\''+S.cid+'\';go(\'theory\')">'+t('view_theory')+'</button></div>'
+    +'<div class="exlist">'+rows+'</div>'; }
+function renderTheory(){ const cur=GRAM.indexOf(S.thTab)<0?GRAM[0]:DB[S.lvl].cases[S.thTab]?S.thTab:GRAM[0];
+  app.innerHTML='<button class="back" onclick="go(\'home\')">'+t('back_home')+'</button><div class="hero"><h1>📖 '+t('theory_full')+'</h1><p>'+t('theory_full_sub')+'</p></div>'
+    +'<div class="tabs">'+GRAM.map(c=>'<button class="'+(c===cur?'on':'')+'" onclick="S.thTab=\''+c+'\';render()">'+THEORY[c].em+' '+tn(c)+'</button>').join('')+'</div>'
+    +'<div class="th"><h2>'+tn(cur)+'<small>'+T(THEORY[cur].ru)+'</small></h2>'+theoryHTML(cur)+'</div>'
+    +'<div style="display:flex;gap:9px;flex-wrap:wrap">'+(DB[S.lvl].cases[cur]&&DB[S.lvl].cases[cur].ex?'<button class="btn pri" onclick="go(\'case\',\''+cur+'\')">▶ '+tn(cur)+'</button>':'')
+    +'<button class="btn" onclick="go(\'exam\')">🧠 '+t('theory_exam')+'</button></div>'; }
+function renderExam(){
+  app.innerHTML='<button class="back" onclick="go(\'home\')">'+t('back_home')+'</button><div class="hero"><h1>'+t('exam_title')+'</h1><p>'+t('exam_sub')+'</p></div>'
+    +'<div class="th"><h3>'+t('exam_how')+'</h3><p>'+t('exam_desc',{n:EXAM.items.length})+'</p><ul><li>'+t('exam_easy')+'</li><li>'+t('exam_hard')+'</li><li>'+t('exam_why')+'</li></ul>'
+    +'<div class="note"><b>'+t('exam_rec')+'</b> '+t('exam_rec_txt')+'</div></div>'
+    +'<button class="btn pri" style="width:100%" onclick="startExam()">'+t('exam_start')+'</button>'; }
+
+/* ══════════════════════════════════════════════════════════
+   ARRANQUE
+   ══════════════════════════════════════════════════════════ */
+/* Teclado: Enter comprueba (escritura) o continúa; 1-9 elige opción; Esc sale.
+   Se gestiona todo aquí: el listener propio del campo hacía que Enter comprobara y
+   avanzara a la vez, sin dejar ver la corrección. */
+document.addEventListener('keydown',e=>{ const g=document.getElementById('guide'); if(e.key==='Escape'&&g&&g.classList.contains('open')) return guide(0);
+  if(S.view!=='practice') return;
+  if(e.key==='Escape'){ quit(); return; }
+  if(e.key==='Enter'){ if(e.target&&e.target.tagName==='BUTTON') return;     // el Enter de un botón enfocado es del botón
+    e.preventDefault(); const q=S.q[S.qi]; S.answered?next():(q&&!q.opts&&answerInput()); return; }
+  if(S.answered) return;
+  const q=S.q[S.qi]; if(q&&q.opts&&/^[1-9]$/.test(e.key)){ const i=+e.key-1; if(i<q.opts.length){ e.preventDefault(); answer(i); } } });
+function resetProgress(){ if(!confirm(U('resetQ'))) return; try{ localStorage.removeItem(STORE6); }catch(e){} location.reload(); }
+load();
+/* cabecera: logo · navegación · ajustes (modo, idioma, tema) */
+$('#nav').innerHTML=['home','lib','theory','exam'].map(k=>'<button data-n="'+k+'" onclick="go(\''+k+'\')"></button>').join('');
+$('#modeSeg').innerHTML='<button data-m="easy" onclick="setMode(\'easy\')"></button><button data-m="hard" onclick="setMode(\'hard\')"></button>';
+$('#langSeg').innerHTML=LANGS.map(l=>'<button data-lg="'+l+'" onclick="setLang(\''+l+'\')">'+l.toUpperCase()+'</button>').join('');
+$('#themeSeg').innerHTML='<button id="themeBtn" onclick="toggleTheme()"></button>';
+$('#resetBtn').onclick=resetProgress;
+$('#gear').onclick=e=>{ e.stopPropagation(); $('#pop').classList.toggle('open'); };
+document.addEventListener('click',e=>{ const p=$('#pop'); if(!p.contains(e.target)&&e.target!==$('#gear')) p.classList.remove('open'); });
+/* al bajar por el camino, la barra fina sustituye a la cabecera */
+window.addEventListener('scroll',()=>{ const h=document.querySelector('.lh'); document.body.classList.toggle('hstuck',!!h&&h.getBoundingClientRect().bottom<64); },{passive:true});
+let mapNarrow=window.innerWidth<700;
+window.addEventListener('resize',()=>{ const n=window.innerWidth<700; if(n!==mapNarrow){ mapNarrow=n; if(S.view==='home') render(); } });
+render();

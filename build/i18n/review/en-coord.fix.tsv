@@ -1,0 +1,19 @@
+0628	-а → -е (Москве: stress on the last syllable).	original corregido: el acento no se desplaza (sigue en la última sílaba)
+0649	⚠️ The г stays the same: друге.	original corregido: no hay alternancia г→з en друге
+0650	⚠️ -а → -е, the г stays the same: книге.	original corregido: no hay alternancia г→з en книге
+0667	⚠️ Fixed stress: по́езде (not поезде́).	original corregido: se habían perdido las marcas de acento
+0680	-я → -ях, stress on the root.	original corregido: деревнях lleva el acento en la raíz
+0752	Feminine → -е (сумке).	original corregido: nota falsa eliminada
+0772	Masc. animate: cons.+а. ⚠️ The г stays the same: друга.	original corregido: no hay alternancia en друга
+0787	⚠️ во + consonant cluster. Acc = Nom.	original corregido: во va ante grupo de consonantes, no ante vocal
+0825	Fem. animate: drop -а → insert -о- (or -е- after ш/ж/ч/щ).	original corregido: vocal de apoyo -е- tras ш/ж/ч/щ (девочек)
+0902	Masc.: cons.+у. ⚠️ The г stays the same: другу.	original corregido: no hay alternancia en другу
+0925	Fem. -я → -ям, stress on the root.	original corregido: деревням lleva el acento en la raíz
+1479	After "про": она → её → неё.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1482	After "за": он → его → него.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1485	After "на" (movement): она → её → неё.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1486	After "в": она → её → неё.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1490	After "на": он → его → него.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1491	After "про": он → его → него.	original corregido: «+ prep.» se leía como caso preposicional (es acusativo)
+1508	Fem. in -я → -ей: тётей (same as ь → -ей).	original corregido: тётя → тётей (no existe «тёть» ni la regla «я → ь»)
+1997	Numeral 3 → adjective in the gen. plural + noun in the gen. singular: ые→их + сестры.	original corregido: tras 3 el sustantivo va en genitivo singular (сестры, sin ё)

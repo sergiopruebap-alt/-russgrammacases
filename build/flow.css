@@ -1,0 +1,58 @@
+/* ── v6: sesión, refuerzo y estrellas ── */
+.cs{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;padding:4px 11px;border-radius:20px;background:var(--bg3);color:var(--tx2);white-space:nowrap}
+.cs b{color:var(--tx);font-weight:800}
+.cs.fx{background:color-mix(in srgb,var(--no) 16%,var(--bg3))}.cs.rv{background:color-mix(in srgb,var(--ac) 18%,var(--bg3))}.cs.nw{background:color-mix(in srgb,var(--ok) 15%,var(--bg3))}
+.cs.rt{background:color-mix(in srgb,var(--warn) 20%,var(--bg3));color:var(--tx)}
+.cstrip{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.lh .cs{background:rgba(255,255,255,.18);color:#fff}.lh .cs b{color:#fff}
+.lh .cstrip{margin-top:10px}
+.pl{font-size:12.5px;font-weight:700;color:var(--tx2)}.lh .pl{color:rgba(255,255,255,.78)}
+.pr .cstrip{margin:-4px 0 12px}
+.qtags{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-bottom:14px}
+.qtags .qtag{margin:0}
+.qt{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;padding:4px 10px;border-radius:20px}
+.qt.nw{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
+.qt.rv{background:color-mix(in srgb,var(--ac) 22%,transparent);color:var(--ac2)}
+.qt.fx{background:color-mix(in srgb,var(--no) 18%,transparent);color:var(--no)}
+.qt.rt{background:color-mix(in srgb,var(--warn) 22%,transparent);color:var(--warn)}
+.qd{font-size:12.5px;color:var(--tx2)}
+.qfrom{font-size:12.5px;color:var(--tx2);margin-bottom:8px}.qfrom b{color:var(--tx)}
+.rt{font-size:12px;font-weight:700;padding:3px 11px;border-radius:20px;margin-inline-start:auto}
+.rt.w{background:color-mix(in srgb,var(--warn) 20%,var(--bg3));color:var(--warn)}
+.rt.n{background:color-mix(in srgb,var(--no) 18%,var(--bg3));color:var(--no)}
+.rt.ok{background:color-mix(in srgb,var(--ok) 18%,var(--bg3));color:var(--ok)}
+/* lección: una tarjeta con el estado y un solo botón */
+.lc h1{font-size:23px}
+.lc p{font-size:14px;color:rgba(255,255,255,.82);margin:0}
+.lc-stars{display:flex;gap:3px;font-size:28px;line-height:1;color:rgba(255,255,255,.3);flex-shrink:0;padding-top:4px}
+.lc-stars .on{color:#ffd35c;text-shadow:0 2px 0 rgba(0,0,0,.18)}
+.lc-act{display:flex;align-items:center;gap:12px 18px;flex-wrap:wrap;margin-top:16px}
+.lc-act .mrow{margin:0}
+.lc .seg{background:rgba(255,255,255,.16)}.lc .seg button{color:rgba(255,255,255,.82)}
+.lc .seg button.on{background:#fff;color:#2a1d6e;box-shadow:none}
+.lc .mrow b{font-size:13px}
+.lc-tip{font-size:12.5px;color:rgba(255,255,255,.72);margin-top:6px}
+.lc-miss{border-top:1px solid rgba(255,255,255,.16);margin-top:14px;padding-top:12px;font-size:13.5px;font-weight:700;color:rgba(255,255,255,.92)}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 0}
+.rule{background:var(--bg2);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px}
+.rule b{display:flex;align-items:center;gap:6px;font-size:13.5px}
+.rule .s{color:var(--warn);font-size:15px}
+.rule>span{display:block;font-size:12.5px;color:var(--tx2);margin-top:3px;line-height:1.4}
+.rule.on{opacity:.72}
+.rule.next{border-color:var(--warn);box-shadow:0 0 0 4px color-mix(in srgb,var(--warn) 12%,transparent)}
+details.th>summary{cursor:pointer;font-size:15px;font-weight:700;color:var(--ac2);list-style:none}
+details.th>summary::-webkit-details-marker{display:none}
+details.th>summary::before{content:'\25b8\a0'}
+details.th[open]>summary::before{content:'\25be\a0'}
+.opens{font-size:14px;color:var(--tx2);margin:12px 2px 0}.opens b{color:var(--tx)}
+.lnav{display:flex;justify-content:space-between;gap:9px;margin:6px 0 18px}
+/* resultado */
+.rsec{background:var(--bg3);border-radius:14px;padding:13px 16px;margin:0 0 10px;text-align:start}
+.rsec h4{margin:0 0 6px;font-size:12px;color:var(--tx2);text-transform:uppercase;letter-spacing:.6px;font-weight:800}
+.rsec h4.fxh{margin-top:12px}
+.rrow{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:3px 0;color:var(--tx2)}
+.rrow b{color:var(--tx)}
+.rsec .hint{margin:6px 0 0}
+.rsec .stars{color:var(--warn);font-size:16px;letter-spacing:1px}
+.none{font-size:13.5px;color:var(--tx2)}
+@media(max-width:760px){.rules{grid-template-columns:1fr}.lc h1{font-size:20px}.lc-stars{font-size:22px}}

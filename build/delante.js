@@ -1,0 +1,13 @@
+const fs=require('fs'),path=require('path');const dir='build/i18n';
+const SRC=JSON.parse(fs.readFileSync(dir+'/src.json','utf8'));
+const readTsv=f=>{const m=new Map();fs.readFileSync(f,'utf8').split(/\r?\n/).forEach(l=>{const x=l.match(/^\s*(\d{4})[ \t]+(.*)$/);if(x)m.set(+x[1],x[2]);});return m;};
+const ar=new Map();for(const f of fs.readdirSync(dir+'/packets'))for(const [id,t] of readTsv(path.join(dir,'out','ar',f)))ar.set(id,t);
+console.log('== delante / antes / detrás');
+SRC.forEach((s,i)=>{if(/delante|detrás|antes de|enfrente/i.test(s))console.log('   '+(i+1)+' | '+s+'\n        ⇒ '+ar.get(i+1));});
+console.log('== AR usos de قبل (muestra)');
+SRC.forEach((s,i)=>{const t=ar.get(i+1)||'';if(/قبل/.test(t)&&!/antes|delante|hasta|hacia|por|para/i.test(s))console.log('   '+(i+1)+' | '+s+'\n        ⇒ '+t);});
+console.log('== AR usos de أمام');
+SRC.forEach((s,i)=>{const t=ar.get(i+1)||'';if(/أمام/.test(t))console.log('   '+(i+1)+' | '+s+'\n        ⇒ '+t);});
+console.log('== fuentes 213-219 y AR/RU/EN');
+for(let i=213;i<=219;i++)console.log('   '+i+' | '+SRC[i-1]+'  ⇒  '+ar.get(i));
+console.log('fin');

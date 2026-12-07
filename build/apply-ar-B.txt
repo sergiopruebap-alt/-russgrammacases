@@ -1,0 +1,3 @@
+ar: 0 error(es), 0 aviso(s)
+ar: 0 correcciones · iguales a lo que ya había 0 · problemas de formato 0 · QA ok
+Guardado en build\i18n\overrides\ar.tsv (0 correcciones para ar)

@@ -1,0 +1,130 @@
+0451	EXPLICACIÓN tras responder	собака  →  Femenino  ‖  книга  →  Femenino	-а → femenino.	-а → feminine.
+0452	EXPLICACIÓN tras responder	метро  →  Neutro	Extranjera invariable → neutro.	Invariable foreign word → neuter.
+0453	EXPLICACIÓN tras responder	имя  →  Neutro	-мя → neutro (grupo especial).	-мя → neuter (special group).
+0454	EXPLICACIÓN tras responder	здание  →  Neutro	-ие → neutro.	-ие → neuter.
+0455	EXPLICACIÓN tras responder	профессия  →  Femenino	-ия → femenino.	-ия → feminine.
+0456	EXPLICACIÓN tras responder	время  →  Neutro	-мя → neutro.	-мя → neuter.
+0457	EXPLICACIÓN tras responder	окно  →  Neutro  ‖  слово  →  Neutro	-о → neutro.	-о → neuter.
+0458	EXPLICACIÓN tras responder	мать  →  Femenino	Femenino en -ь (excepción a memorizar).	Feminine in -ь (exception to memorize).
+0459	EXPLICACIÓN tras responder	бабушка  →  Femenino	-а → femenino (persona femenina).	-а → feminine (female person).
+0460	EXPLICACIÓN tras responder	дверь  →  Femenino  ‖  соль  →  Femenino	Femenino en -ь.	Feminine in -ь.
+0461	EXPLICACIÓN tras responder	дедушка  →  Masculino	-а pero MASCULINO: es una persona masculina.	-а but MASCULINE: it is a male person.
+0462	EXPLICACIÓN tras responder	герой  →  Masculino  ‖  музей  →  Masculino	-й → masculino.	-й → masculine.
+0463	EXPLICACIÓN tras responder	день  →  Masculino	Masculino en -ь (contraste con ночь, f).	Masculine in -ь (contrast with ночь, f).
+0464	EXPLICACIÓN tras responder	словарь  →  Masculino	Masculino en -ь.	Masculine in -ь.
+0465	EXPLICACIÓN tras responder	дядя  →  Masculino	-я pero MASCULINO: persona masculina.	-я but MASCULINE: male person.
+0466	EXPLICACIÓN tras responder	подруга → ___  →  подруги	Tras г nunca se escribe ы → и. "друзья" es el plural de друг.	After г never write ы → и. "друзья" is the plural of друг.
+0467	EXPLICACIÓN tras responder	слово → ___  →  слова	Neutro -о → -а con acento desplazado.	Neuter -о → -а with the stress shifted.
+0468	EXPLICACIÓN tras responder	сын → ___  →  сыновья	Plural irregular con sufijo -овь-.	Irregular plural with the suffix -овь-.
+0469	EXPLICACIÓN tras responder	пальто → ___  →  пальто	Palabra extranjera INVARIABLE.	INVARIABLE foreign word.
+0470	EXPLICACIÓN tras responder	дерево → ___  →  деревья  ‖  брат → ___  →  братья	Plural irregular en -ья.	Irregular plural in -ья.
+0471	EXPLICACIÓN tras responder	дядя → ___  →  дяди	Tras д sí puede ы, pero -я → -и.	After д ы is possible, but -я → -и.
+0472	EXPLICACIÓN tras responder	сестра → ___  →  сёстры	Irregular: ё y acento en la raíz.	Irregular: ё and stress on the root.
+0473	EXPLICACIÓN tras responder	язык → ___  →  языки	Tras к → и. Acento al final.	After к → и. Final stress.
+0474	EXPLICACIÓN tras responder	дочь → ___  →  дочери	Irregular con sufijo -ер-.	Irregular with the suffix -ер-.
+0475	EXPLICACIÓN tras responder	имя → ___  →  имена	-мя → -мена.	-мя → -мена.
+0476	EXPLICACIÓN tras responder	дедушка  →  Animado  ‖  повар  →  Animado	Persona → animado.	Person → animate.
+0477	EXPLICACIÓN tras responder	собака  →  Animado  ‖  кошка  →  Animado	Animal → animado.	Animal → animate.
+0478	EXPLICACIÓN tras responder	животное  →  Inanimado	⚠️ Significa "animal" pero gramaticalmente es INANIMADO.	⚠️ It means "animal" but is grammatically INANIMATE.
+0479	EXPLICACIÓN tras responder	муха  →  Animado	Insecto real (mosca) → animado.	Real insect (fly) → animate.
+0480	EXPLICACIÓN tras responder	игрушка  →  Inanimado  ‖  шкаф  →  Inanimado	Objeto → inanimado.	Object → inanimate.
+0481	EXPLICACIÓN tras responder	дерево  →  Inanimado	Planta → inanimado.	Plant → inanimate.
+0482	EXPLICACIÓN tras responder	родители  →  Animado	Personas → animado.	People → animate.
+0483	EXPLICACIÓN tras responder	насекомое  →  Inanimado	⚠️ Significa "insecto" pero gramaticalmente es INANIMADO.	⚠️ It means "insect" but is grammatically INANIMATE.
+0484	EXPLICACIÓN tras responder	жук  →  Animado	Insecto real (escarabajo) → animado.	Real insect (beetle) → animate.
+0485	EXPLICACIÓN tras responder	интернет  →  Inanimado	Concepto/objeto → inanimado.	Concept/object → inanimate.
+0486	EXPLICACIÓN tras responder	город  →  Inanimado	Objeto/lugar → inanimado.	Object/place → inanimate.
+0487	EXPLICACIÓN tras responder	мышь  →  Animado	Animal → animado (aunque también sea "ratón de ordenador").	Animal → animate (even if it is also a "computer mouse").
+0488	EXPLICACIÓN tras responder	деревня → ___  →  деревни  ‖  тётя → ___  →  тёти	-я → -и.	-я → -и.
+0489	EXPLICACIÓN tras responder	время → ___  →  времена	-мя → -мена, acento final.	-мя → -мена, final stress.
+0490	EXPLICACIÓN tras responder	город → ___  →  города	Irregular: -а acentuado, no -ы.	Irregular: stressed -а, not -ы.
+0491	EXPLICACIÓN tras responder	врач → ___  →  врачи	Tras ч → и. "врачей" es acus/gen plural.	After ч → и. "врачей" is acc/gen plural.
+0492	EXPLICACIÓN tras responder	студент → ___  →  студенты	Consonante + ы.	Consonant + ы.
+0493	EXPLICACIÓN tras responder	кошка → ___  →  кошки	Tras к → и. "кошек" es gen/ac plural.	After к → и. "кошек" is gen/acc plural.
+0494	EXPLICACIÓN tras responder	мать → ___  →  матери	Irregular con -ер-.	Irregular with -ер-.
+0495	EXPLICACIÓN tras responder	друг → ___  →  друзья	Irregular. "друзей" es gen/ac plural.	Irregular. "друзей" is gen/acc plural.
+0496	EXPLICACIÓN tras responder	диван → ___  →  диваны  ‖  журналист → ___  →  журналисты	Regular con -ы.	Regular with -ы.
+0497	EXPLICACIÓN tras responder	музей → ___  →  музеи	-й → -и.	-й → -и.
+0498	EXPLICACIÓN tras responder	машина → ___  →  машины	-а → -ы.	-а → -ы.
+0499	EXPLICACIÓN tras responder	банк → ___  →  банки	Tras к → и, acento en la raíz.	After к → и, stress on the root.
+0500	EXPLICACIÓN tras responder	фамилия → ___  →  фамилии  ‖  Он отдыхает в ___ (Испания).  →  Испании	-ия → -ии.	-ия → -ии.
+0501	EXPLICACIÓN tras responder	посольство → ___  →  посольства	-о → -а.	-о → -а.
+0502	EXPLICACIÓN tras responder	словарь → ___  →  словари	Masculino -ь → -и acentuado.	Masculine -ь → stressed -и.
+0503	EXPLICACIÓN tras responder	карандаш → ___  →  карандаши	Tras ш → и (nunca ы).	After ш → и (never ы).
+0504	EXPLICACIÓN tras responder	улица → ___  →  улицы	-а → -ы tras ц (aquí sí, la regla de и es tras г к х ж ч ш щ).	-а → -ы after ц (here it does, the и rule is after г к х ж ч ш щ).
+0505	EXPLICACIÓN tras responder	кафе → ___  →  кафе	Extranjera INVARIABLE.	INVARIABLE foreign word.
+0506	EXPLICACIÓN tras responder	дом → ___  →  дома	Irregular: -а acentuado.	Irregular: stressed -а.
+0507	EXPLICACIÓN tras responder	Это мой друг. ___ работает в ресторане.  →  он	друг es masculino singular → он.	друг is masculine singular → он.
+0508	EXPLICACIÓN tras responder	Это новое платье. ___ очень дорогое.  →  оно	платье es NEUTRO → оно.	платье is NEUTER → оно.
+0509	EXPLICACIÓN tras responder	___ учусь в университете.  →  я	"учусь" es 1ª persona singular → я.	"учусь" is 1st person singular → я.
+0510	EXPLICACIÓN tras responder	Где ___ работаешь?  →  ты	"работаешь" es 2ª persona singular → ты.	"работаешь" is 2nd person singular → ты.
+0511	EXPLICACIÓN tras responder	Иван Иванович, кто ___ по национальности?  →  вы	Trato formal (nombre+patronímico) → вы.	Formal address (name+patronymic) → вы.
+0512	EXPLICACIÓN tras responder	Это моя подруга Катя. ___ работаем вместе.  →  мы	"работаем" es 1ª plural → мы.	"работаем" is 1st plural → мы.
+0513	EXPLICACIÓN tras responder	Это наши дети. ___ учатся в школе.  →  они	дети es plural → они.	дети is plural → они.
+0514	EXPLICACIÓN tras responder	Это моя тетрадь. ___ лежит на столе.  →  она	тетрадь es FEMENINO en -ь → она.	тетрадь is FEMININE in -ь → она.
+0515	EXPLICACIÓN tras responder	(я) платье → ___ платье  →  моё	платье es neutro → моё.	платье is neuter → моё.
+0516	EXPLICACIÓN tras responder	(мы) квартира → ___ квартира  →  наша	квартира femenino → наша.	квартира feminine → наша.
+0517	EXPLICACIÓN tras responder	(она) друзья → ___ друзья  →  её	его/её/их son SIEMPRE invariables.	его/её/их are ALWAYS invariable.
+0518	EXPLICACIÓN tras responder	(они) почта → ___ почта  →  их	их invariable, sin н- inicial (no hay preposición).	их invariable, no initial н- (there is no preposition).
+0519	EXPLICACIÓN tras responder	(ты) упражнение → ___ упражнение  →  твоё	упражнение neutro → твоё.	упражнение neuter → твоё.
+0520	EXPLICACIÓN tras responder	(вы) отчество → ___ отчество  →  ваше	отчество neutro → ваше.	отчество neuter → ваше.
+0521	EXPLICACIÓN tras responder	(я) парк → ___ парк  →  мой	парк masculino → мой.	парк masculine → мой.
+0522	EXPLICACIÓN tras responder	(ты) дети → ___ дети  →  твои	дети plural → твои.	дети plural → твои.
+0523	EXPLICACIÓN tras responder	(мы) книга → ___ книга  →  наша	книга femenino → наша.	книга feminine → наша.
+0524	EXPLICACIÓN tras responder	(он) лампа → ___ лампа  →  его	его invariable, no cambia con el género.	его invariable, it does not change with gender.
+0525	EXPLICACIÓN tras responder	(они) магазин → ___ магазин  →  их	их invariable. Sin preposición → sin н-.	их invariable. Without a preposition → without н-.
+0526	EXPLICACIÓN tras responder	(вы) газета → ___ газета  →  ваша	газета femenino → ваша.	газета feminine → ваша.
+0527	EXPLICACIÓN tras responder	(ты) ручка → ___ ручка  →  твоя	ручка femenino → твоя.	ручка feminine → твоя.
+0528	EXPLICACIÓN tras responder	(он) фильм → ___ фильм  →  его  ‖  (он) компьютер → ___ компьютер  →  его	его invariable.	его invariable.
+0529	EXPLICACIÓN tras responder	(мы) вино → ___ вино  →  наше	вино neutro → наше.	вино neuter → наше.
+0530	EXPLICACIÓN tras responder	(она) братья → ___ братья  →  её	её invariable incluso en plural.	её invariable even in the plural.
+0531	EXPLICACIÓN tras responder	(вы) работа → ___ работа  →  ваша	работа femenino → ваша.	работа feminine → ваша.
+0532	EXPLICACIÓN tras responder	(они) урок → ___ урок  →  их	их invariable.	их invariable.
+0533	EXPLICACIÓN tras responder	(я) школа → ___ школа  →  моя	школа femenino → моя.	школа feminine → моя.
+0534	EXPLICACIÓN tras responder	(мы) трамвай → ___ трамвай  →  наш	трамвай masculino → наш (sin acento).	трамвай masculine → наш (unstressed).
+0535	EXPLICACIÓN tras responder	(ты) зеркало → ___ зеркало  →  твоё	зеркало neutro → твоё.	зеркало neuter → твоё.
+0536	EXPLICACIÓN tras responder	___ семья хорошая.  →  эта	семья femenino singular.	семья feminine singular.
+0537	EXPLICACIÓN tras responder	___ дом большой.  →  этот	дом masculino singular.	дом masculine singular.
+0538	EXPLICACIÓN tras responder	___ тексты очень интересные.  →  эти	тексты plural.	тексты plural.
+0539	EXPLICACIÓN tras responder	___ дети ваши?  →  эти	дети plural (¡no es singular!).	дети plural (not singular!).
+0540	EXPLICACIÓN tras responder	___ блюдо русское.  →  это	блюдо neutro.	блюдо neuter.
+0541	EXPLICACIÓN tras responder	___ студент хорошо говорит по-английски.  →  этот	студент masculino.	студент masculine.
+0542	EXPLICACIÓN tras responder	___ джинсы новые.  →  эти	джинсы siempre plural.	джинсы always plural.
+0543	EXPLICACIÓN tras responder	___ машина очень дорогая.  →  эта  ‖  плохой + машина → ___ машина  →  плохая	машина femenino.	машина feminine.
+0544	EXPLICACIÓN tras responder	___ женщина не работает здесь.  →  эта	женщина femenino.	женщина feminine.
+0545	EXPLICACIÓN tras responder	___ озеро большое.  →  это	озеро neutro.	озеро neuter.
+0546	EXPLICACIÓN tras responder	___ гитара новая.  →  эта  ‖  новый + гитара → ___ гитара  →  новая	гитара femenino.	гитара feminine.
+0547	EXPLICACIÓN tras responder	___ мужчина живёт здесь.  →  этот	⚠️ мужчина termina en -а pero es MASCULINO.	⚠️ мужчина ends in -а but is MASCULINE.
+0548	EXPLICACIÓN tras responder	Сколько стоят ___ перчатки?  →  эти	перчатки plural.	перчатки plural.
+0549	EXPLICACIÓN tras responder	___ пиво очень вкусное.  →  это	пиво neutro.	пиво neuter.
+0550	EXPLICACIÓN tras responder	___ диалоги трудные и скучные.  →  эти	диалоги plural.	диалоги plural.
+0551	EXPLICACIÓN tras responder	Где живёт ___ журналист?  →  этот	журналист masculino.	журналист masculine.
+0552	EXPLICACIÓN tras responder	___ девушка очень красивая.  →  эта	девушка femenino.	девушка feminine.
+0553	EXPLICACIÓN tras responder	___ дерево старое.  →  это	дерево neutro.	дерево neuter.
+0554	EXPLICACIÓN tras responder	Где работают ___ переводчики?  →  эти	переводчики plural.	переводчики plural.
+0555	EXPLICACIÓN tras responder	___ собака очень умная.  →  эта  ‖  умный + собака → ___ собака  →  умная	собака femenino.	собака feminine.
+0556	EXPLICACIÓN tras responder	___ язык трудный.  →  этот	язык masculino.	язык masculine.
+0557	EXPLICACIÓN tras responder	Антон читает журнал. → (persona)  →  Кто читает журнал?	Антон es persona → Кто?	Антон is a person → Кто?
+0558	EXPLICACIÓN tras responder	Там лежит книга. → (cosa)  →  Что там лежит?	книга es cosa → Что? (no Какая, porque preguntamos por el sujeto).	книга is a thing → Что? (not Какая, because we ask about the subject).
+0559	EXPLICACIÓN tras responder	Мой родной город — Москва. → (cualidad m.)  →  Какой твой родной город?	город masculino → Какой?	город masculine → Какой?
+0560	EXPLICACIÓN tras responder	Это улица Пушкина. → (cualidad f.)  →  Какая это улица?	улица femenino → Какая?	улица feminine → Какая?
+0561	EXPLICACIÓN tras responder	Музыкант играет очень хорошо. → (persona)  →  Кто играет очень хорошо?	Музыкант es persona → Кто?	Музыкант is a person → Кто?
+0562	EXPLICACIÓN tras responder	Это озеро Байкал. → (cualidad n.)  →  Какое это озеро?	озеро neutro → Какое?	озеро neuter → Какое?
+0563	EXPLICACIÓN tras responder	Это русские книги. → (cualidad pl.)  →  Какие это книги?	книги plural → Какие?	книги plural → Какие?
+0564	EXPLICACIÓN tras responder	Телевизор стоит там. → (cosa)  →  Что стоит там?	Телевизор es inanimado → Что?	Телевизор is inanimate → Что?
+0565	EXPLICACIÓN tras responder	мой шарф, моё время, мои сапоги, моя словарь, мой чай  →  мой словарь	словарь es MASCULINO en -ь → мой.	словарь is MASCULINE in -ь → мой.
+0566	EXPLICACIÓN tras responder	пианина, дома, моря, сёстры, посольства, преподаватели  →  пианино	пианино es INVARIABLE.	пианино is INVARIABLE.
+0567	EXPLICACIÓN tras responder	наши фильмы, наша музыка, наше кухня, наш город  →  наша кухня	кухня es femenino → наша.	кухня is feminine → наша.
+0568	EXPLICACIÓN tras responder	новая ручка, новый дверь, новое пальто, новые туфли  →  новая дверь	дверь es FEMENINO en -ь → новая.	дверь is FEMININE in -ь → новая.
+0569	EXPLICACIÓN tras responder	студенты, заводы, квартиры, подругы, журналы, газеты  →  подруги	Tras г nunca ы → и.	After г never ы → и.
+0570	EXPLICACIÓN tras responder	твоя имя, твоя семья, твоё окно, твой дом, твои друзья  →  твоё имя	имя es NEUTRO (-мя) → твоё.	имя is NEUTER (-мя) → твоё.
+0571	EXPLICACIÓN tras responder	братья, матья, друзья, города, деревья, дочери, сыновья  →  матери	El plural de мать es матери (con -ер-).	The plural of мать is матери (with -ер-).
+0572	EXPLICACIÓN tras responder	этот официант, эта зима, это печенье, этот ночь, эти люди  →  эта ночь	ночь es FEMENINO en -ь → эта.	ночь is FEMININE in -ь → эта.
+0573	EXPLICACIÓN tras responder	какая машина, какое окно, какой язык, какие профессия  →  какая профессия	профессия es femenino SINGULAR → какая.	профессия is feminine SINGULAR → какая.
+0574	EXPLICACIÓN tras responder	ваш учебник, ваша дедушка, ваше упражение, ваш стол  →  ваш дедушка	дедушка es MASCULINO aunque acabe en -а.	дедушка is MASCULINE even though it ends in -а.
+0575	EXPLICACIÓN tras responder	большой + завод → ___ завод  →  большой	завод masculino.	завод masculine.
+0576	EXPLICACIÓN tras responder	большой + книга → ___ книга  →  большая	книга femenino.	книга feminine.
+0577	EXPLICACIÓN tras responder	большой + море → ___ море  →  большое	море neutro.	море neuter.
+0578	EXPLICACIÓN tras responder	новый + пальто → ___ пальто  →  новое	пальто neutro (invariable el sustantivo, no el adjetivo).	пальто neuter (the noun is invariable, not the adjective).
+0579	EXPLICACIÓN tras responder	новый + блюда → ___ блюда  →  новые	блюда plural.	блюда plural.
+0580	EXPLICACIÓN tras responder	хороший + фильм → ___ фильм  →  хороший	фильм masculino.	фильм masculine.
