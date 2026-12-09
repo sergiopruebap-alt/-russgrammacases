@@ -1,0 +1,11 @@
+adIsAdm	en	{0} is now a permanent administrator: next time you will sign in without the key.	sin will, next time you get in se lee como subordinada; sign in por coherencia con adKeyI
+adAccUp	en	▲ {0} % (was {1} %)	before + porcentaje suena raro; was marca mejor el valor anterior
+adAccDn	en	▼ {0} % (was {1} %)	before + porcentaje suena raro; was marca mejor el valor anterior
+adAccEq	en	{0} % (was {1} %)	before + porcentaje suena raro; was marca mejor el valor anterior
+adUnAdm	ru	Снять права администратора	Снять администратора suena a quitar a la persona; usar права администратора como en adUnQ
+adIsAdm	ar	تم منح {0} صلاحية المسؤول بشكل دائم: في المرة القادمة تدخل دون مفتاح.	أصبح {0} مسؤولًا obliga a concordar el género del nombre; la pasiva queda neutra para cualquier nombre
+adUnQ	ar	هل أزيل صلاحية المسؤول عن {0}؟ لن يتغيّر التقدّم.	تقدّمه depende del género del nombre; sin posesivo vale para cualquier perfil
+adUnDone	ar	تمت إزالة صلاحية المسؤول عن {0}.	لم يعد {0} مسؤولًا concuerda en género con el nombre; pasiva neutra, además coincide con adUnQ
+adAccUp	ar	▲ {0} % (سابقًا {1} %)	قبل + porcentaje resulta ambiguo; سابقًا es antes/previamente
+adAccDn	ar	▼ {0} % (سابقًا {1} %)	قبل + porcentaje resulta ambiguo; سابقًا es antes/previamente
+adAccEq	ar	{0} % (سابقًا {1} %)	قبل + porcentaje resulta ambiguo; سابقًا es antes/previamente

@@ -15,7 +15,7 @@ const ok = (name, fn) => { if (fn) fn(); n++; console.log('  ok  ' + name); };
 (async () => {
   handle = (await import(pathToFileURL(path.join(__dirname, '..', 'deploy', 'lib', 'core.js')).href)).handle;
   const ip = { 'x-forwarded-for': '9.9.9.9' }, ip2 = { 'x-forwarded-for': '8.8.8.8' }, ip3 = { 'x-forwarded-for': '5.5.5.5' };
-  let r, c1, c2, c4;
+  let r, c1, c2, c4, c5, c6, c7;
 
   console.log('servicio');
   r = await call('GET'); ok('estado del servicio', () => { assert.strictEqual(r.s, 200); assert.strictEqual(r.j.ok, true); assert.strictEqual(r.j.store, false); assert.strictEqual(r.j.admin, true); });
@@ -112,6 +112,57 @@ const ok = (name, fn) => { if (fn) fn(); n++; console.log('  ok  ' + name); };
   for (let i = 0; i < 9; i++) { r = await call('POST', { a: 'admin', op: 'list' }, null, ip3); assert.strictEqual(r.s, 403, 'intento ' + i); }
   r = await call('POST', { a: 'admin', op: 'list' }, null, ip3); ok('tras 10 claves equivocadas desde una conexión, toca esperar', () => { assert.strictEqual(r.s, 429); assert.strictEqual(r.j.error, 'locked'); });
   r = await call('POST', Object.assign({ a: 'admin', op: 'list' }, KEY), null, ip3); ok('aunque luego acierte', () => assert.strictEqual(r.s, 429));
+
+  console.log('administrador permanente (el perfil desde el que se entra con la clave)');
+  r = await call('POST', Object.assign({ a: 'admin', op: 'pin', name: 'Ana López', pin: '1234' }, KEY), null, ip2); assert.strictEqual(r.s, 200);   /* Ana seguía en espera por las pruebas de PIN: el administrador se la quita */
+  r = await call('POST', { a: 'login', name: 'Ana López', pin: '1234' }, null, ip); assert.strictEqual(r.s, 200); assert.strictEqual(r.j.adm, false); c5 = cookieOf(r);
+  ok('al entrar, un perfil normal no es administrador', () => {});
+  r = await call('POST', { a: 'me' }, 'kp=' + c5); ok('su sesión tampoco lo dice', () => assert.strictEqual(r.j.adm, false));
+  r = await call('POST', { a: 'admin', op: 'list' }, 'kp=' + c5, ip); ok('un perfil normal no entra al panel sin clave', () => assert.strictEqual(r.s, 403));
+  r = await call('POST', { a: 'admin', op: 'list', claim: 1 }, 'kp=' + c5, ip); ok('ni pidiendo ser administrador sin la clave', () => assert.strictEqual(r.s, 403));
+  r = await call('POST', Object.assign({ a: 'admin', op: 'list', claim: 1 }, KEY), null, ip2); ok('con la clave pero sin sesión no se hace administrador ningún perfil', () => { assert.strictEqual(r.s, 200); assert.strictEqual(r.j.adm, false); });
+  r = await call('POST', Object.assign({ a: 'admin', op: 'list', claim: 1 }, KEY), 'kp=' + c5, ip);
+  ok('con la clave desde su perfil, se hace administrador permanente', () => { assert.strictEqual(r.s, 200); assert.strictEqual(r.j.adm, true); assert.strictEqual(r.j.profiles.find(p => p.name === 'Ana López').adm, true); assert.strictEqual(r.j.profiles.find(p => p.name === 'Анна-Мaria_2.x').adm, false); });
+  r = await call('POST', { a: 'me' }, 'kp=' + c5); ok('su sesión ya lo dice', () => assert.strictEqual(r.j.adm, true));
+  r = await call('POST', { a: 'admin', op: 'list' }, 'kp=' + c5, ip3); ok('entra al panel con la sesión sola, sin clave (aunque su conexión esté castigada por claves malas)', () => { assert.strictEqual(r.s, 200); assert.strictEqual(r.j.adm, true); });
+  r = await call('POST', { a: 'login', name: 'ana lópez', pin: '1234' }, null, ip); ok('y al volver a entrar también consta', () => { assert.strictEqual(r.s, 200); assert.strictEqual(r.j.adm, true); });
+  r = await call('POST', { a: 'login', name: 'Анна-Мaria_2.x', pin: '2468' }, null, ip); assert.strictEqual(r.s, 200); c6 = cookieOf(r);
+  r = await call('POST', { a: 'admin', op: 'list' }, 'kp=' + c6, ip3); ok('otro perfil sigue sin entrar, aunque la clave ya se haya usado', () => assert.strictEqual(r.s, 429));
+  r = await call('POST', Object.assign({ a: 'admin', op: 'noadm', name: 'Nadie' }, KEY), null, ip); ok('quitar el administrador a un perfil que no existe', () => assert.strictEqual(r.j.error, 'nofile'));
+  r = await call('POST', Object.assign({ a: 'admin', op: 'noadm', name: 'Анна-Мaria_2.x' }, KEY), null, ip); ok('a uno que no lo era no le pasa nada', () => assert.strictEqual(r.s, 200));
+  r = await call('POST', { a: 'admin', op: 'noadm', name: 'Ana López' }, 'kp=' + c5, ip); ok('el propio administrador puede dejar de serlo', () => assert.strictEqual(r.s, 200));
+  r = await call('POST', { a: 'me' }, 'kp=' + c5); ok('su sesión ya no es de administrador', () => assert.strictEqual(r.j.adm, false));
+  r = await call('POST', { a: 'admin', op: 'list' }, 'kp=' + c5, ip); ok('y vuelve a necesitar la clave', () => assert.strictEqual(r.s, 403));
+
+  console.log('actividad: tiempo de uso, respuestas y mejora');
+  const NOW = Date.now(), dk = i => new Date(NOW + i * 864e5).toISOString().slice(0, 10), KEYLIST = Object.assign({ a: 'admin', op: 'list' }, KEY);
+  const listed = async n => { const q = await call('POST', KEYLIST, null, ip2); assert.strictEqual(q.s, 200); return q.j.profiles.find(p => p.name === n); };
+  r = await call('POST', { a: 'save', ver: 0, state: { lvl: 'a1' }, tm: -5, ans: 'x', hit: true, pg: 'nada', day: '2026-13-45' }, 'kp=' + c6); assert.strictEqual(r.s, 200);
+  r = await call('POST', { a: 'save', ver: 1, state: { lvl: 'a1' }, tm: 1e9, ans: 99999, hit: 99999 }, 'kp=' + c6); assert.strictEqual(r.s, 200);
+  r = await call('POST', { a: 'save', ver: 1, state: { lvl: 'a1' }, tm: 30 }, 'kp=' + c6); assert.strictEqual(r.s, 409);
+  { const p0 = await listed('Анна-Мaria_2.x'); ok('valores imposibles, demasiado grandes o con la versión vieja no cuentan', () => assert.strictEqual(p0.st, undefined)); }
+  r = await call('POST', { a: 'create', name: 'Marta', pin: '1234' }, null, ip); assert.strictEqual(r.s, 200); c7 = cookieOf(r);
+  for (let i = -10; i <= 0; i++) { const k = i + 11;
+    r = await call('POST', { a: 'save', ver: k - 1, state: st, tm: 60 * k, ans: 20, hit: 5 + k, day: dk(i), pg: { lv: 'a1', L: k, T: 57, S: 2 * k, W: 10 * k, F: 5 * k, TW: 1180 } }, 'kp=' + c7);
+    assert.strictEqual(r.s, 200, 'día ' + i); }
+  ok('once días de uso: 60 s más cada día, 20 respuestas y aciertos cada vez mejores', () => {});
+  { const pm = await listed('Marta'), ms = pm.st;
+    ok('el panel ve el tiempo total, las respuestas y los días de práctica', () => { assert.strictEqual(ms.tm, 3960); assert.strictEqual(ms.A, 220); assert.strictEqual(ms.C, 121); assert.strictEqual(ms.dd, 11); assert.ok(ms.seen > 0); assert.strictEqual(pm.words, 1); assert.strictEqual(pm.adm, false); });
+    ok('y cómo va el nivel', () => assert.deepStrictEqual(ms.pg, { lv: 'a1', L: 11, T: 57, S: 22, W: 110, F: 55, TW: 1180 }));
+    ok('sus últimos 14 días, uno por casilla', () => { assert.strictEqual(ms.days.length, 14); assert.deepStrictEqual(ms.days.map(d => d.t), [0, 0, 0, 60, 120, 180, 240, 300, 360, 420, 480, 540, 600, 660]); assert.strictEqual(ms.days[13].k, dk(0)); assert.strictEqual(ms.days[0].k, dk(-13)); });
+    ok('su última semana y la anterior', () => { assert.deepStrictEqual(ms.w1, { t: 3360, a: 140, c: 91 }); assert.deepStrictEqual(ms.w2, { t: 600, a: 80, c: 30 }); });
+    ok('cuánto mejoró respecto a 7 días antes de su último día', () => assert.deepStrictEqual(ms.dl, { L: 7, S: 14, W: 70, F: 35 })); }
+  r = await call('POST', { a: 'save', ver: 11, state: st }, 'kp=' + c7); assert.strictEqual(r.s, 200);
+  { const s1 = (await listed('Marta')).st; ok('un guardado sin uso medido no cambia la actividad', () => { assert.strictEqual(s1.tm, 3960); assert.strictEqual(s1.dd, 11); }); }
+  r = await call('POST', { a: 'create', name: 'Nico', pin: '1234' }, null, ip); assert.strictEqual(r.s, 200); const c8 = cookieOf(r);
+  r = await call('POST', { a: 'save', ver: 0, state: st, tm: 120, ans: 5, hit: 4, pg: { lv: 'b1', L: 1, T: 36, S: 1, W: 9, F: 2, TW: 700 } }, 'kp=' + c8); assert.strictEqual(r.s, 200);
+  { const p8 = await listed('Nico'); ok('con un solo día no hay con qué comparar', () => { assert.strictEqual(p8.st.dl, null); assert.deepStrictEqual(p8.st.w1, { t: 120, a: 5, c: 4 }); assert.deepStrictEqual(p8.st.w2, { t: 0, a: 0, c: 0 }); assert.strictEqual(p8.st.dd, 1); assert.strictEqual(p8.st.pg.lv, 'b1'); }); }
+  r = await call('POST', { a: 'save', ver: 1, state: st, tm: 10, day: dk(-70) }, 'kp=' + c8); assert.strictEqual(r.s, 200);
+  { const p8 = await listed('Nico'); ok('una fecha de hace más de 60 días se cuenta en el día de hoy', () => { assert.strictEqual(p8.st.tm, 130); assert.strictEqual(p8.st.dd, 1); assert.strictEqual(p8.st.days[13].t, 130); }); }
+  r = await call('POST', Object.assign({ a: 'admin', op: 'pin', name: 'Marta', pin: '8642' }, KEY), null, ip2); assert.strictEqual(r.s, 200);
+  { const s2 = (await listed('Marta')).st; ok('renovar el PIN no toca la actividad', () => assert.strictEqual(s2.tm, 3960)); }
+  r = await call('POST', Object.assign({ a: 'admin', op: 'del', name: 'Nico' }, KEY), null, ip2); assert.strictEqual(r.s, 200);
+  { const gone = await listed('Nico'); ok('borrar el perfil borra también su actividad', () => assert.strictEqual(gone, undefined)); }
 
   console.log('límites por conexión');
   for (let i = 0; i < 30; i++) { r = await call('POST', { a: 'create', name: 'Amigo ' + i, pin: '1234' }, null, { 'x-forwarded-for': '7.7.7.7' }); assert.strictEqual(r.s, 200, 'creación ' + i); }

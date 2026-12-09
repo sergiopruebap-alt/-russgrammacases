@@ -1,0 +1,210 @@
+TEXTOS NUEVOS (revisar en, ru y ar contra el español)
+
+adKeyNote
+  es: Estás dentro de tu perfil: al entrar con la clave, este perfil se vuelve administrador para siempre y ya no te la volverá a pedir.
+  en: You are inside your profile: once you sign in with the key, this profile becomes administrator for good and will not ask you for it again.
+  ru: Вы в своём профиле: после входа с ключом этот профиль навсегда становится администратором и больше не будет просить ключ.
+  ar: أنت داخل ملفك: بعد الدخول بالمفتاح يصبح هذا الملف مسؤولًا بشكل دائم ولن يطلبه منك مرة أخرى.
+adIsAdm
+  es: {0} ya es administrador permanente: la próxima vez entras sin clave.
+  en: {0} is now a permanent administrator: next time you get in without the key.
+  ru: {0} теперь постоянный администратор: в следующий раз входите без ключа.
+  ar: أصبح {0} مسؤولًا دائمًا: في المرة القادمة تدخل دون مفتاح.
+adUnAdm
+  es: Quitar administrador
+  en: Remove administrator
+  ru: Снять администратора
+  ar: إزالة المسؤول
+adUnQ
+  es: ¿Quitar el administrador a {0}? Su avance no cambia.
+  en: Remove administrator rights from {0}? Their progress stays the same.
+  ru: Снять с {0} права администратора? Прогресс не изменится.
+  ar: هل أزيل صلاحية المسؤول عن {0}؟ لن يتغيّر تقدّمه.
+adUnDone
+  es: {0} ya no es administrador.
+  en: {0} is no longer an administrator.
+  ru: {0} больше не администратор.
+  ar: لم يعد {0} مسؤولًا.
+adHowGo
+  es: Cómo van
+  en: How they are doing
+  ru: Как они продвигаются
+  ar: كيف يتقدّمون
+adSum
+  es: Perfiles: {0} · Con actividad esta semana: {1} · Tiempo de práctica en total: {2}
+  en: Profiles: {0} · Active this week: {1} · Total practice time: {2}
+  ru: Профили: {0} · Активны на этой неделе: {1} · Всего времени на занятия: {2}
+  ar: الملفات: {0} · نشطون هذا الأسبوع: {1} · إجمالي وقت التدريب: {2}
+adRefresh
+  es: Actualizar
+  en: Refresh
+  ru: Обновить
+  ar: تحديث
+adNow
+  es: Ahora mismo
+  en: Right now
+  ru: Прямо сейчас
+  ar: الآن
+adNoSeen
+  es: Sin datos de actividad
+  en: No activity data yet
+  ru: Данных об активности пока нет
+  ar: لا توجد بيانات نشاط بعد
+adLes
+  es: Lecciones
+  en: Lessons
+  ru: Уроки
+  ar: الدروس
+adWrL
+  es: Palabras
+  en: Words
+  ru: Слова
+  ar: الكلمات
+adTmL
+  es: Tiempo
+  en: Time
+  ru: Время
+  ar: الوقت
+adAccL
+  es: Aciertos
+  en: Correct
+  ru: Правильные ответы
+  ar: الإجابات الصحيحة
+adDays
+  es: Días de práctica: {0}
+  en: Days of practice: {0}
+  ru: Дней с занятиями: {0}
+  ar: أيام التدريب: {0}
+adLast7
+  es: Últimos 7 días de actividad ({0} – {1})
+  en: Last 7 active days ({0} – {1})
+  ru: Последние 7 дней с занятиями ({0} – {1})
+  ar: آخر 7 أيام نشاط ({0} – {1})
+adLast1
+  es: Último día de actividad ({0})
+  en: Last active day ({0})
+  ru: Последний день с занятиями ({0})
+  ar: آخر يوم نشاط ({0})
+adAcc1
+  es: {0} %
+  en: {0} %
+  ru: {0} %
+  ar: {0} %
+adAccUp
+  es: ▲ {0} % (antes {1} %)
+  en: ▲ {0} % (before {1} %)
+  ru: ▲ {0} % (ранее {1} %)
+  ar: ▲ {0} % (قبل {1} %)
+adAccDn
+  es: ▼ {0} % (antes {1} %)
+  en: ▼ {0} % (before {1} %)
+  ru: ▼ {0} % (ранее {1} %)
+  ar: ▼ {0} % (قبل {1} %)
+adAccEq
+  es: {0} % (antes {1} %)
+  en: {0} % (before {1} %)
+  ru: {0} % (ранее {1} %)
+  ar: {0} % (قبل {1} %)
+adBarsT
+  es: Minutos de práctica de cada uno de los últimos 14 días
+  en: Practice minutes on each of the last 14 days
+  ru: Минуты занятий в каждый из последних 14 дней
+  ar: دقائق التدريب في كل من آخر 14 يومًا
+
+TEXTOS YA USADOS EN LA APP (solo como referencia de términos; no corregir)
+
+pfAdmin
+  es: Administrador
+  en: Administrator
+  ru: Администратор
+  ar: المسؤول
+adKeyI
+  es: Entra con la clave de administrador para ver los perfiles y renovar los PIN olvidados.
+  en: Sign in with the administrator key to see every profile and renew forgotten PINs.
+  ru: Введите ключ администратора, чтобы видеть все профили и обновлять забытые PIN-коды.
+  ar: ادخل بمفتاح المسؤول لترى كل الملفات وتجدّد الأرقام المنسية.
+adHow
+  es: Estos son todos los perfiles. Si alguien olvida su PIN, renuévaselo y pásaselo por otro medio.
+  en: These are all the profiles. If someone forgets their PIN, renew it and share it with them another way.
+  ru: Здесь все профили. Если кто-то забыл PIN-код, обновите его и передайте другим способом.
+  ar: هذه كل الملفات. إن نسي أحد رقمه السري فجدّده له وأبلغه به بطريقة أخرى.
+adWords
+  es: {0} palabras guardadas
+  en: {0} words saved
+  ru: Сохранено слов: {0}
+  ar: الكلمات المحفوظة: {0}
+adRenew
+  es: Renovar PIN
+  en: Renew PIN
+  ru: Обновить PIN-код
+  ar: تجديد الرقم السري
+adDone
+  es: PIN renovado. Dale a {0} su nuevo PIN: {1}
+  en: PIN renewed. Give {0} their new PIN: {1}
+  ru: PIN-код обновлён. Новый PIN-код для {0}: {1}
+  ar: تم تجديد الرقم السري. الرقم السري الجديد لـ {0}: {1}
+pfPin
+  es: PIN de 4 números
+  en: 4-digit PIN
+  ru: PIN-код из 4 цифр
+  ar: رقم سري من 4 أرقام
+cpT
+  es: Cambiar PIN
+  en: Change PIN
+  ru: Сменить PIN-код
+  ar: تغيير الرقم السري
+syAgo
+  es: hace {0}
+  en: {0} ago
+  ru: {0} назад
+  ar: قبل {0}
+syNow
+  es: Guardar ahora
+  en: Save now
+  ru: Сохранить сейчас
+  ar: احفظ الآن
+syAgo
+  es: hace {0}
+  en: {0} ago
+  ru: {0} назад
+  ar: قبل {0}
+starsL
+  es: Estrellas
+  en: Stars
+  ru: Звёзды
+  ar: نجوم
+learned
+  es: Aprendido
+  en: Learned
+  ru: Выучено
+  ar: متعلَّم
+tMin
+  es: min
+  en: min
+  ru: мин
+  ar: دقائق
+brkLessons
+  es: {0} de {1} lecciones superadas
+  en: {0} of {1} lessons passed
+  ru: Пройдено уроков: {0} из {1}
+  ar: الدروس المجتازة {0} من {1}
+lvlN
+  es: Nivel {0}
+  en: Level {0}
+  ru: Уровень {0}
+  ar: المستوى {0}
+pfT
+  es: ¿Quién quiere practicar?
+  en: Who’s practising?
+  ru: Кто занимается?
+  ar: من يتدرّب؟
+pfI
+  es: Cada perfil guarda su propio avance en la nube y no se mezcla con el de nadie.
+  en: Each profile keeps its own progress in the cloud, and it never gets mixed with anyone else’s.
+  ru: У каждого профиля свой прогресс в облаке: он не смешивается с чужим.
+  ar: لكل ملف تقدّمه المحفوظ في السحابة، ولا يختلط بتقدّم أحد.
+syOk
+  es: Guardado en la nube
+  en: Saved in the cloud
+  ru: Сохранено в облаке
+  ar: محفوظ في السحابة

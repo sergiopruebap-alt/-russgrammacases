@@ -4,14 +4,21 @@
      POST  {a:'list'}          nombres de los perfiles, solo si el administrador activó la lista pública
      POST  {a:'create'}        crear perfil          name, pin, state (el avance que sube con el perfil, si hay)
      POST  {a:'login'}         entrar                name, pin
-     POST  {a:'me'}            sesión actual         → {name, ver, at, state} o {anon:true}
-     POST  {a:'save'}          guardar el avance     ver (el último que se bajó), state
+     POST  {a:'me'}            sesión actual         → {name, ver, at, state, adm} o {anon:true}
+     POST  {a:'save'}          guardar el avance     ver (el último que se bajó), state; y con ellos, si los
+                                                    hay, el uso medido por la app: tm (segundos), ans y hit
+                                                    (respuestas y aciertos), pg (cómo va el nivel), day
      POST  {a:'pin'}           cambiar el PIN        old, pin
      POST  {a:'logout'}        salir
-     POST  {a:'admin'}         administrador         key y op: list · pin (name, pin) · del (name) · public (val)
+     POST  {a:'admin'}         administrador         op: list · pin (name, pin) · del (name) · public (val) ·
+                                                    noadm (name). Se entra con la clave (key) o con la sesión
+                                                    de un perfil que ya es administrador; con la clave y
+                                                    claim:1 desde una sesión, ese perfil pasa a serlo para
+                                                    siempre
    El PIN no se guarda: solo un derivado lento (scrypt con sal). La sesión va en una cookie HttpOnly.
    El avance es un objeto JSON que el servidor no interpreta: así las versiones futuras de la app pueden
-   cambiar su forma sin tocar esto. Para que no se pisen dos dispositivos, cada guardado lleva el número de
+   cambiar su forma sin tocar esto (lo único que se lee de él es cuántas palabras lleva, para el panel del
+   administrador). Para que no se pisen dos dispositivos, cada guardado lleva el número de
    versión que vio el que guarda; si la nube ya va por otro, se rechaza (409) y la app decide. */
 import crypto from 'node:crypto';
 import { store, persistent, StoreError } from './store.js';
@@ -24,6 +31,10 @@ const IP_CREATE = 30;               // perfiles nuevos al día desde una misma c
 const IP_FAIL = 40;                 // intentos fallidos en 15 min desde una misma conexión
 const ADM_FAIL = 10;                // claves de administrador equivocadas en 15 min desde una misma conexión
 const ADM_MIN = 8;                  // longitud mínima de la clave de administrador
+const MAX_TM = 86400;               // segundos de uso que caben en un parte (un día, como mucho)
+const MAX_ANS = 5000;               // respuestas que caben en un parte
+const KEEP_DAYS = 60;               // días de actividad que se guardan por perfil
+const DAY_MS = 864e5, DAY_OK = /^\d{4}-\d{2}-\d{2}$/;
 const SCRYPT = { N: 16384, r: 8, p: 1 };
 const NAME_OK = /^[\p{L}\p{M}\p{N}][\p{L}\p{M}\p{N} ._-]{1,23}$/u;
 const PIN_OK = /^[0-9]{4}$/;
@@ -105,6 +116,52 @@ async function allProfiles() {
   return recs.map(r => { try { return r ? JSON.parse(r) : null; } catch (e) { return null; } }).filter(Boolean).sort((a, b) => a.name.localeCompare(b.name));
 }
 const isPublic = async () => (await store.get('cfg:public')) === '1';
+const wordsOf = s => (s && s.mem && typeof s.mem === 'object' ? Object.keys(s.mem).length : 0);
+
+/* ── uso medido por la app: cuánto tiempo, cuántas respuestas y cómo va el nivel, por días ──
+   Cada guardado puede traer tm (segundos de uso desde el último parte), ans y hit (respuestas y aciertos) y
+   pg (lecciones superadas, estrellas y palabras del nivel). El día lo pone el dispositivo, que es el que sabe
+   la fecha local; se guardan los últimos días para que el administrador vea si hay mejora. */
+const utcDay = t => new Date(t).toISOString().slice(0, 10);
+const dayMs = k => Date.UTC(+k.slice(0, 4), +k.slice(5, 7) - 1, +k.slice(8, 10));
+const cnt = (v, max) => (Number.isInteger(v) && v >= 0 && v <= max ? v : 0);
+function pgOk(p) {
+  if (!p || typeof p !== 'object' || Array.isArray(p)) return null;
+  const o = { lv: p.lv === 'b1' ? 'b1' : 'a1' };
+  for (const k of ['L', 'T', 'S', 'W', 'F', 'TW']) o[k] = cnt(p[k], 1e6);
+  return o;
+}
+/* suma el parte a lo ya guardado en el perfil; devuelve false si no traía nada */
+function track(rec, b, now) {
+  const tm = cnt(b.tm, MAX_TM), a = cnt(b.ans, MAX_ANS), c = Math.min(a, cnt(b.hit, MAX_ANS)), pg = pgOk(b.pg);
+  if (!tm && !a && !pg) return false;
+  let day = typeof b.day === 'string' && DAY_OK.test(b.day) ? b.day : utcDay(now);
+  const age = (dayMs(day) - now) / DAY_MS;
+  if (!(age <= 2 && age >= -KEEP_DAYS)) day = utcDay(now);   /* solo fechas de hoy en los últimos 60 días, o de mañana */
+  const st = rec.st || (rec.st = { tm: 0, A: 0, C: 0, dd: 0, at: 0, pg: null, d: {} });
+  const d = st.d[day] || (st.d[day] = { t: 0, a: 0, c: 0 });
+  if ((tm || a) && !d.t && !d.a) st.dd++;   /* un día más de práctica */
+  st.tm += tm; st.A += a; st.C += c; d.t += tm; d.a += a; d.c += c;
+  if (pg) { st.pg = pg; d.p = pg; }
+  if (tm || a) st.at = now;
+  const ks = Object.keys(st.d);
+  if (ks.length > KEEP_DAYS + 10) { ks.sort().slice(0, ks.length - KEEP_DAYS).forEach(k => delete st.d[k]); }
+  return true;
+}
+/* lo esencial de la actividad de un perfil, listo para pintar: sus últimos 14 días, su última semana y la
+   anterior, y cuánto cambió el avance respecto a 7 días antes de su último día */
+function brief(st) {
+  const ks = Object.keys(st.d || {}).sort(); if (!ks.length) return null;
+  const t0 = dayMs(ks[ks.length - 1]), at = i => utcDay(t0 + i * DAY_MS), day = k => st.d[k] || { t: 0, a: 0, c: 0 };
+  const win = f => { const o = { t: 0, a: 0, c: 0 }; for (let i = f; i < f + 7; i++) { const x = day(at(i)); o.t += x.t || 0; o.a += x.a || 0; o.c += x.c || 0; } return o; };
+  const days = []; for (let i = -13; i <= 0; i++) { const k = at(i), x = day(k); days.push({ k, t: x.t || 0, a: x.a || 0, c: x.c || 0 }); }
+  /* con qué se compara: cómo iba 7 días antes de su último día; si todavía no hay, el primer día con datos */
+  let ref = null;
+  for (let i = -7; i >= -13 && !ref; i--) if (day(at(i)).p) ref = day(at(i)).p;
+  for (let i = 0; i < ks.length - 1 && !ref; i++) if (st.d[ks[i]].p) ref = st.d[ks[i]].p;
+  const pg = st.pg || null, dl = pg && ref ? { L: pg.L - ref.L, S: pg.S - ref.S, W: pg.W - ref.W, F: pg.F - ref.F } : null;
+  return { tm: st.tm, A: st.A, C: st.C, dd: st.dd, seen: st.at || 0, pg, days, w1: win(-6), w2: win(-13), dl };
+}
 
 async function list() {
   if (!(await isPublic())) return json(200, { profiles: [] });
@@ -130,7 +187,7 @@ async function login(req, b) {
   const key = await derive(pin, rec ? rec.salt : NO_SALT), ok = !!rec && same(key, rec.hash);
   if (ok) {
     await store.del('a:' + n);
-    return json(200, { name: rec.name, ver: rec.ver, at: rec.at, state: rec.state || null }, await session(req, n));
+    return json(200, { name: rec.name, ver: rec.ver, at: rec.at, state: rec.state || null, adm: !!rec.adm }, await session(req, n));
   }
   return miss(n, req);
 }
@@ -138,7 +195,7 @@ async function login(req, b) {
 async function me(req) {
   const w = await who(req); if (!w) return json(200, { anon: true });
   await store.expire('s:' + w.t, SESS_DAYS * 86400);
-  return json(200, { name: w.rec.name, ver: w.rec.ver, at: w.rec.at, state: w.rec.state || null });
+  return json(200, { name: w.rec.name, ver: w.rec.ver, at: w.rec.at, state: w.rec.state || null, adm: !!w.rec.adm });
 }
 
 async function save(req, b) {
@@ -147,6 +204,7 @@ async function save(req, b) {
   const state = stateOk(b.state), rec = w.rec;
   if (rec.ver !== b.ver) return fail(409, 'stale', { ver: rec.ver, at: rec.at, state: rec.state || null });
   rec.state = state; rec.ver += 1; rec.at = Date.now();
+  track(rec, b, rec.at);
   await write(w.n, rec);
   await store.expire('s:' + w.t, SESS_DAYS * 86400);
   return json(200, { ver: rec.ver, at: rec.at });
@@ -169,19 +227,31 @@ async function logout(req) {
   return json(200, { ok: true }, { 'Set-Cookie': cookieHeader(req, '') });
 }
 
-/* la clave de administrador va en la variable ADMIN_KEY: ve todos los perfiles, renueva PINes olvidados,
-   borra perfiles y decide si al entrar se ve la lista de todos */
+/* el panel de administrador se entra de dos maneras: con la clave de la variable ADMIN_KEY, o con la sesión
+   de un perfil que ya es administrador. Quien entra con la clave desde su propio perfil (claim) lo convierte
+   en administrador permanente: desde ahí entra con su sesión, sin clave. */
 async function admin(req, b) {
-  const ip = ipKey(req) + ':adm', fails = +(await store.get(ip) || 0);
-  if (fails > ADM_FAIL) throw { status: 429, error: 'locked', wait: Math.max(1, Math.ceil((await store.ttl(ip)) / 60)) };   // con la conexión bloqueada no se prueba ni la clave buena
-  if (!adminOk(b.key)) {
-    if ((await bump(ip, TRY_WIN)) > ADM_FAIL) throw { status: 429, error: 'locked', wait: Math.ceil(TRY_WIN / 60) };
-    return fail(403, 'noadmin');
-  }
-  await store.del(ip);
+  const w = await who(req), own = !!(w && w.rec.adm), key = adminOk(b.key);
+  if (!own) {
+    const ip = ipKey(req) + ':adm', fails = +(await store.get(ip) || 0);
+    if (fails > ADM_FAIL) throw { status: 429, error: 'locked', wait: Math.max(1, Math.ceil((await store.ttl(ip)) / 60)) };   // con la conexión bloqueada no se prueba ni la clave buena
+    if (!key) {
+      if ((await bump(ip, TRY_WIN)) > ADM_FAIL) throw { status: 429, error: 'locked', wait: Math.ceil(TRY_WIN / 60) };
+      return fail(403, 'noadmin');
+    }
+    await store.del(ip);
+  } else if (key) await store.del(ipKey(req) + ':adm');
+  if (b.claim === 1 && key && w && !w.rec.adm) { w.rec.adm = 1; await write(w.n, w.rec); }
+  const isAdm = !!(w && w.rec.adm);
   if (b.op === 'list') {
-    const ps = (await allProfiles()).map(r => ({ name: r.name, at: r.at, words: r.state && r.state.mem && typeof r.state.mem === 'object' ? Object.keys(r.state.mem).length : 0 }));
-    return json(200, { profiles: ps, public: await isPublic() });
+    const ps = (await allProfiles()).map(r => Object.assign({ name: r.name, at: r.at, adm: !!r.adm, words: wordsOf(r.state) }, r.st ? { st: brief(r.st) } : {}));
+    return json(200, { profiles: ps, public: await isPublic(), adm: isAdm });
+  }
+  if (b.op === 'noadm') {
+    const n = norm(b.name), rec = n ? await read(n) : null;
+    if (!rec) throw { status: 404, error: 'nofile' };
+    if (rec.adm) { delete rec.adm; await write(n, rec); }
+    return json(200, { ok: true });
   }
   if (b.op === 'pin') {
     const n = norm(b.name), next = String(b.pin || ''), rec = n ? await read(n) : null;

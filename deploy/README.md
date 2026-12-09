@@ -28,6 +28,9 @@ perfiles (`api/prof.js`, con su lógica en `lib/`). No tiene dependencias: no ha
    git push -u origin main
    ```
 
+   También vale subir la carpeta entera del proyecto, con `deploy/` dentro. En ese caso, en Vercel, «Settings
+   → General → Root Directory» tiene que ser `deploy`.
+
 2. **Conectar Vercel.** Entra en vercel.com con tu cuenta de GitHub → «Add New… → Project» → «Import» sobre
    el repositorio → deja todas las opciones como estén → «Deploy». Al terminar tendrás la dirección
    `https://NOMBRE-DEL-PROYECTO.vercel.app`.
@@ -39,8 +42,8 @@ perfiles (`api/prof.js`, con su lógica en `lib/`). No tiene dependencias: no ha
 4. **Crear la clave de administrador.** En el proyecto: «Settings → Environment Variables» → añade una
    variable llamada `ADMIN_KEY` con una frase larga que solo tú conozcas (8 caracteres como mínimo) →
    «Save». Después, en «Deployments», abre los tres puntos del último despliegue → «Redeploy», para que la
-   función reciba la clave. Sin ella la app funciona igual para todos, pero no hay panel de administrador:
-   el botón «Administrador» no aparece.
+   función reciba la clave. Sin ella la app funciona igual para todos, pero nadie puede hacerse
+   administrador.
 
 5. **Comprobar.** Abre `https://NOMBRE-DEL-PROYECTO.vercel.app/api/prof`. Tiene que mostrar `"ok":true`,
    `"store":true` y `"admin":true`. Si `"store"` es `false`, falta el paso 3; si `"admin"` es `false`,
@@ -55,9 +58,18 @@ node tools/deploy.js "C:/Users/TU-USUARIO/Downloads/Padeji_Trainer_Completo_v5.h
 node tools/apitest.js
 ```
 
-Se regenera `deploy/index.html` y se comprueba la función (69 pruebas de la lógica y 20 de la conexión con
-Upstash). Sube los cambios a GitHub y Vercel publica solo. El avance de cada persona vive en la base de
-datos, no en la página, así que no se pierde.
+Se regenera `deploy/index.html` y se comprueba la función (96 pruebas de la lógica y 20 de la conexión con
+Upstash). Luego sube los cambios a GitHub y Vercel publica solo. El repositorio puede ser esta carpeta sola
+o la carpeta entera del proyecto con `deploy/` dentro (es lo que hay ahora): con git,
+
+```
+git add -A
+git commit -m "Administrador permanente y Cómo van"
+git push
+```
+
+o con GitHub Desktop: «Commit» y después «Push origin». El avance de cada persona vive en la base de datos,
+no en la página, así que no se pierde.
 
 ## Perfiles: cada uno con su avance
 
@@ -70,8 +82,9 @@ Al abrir la app aparece «¿Quién quiere practicar?», como en Netflix.
   ese PIN.
 - **Tu perfil en un dispositivo nuevo**: «Ya tengo perfil y no aparece aquí» → nombre y PIN.
 - **Probar sin perfil**: la app funciona, pero el avance queda solo en ese dispositivo.
-- En el menú del perfil (botón con tu inicial, arriba a la derecha): **Cambiar PIN** (pidiendo el actual) y
-  **Cambiar de perfil**, que guarda lo pendiente en la nube y deja el dispositivo como nuevo.
+- En el menú del perfil (botón con tu inicial, arriba a la derecha): **Cambiar PIN** (pidiendo el actual),
+  **Cambiar de perfil** (guarda lo pendiente en la nube y deja el dispositivo como nuevo) y, si hay
+  administrador, **Administrador**.
 
 Detalles:
 
@@ -83,22 +96,48 @@ Detalles:
   pregunta cuál conservar.
 - Crear un perfil sin haber entrado antes sube con él el avance que ya hubiera en ese dispositivo.
 
-## Administrador: cuando alguien olvida su PIN
+## Administrador
 
-Tú puedes ver todos los perfiles y ponerles un PIN nuevo, sin tocar su avance. El botón **Administrador**
-está en la pantalla «¿Quién quiere practicar?» y también en el menú de tu propio perfil.
+Hay dos maneras de entrar al panel:
 
-1. Toca «Administrador» y escribe tu clave (la de `ADMIN_KEY`, tal cual: los espacios cuentan). La clave no
-   se guarda en el navegador: se pide cada vez que se abre el panel.
-2. Verás la lista de perfiles con sus palabras guardadas.
-3. Toca **Renovar PIN** junto al nombre de esa persona → escribe un PIN nuevo de 4 números → «Guardar» →
+- **Con la clave.** Toca el botón **Administrador** (está en la pantalla «¿Quién quiere practicar?» y en el
+  menú de tu perfil) y escribe la clave de `ADMIN_KEY`, tal cual: los espacios cuentan. No se guarda en el
+  navegador, así que se pide cada vez.
+- **Con tu propio perfil, que es administrador para siempre** (es lo cómodo). Entra en tu perfil, abre su
+  menú, toca **Administrador** y escribe la clave una última vez. Desde ese momento ese perfil es
+  administrador: el panel se abre con tu sesión, sin clave, en cualquier dispositivo donde entres con él.
+  Para deshacerlo, toca «Quitar administrador» en su tarjeta.
+
+Tras 10 claves equivocadas desde una misma conexión, el panel queda en espera 15 minutos (no afecta a un
+perfil que ya es administrador).
+
+### Cómo van
+
+El panel enseña una tarjeta por perfil, la más reciente primero, con un botón «Actualizar»:
+
+- **Quién y cuándo**: el nombre, su nivel y su última actividad («Ahora mismo», «hace 3 d»…).
+- **Lecciones**: cuántas lleva superadas de las que tiene su nivel, con su barra de progreso.
+- **Palabras**: las que ha aprendido en el nivel y sus estrellas (★).
+- **Tiempo**: el total de práctica y cuántos días ha practicado.
+- **Barras**: los minutos de cada uno de sus últimos 14 días.
+- **Mejora**: sus últimos 7 días de actividad frente a los 7 anteriores: cuántas lecciones y palabras ganó,
+  cuánto tiempo practicó y su porcentaje de aciertos (en verde con ▲ si sube, en rojo con ▼ si baja).
+
+Arriba va el total: cuántos perfiles hay, cuántos practicaron esta semana y el tiempo de práctica de todos.
+
+Cómo se mide: la app cuenta el tiempo mientras está a la vista y hay actividad (si la dejas abierta sin
+tocarla más de 3 minutos, deja de contar) y cuenta cada respuesta. Lo sube solo junto con el avance y, si
+solo estás leyendo, al menos cada 5 minutos. Los perfiles que no hayan abierto la app desde esta
+actualización salen con «Sin datos de actividad». Estas cifras las ve solo el administrador: cada perfil
+solo ve las suyas.
+
+### Renovar un PIN olvidado
+
+1. Toca **Renovar PIN** junto al nombre de esa persona → escribe un PIN nuevo de 4 números → «Guardar» →
    pásaselo por otro medio (un mensaje, por ejemplo). Con el PIN nuevo entra en seguida, aunque su perfil
    estuviera en espera por intentos equivocados, y los dispositivos donde ya estaba abierto siguen abiertos.
-4. **Borrar** elimina un perfil con todo su avance y no se puede deshacer. Si borras el perfil que tienes
+2. **Borrar** elimina un perfil con todo su avance y no se puede deshacer. Si borras el perfil que tienes
    abierto en ese dispositivo, la app vuelve a la pantalla de perfiles.
-
-«Salir del administrador» cierra el panel y olvida la clave. Tras 10 claves equivocadas desde una misma
-conexión, el panel queda en espera 15 minutos.
 
 ### Mostrar todos los perfiles al entrar
 
@@ -116,8 +155,8 @@ Al final del panel hay un interruptor:
   integración de Vercel) o `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` (las de Upstash). Sin
   ninguna, la función responde con un error en vez de fingir que guarda. `KALINKA_LOCAL=1` guarda en
   memoria, solo para pruebas.
-- `ADMIN_KEY`: la clave del administrador, de 8 caracteres como mínimo. Sin ella no hay panel de
-  administrador.
+- `ADMIN_KEY`: la clave del administrador, de 8 caracteres como mínimo. Sirve para entrar al panel y para
+  hacer administrador a tu perfil; después ese perfil entra solo con su sesión.
 
 Claves en la base de datos: `u:<nombre>` (perfil y avance), `s:<token>` (sesiones), `a:` y `l:` (intentos y
 bloqueos), `ip:` (límites por conexión, solo una huella irreversible), `p` (la lista de nombres) y
@@ -137,3 +176,6 @@ probar también el panel de administrador, arráncalo con una clave cualquiera d
 ```
 ADMIN_KEY="clave de pruebas" node tools/devsite.js
 ```
+
+Y, con el servidor arrancado, `node tools/seed-demo.js "clave de pruebas"` (en otra terminal) lo llena con
+perfiles de ejemplo y días de práctica, para ver «Cómo van» con datos.

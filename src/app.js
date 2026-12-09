@@ -271,6 +271,28 @@ cpNew:['PIN nuevo (4 números)','New PIN (4 digits)','Новый PIN-код (4 �
 cpSave:['Cambiar PIN','Change PIN','Сменить PIN-код','تغيير الرقم السري'],
 cpDone:['PIN cambiado.','PIN changed.','PIN-код изменён.','تم تغيير الرقم السري.'],
 cpEBad:['PIN actual incorrecto. Intentos que te quedan: {0}.','Wrong current PIN. Attempts left: {0}.','Неверный текущий PIN-код. Осталось попыток: {0}.','الرقم السري الحالي غير صحيح. المحاولات المتبقية: {0}.'],
+adKeyNote:['Estás dentro de tu perfil: al entrar con la clave, este perfil se vuelve administrador para siempre y ya no te la volverá a pedir.','You are inside your profile: once you sign in with the key, this profile becomes administrator for good and will not ask you for it again.','Вы в своём профиле: после входа с ключом этот профиль навсегда становится администратором и больше не будет просить ключ.','أنت داخل ملفك: بعد الدخول بالمفتاح يصبح هذا الملف مسؤولًا بشكل دائم ولن يطلبه منك مرة أخرى.'],
+adIsAdm:['{0} ya es administrador permanente: la próxima vez entras sin clave.','{0} is now a permanent administrator: next time you will sign in without the key.','{0} теперь постоянный администратор: в следующий раз входите без ключа.','تم منح {0} صلاحية المسؤول بشكل دائم: في المرة القادمة تدخل دون مفتاح.'],
+adUnAdm:['Quitar administrador','Remove administrator','Снять права администратора','إزالة المسؤول'],
+adUnQ:['¿Quitar el administrador a {0}? Su avance no cambia.','Remove administrator rights from {0}? Their progress stays the same.','Снять с {0} права администратора? Прогресс не изменится.','هل أزيل صلاحية المسؤول عن {0}؟ لن يتغيّر التقدّم.'],
+adUnDone:['{0} ya no es administrador.','{0} is no longer an administrator.','{0} больше не администратор.','تمت إزالة صلاحية المسؤول عن {0}.'],
+adHowGo:['Cómo van','How they are doing','Как они продвигаются','كيف يتقدّمون'],
+adSum:['Perfiles: {0} · Con actividad esta semana: {1} · Tiempo de práctica en total: {2}','Profiles: {0} · Active this week: {1} · Total practice time: {2}','Профили: {0} · Активны на этой неделе: {1} · Всего времени на занятия: {2}','الملفات: {0} · نشطون هذا الأسبوع: {1} · إجمالي وقت التدريب: {2}'],
+adRefresh:['Actualizar','Refresh','Обновить','تحديث'],
+adNow:['Ahora mismo','Right now','Прямо сейчас','الآن'],
+adNoSeen:['Sin datos de actividad','No activity data yet','Данных об активности пока нет','لا توجد بيانات نشاط بعد'],
+adLes:['Lecciones','Lessons','Уроки','الدروس'],
+adWrL:['Palabras','Words','Слова','الكلمات'],
+adTmL:['Tiempo','Time','Время','الوقت'],
+adAccL:['Aciertos','Correct','Правильные ответы','الإجابات الصحيحة'],
+adDays:['Días de práctica: {0}','Days of practice: {0}','Дней с занятиями: {0}','أيام التدريب: {0}'],
+adLast7:['Últimos 7 días de actividad ({0} – {1})','Last 7 active days ({0} – {1})','Последние 7 дней с занятиями ({0} – {1})','آخر 7 أيام نشاط ({0} – {1})'],
+adLast1:['Último día de actividad ({0})','Last active day ({0})','Последний день с занятиями ({0})','آخر يوم نشاط ({0})'],
+adAcc1:['{0} %','{0} %','{0} %','{0} %'],
+adAccUp:['▲ {0} % (antes {1} %)','▲ {0} % (was {1} %)','▲ {0} % (ранее {1} %)','▲ {0} % (سابقًا {1} %)'],
+adAccDn:['▼ {0} % (antes {1} %)','▼ {0} % (was {1} %)','▼ {0} % (ранее {1} %)','▼ {0} % (سابقًا {1} %)'],
+adAccEq:['{0} % (antes {1} %)','{0} % (was {1} %)','{0} % (ранее {1} %)','{0} % (سابقًا {1} %)'],
+adBarsT:['Minutos de práctica de cada uno de los últimos 14 días','Practice minutes on each of the last 14 days','Минуты занятий в каждый из последних 14 дней','دقائق التدريب في كل من آخر 14 يومًا'],
 };
 /* Idea clave y ejemplo de cada caso */
 const KEY={
@@ -969,6 +991,7 @@ function resolve(q,good,given,trapTxt){
   /* lo que sigue fallando se guarda para el resultado y el descanso: es lo que toca mirar antes de seguir */
   if(!good&&g) S.fails=S.fails.filter(f=>f.id!==q.id).concat([{id:q.id,wrong:S.wrong[q.id]}]); else if(good&&g) S.fails=S.fails.filter(f=>f.id!==q.id);
   S.qLog.push({t:dt,c:!!good,f:!!good&&dt<=(THR[q.k]||1e4),id:q.id,sg:q.sg,ret:q.ret||0});
+  syAnswer(!!good);   /* cuenta la respuesta para el administrador */
   if(good){ S.ok++; S.streak++; S.best=Math.max(S.best,S.streak); } else S.streak=0;
   S.ans={key:S.qi+':'+q.id,good:!!good,given:String(given||''),trapTxt:trapTxt||null,g,dt,back,fix};
   save(); paintAnswer(q); showFeedback(q); }
@@ -1188,11 +1211,15 @@ function resetProgress(){ if(!confirm(U(SY.name?'resetQ2':'resetQ'))) return; tr
    Cambiar de perfil deja el dispositivo como nuevo. Reiniciar el progreso borra también la nube.
    S.own dice de qué perfil es el avance que hay en este dispositivo. Quien tiene la clave de
    administrador (variable ADMIN_KEY del servidor) ve todos los perfiles y renueva los PIN olvidados, y
-   decide si al entrar se ofrecen todos o solo los usados en ese dispositivo.
+   decide si al entrar se ofrecen todos o solo los usados en ese dispositivo. Si entra con la clave desde
+   su propio perfil, ese perfil pasa a ser administrador para siempre (SY.meAdm) y entra con la sesión.
+   Además la app mide su uso (SY.use: tiempo con la app a la vista; SY.ans y SY.ok: respuestas y aciertos) y
+   lo sube con el avance: en el panel, «Cómo van» enseña por perfil cómo va, cuánto ha practicado (14 días)
+   y si mejora (sus últimos 7 días frente a los 7 anteriores).
    ══════════════════════════════════════════════════════════ */
-const SY={on:false,name:null,ver:0,dirty:false,st:'off',at:0,busy:false,cloud:null,admin:false,all:[]},SYK='padezi6.sy',PFK='padezi6.profiles',PF_NAME=/^[\p{L}\p{M}\p{N}][\p{L}\p{M}\p{N} ._-]{1,23}$/u;
+const SY={on:false,name:null,ver:0,dirty:false,st:'off',at:0,busy:false,cloud:null,admin:false,meAdm:false,all:[],chg:false,use:0,ans:0,ok:0,sent:0},SYK='padezi6.sy',PFK='padezi6.profiles',PF_NAME=/^[\p{L}\p{M}\p{N}][\p{L}\p{M}\p{N} ._-]{1,23}$/u;
 const ADM={pub:false,list:[]};
-let syT=0,syN=0,pfMode='pick',pfPick='',pfBusy=false,pfLang=null,ADMK='';
+let syT=0,syN=0,pfMode='pick',pfPick='',pfBusy=false,pfLang=null,ADMK='',ADMS=false,syAct=0;
 /* los dígitos árabes (٤٥٦٧) valen lo mismo que 0-9 */
 const digits=s=>String(s||'').replace(/[\u0660-\u0669\u06f0-\u06f9]/g,d=>String(d.charCodeAt(0)-(d<='\u0669'?0x660:0x6f0))).replace(/\D/g,'');
 /* lo que se recuerda entre sesiones: de qué perfil es el avance que quedó en el navegador y si faltaba por subir */
@@ -1231,7 +1258,7 @@ function syPop(){
     if(SY.st==='conflict') h+='<button class="lrow" onclick="syConflict()"><span class="nm">\u26a0\ufe0f '+U('syFix')+'</span></button>';
     h+='<button class="lrow" onclick="cpOpen()"><span class="nm">\ud83d\udd11 '+U('cpT')+'</span></button>';
     h+='<button class="lrow" onclick="profOut()"><span class="nm">\u21c4 '+U('profOut')+'</span></button>';
-    if(SY.admin) h+='<button class="lrow" onclick="admOpen()"><span class="nm">\ud83d\udee1 '+U('pfAdmin')+'</span></button>';
+    if(syAdm()) h+='<button class="lrow" onclick="admOpen()"><span class="nm">\ud83d\udee1 '+U('pfAdmin')+'</span></button>';
   } else h+='<button class="lrow" onclick="closePop();profOpen()"><span class="nm">'+U('syJoin')+'</span></button>';
   return h;
 }
@@ -1243,19 +1270,48 @@ function popAlign(p){ const t=document.querySelector('.top-in'),k=$(p==='#langPo
 
 /* subir: cada cambio espera 4 s por si viene otro; sin conexión se reintenta solo */
 function syBadge(st){ SY.st=st; syTop(); }
-function syDirty(){ if(!SY.on||!SY.name) return; SY.dirty=true; syBadge(SY.st==='conflict'?'conflict':'pend'); syMeta({name:SY.name,ver:SY.ver,dirty:true}); clearTimeout(syT); syT=setTimeout(syFlush,4000); }
+function syDirty(){ if(!SY.on||!SY.name) return; SY.dirty=true; SY.chg=true; syBadge(SY.st==='conflict'?'conflict':'pend'); syMeta({name:SY.name,ver:SY.ver,dirty:true}); clearTimeout(syT); syT=setTimeout(syFlush,4000); }
+/* lo medido (tiempo y respuestas) también se sube solo, sin esperar a un cambio en el avance; como el avance
+   de este dispositivo no cambió, si la nube cambió manda la nube sin preguntar */
+function syStat(){ if(!SY.on||!SY.name||SY.dirty) return; SY.dirty=true; syBadge(SY.st==='conflict'?'conflict':'pend'); clearTimeout(syT); syT=setTimeout(syFlush,4000); }
 async function syFlush(force){
   if(!SY.on||!SY.name) return true;
   if(!SY.dirty) return true;
   if(SY.busy) return false;
   if(!force&&navigator.onLine===false){ syBadge('err'); return false; }
+  let rep=null; try{ rep=syRep(); }catch(e){}   /* las estadísticas nunca pueden estorbar el guardado del avance */
   SY.busy=true; syBadge('busy');
-  let r=null; try{ r=await api('save',{ver:SY.ver,state:snap()}); }catch(e){}
+  let r=null; try{ r=await api('save',Object.assign({ver:SY.ver,state:snap()},rep)); }catch(e){}
   SY.busy=false;
-  if(r&&r.s===200){ SY.dirty=false; SY.ver=r.j.ver||SY.ver+1; SY.at=r.j.at||Date.now(); syN=0; syMeta({name:SY.name,ver:SY.ver,dirty:false,at:SY.at}); syBadge('ok'); return true; }
-  if(r&&r.s===409){ SY.cloud={ver:r.j.ver,state:r.j.state}; syBadge('conflict'); syConflict(); return false; }
+  if(r&&r.s===200){ SY.dirty=false; SY.chg=false; SY.ver=r.j.ver||SY.ver+1; SY.at=r.j.at||Date.now(); syN=0; SY.sent=Date.now(); syGot(rep); syMeta({name:SY.name,ver:SY.ver,dirty:false,at:SY.at}); syBadge('ok'); return true; }
+  if(r&&r.s===409){ SY.cloud={ver:r.j.ver,state:r.j.state}; if(SY.chg){ syBadge('conflict'); syConflict(); } else { syPick(1); SY.sent=0; } return false; }
   if(r&&r.s===401){ SY.name=null; syMeta({dirty:true}); syBadge('anon'); toast(U('syLost'),6000); profOpen(); return false; }   /* el nombre se guarda: al volver a entrar se rescatan los cambios sin subir */
   syBadge('err'); clearTimeout(syT); syT=setTimeout(syFlush,Math.min(6e4,15000*++syN)); return false;
+}
+/* el panel de administrador existe si el servidor tiene clave (SY.admin) o si este perfil ya es administrador (SY.meAdm) */
+const syAdm=()=>SY.admin||SY.meAdm;
+
+/* ── uso medido: cuánto tiempo se practica y cuántas respuestas se aciertan; lo ve el administrador ──
+   Lo pendiente por subir es de este dispositivo, no del avance: se guarda en padezi6.sy (use, ans, ok) y viaja
+   con cada guardado (syRep). El tiempo cuenta de 15 en 15 segundos mientras la app está a la vista y hubo
+   actividad hace menos de 3 min: una pestaña abierta y olvidada no cuenta. Sin perfil no se mide nada. */
+const syPersist=()=>syMeta({use:SY.use,ans:SY.ans,ok:SY.ok});
+/* cómo va el nivel, en corto: lecciones superadas, estrellas y palabras (aprendidas = caja 1 o más) */
+function syProg(){
+  const v=LES[S.lvl]?S.lvl:'a1',SI=allInfo(v); let L=0,ST=0,W=0,F=0,TW=0;
+  SI.forEach(x=>{ if(x.pass) L++; ST+=x.stars; W+=Math.round(x.lp*x.tot/100); F+=Math.round(x.fp*x.tot/100); TW+=x.tot; });
+  return {lv:v,L,T:LES[v].length,S:ST,W,F,TW};
+}
+const syDay=()=>{ const d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); };
+/* el parte que viaja con el próximo guardado; null si no hay nada pendiente */
+function syRep(){ const tm=Math.min(86400,SY.use|0),a=Math.min(5000,SY.ans|0); return tm>0||a>0?{tm,ans:a,hit:Math.min(a,SY.ok|0),pg:syProg(),day:syDay()}:null; }
+/* lo que ya está en la nube deja de estar pendiente, sin perder lo contado mientras subía */
+function syGot(rep){ if(!rep) return; SY.use=Math.max(0,SY.use-rep.tm); SY.ans=Math.max(0,SY.ans-rep.ans); SY.ok=Math.max(0,SY.ok-rep.hit); syPersist(); }
+function syAnswer(good){ if(!SY.on||!SY.name) return; SY.ans++; if(good) SY.ok++; syPersist(); }
+function syTick(){
+  if(!SY.on||!SY.name) return;
+  if(syAct&&document.visibilityState==='visible'&&Date.now()-syAct<18e4){ SY.use=Math.min(86400,SY.use+15); syPersist(); }
+  if(!SY.dirty&&!SY.busy&&(SY.use||SY.ans)&&Date.now()-SY.sent>=3e5) syStat();   /* sin cambios en el avance: cada 5 min sube lo medido */
 }
 /* dos dispositivos guardaron a la vez: se decide a mano y el otro avance se pierde */
 function syConflict(){
@@ -1270,7 +1326,7 @@ function syPick(cloud){
   const m=document.getElementById('cfm'); if(m) m.remove();
   if(!SY.cloud) return;
   const c=SY.cloud; SY.cloud=null; SY.ver=c.ver||0;
-  if(cloud){ syApply(c.state,SY.name); SY.dirty=false; syBadge('ok'); } else { SY.dirty=true; syBadge('pend'); }
+  if(cloud){ syApply(c.state,SY.name); SY.dirty=false; SY.chg=false; syBadge('ok'); } else { SY.dirty=true; syBadge('pend'); }
   syMeta({name:SY.name,ver:SY.ver,dirty:SY.dirty,at:SY.at});
   if(!cloud) syFlush(true);
 }
@@ -1299,7 +1355,7 @@ function pfBuild(){
     +'<button class="tile add" data-n=""><span class="av add">+</span><span class="tnm">'+U('pfNew')+'</span></button></div>'
     +(pfMode!=='has'?'<button class="pflink" id="pfHasLink">'+U('pfHas')+'</button>':'')
     +'<div class="pfform" id="pfForm"></div>'
-    +'<div class="pffoot"><button class="pflater" onclick="profClose()">'+U('pfLater')+'</button>'+(SY.admin?'<button class="pflater" onclick="admOpen()">'+U('pfAdmin')+'</button>':'')+'</div></div>';
+    +'<div class="pffoot"><button class="pflater" onclick="profClose()">'+U('pfLater')+'</button>'+(syAdm()?'<button class="pflater" onclick="admOpen()">'+U('pfAdmin')+'</button>':'')+'</div></div>';
   g.querySelectorAll('#pfTiles .tile').forEach(b=>b.onclick=()=>{ b.dataset.n?pfTap(b.dataset.n):pfModeSet('new'); });
   const hl=document.getElementById('pfHasLink'); if(hl) hl.onclick=()=>pfModeSet('has');
   pfForm(vals);
@@ -1323,7 +1379,7 @@ function pfForm(keep){
 }
 function pfGoBusy(on){ const go=document.getElementById('pfGo'); if(!go) return; go.disabled=on; go.textContent=U(on?'pfBusy':pfMode==='new'?'pfGo':'pfIn'); }
 function pfModeSet(m){
-  if(pfMode==='adm') ADMK='';
+  if(pfMode==='adm'){ ADMK=''; ADMS=false; }
   pfMode=m; if(m!=='pin') pfPick=''; pfBuild();
   setTimeout(()=>{ const e=document.querySelector('#pfForm .inp'); if(e&&document.getElementById('pfm').classList.contains('open')) e.focus(); },40);
 }
@@ -1333,7 +1389,7 @@ function profOpen(auto){
   g.dataset.auto=auto?'1':''; g.classList.add('open'); pfMode=pfTiles().length?'pick':'new'; pfPick=''; pfBusy=false; pfBuild(); syMeta({seen:true});
   setTimeout(()=>{ const e=document.querySelector('#pfForm .inp'); if(e&&g.classList.contains('open')) e.focus(); },60);
 }
-function profClose(){ const g=document.getElementById('pfm'); if(!g) return; g.classList.remove('open'); pfBusy=false; if(pfMode==='adm') ADMK=''; }
+function profClose(){ const g=document.getElementById('pfm'); if(!g) return; g.classList.remove('open'); pfBusy=false; if(pfMode==='adm'){ ADMK=''; ADMS=false; } }
 function profErr(msg){ const e=document.getElementById('pfErr'); if(e) e.textContent=msg; }
 async function profSend(){
   const go=document.getElementById('pfGo'); if(!go||pfBusy) return;
@@ -1352,12 +1408,13 @@ async function profSend(){
   if(r.s===409) return profErr(U('pfETaken'));
   if(r.s===401) return profErr(U('pfEBad',r.j.left||0));
   if(r.s!==200) return profErr(U('pfENet'));
-  SY.name=r.j.name; SY.ver=r.j.ver||0; SY.at=r.j.at||0; SY.cloud=null; syN=0; pfRemember(SY.name);
+  if(syMeta().name!==r.j.name){ SY.use=0; SY.ans=0; SY.ok=0; }   /* lo medido que quedara era de otro perfil */
+  SY.name=r.j.name; SY.meAdm=!!r.j.adm; SY.ver=r.j.ver||0; SY.at=r.j.at||0; SY.cloud=null; syN=0; pfRemember(SY.name);
   if(r.j.state){
     /* este dispositivo tenía cambios sin subir de este mismo perfil: que decida */
     const un=syMeta();
     if(un.name===r.j.name&&un.dirty&&JSON.stringify(snap())!==JSON.stringify(r.j.state)){ SY.cloud={ver:SY.ver,state:r.j.state}; SY.dirty=true; syMeta({name:SY.name,ver:SY.ver,dirty:true}); profClose(); syBadge('conflict'); return syConflict(); }
-    syApply(r.j.state,r.j.name); SY.dirty=false;
+    syApply(r.j.state,r.j.name); SY.dirty=false; SY.chg=false;
   } else if(S.own&&S.own!==r.j.name) return syFresh();   /* la nube está vacía y este avance era de otro perfil */
   else { S.own=r.j.name; SY.dirty=false; save(); }       /* la nube está vacía: sube el avance de este dispositivo */
   syMeta({name:SY.name,ver:SY.ver,dirty:SY.dirty,at:SY.at,seen:true}); profClose(); syBadge(SY.dirty?'pend':'ok');
@@ -1365,10 +1422,10 @@ async function profSend(){
 /* cambiar de perfil: sube lo que falte y deja este dispositivo como nuevo (el avance sigue en el perfil) */
 async function profOut(){
   closePop();
-  if(SY.dirty&&!await syFlush(true)&&!confirm(U('outLose'))) return;
+  if(!await syFlush(true)&&SY.dirty&&SY.chg&&!confirm(U('outLose'))) return;
   try{ await api('logout'); }catch(e){}
   try{ const raw=localStorage.getItem(STORE6); if(raw) localStorage.setItem(STORE6+'.bak',raw); localStorage.removeItem(STORE6); }catch(e){}
-  syMeta({name:null,ver:0,dirty:false}); location.reload();
+  SY.use=0; SY.ans=0; SY.ok=0; syMeta({name:null,ver:0,dirty:false,use:0,ans:0,ok:0}); location.reload();
 }
 
 /* ── cambiar el PIN (el propio usuario, con el actual) ── */
@@ -1401,49 +1458,53 @@ async function cpSend(){
 /* ── administrador: todos los perfiles, renovar un PIN olvidado, borrar, lista pública ── */
 function admCard(){
   const gx='<button class="btn gx" onclick="profClose()" aria-label="\u2715">\u2715</button>';
-  if(!ADMK) return '<div class="gcard narrow pf adm">'+gx+'<h3>'+U('pfAdmin')+'</h3><p>'+U('adKeyI')+'</p>'
+  if(!ADMK&&!ADMS) return '<div class="gcard narrow pf adm">'+gx+'<h3>'+U('pfAdmin')+'</h3><p>'+U('adKeyI')+'</p>'
+    +(SY.name?'<p class="pfnote">'+U('adKeyNote')+'</p>':'')
     +'<label for="adKey">'+U('adKey')+'</label><input class="inp" id="adKey" type="password" autocomplete="off" enterkeyhint="done"><div class="pferr" id="adErr" role="alert"></div>'
     +'<button class="btn pri" id="adGo" onclick="admIn()">'+U('pfIn')+'</button><button class="pflink" onclick="admBack()">'+U('pfBack')+'</button></div>';
-  return '<div class="gcard pf adm">'+gx+'<h3>'+U('pfAdmin')+'</h3><p class="pfnote">'+U('adHow')+'</p><div class="admsg" id="adMsg"></div><div id="adList"><p class="pfnote">'+U('pfBusy')+'</p></div>'
+  return '<div class="gcard pf adm">'+gx+'<h3>'+U('adHowGo')+'</h3><p class="pfnote">'+U('adHow')+'</p><div class="admsg" id="adMsg"></div><div id="adList"><p class="pfnote">'+U('pfBusy')+'</p></div>'
     +'<button class="pflink" onclick="admBack()">'+U('adOut')+'</button></div>';
-}/* desde un perfil activo el panel se abre desde su menú: al salir se cierra la ventana, no se pasa al selector */
+}
 function admBack(){ if(SY.name) profClose(); else pfModeSet('pick'); }
 /* el administrador borró el perfil con el que está en este dispositivo: la sesión ya no vale y el dispositivo
    queda como después de salir de un perfil (el avance local se retira a .bak, como al cambiar de perfil) */
 async function syGone(){
   try{ await api('logout'); }catch(e){}
   try{ const raw=localStorage.getItem(STORE6); if(raw) localStorage.setItem(STORE6+'.bak',raw); localStorage.removeItem(STORE6); }catch(e){}
-  syMeta({name:null,ver:0,dirty:false}); location.reload();
+  SY.use=0; SY.ans=0; SY.ok=0; syMeta({name:null,ver:0,dirty:false,use:0,ans:0,ok:0}); location.reload();
 }
 function admOpen(){
   const g=document.getElementById('pfm'); if(!g) return; closePop();
-  g.dataset.auto=''; g.classList.add('open'); pfMode='adm'; pfBuild();
+  g.dataset.auto=''; g.classList.add('open'); pfMode='adm'; ADMS=!!SY.meAdm; pfBuild();
+  if(ADMS) admLoad();   /* perfil administrador: entra con la sesión, sin clave */
   setTimeout(()=>{ const e=document.querySelector('#adList .inp, #adKey'); if(e&&g.classList.contains('open')) e.focus(); },60);
 }
 function admWire(){
   if(pfMode==='chpin'){ const o=document.getElementById('cpOld'),nw=document.getElementById('cpNew'); if(o) o.onkeydown=e=>{ if(e.key==='Enter'){ e.preventDefault(); nw.focus(); } }; return; }
-  if(pfMode==='adm'&&!ADMK){ const k=document.getElementById('adKey'); if(k) k.onkeydown=e=>{ if(e.key==='Enter'){ e.preventDefault(); admIn(); } }; }
+  if(pfMode==='adm'&&!ADMK&&!ADMS){ const k=document.getElementById('adKey'); if(k) k.onkeydown=e=>{ if(e.key==='Enter'){ e.preventDefault(); admIn(); } }; }
 }
-function adm(op,key,x){ return api('admin',Object.assign({key:key||ADMK,op},x||{})); }
+function adm(op,key,x){ const o=Object.assign({op},x||{}); if(key||ADMK) o.key=key||ADMK; return api('admin',o); }
 async function admIn(){
   const k=document.getElementById('adKey'), go=document.getElementById('adGo'), err=document.getElementById('adErr'); if(!k||go.disabled) return;
   const v=k.value; if(!v) return err.textContent=U('adEKey');
   go.disabled=true; go.textContent=U('pfBusy'); err.textContent='';
-  let r=null; try{ r=await adm('list',v); }catch(e){}
+  let r=null; try{ r=await adm('list',v,SY.name?{claim:1}:null); }catch(e){}   /* desde un perfil: lo hace administrador permanente */
   go.disabled=false; go.textContent=U('pfIn');
   if(!r) return err.textContent=U('pfENet');
   if(r.s===403) return err.textContent=U('adEKey');
   if(r.s===429) return err.textContent=U('pfELock',r.j.wait||15);
   if(r.s!==200) return err.textContent=U('pfESrv');
-  ADMK=v; pfBuild(); admShow(r.j.profiles||[],!!r.j.public);
+  if(r.j.adm){ SY.meAdm=true; ADMS=true; ADMK=''; } else ADMK=v;   /* ya es administrador permanente: que no vuelva a pedir la clave */
+  pfBuild(); admShow(r.j.profiles||[],!!r.j.public);
+  if(r.j.adm&&SY.name) admMsg(U('adIsAdm',SY.name));
 }
 /* los errores del panel se dicen encima de la lista */
 function admMsg(x){
   const m=document.getElementById('adMsg'); if(!m) return;
   if(typeof x==='string'){ m.textContent=x; m.className='admsg'; return; }
+  if(x&&x.s===403){ ADMK=''; ADMS=false; SY.meAdm=false; pfBuild(); const e=document.getElementById('adErr'); if(e) e.textContent=U('adEKey'); return; }   /* la sesión o la clave ya no valen: se pide la clave */
   m.className='admsg bad';
-  if(x&&x.s===403) ADMK='';
-  m.textContent=!x?U('pfENet'):x.s===403?U('adEKey'):x.s===404?U('adNoFile'):x.s===429?U('pfELock',x.j.wait||15):x.s===400?U('pfEPin'):U('pfESrv');
+  m.textContent=!x?U('pfENet'):x.s===404?U('adNoFile'):x.s===429?U('pfELock',x.j.wait||15):x.s===400?U('pfEPin'):U('pfESrv');
 }
 async function admLoad(){
   let r=null; try{ r=await adm('list'); }catch(e){}
@@ -1452,14 +1513,58 @@ async function admLoad(){
 function admShow(ps,pub){
   ADM.list=ps; ADM.pub=pub; SY.all=pub?ps.map(p=>p.name):[];
   const box=document.getElementById('adList'); if(!box) return;
-  box.innerHTML=(ps.length?'':'<p class="pfnote">'+U('adEmpty')+'</p>')+ps.map((p,i)=>'<div class="adrow"><span class="ti '+avOf(p.name)+'">'+ini(p.name)+'</span><span class="adn"><b>'+T(p.name)+'</b><span>'+U('adWords',p.words)+'</span></span>'
-    +'<span class="adbtns"><button class="btn sm" data-a="pin" data-i="'+i+'">'+U('adRenew')+'</button><button class="btn sm danger" data-a="del" data-i="'+i+'">'+U('adDel')+'</button></span></div>').join('')
+  const rows=ps.map((p,i)=>({p,i})), withSt=rows.filter(o=>o.p.st), without=rows.filter(o=>!o.p.st), now=Date.now();
+  withSt.sort((a,b)=>(b.p.st.seen||0)-(a.p.st.seen||0)); without.sort((a,b)=>b.p.at-a.p.at);
+  const tot=ps.reduce((a,p)=>a+((p.st&&p.st.tm)||0),0), act=ps.filter(p=>p.st&&p.st.seen&&now-p.st.seen<7*864e5).length;
+  const ago=p=>p.st?(now-(p.st.seen||now)<9e4?U('adNow'):U('syAgo',fmt(Math.max(0,now-(p.st.seen||now))))):U('adNoSeen');
+  box.innerHTML=(ps.length?'<p class="adsum"><span>'+U('adSum',ps.length,act,fmt(tot*1000))+'</span><button class="pflink" onclick="admLoad()">'+U('adRefresh')+'</button></p>':'<p class="pfnote">'+U('adEmpty')+'</p>')
+    +withSt.concat(without).map(o=>admCardOf(o.p,o.i,ago(o.p))).join('')
     +'<div class="adpub"><label>'+U('adPublic')+'</label><div class="seg" id="adPub"><button data-v="1"'+(pub?' class="on"':'')+'>'+U('adYes')+'</button><button data-v="0"'+(pub?'':' class="on"')+'>'+U('adNo')+'</button></div><p class="pfnote">'+U('adPublicD')+'</p></div>';
   box.querySelectorAll('button[data-a]').forEach(b=>b.onclick=()=>admRow(b));
   box.querySelectorAll('#adPub button').forEach(b=>b.onclick=()=>admPublic(b.dataset.v==='1'));
 }
+/* la tarjeta de un perfil: arriba quién, cuándo y su nivel; luego tres cifras (lecciones, palabras, tiempo),
+   los últimos 14 días en barras y la mejora de sus últimos 7 días; al final, las acciones */
+function admCardOf(p,i,ago){
+  const b='<div class="adbtns"><button class="btn sm" data-a="pin" data-i="'+i+'">'+U('adRenew')+'</button><button class="btn sm danger" data-a="del" data-i="'+i+'">'+U('adDel')+'</button></div>';
+  const g=p.st&&p.st.pg?p.st.pg:{},lv=LVS.find(o=>o.k===g.lv)||LVS[0];
+  let h='<div class="adcard"><div class="adtop"><span class="ti '+avOf(p.name)+'">'+ini(p.name)+'</span><span class="adn"><b>'+T(p.name)+'</b>'
+    +(p.adm?'<span class="adtag">'+U('pfAdmin')+'<button class="adx" data-a="un" data-i="'+i+'">'+U('adUnAdm')+'</button></span>':'')
+    +(p.st?'<span class="adlv">'+lv.n+'</span>':'')+'</span>'
+    +'<span class="adseen'+(p.st&&p.st.seen&&Date.now()-p.st.seen<7*864e5?'':' off')+'">'+ago+'</span></div>';
+  if(!p.st) return h+'<p class="adnote">'+U('adWords',p.words||0)+'</p>'+b+'</div>';
+  const st=p.st,pc=g.T?Math.min(100,Math.round(g.L/g.T*100)):0,ds=st.days||[],mx=Math.max(1,...ds.map(d=>d.t));
+  h+='<div class="adkpi"><div class="k"><b>'+(g.T?g.L+'<i>/'+g.T+'</i>':'\u2014')+'</b><span>'+U('adLes')+'</span><span class="bar"><i style="width:'+pc+'%"></i></span></div>'
+    +'<div class="k"><b>'+(g.W||0)+'</b><span>'+U('adWrL')+(g.S?' <em>\u2605 '+g.S+'</em>':'')+'</span></div>'
+    +'<div class="k"><b>'+fmt((st.tm||0)*1000)+'</b><span>'+U('adDays',st.dd||0)+'</span></div></div>'
+    +'<div class="adbars" role="img" aria-label="'+T(U('adBarsT'))+'">'+ds.map(d=>'<span class="b'+(d.t?'':' z')+'" style="height:'+(d.t?Math.max(10,Math.round(d.t/mx*100)):0)+'%" title="'+T(syDayName(d.k)+(d.t?' \u00b7 '+fmt(d.t*1000):''))+'"></span>').join('')+'</div>'
+    +syTrend(st)+b+'</div>';
+  return h;
+}
+/* la mejora: sus últimos 7 días de actividad frente a los 7 anteriores */
+function syTrend(st){
+  const w1=st.w1||{t:0,a:0,c:0},w2=st.w2||{t:0,a:0,c:0},dl=st.dl,ds=st.days||[],to=ds[ds.length-1],from=ds.slice(-7).find(d=>d.t||d.a)||to;   /* desde su primer día con actividad de la semana */
+  const chip=(l,v,c)=>'<span class="adc"><span>'+l+'</span><b'+(c?' class="'+c+'"':'')+'>'+v+'</b></span>',sg=n=>(n>0?'+':'')+n,way=n=>n>0?'up':n<0?'dn':'';
+  let h='<div class="adtrend"><span class="adt">'+U(from&&from.k!==to.k?'adLast7':'adLast1',from?syDayName(from.k):'',to?syDayName(to.k):'')+'</span>';
+  if(dl) h+=chip(U('adLes'),sg(dl.L),way(dl.L))+chip(U('adWrL'),sg(dl.W),way(dl.W));
+  h+=chip(U('adTmL'),fmt(w1.t*1000));
+  if(w1.a){ const p1=Math.round(w1.c/w1.a*100),p2=w2.a>=10?Math.round(w2.c/w2.a*100):null,up=p2!==null&&p1>=p2+3,dn=p2!==null&&p1<=p2-3;
+    h+=chip(U('adAccL'),p2===null?U('adAcc1',p1):U(dn?'adAccDn':up?'adAccUp':'adAccEq',p1,p2),dn?'dn':up?'up':''); }
+  return h+'</div>';
+}
+const syDayName=k=>{ const d=new Date(k+'T12:00:00'); return isNaN(d)?k:d.toLocaleDateString(S.lang+(S.lang==='ar'?'-u-nu-latn':''),{day:'numeric',month:'short'}); };
 async function admRow(b){
-  const p=ADM.list[+b.dataset.i], row=b.closest('.adbtns'); if(!p||!row) return;
+  const p=ADM.list[+b.dataset.i]; if(!p) return;
+  /* quitar el administrador (el enlace solo sale en los perfiles que lo son) */
+  if(b.dataset.a==='un'){
+    if(!confirm(U('adUnQ',p.name))) return;
+    let r=null; try{ r=await adm('noadm',null,{name:p.name}); }catch(e){}
+    if(!(r&&r.s===200)) return admMsg(r);
+    if(p.name===SY.name) SY.meAdm=false;
+    if(p.name===SY.name&&!ADMK){ toast(U('adUnDone',p.name),4000); profClose(); return; }   /* entraba por ser administrador: se cierra el panel */
+    admMsg(U('adUnDone',p.name)); await admLoad(); return;
+  }
+  const row=b.closest('.adbtns'); if(!row) return;
   if(b.dataset.a==='del'){
     if(!confirm(U('adDelQ',p.name))) return;
     row.innerHTML='<span class="pfnote">'+U('pfBusy')+'</span>'; let r=null; try{ r=await adm('del',null,{name:p.name}); }catch(e){}
@@ -1489,10 +1594,11 @@ async function syInit(){
   SY.on=true; SY.admin=!!hj.admin;
   let m=null; try{ m=await api('me'); }catch(e){}
   if(m&&m.s===200&&!m.j.anon&&m.j.name){
-    SY.name=m.j.name; SY.ver=m.j.ver||0; SY.at=m.j.at||0; pfRemember(SY.name);
-    const meta=syMeta(), same=!!m.j.state&&JSON.stringify(snap())===JSON.stringify(m.j.state);
-    if(meta.name===m.j.name&&meta.dirty&&!same){ SY.dirty=true; syBadge('pend'); syMeta({name:SY.name,ver:SY.ver,dirty:true}); profClose(); syFlush(true); }
-    else { if(m.j.state&&!same) syApply(m.j.state,m.j.name); S.own=m.j.name; syMeta({name:SY.name,ver:SY.ver,dirty:false,at:SY.at}); profClose(); syBadge('ok'); }
+    SY.name=m.j.name; SY.ver=m.j.ver||0; SY.at=m.j.at||0; SY.meAdm=!!m.j.adm; pfRemember(SY.name);
+    const meta=syMeta(), same=!!m.j.state&&JSON.stringify(snap())===JSON.stringify(m.j.state), other=meta.name!==m.j.name;   /* other: lo que quedara pendiente era de otro perfil */
+    SY.use=other?0:Math.min(86400,meta.use|0); SY.ans=other?0:Math.min(5000,meta.ans|0); SY.ok=Math.min(SY.ans,meta.ok|0);
+    if(meta.name===m.j.name&&meta.dirty&&!same){ SY.dirty=true; SY.chg=true; syBadge('pend'); syMeta({name:SY.name,ver:SY.ver,dirty:true}); profClose(); syFlush(true); }
+    else { if(m.j.state&&!same) syApply(m.j.state,m.j.name); S.own=m.j.name; SY.chg=false; syMeta({name:SY.name,ver:SY.ver,dirty:false,at:SY.at}); profClose(); syBadge('ok'); }
     return;
   }
   /* sin sesión: los perfiles que se ofrecen y la pantalla de quién practica */
@@ -1505,8 +1611,12 @@ document.body.insertAdjacentHTML('beforeend','<div class="modal" id="pfm" onclic
 document.getElementById('pfm').addEventListener('keydown',e=>{ if(e.key==='Enter'){ e.preventDefault(); if(pfMode!=='adm'&&pfMode!=='chpin') profSend(); } });
 $('#profBtn').onclick=e=>{ e.stopPropagation(); togglePop('#profPop'); };
 pfBuild();
-addEventListener('pagehide',()=>{ if(SY.on&&SY.name&&SY.dirty&&navigator.sendBeacon) navigator.sendBeacon('api/prof',new Blob([JSON.stringify({a:'save',ver:SY.ver,state:snap()})],{type:'application/json'})); });
-addEventListener('online',()=>{ if(SY.dirty) syFlush(true); });
+addEventListener('pagehide',()=>{ if(!SY.on||!SY.name||!SY.dirty||!navigator.sendBeacon) return; let rep=null; try{ rep=syRep(); }catch(e){}
+  if(navigator.sendBeacon('api/prof',new Blob([JSON.stringify(Object.assign({a:'save',ver:SY.ver,state:snap()},rep))],{type:'application/json'}))) syGot(rep); });
+/* uso: cualquier toque marca la actividad; cada 15 s se cuenta el tiempo (syTick) */
+['pointerdown','keydown','touchstart','wheel','scroll','input'].forEach(ev=>addEventListener(ev,()=>{ syAct=Date.now(); },{passive:true,capture:true}));
+setInterval(syTick,15e3);
+addEventListener('online',()=>{ if(SY.dirty||SY.use||SY.ans) syFlush(true); });
 load();
 /* cabecera: logo · navegación · idioma · tema · ajustes (modo de práctica, tema, reiniciar).
    El idioma lleva su menú junto al botón; el tema se cambia de un toque y también desde Ajustes. */
