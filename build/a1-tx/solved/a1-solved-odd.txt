@@ -1,0 +1,282 @@
+a1.acc.7.0	кошка → Я вижу кошек	el gato → Veo ___
+a1.acc.7.1	мать → Я вижу матерей	la madre → Veo ___
+a1.acc.7.10	друг → Я вижу друзей	el amigo → Veo ___
+a1.acc.7.11	ребёнок → Я вижу детей	el niño → Veo ___
+a1.acc.7.12	официантка → Я вижу официанток	la camarera → Veo ___
+a1.acc.7.13	человек → Я вижу людей	la persona → Veo ___
+a1.acc.7.14	девушка → Я вижу девушек	la chica → Veo ___
+a1.acc.7.15	учитель → Я вижу учителей	el maestro → Veo ___
+a1.acc.7.16	девочка → Я вижу девочек	la niña → Veo ___
+a1.acc.7.17	писатель → Я вижу писателей	el escritor → Veo ___
+a1.acc.7.18	внучка → Я вижу внучек	la nieta → Veo ___
+a1.acc.7.19	преподаватель → Я вижу преподавателей	el profesor → Veo ___
+a1.acc.7.2	брат → Я вижу братьев	el hermano → Veo ___
+a1.acc.7.3	дедушка → Я вижу дедушек	el abuelo → Veo ___
+a1.acc.7.4	мальчик → Я вижу мальчиков	el niño → Veo ___
+a1.acc.7.5	дочь → Я вижу дочерей	la hija → Veo ___
+a1.acc.7.6	врач → Я вижу врачей	el médico → Veo ___
+a1.acc.7.7	студентка → Я вижу студенток	la estudiante → Veo ___
+a1.acc.7.8	бабушка → Я вижу бабушек	la abuela → Veo ___
+a1.acc.7.9	сын → Я вижу сыновей	el hijo → Veo ___
+a1.dat.11.8	Твоему зданию уже 100 лет.	___ (Tu edificio) ya tiene 100 años.
+a1.dat.12.6	Нашему вину уже 30 лет.	___ (Nuestro vino) ya tiene 30 años.
+a1.dat.12.8	Нашему дяде 45 лет.	___ (Nuestro tío) tiene 45 años.
+a1.dat.14.2s	Дедушке 86 лет.	El abuelo tiene 86 años. (cuántos años)
+a1.dat.15.3	Моему дяде 47 лет.	Mi tío tiene 47 años.
+a1.dat.4.0	мать → по матерям	la madre → por ___
+a1.dat.4.1	улица → по улицам	la calle → por ___
+a1.dat.4.10	аптека → к аптекам	la farmacia → a ___
+a1.dat.4.11	ребёнок → детям нравится	el niño → ___ le gusta
+a1.dat.4.12	учитель → к учителям	el maestro → a ___
+a1.dat.4.13	кухня → по кухням	la cocina → por ___
+a1.dat.4.14	кресло → по креслам	el sillón → por ___
+a1.dat.4.15	ресторан → к ресторанам	el restaurante → a ___
+a1.dat.4.16	отель → к отелям	el hotel → a ___
+a1.dat.4.17	этаж → по этажам	el piso → por ___
+a1.dat.4.18	история → по историям	la historia → por ___
+a1.dat.4.19	футболист → к футболистам	el futbolista → a ___
+a1.dat.4.2	магазин → к магазинам	la tienda → a ___
+a1.dat.4.3	друг → к друзьям	el amigo → a ___
+a1.dat.4.4	писатель → к писателям	el escritor → a ___
+a1.dat.4.5	актриса → к актрисам	la actriz → a ___
+a1.dat.4.6	брат → к братьям	el hermano → a ___
+a1.dat.4.7	женщина → к женщинам	la mujer → a ___
+a1.dat.4.8	человек → к людям	la persona → a ___
+a1.dat.4.9	деревня → по деревням	el pueblo → por ___
+a1.dat.6.4	Ей 25 лет.	___ (Ella) tiene 25 años.
+a1.dat.9.1	мой → моему	mi → ___
+a1.dat.9.11	они → им	ellos → ___
+a1.dat.9.2	наш → нашему	nuestro → ___
+a1.dat.9.4	он → ему	él → ___
+a1.dat.9.7	наши → нашим	nuestros → ___
+a1.gen.12.0	У неё есть 2 сына и 5 дочерей.	Ella tiene 2 hijos y 5 hijas.
+a1.gen.12.9	В городе есть 7 аптек.	En la ciudad hay 7 farmacias.
+a1.gen.3.0	В комнате есть 2 стола.	En el cuarto hay 2 ___ (mesa).
+a1.gen.3.1	В комнате есть 3 стула.	En el cuarto hay 3 ___ (silla).
+a1.gen.3.10	Он отдыхает 4 недели.	Él descansa 4 ___ (semana).
+a1.gen.3.11	В доме 5 квартир.	En la casa hay 5 ___ (apartamento).
+a1.gen.3.12	В доме 1 спортзал.	En la casa hay 1 ___ (gimnasio).
+a1.gen.3.13	В книге 14 рассказов.	En el libro hay 14 ___ (cuento).
+a1.gen.3.14	В книге 1 сказка.	En el libro hay 1 ___ (cuento de hadas).
+a1.gen.3.15	На полке 7 газет.	En la estantería hay 7 ___ (periódico).
+a1.gen.3.16	На полке 3 книги.	En la estantería hay 3 ___ (libro).
+a1.gen.3.17	В квартире 3 спальни.	En el apartamento hay 3 ___ (dormitorio).
+a1.gen.3.18	В квартире 1 кухня.	En el apartamento hay 1 ___ (cocina).
+a1.gen.3.19	На улице 2 автобуса.	En la calle hay 2 ___ (autobús).
+a1.gen.3.2	В комнате есть 7 диванов.	En el cuarto hay 7 ___ (sofá).
+a1.gen.3.20	На улице 5 машин.	En la calle hay 5 ___ (carro).
+a1.gen.3.21	В городе 7 магазинов.	En la ciudad hay 7 ___ (tienda).
+a1.gen.3.22	В городе 5 аптек.	En la ciudad hay 5 ___ (farmacia).
+a1.gen.3.3	У дедушки есть 3 внучки.	El abuelo tiene 3 ___ (nieta).
+a1.gen.3.4	У дедушки есть 5 внуков.	El abuelo tiene 5 ___ (nieto).
+a1.gen.3.5	Мы работаем 2 часа.	Trabajamos 2 ___ (hora).
+a1.gen.3.6	Мы работаем 35 минут.	Trabajamos 35 ___ (minuto).
+a1.gen.3.7	Она готовит 3 супа.	Ella prepara 3 ___ (sopa).
+a1.gen.3.8	Она готовит 2 салата.	Ella prepara 2 ___ (ensalada).
+a1.gen.3.9	Он отдыхает 2 года.	Él descansa 2 ___ (año).
+a1.gen.4.0	В спальне 2 кровати.	En el dormitorio hay 2 ___ (cama).
+a1.gen.4.1	В спальне 3 кресла.	En el dormitorio hay 3 ___ (sillón).
+a1.gen.4.10	В парке 5 мальчиков.	En el parque hay 5 ___ (niño).
+a1.gen.4.11	В парке 2 девочки.	En el parque hay 2 ___ (niña).
+a1.gen.4.12	Он берет 3 карандаша.	Él toma 3 ___ (lápiz).
+a1.gen.4.13	Он берет 2 тетради.	Él toma 2 ___ (cuaderno).
+a1.gen.4.14	В музее 17 туристов.	En el museo hay 17 ___ (turista).
+a1.gen.4.15	В музее 3 гида.	En el museo hay 3 ___ (guía).
+a1.gen.4.16	На фабрике 7 инженеров.	En la fábrica hay 7 ___ (ingeniero).
+a1.gen.4.17	На фабрике 2 секретаря.	En la fábrica hay 2 ___ (secretario).
+a1.gen.4.18	Он смотрел 3 фильма.	Él vio 3 ___ (película).
+a1.gen.4.19	Он смотрел 5 программ.	Él vio 5 ___ (programa).
+a1.gen.4.2	На столе 2 яблока.	En la mesa hay 2 ___ (manzana).
+a1.gen.4.20	В деревне 1 больница.	En el pueblo hay 1 ___ (hospital).
+a1.gen.4.21	В деревне 2 школы.	En el pueblo hay 2 ___ (escuela).
+a1.gen.4.22	В шкафу 3 рубашки.	En el armario hay 3 ___ (camisa).
+a1.gen.4.23	В шкафу 5 костюмов.	En el armario hay 5 ___ (traje).
+a1.gen.4.3	На столе 5 конфет.	En la mesa hay 5 ___ (dulce).
+a1.gen.4.4	Я покупаю 3 помидора.	Compro 3 ___ (tomate).
+a1.gen.4.5	Я покупаю 5 яиц.	Compro 5 ___ (huevo).
+a1.gen.4.6	Мы хотим 3 ножа.	Queremos 3 ___ (cuchillo).
+a1.gen.4.7	Мы хотим 5 стаканов.	Queremos 5 ___ (vaso).
+a1.gen.4.8	На кровати 3 подушки.	En la cama hay 3 ___ (almohada).
+a1.gen.4.9	На кровати 2 одеяла.	En la cama hay 2 ___ (frazada).
+a1.gen.8.2s	В городе есть 5 театров.	En la ciudad hay 5 teatros. (cuántos)
+a1.ins.5.0	дочь → с дочерьми	la hija → con ___
+a1.ins.5.1	овощ → с овощами	la verdura → con ___
+a1.ins.5.10	мать → с матерями	la madre → con ___
+a1.ins.5.11	море → над морями	el mar → sobre ___
+a1.ins.5.12	помидор → с помидорами	el tomate → con ___
+a1.ins.5.13	журналист → с журналистами	el periodista → con ___
+a1.ins.5.14	учитель → с учителями	el maestro → con ___
+a1.ins.5.15	кошка → с кошками	la gata → con ___
+a1.ins.5.16	словарь → с словарями	el diccionario → con ___
+a1.ins.5.17	дядя → с дядями	el tío → con ___
+a1.ins.5.18	сын → с сыновьями	el hijo → con ___
+a1.ins.5.19	деревня → с деревнями	el pueblo → con ___
+a1.ins.5.2	ресторан → с ресторанами	el restaurante → con ___
+a1.ins.5.3	брат → с братьями	el hermano → con ___
+a1.ins.5.4	секретарь → с секретарями	el secretario → con ___
+a1.ins.5.5	актёр → с актёрами	el actor → con ___
+a1.ins.5.6	друг → с друзьями	el amigo → con ___
+a1.ins.5.7	мужчина → с мужчинами	el hombre → con ___
+a1.ins.5.8	человек → с людьми	la persona → con ___
+a1.ins.5.9	подруга → с подругами	la amiga → con ___
+a1.nom.1.0	подруга → подруги	la amiga → ___
+a1.nom.1.1	слово → слова	la palabra → ___
+a1.nom.1.10	имя → имена	el nombre → ___
+a1.nom.1.2	сын → сыновья	el hijo → ___
+a1.nom.1.3	пальто → пальто	el abrigo → ___
+a1.nom.1.4	дерево → деревья	el árbol → ___
+a1.nom.1.5	дядя → дяди	el tío → ___
+a1.nom.1.6	брат → братья	el hermano → ___
+a1.nom.1.7	сестра → сёстры	la hermana → ___
+a1.nom.1.8	язык → языки	el idioma → ___
+a1.nom.1.9	дочь → дочери	la hija → ___
+a1.nom.10.0	большой + завод → большой завод	grande + la fábrica → ___ la fábrica
+a1.nom.10.1	большой + книга → большая книга	grande + el libro → ___ el libro
+a1.nom.10.10	дорогой + вино → дорогое вино	caro + el vino → ___ el vino
+a1.nom.10.11	дорогой + сапоги → дорогие сапоги	caro + las botas → ___ las botas
+a1.nom.10.12	маленький + окно → маленькое окно	pequeño + la ventana → ___ la ventana
+a1.nom.10.13	маленький + кошка → маленькая кошка	pequeño + la gata → ___ la gata
+a1.nom.10.14	маленький + дети → маленькие дети	pequeño + los hijos → ___ los hijos
+a1.nom.10.15	плохой + парк → плохой парк	malo + el parque → ___ el parque
+a1.nom.10.16	плохой + машина → плохая машина	malo + el carro → ___ el carro
+a1.nom.10.17	плохой + дни → плохие дни	malo + los días → ___ los días
+a1.nom.10.18	короткий + урок → короткий урок	corto + la lección → ___ la lección
+a1.nom.10.19	короткий + ночь → короткая ночь	corto + la noche → ___ la noche
+a1.nom.10.2	большой + море → большое море	grande + el mar → ___ el mar
+a1.nom.10.20	короткий + слова → короткие слова	corto + las palabras → ___ las palabras
+a1.nom.10.21	бедный + страна → бедная страна	pobre + el país → ___ el país
+a1.nom.10.22	бедный + студенты → бедные студенты	pobre + los estudiantes → ___ los estudiantes
+a1.nom.10.23	бедный + сын → бедный сын	pobre + el hijo → ___ el hijo
+a1.nom.10.24	вкусный + салаты → вкусные салаты	rico + las ensaladas → ___ las ensaladas
+a1.nom.10.25	вкусный + еда → вкусная еда	rico + la comida → ___ la comida
+a1.nom.10.26	вкусный + печенье → вкусное печенье	rico + la galleta → ___ la galleta
+a1.nom.10.27	красивый + юбка → красивая юбка	bonito + la falda → ___ la falda
+a1.nom.10.28	красивый + улицы → красивые улицы	bonito + las calles → ___ las calles
+a1.nom.10.29	красивый + лицо → красивое лицо	bonito + la cara → ___ la cara
+a1.nom.10.3	новый + пальто → новое пальто	nuevo + el abrigo → ___ el abrigo
+a1.nom.10.30	умный + собака → умная собака	inteligente + el perro → ___ el perro
+a1.nom.10.31	умный + мальчик → умный мальчик	inteligente + el niño → ___ el niño
+a1.nom.10.32	умный + братья → умные братья	inteligente + los hermanos → ___ los hermanos
+a1.nom.10.33	старый + дом → старый дом	viejo + la casa → ___ la casa
+a1.nom.10.34	старый + магазины → старые магазины	viejo + las tiendas → ___ las tiendas
+a1.nom.10.35	старый + скрипка → старая скрипка	viejo + el violín → ___ el violín
+a1.nom.10.4	новый + гитара → новая гитара	nuevo + la guitarra → ___ la guitarra
+a1.nom.10.5	новый + блюда → новые блюда	nuevo + los platos → ___ los platos
+a1.nom.10.6	хороший + фильм → хороший фильм	bueno + la película → ___ la película
+a1.nom.10.7	хороший + песня → хорошая песня	bueno + la canción → ___ la canción
+a1.nom.10.8	хороший + люди → хорошие люди	bueno + las personas → ___ las personas
+a1.nom.10.9	дорогой + шапка → дорогая шапка	caro + el gorro → ___ el gorro
+a1.nom.11.0	мой + родной + деревня → моя родная деревня	mi + nativo + el pueblo → ___
+a1.nom.11.1	твой + скучный + друг → твой скучный друг	tu + aburrido + el amigo → ___
+a1.nom.11.2	наш + богатый + театр → наш богатый театр	nuestro + rico + el teatro → ___
+a1.nom.11.3	ваш + большой + упражнение → ваше большое упражнение	su + grande + el ejercicio → ___
+a1.nom.11.4	его + интересный + история → его интересная история	su + interesante + la historia → ___
+a1.nom.11.5	её + русский + песня → её русская песня	su + ruso + la canción → ___
+a1.nom.11.6	их + длинный + урок → их длинный урок	su + largo + la lección → ___
+a1.nom.3.0	деревня → деревни	el pueblo → ___
+a1.nom.3.1	время → времена	el tiempo → ___
+a1.nom.3.10	музей → музеи	el museo → ___
+a1.nom.3.11	машина → машины	el carro → ___
+a1.nom.3.12	банк → банки	el banco → ___
+a1.nom.3.13	фамилия → фамилии	el apellido → ___
+a1.nom.3.14	посольство → посольства	la embajada → ___
+a1.nom.3.15	тётя → тёти	la tía → ___
+a1.nom.3.16	словарь → словари	el diccionario → ___
+a1.nom.3.17	карандаш → карандаши	el lápiz → ___
+a1.nom.3.18	улица → улицы	la calle → ___
+a1.nom.3.19	ресторан → рестораны	el restaurante → ___
+a1.nom.3.2	город → города	la ciudad → ___
+a1.nom.3.20	кафе → кафе	el café → ___
+a1.nom.3.21	дом → дома	la casa → ___
+a1.nom.3.3	врач → врачи	el médico → ___
+a1.nom.3.4	студент → студенты	el estudiante → ___
+a1.nom.3.5	кошка → кошки	la gata → ___
+a1.nom.3.6	мать → матери	la madre → ___
+a1.nom.3.7	друг → друзья	el amigo → ___
+a1.nom.3.8	диван → диваны	el sofá → ___
+a1.nom.3.9	журналист → журналисты	el periodista → ___
+a1.nom.5.0	(я) платье → моё платье	(yo) el vestido → ___ el vestido
+a1.nom.5.1	(мы) квартира → наша квартира	(nosotros) el apartamento → ___ el apartamento
+a1.nom.5.10	(они) магазин → их магазин	(ellos) la tienda → ___ la tienda
+a1.nom.5.11	(вы) газета → ваша газета	(usted) el periódico → ___ el periódico
+a1.nom.5.12	(ты) ручка → твоя ручка	(tú) el bolígrafo → ___ el bolígrafo
+a1.nom.5.13	(он) фильм → его фильм	(él) la película → ___ la película
+a1.nom.5.14	(мы) вино → наше вино	(nosotros) el vino → ___ el vino
+a1.nom.5.15	(она) братья → её братья	(ella) los hermanos → ___ los hermanos
+a1.nom.5.16	(вы) работа → ваша работа	(usted) el trabajo → ___ el trabajo
+a1.nom.5.17	(они) урок → их урок	(ellos) la lección → ___ la lección
+a1.nom.5.18	(я) школа → моя школа	(yo) la escuela → ___ la escuela
+a1.nom.5.19	(он) компьютер → его компьютер	(él) la computadora → ___ la computadora
+a1.nom.5.2	(она) друзья → её друзья	(ella) los amigos → ___ los amigos
+a1.nom.5.20	(мы) трамвай → наш трамвай	(nosotros) el tranvía → ___ el tranvía
+a1.nom.5.21	(ты) зеркало → твоё зеркало	(tú) el espejo → ___ el espejo
+a1.nom.5.3	(они) почта → их почта	(ellos) el correo → ___ el correo
+a1.nom.5.4	(ты) упражнение → твоё упражнение	(tú) el ejercicio → ___ el ejercicio
+a1.nom.5.5	(вы) отчество → ваше отчество	(usted) el patronímico → ___ el patronímico
+a1.nom.5.6	(я) парк → мой парк	(yo) el parque → ___ el parque
+a1.nom.5.7	(ты) дети → твои дети	(tú) los hijos → ___ los hijos
+a1.nom.5.8	(мы) книга → наша книга	(nosotros) el libro → ___ el libro
+a1.nom.5.9	(он) лампа → его лампа	(él) la lámpara → ___ la lámpara
+a1.prep.10.0	в спальнях → спальня	en los dormitorios → ___
+a1.prep.10.1	на спектаклях → спектакль	en los espectáculos → ___
+a1.prep.10.10	о матерях → мать	sobre las madres → ___
+a1.prep.10.11	об актёрах → актёр	sobre los actores → ___
+a1.prep.10.12	о картинах → картина	sobre los cuadros → ___
+a1.prep.10.13	о людях → человек	sobre las personas → ___
+a1.prep.10.14	о дочерях → дочь	sobre las hijas → ___
+a1.prep.10.15	о ночах → ночь	sobre las noches → ___
+a1.prep.10.16	о сёстрах → сестра	sobre las hermanas → ___
+a1.prep.10.17	о блюдах → блюдо	sobre los platos → ___
+a1.prep.10.18	о морях → море	sobre los mares → ___
+a1.prep.10.19	о зданиях → здание	sobre los edificios → ___
+a1.prep.10.2	в шкафах → шкаф	en los armarios → ___
+a1.prep.10.3	на улицах → улица	en las calles → ___
+a1.prep.10.4	в журналах → журнал	en las revistas → ___
+a1.prep.10.5	на кроватях → кровать	en las camas → ___
+a1.prep.10.6	в креслах → кресло	en los sillones → ___
+a1.prep.10.7	на скрипках → скрипка	en los violines → ___
+a1.prep.10.8	в телефонах → телефон	en los teléfonos → ___
+a1.prep.10.9	в песнях → песня	en las canciones → ___
+a1.prep.12.0	я → мне	yo → ___
+a1.prep.12.1	мой → моём	mi → ___
+a1.prep.12.10	их → их	su → ___
+a1.prep.12.11	моё → моём	mi → ___
+a1.prep.12.12	твои → твоих	tus → ___
+a1.prep.12.13	ваше → вашем	su → ___
+a1.prep.12.14	мои → моих	mis → ___
+a1.prep.12.15	они → них	ellos → ___
+a1.prep.12.16	твоя → твоей	tu → ___
+a1.prep.12.17	вы → вас	ustedes → ___
+a1.prep.12.18	твоё → твоём	tu → ___
+a1.prep.12.19	она → ней	ella → ___
+a1.prep.12.2	наш → нашем	nuestro → ___
+a1.prep.12.3	его → его	su → ___
+a1.prep.12.4	он → нём	él → ___
+a1.prep.12.5	ваша → вашей	su → ___
+a1.prep.12.6	её → её	su → ___
+a1.prep.12.7	наши → наших	nuestros → ___
+a1.prep.12.8	моя → моей	mi → ___
+a1.prep.12.9	ты → тебе	tú → ___
+a1.prep.8.0	город → в городах	la ciudad → en ___
+a1.prep.8.1	страна → в странах	el país → en ___
+a1.prep.8.10	комната → в комнатах	la habitación → en ___
+a1.prep.8.11	тетрадь → в тетрадях	el cuaderno → en ___
+a1.prep.8.12	друг → о друзьях	el amigo → sobre ___
+a1.prep.8.13	окно → в окнах	la ventana → en ___
+a1.prep.8.14	зима → о зимах	el invierno → sobre ___
+a1.prep.8.15	зеркало → в зеркалах	el espejo → en ___
+a1.prep.8.16	тарелка → на тарелках	el plato → en ___
+a1.prep.8.17	лес → в лесах	el bosque → en ___
+a1.prep.8.18	урок → на уроках	la lección → en ___
+a1.prep.8.19	тётя → о тётях	la tía → sobre ___
+a1.prep.8.2	деревня → в деревнях	el pueblo → en ___
+a1.prep.8.3	школа → в школах	la escuela → en ___
+a1.prep.8.4	концерт → на концертах	el concierto → en ___
+a1.prep.8.5	магазин → в магазинах	la tienda → en ___
+a1.prep.8.6	словарь → в словарях	el diccionario → en ___
+a1.prep.8.7	сын → о сыновьях	el hijo → sobre ___
+a1.prep.8.8	мужчина → о мужчинах	el hombre → sobre ___
+a1.prep.8.9	ресторан → в ресторанах	el restaurante → en ___
+a1.rev.0.10	Это мои внуки. Им 5 лет.	Estos son mis nietos. ___ (Ellos) tienen 5 años.
+a1.rev.0.3	Моя бабушка - пенсионерка. Ей 75 лет.	Mi abuela es jubilada. ___ (Ella) tiene 75 años.
+a1.rev.3.11	Её дочери 17 лет.	___ (Su hija) tiene 17 años.

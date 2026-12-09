@@ -118,8 +118,6 @@ brkHowT:['Cómo vas','How you are doing','Как идёт прогресс','ك�
 brkLessons:['{0} de {1} lecciones superadas','{0} of {1} lessons passed','Пройдено уроков: {0} из {1}','الدروس المجتازة {0} من {1}'],
 brkAcc:['Aciertos','Accuracy','Верных ответов','الدقة'],
 brkFast:['Rápidas','Fast','Быстрых','إجابات سريعة'],
-tomato:['Los aciertos de esta sesión vuelven en {1} (son {0}): descansa y pásalos a «{2}».','The correct answers from this session come back in {1} ({0} of them): take a break and move them to «{2}».','Верные ответы этой сессии вернутся через {1} (их {0}): отдохните и переведите их в «{2}».','إجاباتك الصحيحة في هذه الجلسة تعود خلال {1} (عددها {0}): استرح لتنقلها إلى «{2}».'],
-tomatoGo:['Empezar descanso','Start the break','Начать перерыв','ابدأ الاستراحة'],
 motA:['¡Finísimo! Aciertas y además con soltura: así se consolida un caso.','Sharp! You get it right and fast: that is how a case gets consolidated.','Отлично! Верно и быстро — именно так закрепляется падеж.','ممتاز! تُجيب صحيحًا وبسرعة: هكذا تترسّخ الحالة.'],
 motB:['Muy bien: vas seguro. Repasa los errores de abajo y este caso es tuyo.','Well done: you are on solid ground. Look at the mistakes below and this case is yours.','Очень хорошо: вы уверенно идёте. Посмотрите на ошибки ниже — и этот падеж ваш.','أحسنت: تمضي بثقة. ألقِ نظرة على الأخطاء أدناه وستملك هذه الحالة.'],
 motC:['Vas por buen camino. Mira los errores de abajo: ahí está justo lo que te falta.','You are on the right track. Look at the mistakes below: that is exactly what is missing.','Вы на верном пути. Посмотрите на ошибки ниже: там как раз то, чего не хватает.','أنت على الطريق الصحيح. انظر إلى الأخطاء أدناه: هناك ما ينقصك بالضبط.'],
@@ -293,6 +291,7 @@ adAccUp:['▲ {0} % (antes {1} %)','▲ {0} % (was {1} %)','▲ {0} % (ране�
 adAccDn:['▼ {0} % (antes {1} %)','▼ {0} % (was {1} %)','▼ {0} % (ранее {1} %)','▼ {0} % (سابقًا {1} %)'],
 adAccEq:['{0} % (antes {1} %)','{0} % (was {1} %)','{0} % (ранее {1} %)','{0} % (سابقًا {1} %)'],
 adBarsT:['Minutos de práctica de cada uno de los últimos 14 días','Practice minutes on each of the last 14 days','Минуты занятий в каждый из последних 14 дней','دقائق التدريب في كل من آخر 14 يومًا'],
+
 };
 /* Idea clave y ejemplo de cada caso */
 const KEY={
@@ -950,6 +949,7 @@ function renderPractice(){
     +strip
     +'<div class="pr-bar"><i style="width:'+Math.round(S.qi/S.q.length*100)+'%"></i></div>'
     +'<div class="qcard" id="qc"><div class="qtags"><span class="qtag">'+types[q.k]+(S.mode==='hard'&&isInput?t('easy_mode'):'')+'</span>'+qTag(q)+'</div>'+from+promptHtml
+    +'<div id="tx"></div>'
     +(isInput?'<div class="inp-wrap"><input class="inp" id="inp" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+hints[q.k]+'\u2026"></div>'+(multi(q.answer)&&!q.exam?'<div class="qhint" id="multi">'+U('multiBlank')+'</div>':'')
       :'<div class="opts" id="opts">'+q.opts.map((o,i)=>'<button class="opt" data-i="'+i+'" onclick="answer('+i+')"><span class="k">'+(i+1)+'</span><span class="'+(q.k==='sort'||q.exam?'':'ru')+'">'+T(q.k==='sort'?tc(String(o.txt)):tr(String(o.txt)))+'</span></button>').join('')+'</div>')
     +'<div id="fb"></div></div>'
@@ -958,7 +958,7 @@ function renderPractice(){
     +'<div class="kbd">'+(isInput?t('kbd_enter'):t('kbd_nums'))+' \u00b7 '+t('kbd_esc')+'</div></div></div>';
   const inp=$('#inp'); if(isInput&&inp) inp.focus();
   /* al re-dibujar (p. ej. cambiar de idioma) se conserva la respuesta y el cronómetro */
-  if(S.answered&&S.ans&&S.ans.key===key){ S.qStartTime=Date.now()-S.ans.dt; paintAnswer(q); showFeedback(q); }
+  if(S.answered&&S.ans&&S.ans.key===key){ S.qStartTime=Date.now()-S.ans.dt; paintAnswer(q); paintSolved(q); showFeedback(q); }
 }
 const solutionOf=q=>q.k==='sort'?tc(String((q.cols||[])[q.answer]||'')):(q.exam?tr(q.answer):String(q.answer).replace(/;/g,', '));
 /* En las respuestas de varias partes («а;б») el separador da igual: espacio, coma o punto y coma. */
@@ -994,7 +994,7 @@ function resolve(q,good,given,trapTxt){
   syAnswer(!!good);   /* cuenta la respuesta para el administrador */
   if(good){ S.ok++; S.streak++; S.best=Math.max(S.best,S.streak); } else S.streak=0;
   S.ans={key:S.qi+':'+q.id,good:!!good,given:String(given||''),trapTxt:trapTxt||null,g,dt,back,fix};
-  save(); paintAnswer(q); showFeedback(q); }
+  save(); paintAnswer(q); paintSolved(q); showFeedback(q); }
 function paintAnswer(q){ const a=S.ans;
   if(q.opts) document.querySelectorAll('.opt').forEach((b,j)=>{ const o=q.opts[j],v=String(o.val); b.disabled=true;
     if(q.k==='sort'?o.val===q.answer:norm(v)===norm(q.answer)) b.classList.add('good');
@@ -1013,6 +1013,73 @@ function srsLine(a){ const g=a.g; if(!g) return ''; const sec=(a.dt/1000).toFixe
     :a.back===2?'<span class="rt n">'+U(a.good?'rtSlowN':'rtNext',sec)+'</span>'
     :a.fix?'<span class="rt ok">'+U('rtFixed')+'</span>':'';
   return '<div class="srs"><span>'+m+'</span>'+spd+rt+'</div>'; }
+/* ── La oración del ejercicio tal como queda al resolverla ──
+   El hueco relleno con la forma correcta y sin la pista «(город)»; en las de corregir, con la palabra
+   corregida; en las de construir la pregunta, la frase de partida y la pregunta; al ordenar una palabra
+   suelta, la palabra. Devuelve frases {t: texto, at: [[inicio, fin] de lo que se ha puesto]} (at vacío
+   cuando no hay nada que señalar) o null si no se puede reconstruir.
+   tools/a1tx-extract.js copia este bloque (entre las marcas @@SOLVED) para traducir lo mismo que se ve aquí. */
+/* @@SOLVED */
+const CYR='\\u0400-\\u04FF', cyCh=/[\u0400-\u04FF]/;
+const escRe=s=>String(s).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const capRu=s=>s&&/[\u0430-\u044f\u0451]/.test(s[0])?s[0].toUpperCase()+s.slice(1):s;
+/* palabra entera (que «на» no aparezca dentro de «национальности») */
+const wordRe=w=>new RegExp('(^|[^'+CYR+'])'+escRe(w)+'(?=$|[^'+CYR+'])');
+/* correcciones del contenido que no salen de sus trampas: aquí el error («Во») sobra y la opción correcta es la palabra siguiente */
+const SOLVED_FIX={ 'a1.dat.15.6':{t:'\u0421\u043a\u043e\u043b\u044c\u043a\u043e \u0442\u0435\u0431\u0435 \u043b\u0435\u0442?',at:[[0,8]]} };
+function solvedRu(it){
+  if(it.k==='sort') return [{t:String(it.prompt||'').trim(),at:[]}];
+  if(SOLVED_FIX[it.id]) return [SOLVED_FIX[it.id]];
+  const p=String(it.prompt||'').trim(), ans=String(it.answer||'').trim();
+  if(it.k==='ask'){
+    /* la frase de partida sin la pista «(qué cosa)» o «→ (persona)»; si solo da palabras que ordenar, solo la pregunta */
+    const st=p.includes(' / ')?'':p.replace(/\s*(?:\u2192\s*)?\(([^()]*)\)\s*$/,m=>cyCh.test(m)?m:'').trim();
+    return [{t:st,at:[]},{t:ans,at:[]}].filter(x=>x.t); }
+  if(it.k==='fix'){
+    /* la palabra equivocada es la trampa que aparece en la frase; si aparecen varias, la que más se parece a la corrección */
+    let best=null;
+    for(const w of (it.traps||[])){ if(!cyCh.test(w)) continue; const m=wordRe(w).exec(p); if(!m) continue;
+      let k=0; while(k<w.length&&k<ans.length&&w[k].toLowerCase()===ans[k].toLowerCase()) k++;
+      if(!best||k>best.k) best={m,k}; }
+    if(!best) return null;
+    const a=best.m.index+best.m[1].length, w=best.m[0].length-best.m[1].length;
+    return [{t:p.slice(0,a)+ans+p.slice(a+w),at:[[a,a+ans.length]]}]; }
+  const parts=ans.split(/\s*[;/]\s*/), gaps=(p.match(/___/g)||[]).length;   // las de dos huecos: «а;б»
+  if(!gaps||parts.length!==gaps) return null;
+  /* fuera la pista: la que sigue al hueco y, en los adjetivos de B1, la que queda al final de la frase */
+  const s2=p.replace(/___\s*\(([^()]*)\)/g,'___').replace(/\s*\(([^()]*[\u0400-\u04FF][^()]*)\)([.!?]*)$/, '$2'), at=[]; let i=0;
+  const t=s2.replace(/(\s*)___/g,(all,sp,pos)=>{ const a=parts[i++];
+    if(/^\(.*\)$/.test(a)) return '';                                              // «(sin с)»: en el hueco no va nada
+    const b=pos+sp.length, w=(pos===0||/[.!?]\s*$/.test(s2.slice(0,pos)))?capRu(a):a;  // a principio de frase, con mayúscula
+    at.push([b,b+w.length]); return sp+w; });
+  return [{t,at}];
+}
+/* @@SOLVED-END */
+/* La frase resuelta lista para pintar; con «mark», lo que se ha puesto va señalado en verde */
+function solvedHTML(ph,mark){ let h='',i=0;
+  ph.at.forEach(([a,b])=>{ h+=T(ph.t.slice(i,a))+'<span class="fill'+(mark?' fix':'')+'">'+T(ph.t.slice(a,b))+'</span>'; i=b; });
+  return h+T(ph.t.slice(i)); }
+/* Al responder, la oración del ejercicio queda resuelta: el hueco relleno con la forma correcta y sin la pista.
+   Si acertaste, sale limpia, como una frase normal; si fallaste (o el ejercicio era corregir), la forma
+   correcta va marcada en verde para que se vea cuál es. */
+function paintSolved(q){ if(!txOn(q)||(q.k!=='fill'&&q.k!=='pick'&&q.k!=='fix')) return;
+  const ph=solvedRu(q), el=$('#qc .qtext'); if(!ph||!el) return;
+  el.innerHTML=solvedHTML(ph[0],!S.ans.good||q.k==='fix'); }
+/* ── Traducción de lo que se practica (pedido de los usuarios: no entienden el ruso) ──
+   Solo en el nivel A1 y solo con la app en español o inglés (en ruso y árabe no se ofrece).
+   A1TX (build/a1tx.js, lo genera tools/a1tx-merge.js) lleva cada frase resuelta con su traducción;
+   si una frase no está, no se ofrece. */
+const txOn=it=>(S.lang==='es'||S.lang==='en')&&String(it.id||'').indexOf('a1.')===0;
+/* Lo que significa la frase ya resuelta, para leerlo al lado. Con «top» va justo debajo del enunciado
+   (antes de las opciones), así que la primera frase en ruso no se repite: ya está encima.
+   La etiqueta del idioma va solo en la primera fila (si hay dos, ya se sobreentiende). */
+function txCard(it,top){
+  if(!txOn(it)||typeof A1TX==='undefined') return '';
+  const d=A1TX[S.lang]||{}, ph=solvedRu(it); if(!ph) return '';
+  let first=true, rows='';
+  ph.forEach((x,i)=>{ const tr=d[x.t]; if(!tr) return;
+    rows+='<div class="txr">'+(top&&i===0?'':'<div class="txru ru">'+T(x.t)+'</div>')+'<div class="txt">'+(first?'<span class="txlg">'+S.lang.toUpperCase()+'</span>':'')+T(tr)+'</div></div>'; first=false; });
+  return rows?'<div class="tx">'+rows+'</div>':''; }
 function showFeedback(q){ const a=S.ans,good=a.good;
   let h='<div class="fb '+(good?'ok':'no')+'"><b>'+(good?t('correct'):t('incorrect'))+'</b>';
   if(!good) h+='<div class="sol">'+T(solutionOf(q))+'</div>';
@@ -1021,6 +1088,8 @@ function showFeedback(q){ const a=S.ans,good=a.good;
   if(!good&&a.trapTxt) h+='<div class="trap">'+t('trap_warn',{w:T(q.k==='sort'?tc(a.trapTxt):q.exam?tr(a.trapTxt):a.trapTxt)}).replace('<b>','<span class="tw">').replace('</b>','</span>')+'</div>';
   h+=srsLine(a)+'</div>';
   $('#fb').innerHTML=h;
+  /* lo que significa va pegado al enunciado, antes de las opciones: no hace falta bajar a buscarlo */
+  const tx=$('#tx'); if(tx) tx.innerHTML=txCard(q,true);
   $('#foot').innerHTML='<button class="btn" onclick="quit()">'+t('exit')+'</button><button class="btn pri" onclick="next()">'+(S.qi+1<S.q.length||S.rt.length?t('next'):t('see_results'))+'</button><div class="kbd">'+t('kbd_cont')+'</div>';
   const inp=$('#inp'); if(inp) inp.blur(); }
 function next(){
@@ -1048,7 +1117,8 @@ function quit(){ const to=S.exam?'exam':S.free?'case':S.cur?'lesson':'home'; S.e
 function errRows(list,noAns){ return list.map(f=>{ const p=f.id.split('.'),e=DB[p[0]].cases[p[1]]&&DB[p[0]].cases[p[1]].ex[+p[2]];
     if(!e||!e.items[+p[3]]) return ''; const it=e.items[+p[3]],sol=it.k==='sort'?tc(String(((e.cols)||[])[it.answer]||'')):String(it.answer).replace(/;/g,', ');
     return '<div class="be"><div class="be-q ru">'+(it.k==='sort'?T(it.prompt):T(trPrompt(it.prompt)).replace(/___/g,'<span class="gap">&nbsp;</span>'))+'</div>'
-      +'<div class="be-a">'+(f.wrong?'<span class="w">\u2717 '+T(tr(String(f.wrong)))+'</span>':noAns?'<span class="w">\u2717 '+U('brkNoAns')+'</span>':'')+'<span class="r">\u2713 '+T(tr(sol))+'</span></div>'+(it.why?'<div class="why">'+tr(it.why)+'</div>':'')+'</div>'; }).join(''); }
+      +'<div class="be-a">'+(f.wrong?'<span class="w">\u2717 '+T(tr(String(f.wrong)))+'</span>':noAns?'<span class="w">\u2717 '+U('brkNoAns')+'</span>':'')+'<span class="r">\u2713 '+T(tr(sol))+'</span></div>'+(it.why?'<div class="why">'+tr(it.why)+'</div>':'')
+      +txCard(Object.assign({id:f.id},it))+'</div>'; }).join(''); }
 const starStr=n=>'<span class="stars">'+'\u2605'.repeat(n)+'\u2606'.repeat(3-n)+'</span>';
 /* Qué falta para la siguiente estrella: siempre en números, con el objetivo al lado */
 function missTxt(x){ const g=(a,b)=>a+' ('+U('goal',b)+')',num=n=>Math.round(n*100)+' %';
@@ -1063,7 +1133,7 @@ function renderResult(){
   const live=!S.exam&&!S.free,openNow=openSet(v),op=A.map((_,i)=>openNow.indexOf(i)>=0);
   const opened=S.open0?openNow.filter(i=>S.open0.indexOf(i)<0):[],passedNow=S.pass0?passedSet(v).filter(i=>S.pass0.indexOf(i)<0):[];
   const cur=S.cur,cx=cur?SI[cur.i]:null,na=cur&&cx.pass?nextAfter(v,cur.i,SI,op):-1,nl=cur&&cx.pass?nextLesson(v,SI,op):-1,nx=na>=0?na:nl;
-  const dueN=dueIn(v,-1).due,nxt=LVS[LVS.findIndex(o=>o.k===v)+1],just=!!nxt&&levelDone(v)&&!!S.pass0&&A.some((_,i)=>S.pass0.indexOf(i)<0),tom=S.b1&&S.b1at&&!S.exam&&!S.free;
+  const dueN=dueIn(v,-1).due,nxt=LVS[LVS.findIndex(o=>o.k===v)+1],just=!!nxt&&levelDone(v)&&!!S.pass0&&A.some((_,i)=>S.pass0.indexOf(i)<0);
   /* cómo fue la sesión: palabras nuevas aprendidas, repasos, refuerzo corregido y pendiente */
   const ids=r=>[...new Set(r.map(x=>x.id))],last=S.qLog.reduce((a,x)=>(a[x.id]=x,a),{}),nwAll=ids(S.qLog.filter(x=>x.sg==='nw')),nwOk=nwAll.filter(id=>last[id].c),
     rvIds=ids(S.qLog.filter(x=>x.sg==='rv'||x.sg==='sp'||x.sg==='wr')),rvOk=rvIds.filter(id=>last[id].c),
@@ -1106,8 +1176,6 @@ function renderResult(){
       +(S.fails.length?'<p class="hint">'+U('brkErrH')+'</p>'+errRows(S.fails.slice(0,6),true)+(S.fails.length>6?'<div class="more">'+U('brkMore',S.fails.length-6)+'</div>':''):'')
       +(fixed.length?(S.fails.length?'<h4 class="fxh">'+U('errFixT')+'</h4>':'')+errRows(fixed.slice(0,4))+(fixed.length>4?'<div class="more">'+U('brkMore',fixed.length-4)+'</div>':''):'')+'</div>':'')
     +(S.sessUp||S.sessDn?'<div style="text-align:center;font-size:13px;color:var(--tx2);margin-bottom:8px">'+U('itemUp',S.sessUp,S.sessDn)+'</div>':'')
-    /* los aciertos de la sesión vuelven a los BRK minutos: se ofrece el descanso para afianzarlos */
-    +(tom?'<div class="tomato"><div>\ud83c\udf45 '+U('tomato',S.b1,fmt(S.b1at+BRK-Date.now()),U('solid'))+'</div><button class="btn" onclick="startBreak(S.b1at+BRK,'+(cur?"'les',"+cur.i:"'mix'")+')">'+U('tomatoGo')+'</button></div>':'')
     +notes+'<div class="res-btns">'+btns+'</div></div></div>';
   S.exam=false;
 }
@@ -1361,13 +1429,41 @@ function pfBuild(){
   pfForm(vals);
 }
 function pfVals(){ const a=document.getElementById('pfName'),b=document.getElementById('pfPin'); return { name:a?a.value:'', pin:b?b.value:'' }; }
+/* ── el PIN en cuatro casillas, como en Netflix ──
+   El campo de verdad sigue siendo un <input> (invisible, encima de las casillas): al tocar cualquiera sale
+   el teclado de números y cada cifra va llenando una casilla. Así no parece un campo de texto largo. */
+const pinBox=(id,extra,cls)=>'<span class="pinw'+(cls?' '+cls:'')+'"><span class="pinb" aria-hidden="true"><i></i><i></i><i></i><i></i></span>'
+  +'<input class="inp pin" id="'+id+'" type="password" inputmode="numeric" autocomplete="off" maxlength="4" '+(extra||'')+'></span>';
+function pinDraw(inp){
+  const v=inp.value.replace(/\D/g,'').slice(0,4); if(v!==inp.value) inp.value=v;
+  const w=inp.closest('.pinw'); if(!w) return;
+  w.querySelectorAll('.pinb i').forEach((b,i)=>{ b.textContent=v[i]?'\u2022':''; b.classList.toggle('on',i<v.length); b.classList.toggle('cur',i===v.length); });
+}
+/* la casilla activa se resalta solo en el campo que tiene el foco */
+function pinFocusTo(inp){ document.querySelectorAll('.pinw.focus').forEach(w=>w.classList.remove('focus'));
+  if(inp&&inp.closest&&inp.closest('.pinw')) inp.closest('.pinw').classList.add('focus'); }
+/* se conecta una sola vez; «onFull» se llama en cuanto hay cuatro cifras (entrar con el PIN, pasar al campo siguiente) */
+function pinWire(inp,onFull){
+  if(!inp||!inp.closest('.pinw')) return;
+  if(!inp.dataset.pin){ inp.dataset.pin='1';
+    inp.addEventListener('input',()=>{ inp.closest('.pinw').classList.remove('bad'); pinFocusTo(inp); pinDraw(inp); if(onFull&&inp.value.length===4) onFull(); });
+    inp.addEventListener('focus',()=>pinFocusTo(inp));
+    inp.addEventListener('blur',()=>inp.closest('.pinw').classList.remove('focus')); }
+  pinDraw(inp);
+  if(document.activeElement===inp) pinFocusTo(inp);   /* ya estaba enfocado al conectarse */
+}
+/* PIN equivocado o incompleto: las casillas tiemblan, se vacían y vuelven a pedir el PIN */
+function pinBad(inp){ if(!inp) return; inp.value=''; const w=inp.closest('.pinw'); pinDraw(inp); if(!w) return;
+  w.classList.remove('bad'); void w.offsetWidth; w.classList.add('bad'); inp.focus(); pinFocusTo(inp); }
+/* tras un fallo que no es del PIN (sin red, servidor…), las casillas siguen llenas: se enfocan para reintentar */
+const pinFocus=()=>{ const p=document.getElementById('pfPin'); if(p){ p.focus(); pinFocusTo(p); } };
 function pfForm(keep){
   const f=document.getElementById('pfForm'); if(!f) return;
   document.querySelectorAll('#pfTiles .tile').forEach(b=>b.classList.toggle('on',(pfMode==='pin'&&b.dataset.n===pfPick)||(pfMode==='new'&&!b.dataset.n)));
   if(pfMode==='pick'){ f.innerHTML=''; return; }
   const base=pfTiles().length?'pick':'new', back=pfMode===base?'':'<button class="pflink" onclick="pfModeSet(\''+base+'\')">'+U('pfBack')+'</button>', err='<div class="pferr" id="pfErr" role="alert"></div>';
-  const pin='<input class="inp pin" id="pfPin" type="password" inputmode="numeric" autocomplete="off" maxlength="4" enterkeyhint="done">';
-  if(pfMode==='pin') f.innerHTML='<label for="pfPin">'+U('pfPinOf',pfPick)+'</label>'+pin+err+'<button class="btn pri" id="pfGo" onclick="profSend()">'+U('pfIn')+'</button><p class="pfnote">'+U('pfPinNote')+'</p>'+back;
+  const pin=pinBox('pfPin','enterkeyhint="done"');
+  if(pfMode==='pin') f.innerHTML='<div class="pfpin"><label for="pfPin">'+U('pfPinOf',pfPick)+'</label>'+pin+err+'<button class="btn pri" id="pfGo" onclick="profSend()">'+U('pfIn')+'</button><p class="pfnote">'+U('pfPinNote')+'</p></div>'+back;
   else {
     const nw=pfMode==='new', guest=nw&&!S.own&&(Object.keys(S.mem).length>0||Object.keys(S.rec).length>0);   /* sin perfil, con avance: sube con el perfil nuevo */
     f.innerHTML='<label for="pfName">'+U('pfName')+'</label><input class="inp" id="pfName" maxlength="24" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done">'
@@ -1375,6 +1471,8 @@ function pfForm(keep){
       +'<button class="btn pri" id="pfGo" onclick="profSend()">'+U(nw?'pfGo':'pfIn')+'</button>'+back;
   }
   if(keep){ const a=document.getElementById('pfName'),b=document.getElementById('pfPin'); if(a) a.value=keep.name; if(b) b.value=keep.pin; }
+  /* al entrar con el PIN del perfil, en cuanto están las cuatro cifras se entra solo (como en Netflix) */
+  pinWire(document.getElementById('pfPin'),pfMode==='pin'?profSend:null);
   if(pfBusy) pfGoBusy(true);
 }
 function pfGoBusy(on){ const go=document.getElementById('pfGo'); if(!go) return; go.disabled=on; go.textContent=U(on?'pfBusy':pfMode==='new'?'pfGo':'pfIn'); }
@@ -1400,13 +1498,14 @@ async function profSend(){
   pfBusy=true; pfGoBusy(true); profErr('');
   let r=null; try{ r=await api(nw?'create':'login',nw?{name,pin,state:keep?Object.assign(snap(),{own:name}):null}:{name,pin}); }catch(e){}
   pfBusy=false; pfGoBusy(false);
-  if(!r) return profErr(U('pfENet'));
-  if(r.s>=500) return profErr(U('pfESrv'));
-  if(r.s===400) return profErr(U(r.j.error==='pin'?'pfEPin':'pfEName'));
-  if(r.s===413) return profErr(U('pfEBig'));
-  if(r.s===429) return profErr(U(r.j.error==='many'?'pfEMany':'pfELock',r.j.wait||10));
+  if(!r){ profErr(U('pfENet')); return pinFocus(); }
+  if(r.s>=500){ profErr(U('pfESrv')); return pinFocus(); }
+  if(r.s===400){ profErr(U(r.j.error==='pin'?'pfEPin':'pfEName')); return pinFocus(); }
+  if(r.s===413){ profErr(U('pfEBig')); return pinFocus(); }
+  if(r.s===429){ profErr(U(r.j.error==='many'?'pfEMany':'pfELock',r.j.wait||10)); return pinFocus(); }
   if(r.s===409) return profErr(U('pfETaken'));
-  if(r.s===401) return profErr(U('pfEBad',r.j.left||0));
+  /* PIN equivocado: se borra y se vuelve a pedir */
+  if(r.s===401){ profErr(U('pfEBad',r.j.left||0)); return pinBad(document.getElementById('pfPin')); }
   if(r.s!==200) return profErr(U('pfENet'));
   if(syMeta().name!==r.j.name){ SY.use=0; SY.ans=0; SY.ok=0; }   /* lo medido que quedara era de otro perfil */
   SY.name=r.j.name; SY.meAdm=!!r.j.adm; SY.ver=r.j.ver||0; SY.at=r.j.at||0; SY.cloud=null; syN=0; pfRemember(SY.name);
@@ -1431,8 +1530,8 @@ async function profOut(){
 /* ── cambiar el PIN (el propio usuario, con el actual) ── */
 function cpCard(){
   return '<div class="gcard narrow pf chpin"><button class="btn gx" onclick="profClose()" aria-label="\u2715">\u2715</button><h3>'+U('cpT')+'</h3>'
-    +'<label for="cpOld">'+U('cpOld')+'</label><input class="inp pin" id="cpOld" type="password" inputmode="numeric" autocomplete="off" maxlength="4" enterkeyhint="next">'
-    +'<label for="cpNew">'+U('cpNew')+'</label><input class="inp pin" id="cpNew" type="password" inputmode="numeric" autocomplete="off" maxlength="4" enterkeyhint="done">'
+    +'<label for="cpOld">'+U('cpOld')+'</label>'+pinBox('cpOld','enterkeyhint="next"')
+    +'<label for="cpNew">'+U('cpNew')+'</label>'+pinBox('cpNew','enterkeyhint="done"')
     +'<div class="pferr" id="cpErr" role="alert"></div><button class="btn pri" id="cpGo" onclick="cpSend()">'+U('cpSave')+'</button></div>';
 }
 function cpOpen(){
@@ -1442,14 +1541,17 @@ function cpOpen(){
 }
 async function cpSend(){
   const go=document.getElementById('cpGo'), err=document.getElementById('cpErr'); if(!go||go.disabled) return;
-  const old=digits(document.getElementById('cpOld').value), pin=digits(document.getElementById('cpNew').value);
-  if(!/^[0-9]{4}$/.test(pin)) return err.textContent=U('pfEPin');
+  const oInp=document.getElementById('cpOld'), nInp=document.getElementById('cpNew');
+  const old=digits(oInp.value), pin=digits(nInp.value);
+  /* un PIN incompleto no se manda: contaría como intento equivocado */
+  if(!/^[0-9]{4}$/.test(old)){ err.textContent=U('pfEPin'); return pinBad(oInp); }
+  if(!/^[0-9]{4}$/.test(pin)){ err.textContent=U('pfEPin'); return pinBad(nInp); }
   go.disabled=true; go.textContent=U('pfBusy'); err.textContent='';
   let r=null; try{ r=await api('pin',{old,pin}); }catch(e){}
   go.disabled=false; go.textContent=U('cpSave');
   if(!r) return err.textContent=U('pfENet');
-  if(r.s===400) return err.textContent=U('pfEPin');
-  if(r.s===401) return err.textContent=U('cpEBad',r.j.left||0);
+  if(r.s===400){ err.textContent=U('pfEPin'); return pinBad(nInp); }
+  if(r.s===401){ err.textContent=U('cpEBad',r.j.left||0); return pinBad(oInp); }
   if(r.s===429) return err.textContent=U('pfELock',r.j.wait||10);
   if(r.s!==200) return err.textContent=U('pfESrv');
   profClose(); toast(U('cpDone'),3000);
@@ -1480,7 +1582,13 @@ function admOpen(){
   setTimeout(()=>{ const e=document.querySelector('#adList .inp, #adKey'); if(e&&g.classList.contains('open')) e.focus(); },60);
 }
 function admWire(){
-  if(pfMode==='chpin'){ const o=document.getElementById('cpOld'),nw=document.getElementById('cpNew'); if(o) o.onkeydown=e=>{ if(e.key==='Enter'){ e.preventDefault(); nw.focus(); } }; return; }
+  if(pfMode==='chpin'){ const o=document.getElementById('cpOld'),nw=document.getElementById('cpNew'); if(!o||!nw) return;
+    /* con las cuatro cifras del PIN actual se pasa solo al nuevo; Intro también pasa y, en el nuevo, guarda
+       (el nuevo no se manda solo: primero tienen que estar los dos) */
+    pinWire(o,()=>{ nw.focus(); pinFocusTo(nw); }); pinWire(nw);
+    o.onkeydown=e=>{ if(e.key==='Enter'){ e.preventDefault(); nw.focus(); pinFocusTo(nw); } };
+    nw.onkeydown=e=>{ if(e.key==='Enter'){ e.preventDefault(); cpSend(); } };
+    return; }
   if(pfMode==='adm'&&!ADMK&&!ADMS){ const k=document.getElementById('adKey'); if(k) k.onkeydown=e=>{ if(e.key==='Enter'){ e.preventDefault(); admIn(); } }; }
 }
 function adm(op,key,x){ const o=Object.assign({op},x||{}); if(key||ADMK) o.key=key||ADMK; return api('admin',o); }
@@ -1572,10 +1680,10 @@ async function admRow(b){
     return;
   }
   /* renovar el PIN: se escribe en la misma fila */
-  row.innerHTML='<input class="inp pin" id="adPin" type="password" inputmode="numeric" maxlength="4" aria-label="'+T(U('adNewPin',p.name))+'" enterkeyhint="done"><button class="btn sm pri" id="adSave">'+U('adSave')+'</button><button class="btn sm" id="adCancel">'+U('adCancel')+'</button>';
-  const inp=row.querySelector('#adPin'); inp.focus();
+  row.innerHTML=pinBox('adPin','aria-label="'+T(U('adNewPin',p.name))+'" enterkeyhint="done"','sm')+'<button class="btn sm pri" id="adSave">'+U('adSave')+'</button><button class="btn sm" id="adCancel">'+U('adCancel')+'</button>';
+  const inp=row.querySelector('#adPin'); pinWire(inp); inp.focus();
   row.querySelector('#adCancel').onclick=()=>admLoad();
-  const savePin=async()=>{ const pin=digits(inp.value); if(!/^[0-9]{4}$/.test(pin)){ inp.classList.add('bad'); return inp.focus(); } let r=null; try{ r=await adm('pin',null,{name:p.name,pin}); }catch(e){}
+  const savePin=async()=>{ const pin=digits(inp.value); if(!/^[0-9]{4}$/.test(pin)) return pinBad(inp); let r=null; try{ r=await adm('pin',null,{name:p.name,pin}); }catch(e){}
     if(r&&r.s===200){ admMsg(U('adDone',p.name,pin)); await admLoad(); } else { admMsg(r); await admLoad(); } };
   row.querySelector('#adSave').onclick=savePin;
   inp.onkeydown=e=>{ if(e.key==='Enter'){ e.preventDefault(); savePin(); } };

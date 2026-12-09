@@ -10,6 +10,8 @@ const norm = s => s.normalize('NFD').replace(/[\u0301\u0300\u0308]/g, '').toLowe
 const TYPOS = [
   ['странax', 'странах', 1], ['жарkim', 'жарким', 1], ['insertа', 'inserta', 7],
   ['ziмах', 'зимах', 1], ['rodiтели', 'родители', 1],
+  // ejercicio (instrumental): una pregunta terminada en punto
+  ['Почему ты пишешь ___ (моя ручка).', 'Почему ты пишешь ___ (моя ручка)?', 1],
   // teoría: una palabra checa colada y el nombre ruso de «Repaso»
   ['4. celý / каждый / весь', '4. целый / каждый / весь', 1], ['Поветорение', 'Повторение', 1],
   // teoría (acusativo y genitivo): la caja «3 reglas» enumera 4; no existe la regla «я→ь» (тётя → тётей)

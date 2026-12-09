@@ -75,7 +75,8 @@ no en la página, así que no se pierde.
 
 Al abrir la app aparece «¿Quién quiere practicar?», como en Netflix.
 
-- **Elegir un perfil**: toca su nombre, escribe su PIN y sigue donde lo dejó. Cada perfil guarda su avance
+- **Elegir un perfil**: toca su nombre y escribe su PIN en las cuatro casillas, como en Netflix (entra solo
+  en cuanto pones la cuarta cifra), y sigue donde lo dejó. Cada perfil guarda su avance
   en la nube, separado del de los demás: al entrar, la app descarga el avance de ese perfil y lo pone en el
   dispositivo, así que uno nunca ve lo del otro.
 - **Añadir perfil**: nombre y PIN de 4 números. Sirve en cualquier teléfono o ordenador con ese nombre y
@@ -148,6 +149,36 @@ Al final del panel hay un interruptor:
 - **Sí**: quien abra la app verá las fichas con el nombre de todos los perfiles y elegirá el suyo (el PIN
   sigue haciendo falta). Es la pantalla de Netflix, pero los nombres se ven para cualquiera que tenga la
   dirección.
+
+## Traducción de los ejercicios (nivel A1)
+
+Al responder un ejercicio con la app en español o inglés, el propio enunciado es el que cambia:
+
+- **La frase se completa.** El hueco se rellena con la forma correcta y desaparece la pista entre paréntesis:
+  «Мальчик думает об ___ (игрушки).» pasa a «Мальчик думает об игрушках.». Si acertaste, queda limpia; si
+  fallaste, la forma correcta va en verde para que se vea cuál era.
+- **La traducción, justo debajo.** Bajo el enunciado y antes de las opciones sale una franja con lo que
+  significa la frase completa, con la etiqueta del idioma («ES» o «EN»): no hace falta bajar hasta el
+  comentario del ejercicio. También aparece junto a cada error de la pantalla de resultado y del descanso.
+
+Las dos cosas pasan solo al responder (antes, el ejercicio se ve igual) y solo en el nivel A1 (A1–A2) con la
+app en español o inglés: en el nivel B1, y con la app en ruso o árabe, no cambia nada.
+
+Las traducciones (1.203 frases en español y en inglés) están en `build/a1tx.js` del proyecto y van dentro de
+la app publicada. La regla que completa cada frase es la del propio motor, así que siempre se traduce lo
+mismo que se ve. Si algún día cambian los ejercicios del archivo original, se vuelven a generar así, en la
+carpeta del proyecto:
+
+```
+node tools/a1tx-extract.js "C:/Users/TU-USUARIO/Downloads/Padeji_Trainer_Completo_v5.html"
+node tools/a1tx-merge.js
+node build/finalcheck.js
+```
+
+El primero saca las frases resueltas en `build/a1-tx/solved/in/` (5 partes: id, frase rusa y la traducción
+anterior como guía). Cada parte traducida se guarda en `build/a1-tx/solved/out/` con 3 columnas (id, español,
+inglés). El segundo las revisa y regenera `build/a1tx.js` (no escribe nada si falta alguna o hay un error), y
+el tercero comprueba que no quede ninguna frase sin traducir.
 
 ## Variables de entorno
 

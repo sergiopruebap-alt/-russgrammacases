@@ -22,10 +22,13 @@ const [a0, a1] = cut("Object.assign(I18N.es,{mode_easy:", 'COL_TR.ar=');
 const ar = txt.slice(a0, txt.indexOf('\n', a1)).replace(/ \(الأسئلة بالإسبانية\)/, '');   // el examen ya está traducido
 
 const read = f => fs.readFileSync(path.join(__dirname, '..', f), 'utf8');
+/* traducciones de las oraciones de los ejercicios de A1 (build/a1tx.js lo genera tools/a1tx-merge.js) */
+const a1txFile = path.join(__dirname, '..', 'build', 'a1tx.js');
+const a1tx = fs.existsSync(a1txFile) ? fs.readFileSync(a1txFile, 'utf8').trim() : 'const A1TX={es:{},en:{}};';
 const html = ['<!DOCTYPE html>', '<html lang="es">', '<head>', '<meta charset="UTF-8">',
   '<meta name="viewport" content="width=device-width,initial-scale=1">', '<title>Падежи · Trainer de Casos Rusos</title>',
   '<style>', css.trim(), read('src/extra.css').trim(), '</style>', '</head>', '<body data-theme="dark">',
-  read('src/top.html').trim(), '<script>', data, i18n, ar, read('build/tx.js').trim(), read('src/app.js').trim(),
+  read('src/top.html').trim(), '<script>', data, i18n, ar, read('build/tx.js').trim(), a1tx, read('src/app.js').trim(),
   '</script>', '</body>', '</html>', ''].join('\n');
 fs.writeFileSync(outFile, html);
 console.log('Construido ' + outFile + ' (' + Math.round(Buffer.byteLength(html) / 1024) + ' KB): datos ' + Math.round(data.length / 1024) + ' KB · traducciones ' + Math.round(read('build/tx.js').length / 1024) + ' KB · motor ' + Math.round(read('src/app.js').length / 1024) + ' KB');

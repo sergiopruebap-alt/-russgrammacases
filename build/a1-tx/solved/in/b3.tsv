@@ -1,0 +1,241 @@
+a1.gen.5.5	Где моя футболка? Я смотрел в шкафу. Её там нет.	¿Dónde está mi camiseta? Busqué en el armario. ___ (Ella) no está allí.	Where is my T-shirt? I looked in the closet. ___ (It) is not there.
+a1.gen.5.6	Мы инженеры. У нас есть интересные проекты.	Somos ingenieros. ___ (nosotros) tenemos proyectos interesantes.	We are engineers. ___ (we) have interesting projects.
+a1.gen.5.7	Это странное животное. У него есть большие уши.	Este es un animal raro. ___ (él) tiene orejas grandes.	This is a strange animal. ___ (it) has big ears.
+a1.gen.5.8	Мы можем начинать без вас?	¿Podemos empezar sin ___ (ustedes)?	Can we start without ___ (you)?
+a1.gen.5.9	Там аптека. Около неё есть ресторан.	Allí hay una farmacia. Cerca de ___ (ella) hay un restaurante.	There is a pharmacy there. Near ___ (it) there is a restaurant.
+a1.gen.6.0	Мои студенты из Италии.	Mis estudiantes son de ___ (Italia).	My students are from ___ (Italy).
+a1.gen.6.1	Я не могу переводить без словаря.	No puedo traducir sin ___ (diccionario).	I can't translate without ___ (dictionary).
+a1.gen.6.2	Он покупает подарок для родителей.	Él compra un regalo para ___ (padres).	He buys a gift for ___ (parents).
+a1.gen.6.3	Наша школа около станции метро.	Nuestra escuela está cerca de la ___ (estación de metro).	Our school is near the ___ (metro station).
+a1.gen.6.4	У журналистов есть вопросы.	Los ___ (periodistas) tienen preguntas.	The ___ (journalists) have questions.
+a1.gen.6.5	Я еду в отпуск после экзаменов.	Voy de vacaciones después de ___ (exámenes).	I'm going on vacation after ___ (exams).
+a1.gen.6.6	Люди не могут жить без интернета.	La gente no puede vivir sin ___ (internet).	People can't live without ___ (internet).
+a1.gen.6.7	У учителя есть книги.	El ___ (profesor) tiene libros.	The ___ (teacher) has books.
+a1.gen.6.8	Мой муж делает мебель из дерева.	Mi esposo hace muebles de ___ (madera).	My husband makes furniture from ___ (wood).
+a1.gen.6.9	Я готовлю торт для дочери.	Preparo un pastel para ___ (hija).	I make a cake for ___ (daughter).
+a1.gen.7.0	У девушки есть много обуви.	La ___ (chica) tiene muchos ___ (zapatos).	The ___ (girl) has many ___ (shoes).
+a1.gen.7.1	У студентки есть много учебников.	La ___ (estudiante) tiene muchos ___ (libros de texto).	The ___ (student) has many ___ (textbooks).
+a1.gen.7.2	У официантки есть много клиентов.	La ___ (mesera) tiene muchos ___ (clientes).	The ___ (waitress) has many ___ (customers).
+a1.gen.7.3	У бабушки есть много внуков.	La ___ (abuela) tiene muchos ___ (nietos).	The ___ (grandmother) has many ___ (grandchildren).
+a1.gen.7.4	У внучки есть много подарков.	La ___ (nieta) tiene muchos ___ (regalos).	The ___ (granddaughter) has many ___ (gifts).
+a1.gen.7.5	У кошки есть много рыбы.	La ___ (gata) tiene mucho ___ (pescado).	The ___ (cat) has a lot of ___ (fish).
+a1.gen.7.6	У дедушки есть много времени.	El ___ (abuelo) tiene mucho ___ (tiempo).	The ___ (grandfather) has a lot of ___ (time).
+a1.gen.7.7	У девочки есть много игрушек.	La ___ (niña) tiene muchos ___ (juguetes).	The ___ (girl) has many ___ (toys).
+a1.gen.7.8	У соседки есть много новостей.	La ___ (vecina) tiene muchas ___ (noticias).	The ___ (neighbor) has a lot of ___ (news).
+a1.gen.7.9	У мужчины есть много машин.	El ___ (hombre) tiene muchos ___ (carros).	The ___ (man) has many ___ (cars).
+a1.gen.8.0	Чья это собака?	Este es el perro del hermano. (de quién)	This is the brother's dog. (whose)
+a1.gen.8.0s	Это собака брата.	Este es el perro del hermano. (de quién)	This is the brother's dog. (whose)
+a1.gen.8.1	Для кого ты готовишь суп?	Preparo sopa para el hijo. (para quién)	I make soup for the son. (for whom)
+a1.gen.8.1s	Я готовлю суп для сына.	Preparo sopa para el hijo. (para quién)	I make soup for the son. (for whom)
+a1.gen.8.2	Сколько театров есть в городе?	En la ciudad hay 5 teatros. (cuántos)	There are 5 theaters in the city. (how many)
+a1.gen.8.2s	В городе есть 5 театров.	En la ciudad hay 5 teatros. (cuántos)	There are 5 theaters in the city. (how many)
+a1.gen.8.3	Чей это компьютер?	Esta es la computadora del ingeniero. (de quién)	This is the engineer's computer. (whose)
+a1.gen.8.3s	Это компьютер инженера.	Esta es la computadora del ingeniero. (de quién)	This is the engineer's computer. (whose)
+a1.gen.8.4	Чего у тебя нет?	No tengo el libro. (qué cosa)	I don't have the book. (what thing)
+a1.gen.8.4s	У меня нет книги.	No tengo el libro. (qué cosa)	I don't have the book. (what thing)
+a1.gen.8.5	Чьё это зеркало?	Este es el espejo de la hija. (de quién)	This is the daughter's mirror. (whose)
+a1.gen.8.5s	Это зеркало дочери.	Este es el espejo de la hija. (de quién)	This is the daughter's mirror. (whose)
+a1.gen.8.6	Чего нет в деревне?	En el pueblo no hay hospital. (qué cosa)	There is no hospital in the village. (what thing)
+a1.gen.8.6s	В деревне нет больницы.	En el pueblo no hay hospital. (qué cosa)	There is no hospital in the village. (what thing)
+a1.gen.8.7	Чего нет у дяди?	El tío no tiene tiempo. (qué cosa)	The uncle doesn't have time. (what thing)
+a1.gen.8.7s	У дяди нет времени.	El tío no tiene tiempo. (qué cosa)	The uncle doesn't have time. (what thing)
+a1.gen.8.8	Чьи это туфли?	Estos son los zapatos de mi hermana. (de quién)	These are my sister's shoes. (whose)
+a1.gen.8.8s	Это туфли моей сестры.	Estos son los zapatos de mi hermana. (de quién)	These are my sister's shoes. (whose)
+a1.gen.9.0	Сколько картошки вы хотите?	¿Cuántas ___ (papas) quieren?	How many ___ (potatoes) do you want?
+a1.gen.9.1	Сколько газет ты читал?	¿Cuántos ___ (periódicos) leíste?	How many ___ (newspapers) did you read?
+a1.gen.9.2	Сколько чая он пьёт каждый день?	¿Cuánto ___ (té) bebe él cada día?	How much ___ (tea) does he drink every day?
+a1.gen.9.3	Сколько денег ты хочешь?	¿Cuánto ___ (dinero) quieres?	How much ___ (money) do you want?
+a1.gen.9.4	Сколько шоколада она ест?	¿Cuánto ___ (chocolate) come ella?	How much ___ (chocolate) does she eat?
+a1.gen.9.5	Сколько больниц есть в городе?	¿Cuántos ___ (hospitales) hay en la ciudad?	How many ___ (hospitals) are there in the city?
+a1.gen.9.6	Сколько фруктов ты покупаешь?	¿Cuántas ___ (frutas) compras?	How many ___ (fruits) do you buy?
+a1.gen.9.7	Сколько людей вы знаете?	¿Cuántas ___ (personas) conocen?	How many ___ (people) do you know?
+a1.gen.9.8	Сколько братьев у него есть?	¿Cuántos ___ (hermanos) tiene él?	How many ___ (brothers) does he have?
+a1.gen.9.9	Сколько врачей здесь работает?	¿Cuántos ___ (médicos) trabajan aquí?	How many ___ (doctors) work here?
+a1.ins.0.0	Она идёт в кино с другом.	Ella va al cine con ___ (amigo).	She goes to the movies with ___ (friend).
+a1.ins.0.1	Он всегда пьёт кофе с молоком.	Él siempre toma café con ___ (leche).	He always drinks coffee with ___ (milk).
+a1.ins.0.2	Я смотрю фильм с подругой.	Veo una película con ___ (amiga).	I watch a movie with ___ (friend).
+a1.ins.0.3	Повар готовит мясо с картошкой.	El cocinero prepara carne con ___ (papas).	The cook prepares meat with ___ (potatoes).
+a1.ins.0.4	Утром они пьют кофе с печеньем.	Por la mañana toman café con ___ (galletas).	In the morning they drink coffee with ___ (cookies).
+a1.ins.0.5	Я гуляю в парке с племянником.	Paseo por el parque con ___ (sobrino).	I walk in the park with ___ (nephew).
+a1.ins.0.6	Директор говорит с инженером.	El director habla con ___ (ingeniero).	The director talks with ___ (engineer).
+a1.ins.0.7	Студент разговаривает с преподавателем.	El estudiante conversa con ___ (profesor).	The student talks with ___ (teacher).
+a1.ins.0.8	Я готовлю рыбу с рисом.	Preparo pescado con ___ (arroz).	I cook fish with ___ (rice).
+a1.ins.0.9	Ты пьёшь чай с сахаром?	¿Tomas té con ___ (azúcar)?	Do you drink tea with ___ (sugar)?
+a1.ins.1.0	Туристы гуляют с гидом.	Los turistas pasean con ___ (guía).	The tourists walk with ___ (guide).
+a1.ins.1.1	На завтрак мы едим хлеб с колбасой.	En el desayuno comemos pan con ___ (salchicha).	For breakfast we eat bread with ___ (sausage).
+a1.ins.1.2	Я делаю салат с помидором.	Preparo una ensalada con ___ (tomate).	I make a salad with ___ (tomato).
+a1.ins.1.3	Она любит бутерброды с сыром.	A ella le gustan los sándwiches con ___ (queso).	She likes sandwiches with ___ (cheese).
+a1.ins.1.4	Ты часто разговариваешь с дедушкой?	¿Conversas a menudo con ___ (abuelo)?	Do you often talk with ___ (grandfather)?
+a1.ins.1.5	Вы хотите салат с ветчиной?	¿Quieren ensalada con ___ (jamón)?	Do you want salad with ___ (ham)?
+a1.ins.1.6	Я иду на выставку с братом.	Voy a la exposición con ___ (hermano).	I'm going to the exhibition with ___ (brother).
+a1.ins.1.7	Мы разговариваем с дядей.	Conversamos con ___ (tío).	We talk with ___ (uncle).
+a1.ins.1.8	Девочка гуляет с собакой.	La niña pasea con ___ (perro).	The girl walks with ___ (dog).
+a1.ins.1.9	Я не разговариваю с соседом.	No converso con ___ (vecino).	I don't talk with ___ (neighbor).
+a1.ins.10.0	Я смотрю телевизор с моей подругой.	Veo televisión con ___ (mi amiga).	I watch TV with ___ (my friend).
+a1.ins.10.1	Почему ты пишешь моей ручкой?		
+a1.ins.10.2	Ваши дети играют с моими дочерьми.	Sus hijos juegan con ___ (mis hijas).	Your children play with ___ (my daughters).
+a1.ins.10.3	Под моей кроватью лежит чемодан.	Debajo de ___ (mi cama) hay una maleta.	Under ___ (my bed) there is a suitcase.
+a1.ins.10.4	Я часто разговариваю с моим отцом.	Converso a menudo con ___ (mi padre).	I often talk with ___ (my father).
+a1.ins.10.5	За моим домом есть гараж.	Detrás de ___ (mi casa) hay un garaje.	Behind ___ (my house) there is a garage.
+a1.ins.10.6	Художник рисует моими карандашами.	El artista dibuja con ___ (mis lápices).	The artist draws with ___ (my pencils).
+a1.ins.10.7	Она идёт в театр с моим братом.	Ella va al teatro con ___ (mi hermano).	She goes to the theater with ___ (my brother).
+a1.ins.10.8	Рядом с моей фирмой есть станция метро.	Cerca de ___ (mi empresa) hay una estación de metro.	Near ___ (my company) there is a subway station.
+a1.ins.10.9	Перед моим концертом будет конференция.	Antes de ___ (mi concierto) habrá una conferencia.	Before ___ (my concert) there will be a conference.
+a1.ins.11.0	Ты часто говоришь с твоей матерью?	¿Hablas a menudo con ___ (tu madre)?	Do you often talk with ___ (your mother)?
+a1.ins.11.1	Я не могу есть твоей вилкой.	No puedo comer con ___ (tu tenedor).	I can't eat with ___ (your fork).
+a1.ins.11.2	Рядом с твоим магазином будет киоск.	Cerca de ___ (tu tienda) habrá un kiosco.	Near ___ (your store) there will be a kiosk.
+a1.ins.11.3	Мы хотим быть твоими друзьями.	Queremos ser ___ (tus amigos).	We want to be ___ (your friends).
+a1.ins.11.4	За твоим креслом лежит рюкзак.	Detrás de ___ (tu sillón) hay una mochila.	Behind ___ (your armchair) there is a backpack.
+a1.ins.11.5	Перед твоим спектаклем мы были в ресторане.	Antes de ___ (tu obra) estuvimos en un restaurante.	Before ___ (your play) we were at a restaurant.
+a1.ins.11.6	Вчера я обедал с твоими сыновьями.	Ayer almorcé con ___ (tus hijos).	Yesterday I had lunch with ___ (your sons).
+a1.ins.11.7	Можно играть с твоей собакой?	¿Puedo jugar con ___ (tu perro)?	Can I play with ___ (your dog)?
+a1.ins.11.8	Он не хочет быть твоим соседом.	Él no quiere ser ___ (tu vecino).	He doesn't want to be ___ (your neighbor).
+a1.ins.11.9	Я бегаю в парке с твоей сестрой.	Corro en el parque con ___ (tu hermana).	I run in the park with ___ (your sister).
+a1.ins.12.0	Рядом с нашим городом есть большое озеро.	Cerca de ___ (nuestra ciudad) hay un lago grande.	Near ___ (our city) there is a big lake.
+a1.ins.12.1	Они хотят быть нашими партнёрами.	Quieren ser ___ (nuestros socios).	They want to be ___ (our partners).
+a1.ins.12.2	Ты говорил с нашим преподавателем?	¿Hablaste con ___ (nuestro profesor)?	Did you talk with ___ (our teacher)?
+a1.ins.12.3	Вы любите макароны с нашим соусом?	¿Les gusta la pasta con ___ (nuestra salsa)?	Do you like pasta with ___ (our sauce)?
+a1.ins.12.4	Под нашим холодильником очень грязно.	Debajo de ___ (nuestro refrigerador) está muy sucio.	Under ___ (our refrigerator) it is very dirty.
+a1.ins.12.5	Мы гуляем в парке с нашими детьми.	Paseamos por el parque con ___ (nuestros hijos).	We walk in the park with ___ (our children).
+a1.ins.12.6	Перед нашей выставкой будет концерт.	Antes de ___ (nuestra exposición) habrá un concierto.	Before ___ (our exhibition) there will be a concert.
+a1.ins.12.7	За нашим зеркалом есть сейф.	Detrás de ___ (nuestro espejo) hay una caja fuerte.	Behind ___ (our mirror) there is a safe.
+a1.ins.12.8	Ты можешь делать это нашими инструментами.	Puedes hacer esto con ___ (nuestras herramientas).	You can do this with ___ (our tools).
+a1.ins.12.9	Он работает с нашим дядей.	Él trabaja con ___ (nuestro tío).	He works with ___ (our uncle).
+a1.ins.13.0	Я давно не ужинал с вашим дедушкой.	Hace mucho que no ceno con ___ (su abuelo).	I haven't had dinner with ___ (your grandfather) in a long time.
+a1.ins.13.1	Этот мужчина будет вашим гидом.	Este hombre será ___ (su guía).	This man will be ___ (your guide).
+a1.ins.13.2	За вашей картиной белая стена.	Detrás de ___ (su cuadro) hay una pared blanca.	Behind ___ (your painting) there is a white wall.
+a1.ins.13.3	Мы уже говорили с вашим секретарём.	Ya hablamos con ___ (su secretario).	We already talked with ___ (your secretary).
+a1.ins.13.4	Моя машина стоит рядом с вашими мотоциклами.	Mi carro está cerca de ___ (sus motos).	My car is near ___ (your motorcycles).
+a1.ins.13.5	Я люблю играть с вашей дочерью.	Me gusta jugar con ___ (su hija).	I like to play with ___ (your daughter).
+a1.ins.13.6	Под вашей газетой лежит моя тетрадь.	Debajo de ___ (su periódico) está mi cuaderno.	Under ___ (your newspaper) is my notebook.
+a1.ins.13.7	Они пишут вашими ручками.	Ellos escriben con ___ (sus bolígrafos).	They write with ___ (your pens).
+a1.ins.13.8	Я учусь в университете с вашим племянником.	Estudio en la universidad con ___ (su sobrino).	I study at the university with ___ (your nephew).
+a1.ins.13.9	Эти люди были вашими переводчиками.	Estas personas fueron ___ (sus traductores).	These people were ___ (your translators).
+a1.ins.14.0	Вы уже говорили с его врачом?	¿Ya hablaron con ___ (su médico)?	Did you already talk with ___ (his doctor)?
+a1.ins.14.1	Она работает днём и ночью.	Ella trabaja ___ (día y noche).	She works ___ (day and night).
+a1.ins.14.2	Рядом с её школой есть библиотека.	Cerca de ___ (su escuela) hay una biblioteca.	Near ___ (her school) there is a library.
+a1.ins.14.3	В пятницу мы обедали с их юристами.	El viernes almorcamos con ___ (sus abogados).	On Friday we had lunch with ___ (their lawyers).
+a1.ins.14.4	Он чистит зубы утром и вечером.	Él se cepilla los dientes ___ (mañana y noche).	He brushes his teeth ___ (morning and evening).
+a1.ins.14.5	Я не хочу разговаривать с вами.	No quiero conversar con ___ (usted).	I don't want to talk with ___ (you).
+a1.ins.14.6	Этот человек был её отцом.	Este hombre fue ___ (su padre).	This man was ___ (her father).
+a1.ins.14.7	Что ты хочешь делать с твоим велосипедом?	¿Qué quieres hacer con ___ (tu bicicleta)?	What do you want to do with ___ (your bicycle)?
+a1.ins.14.8	Вы будете работать с нами.	Van a trabajar con ___ (nosotros).	You will work with ___ (us).
+a1.ins.14.9	Это дети. Учитель говорит с их матерями.	Estos son los niños. El maestro habla con ___ (sus madres).	These are the children. The teacher talks with ___ (their mothers).
+a1.ins.2.0	Я пишу ручкой.	Escribo con ___ (bolígrafo).	I write with ___ (pen).
+a1.ins.2.1	Художник рисует карандашом.	El artista dibuja con ___ (lápiz).	The artist draws with ___ (pencil).
+a1.ins.2.10	Весной часто идёт дождь.	En ___ (primavera) llueve a menudo.	In ___ (spring) it often rains.
+a1.ins.2.11	Осенью будет экзамен.	En ___ (otoño) habrá un examen.	In ___ (autumn) there will be an exam.
+a1.ins.2.2	Он ест суп ложкой.	Él come sopa con ___ (cuchara).	He eats soup with ___ (spoon).
+a1.ins.2.3	Мы едим спагетти вилкой.	Comemos espaguetis con ___ (tenedor).	We eat spaghetti with ___ (fork).
+a1.ins.2.4	Утром я завтракаю и иду на работу.	___ (mañana) desayuno y voy al trabajo.	___ (morning) I have breakfast and go to work.
+a1.ins.2.5	Что ты делаешь вечером?	¿Qué haces ___ (tarde)?	What do you do ___ (evening)?
+a1.ins.2.6	Ночью мы спим.	___ (noche) dormimos.	___ (night) we sleep.
+a1.ins.2.7	Он занимается спортом днём.	Hace deporte ___ (día).	He does sports ___ (day).
+a1.ins.2.8	Зимой в Москве холодная погода.	En ___ (invierno) hace frío en Moscú.	In ___ (winter) the weather in Moscow is cold.
+a1.ins.2.9	Мы едем в отпуск летом.	Vamos de vacaciones ___ (verano).	We go on vacation ___ (summer).
+a1.ins.3.0	Мой дедушка был инженером.	Mi abuelo fue ___ (ingeniero).	My grandfather was ___ (engineer).
+a1.ins.3.1	Наша бабушка была медсестрой.	Nuestra abuela fue ___ (enfermera).	Our grandmother was ___ (nurse).
+a1.ins.3.2	Этот мужчина был врачом.	Este hombre fue ___ (médico).	This man was ___ (doctor).
+a1.ins.3.3	Скоро я буду студенткой.	Pronto seré ___ (estudiante).	Soon I will be ___ (student).
+a1.ins.3.4	Мой дядя был секретарём.	Mi tío fue ___ (secretario).	My uncle was ___ (secretary).
+a1.ins.3.5	Лев Толстой был писателем.	Lev Tolstói fue ___ (escritor).	Leo Tolstoy was ___ (writer).
+a1.ins.3.6	Раньше она была официанткой.	Antes ella era ___ (mesera).	Before, she was ___ (waitress).
+a1.ins.3.7	Я хочу быть почтальоном.	Quiero ser ___ (cartero).	I want to be ___ (mailman).
+a1.ins.4.0	Собака сидит под креслом.	El perro se sienta debajo de ___ (sillón).	The dog sits under ___ (armchair).
+a1.ins.4.1	Перед завтраком я принимаю душ.	Antes de ___ (desayuno) tomo una ducha.	Before ___ (breakfast) I take a shower.
+a1.ins.4.2	Твоя сумка лежит за шкафом.	Tu bolso está detrás de ___ (armario).	Your bag is behind ___ (wardrobe).
+a1.ins.4.3	Рядом с аптекой есть магазин.	Cerca de ___ (farmacia) hay una tienda.	Near ___ (pharmacy) there is a store.
+a1.ins.4.4	Перед вокзалом есть ресторан.	Frente a ___ (estación) hay un restaurante.	In front of ___ (train station) there is a restaurant.
+a1.ins.4.5	Под диваном лежит чемодан.	Debajo de ___ (sofá) hay una maleta.	Under ___ (sofa) there is a suitcase.
+a1.ins.4.6	Он стоит за дверью.	Él está detrás de ___ (puerta).	He is standing behind ___ (door).
+a1.ins.4.7	Рядом с деревней есть озеро.	Cerca de ___ (pueblo) hay un lago.	Near ___ (village) there is a lake.
+a1.ins.4.8	Дети часто разговаривают с матерью.	Los niños conversan a menudo con ___ (madre).	The children often talk with ___ (mother).
+a1.ins.4.9	Стул стоит под столом.	La silla está debajo de ___ (mesa).	The chair is under ___ (table).
+a1.ins.5.0	дочь → с дочерьми	la hija → con ___	daughter → with ___
+a1.ins.5.1	овощ → с овощами	la verdura → con ___	vegetable → with ___
+a1.ins.5.10	мать → с матерями	la madre → con ___	mother → with ___
+a1.ins.5.11	море → над морями	el mar → sobre ___	sea → above ___
+a1.ins.5.12	помидор → с помидорами	el tomate → con ___	tomato → with ___
+a1.ins.5.13	журналист → с журналистами	el periodista → con ___	journalist → with ___
+a1.ins.5.14	учитель → с учителями	el maestro → con ___	teacher → with ___
+a1.ins.5.15	кошка → с кошками	la gata → con ___	cat → with ___
+a1.ins.5.16	словарь → с словарями	el diccionario → con ___	dictionary → with ___
+a1.ins.5.17	дядя → с дядями	el tío → con ___	uncle → with ___
+a1.ins.5.18	сын → с сыновьями	el hijo → con ___	son → with ___
+a1.ins.5.19	деревня → с деревнями	el pueblo → con ___	village → with ___
+a1.ins.5.2	ресторан → с ресторанами	el restaurante → con ___	restaurant → with ___
+a1.ins.5.3	брат → с братьями	el hermano → con ___	brother → with ___
+a1.ins.5.4	секретарь → с секретарями	el secretario → con ___	secretary → with ___
+a1.ins.5.5	актёр → с актёрами	el actor → con ___	actor → with ___
+a1.ins.5.6	друг → с друзьями	el amigo → con ___	friend → with ___
+a1.ins.5.7	мужчина → с мужчинами	el hombre → con ___	man → with ___
+a1.ins.5.8	человек → с людьми	la persona → con ___	person → with ___
+a1.ins.5.9	подруга → с подругами	la amiga → con ___	friend → with ___
+a1.ins.6.0	Я люблю салат с овощами.	Me gusta la ensalada con ___ (verduras).	I like salad with ___ (vegetables).
+a1.ins.6.1	Она идёт в кино с подругами.	Ella va al cine con ___ (amigas).	She goes to the movies with ___ (friends).
+a1.ins.6.10	Перед экзаменами я сплю плохо.	Antes de ___ (exámenes) duermo mal.	Before ___ (exams) I sleep badly.
+a1.ins.6.11	Мальчики хотят быть космонавтами.	Los niños quieren ser ___ (astronautas).	The boys want to be ___ (astronauts).
+a1.ins.6.12	За деревьями есть река.	Detrás de ___ (árboles) hay un río.	Behind ___ (trees) there is a river.
+a1.ins.6.13	Мы пьём чай с конфетами.	Tomamos té con ___ (dulces).	We drink tea with ___ (candy).
+a1.ins.6.14	Отец гуляет в парке с дочерьми.	El padre pasea por el parque con ___ (hijas).	The father walks in the park with ___ (daughters).
+a1.ins.6.15	Она едет в отпуск с родителями.	Ella va de vacaciones con ___ (padres).	She goes on vacation with ___ (parents).
+a1.ins.6.16	Бизнесмен говорит с юристами.	El empresario habla con ___ (abogados).	The businessman talks with ___ (lawyers).
+a1.ins.6.17	Твоя ручка лежит под газетами.	Tu bolígrafo está debajo de ___ (periódicos).	Your pen is under ___ (newspapers).
+a1.ins.6.18	Я иду в театр с друзьями.	Voy al teatro con ___ (amigos).	I'm going to the theater with ___ (friends).
+a1.ins.6.19	Повар готовит блюдо с яйцами.	El cocinero prepara un plato con ___ (huevos).	The cook prepares a dish with ___ (eggs).
+a1.ins.6.2	Он часто обедает с коллегами.	Él almuerza a menudo con ___ (colegas).	He often has lunch with ___ (colleagues).
+a1.ins.6.20	Рядом с киосками есть станция метро.	Cerca de ___ (kioscos) hay una estación de metro.	Near ___ (kiosks) there is a subway station.
+a1.ins.6.21	Дядя читает книгу с племянниками.	El tío lee un libro con ___ (sobrinos).	The uncle reads a book with ___ (nephews).
+a1.ins.6.22	Я не люблю десерт с яблоками.	No me gusta el postre con ___ (manzanas).	I don't like dessert with ___ (apples).
+a1.ins.6.3	Студент говорит с преподавателями.	El estudiante habla con ___ (profesores).	The student talks with ___ (teachers).
+a1.ins.6.4	Под столами стоят стулья.	Debajo de ___ (mesas) hay sillas.	Under ___ (tables) there are chairs.
+a1.ins.6.5	Дети рисуют карандашами.	Los niños dibujan con ___ (lápices).	The children draw with ___ (pencils).
+a1.ins.6.6	Она любит разговаривать с сыновьями.	Le gusta conversar con ___ (hijos).	She likes to talk with ___ (sons).
+a1.ins.6.7	Перед ресторанами стоят красивые машины.	Frente a ___ (restaurantes) hay carros bonitos.	In front of ___ (restaurants) there are beautiful cars.
+a1.ins.6.8	Дедушка играет с внуками.	El abuelo juega con ___ (nietos).	Grandpa plays with ___ (grandchildren).
+a1.ins.6.9	Рядом с книгами лежат журналы.	Cerca de ___ (libros) hay revistas.	Near ___ (books) there are magazines.
+a1.ins.7.0	Я люблю играть с тобой.	Me gusta jugar con ___ (tú).	I like to play with ___ (you).
+a1.ins.7.1	Наш сын не хочет жить с нами.	Nuestro hijo no quiere vivir con ___ (nosotros).	Our son doesn't want to live with ___ (us).
+a1.ins.7.2	Это театр. Перед ним есть музей.	Este es un teatro. Frente a ___ (él) hay un museo.	This is a theater. In front of ___ (it) there is a museum.
+a1.ins.7.3	Это моя подруга. Я учусь с ней в школе.	Esta es mi amiga. Estudio con ___ (ella) en la escuela.	This is my friend. I study with ___ (her) at school.
+a1.ins.7.4	Ты хочешь работать со мной?	¿Quieres trabajar con ___ (yo)?	Do you want to work with ___ (me)?
+a1.ins.7.5	Мы идём на выставку с вами.	Vamos a la exposición con ___ (ustedes).	We are going to the exhibition with ___ (you).
+a1.ins.7.6	Вот мои друзья. Я часто ужинаю с ними.	Aquí están mis amigos. Ceno a menudo con ___ (ellos).	Here are my friends. I often have dinner with ___ (them).
+a1.ins.7.7	Это моя ложка. Я ей ем.	Esta es mi cuchara. Como con ___ (ella).	This is my spoon. I eat with ___ (it).
+a1.ins.7.8	Это его карандаш. Он им рисует.	Este es su lápiz. Él dibuja con ___ (él).	This is his pencil. He draws with ___ (it).
+a1.ins.7.9	Это наши ручки. Мы ими пишем.	Estos son nuestros bolígrafos. Escribimos con ___ (ellos).	These are our pens. We write with ___ (them).
+a1.ins.8.0	Он рисует карандашом.	Él dibuja ___ lápiz.	He draws ___ a pencil.
+a1.ins.8.1	Отец играет с сыном.	El padre juega ___ su hijo.	The father plays ___ his son.
+a1.ins.8.2	Мы переводим текст словарём.	Traducimos el texto ___ un diccionario.	We translate the text ___ a dictionary.
+a1.ins.8.3	Я редко разговариваю с сестрой.	Rara vez converso ___ mi hermana.	I rarely talk ___ my sister.
+a1.ins.8.5	Мальчик пишет упражнение ручкой.	El niño hace el ejercicio ___ un bolígrafo.	The boy writes the exercise ___ a pen.
+a1.ins.8.6	Она очень любит кофе с молоком.	A ella le encanta el café ___ leche.	She really likes coffee ___ milk.
+a1.ins.8.7	Они едут в Москву осенью.	Van a Moscú ___ otoño.	They go to Moscow ___ autumn.
+a1.ins.8.8	Наша дочь хочет быть врачом.	Nuestra hija quiere ser ___ médica.	Our daughter wants to be ___ doctor.
+a1.ins.8.9	Мы едим рис вилкой.	Comemos arroz ___ un tenedor.	We eat rice ___ a fork.
+a1.ins.9.0	Чем вы едите суп?	Comemos sopa con cuchara. (con qué)	We eat soup with a spoon. (with what)
+a1.ins.9.0s	Мы едим суп ложкой.	Comemos sopa con cuchara. (con qué)	We eat soup with a spoon. (with what)
+a1.ins.9.1	Когда она была в России?	Ella estuvo en Rusia en invierno. (cuándo)	She was in Russia in winter. (when)
+a1.ins.9.1s	Она была в России зимой.	Ella estuvo en Rusia en invierno. (cuándo)	She was in Russia in winter. (when)
+a1.ins.9.2	С кем ты идёшь в кино?	Voy al cine con un amigo. (con quién)	I'm going to the movies with a friend. (with whom)
+a1.ins.9.2s	Я иду в кино с другом.	Voy al cine con un amigo. (con quién)	I'm going to the movies with a friend. (with whom)
+a1.ins.9.3	Где лежит сумка?	El bolso está detrás del armario. (dónde)	The bag is behind the wardrobe. (where)
+a1.ins.9.3s	Сумка лежит за шкафом.	El bolso está detrás del armario. (dónde)	The bag is behind the wardrobe. (where)
+a1.ins.9.4	С чем он пьёт чай?	Él toma té con galletas. (con qué)	He drinks tea with cookies. (with what)
+a1.ins.9.4s	Он пьёт чай с печеньем.	Él toma té con galletas. (con qué)	He drinks tea with cookies. (with what)
+a1.ins.9.5	Кем ты хочешь быть?	Quiero ser ingeniero. (qué profesión)	I want to be an engineer. (what profession)
+a1.ins.9.5s	Я хочу быть инженером.	Quiero ser ingeniero. (qué profesión)	I want to be an engineer. (what profession)
+a1.ins.9.6	Где стоит стул?	La silla está debajo de la mesa. (dónde)	The chair is under the table. (where)
+a1.ins.9.7	Когда он бегает в парке?	Él corre en el parque por la mañana. (cuándo)	He runs in the park in the morning. (when)
+a1.ins.9.7s	Он бегает в парке утром.	Él corre en el parque por la mañana. (cuándo)	He runs in the park in the morning. (when)
+a1.ins.9.8	Чем ты чистишь зубы?	Me cepillo los dientes con un cepillo. (con qué)	I brush my teeth with a brush. (with what)
+a1.ins.9.8s	Я чищу зубы щёткой.	Me cepillo los dientes con un cepillo. (con qué)	I brush my teeth with a brush. (with what)
+a1.nom.0.0	море	el mar	sea
+a1.nom.0.1	дочь	la hija	daughter
+a1.nom.0.10	город	la ciudad	city
+a1.nom.0.11	имя	el nombre	name
+a1.nom.0.12	здание	el edificio	building
+a1.nom.0.13	профессия	la profesión	profession
+a1.nom.0.14	время	el tiempo	time
+a1.nom.0.15	стул	la silla	chair
+a1.nom.0.16	тётя	la tía	aunt

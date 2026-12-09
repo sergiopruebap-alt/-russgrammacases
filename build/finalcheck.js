@@ -28,3 +28,19 @@ console.log('opciones repetidas: ' + dup + ' · ítems sin ninguna opción erró
 console.log('ítems con varias respuestas aceptadas (' + multi.length + '):'); multi.forEach(m => console.log('   ' + m));
 const dist = {}; lines.forEach(x => { if (x.kind !== 'sort' && !String(x.it.answer).includes(';')) { const k = x.it.traps.length + 1; dist[k] = (dist[k] || 0) + 1; } });
 console.log('opciones por ítem: ' + JSON.stringify(dist) + ' · ítems de dos huecos (se escriben): ' + lines.filter(x => String(x.it.answer).includes(';')).length);
+
+/* Traducción de lo que se practica (A1): cada frase resuelta que puede pintar el motor debe estar en el mapa,
+   en español y en inglés. Se usa la propia regla del motor (solvedRu, entre las marcas @@SOLVED). */
+{
+  const app = fs.readFileSync('src/app.js', 'utf8'), A = app.indexOf('/* @@SOLVED */'), B = app.indexOf('/* @@SOLVED-END */');
+  const solvedRu = new Function(app.slice(A, B) + '\nreturn solvedRu;')();
+  const map = new Function(fs.readFileSync('build/a1tx.js', 'utf8') + '\nreturn A1TX;')();
+  const CASE = { A1NOM: 'nom', A1PREP: 'prep', A1ACC: 'acc', A1DAT: 'dat', A1INS: 'ins', A1GEN: 'gen', A1REVIEW: 'rev' };
+  let miss = 0, noSol = 0, phrases = new Set();
+  for (const nm in d.arrays) { if (!CASE[nm]) continue; d.arrays[nm].forEach((e, ei) => e.items.forEach((it, ii) => {
+    const ph = solvedRu(Object.assign({ id: 'a1.' + CASE[nm] + '.' + ei + '.' + ii, k: e.kind }, it));
+    if (!ph) { noSol++; return; }
+    ph.forEach(x => { phrases.add(x.t); for (const l of ['es', 'en']) if (!(map[l] || {})[x.t]) { miss++; console.log('SIN TRADUCCIÓN (' + l + ') · ' + x.t); } });
+  })); }
+  console.log('traducción de A1: ' + phrases.size + ' frases resueltas · sin traducir: ' + miss + ' · ítems sin forma resuelta: ' + noSol);
+}

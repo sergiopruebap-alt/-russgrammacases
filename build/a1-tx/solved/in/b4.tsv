@@ -1,0 +1,241 @@
+a1.nom.0.17	окно	la ventana	window
+a1.nom.0.18	мать	la madre	mother
+a1.nom.0.19	повар	el cocinero	cook
+a1.nom.0.2	язык	el idioma	language
+a1.nom.0.20	бабушка	la abuela	grandmother
+a1.nom.0.21	дверь	la puerta	door
+a1.nom.0.22	дедушка	el abuelo	grandfather
+a1.nom.0.23	соль	la sal	salt
+a1.nom.0.24	герой	el héroe	hero
+a1.nom.0.25	книга	el libro	book
+a1.nom.0.26	стол	la mesa	table
+a1.nom.0.27	музей	el museo	museum
+a1.nom.0.28	день	el día	day
+a1.nom.0.29	словарь	el diccionario	dictionary
+a1.nom.0.3	суп	la sopa	soup
+a1.nom.0.30	дядя	el tío	uncle
+a1.nom.0.31	кошка	la gata	cat
+a1.nom.0.32	друг	el amigo	friend
+a1.nom.0.33	страна	el país	country
+a1.nom.0.34	чай	el té	tea
+a1.nom.0.35	слово	la palabra	word
+a1.nom.0.4	врач	el médico	doctor
+a1.nom.0.5	семья	la familia	family
+a1.nom.0.6	платье	el vestido	dress
+a1.nom.0.7	собака	el perro	dog
+a1.nom.0.8	журнал	la revista	magazine
+a1.nom.0.9	метро	el metro	subway
+a1.nom.1.0	подруга → подруги	la amiga → ___	friend → ___
+a1.nom.1.1	слово → слова	la palabra → ___	word → ___
+a1.nom.1.10	имя → имена	el nombre → ___	name → ___
+a1.nom.1.2	сын → сыновья	el hijo → ___	son → ___
+a1.nom.1.3	пальто → пальто	el abrigo → ___	coat → ___
+a1.nom.1.4	дерево → деревья	el árbol → ___	tree → ___
+a1.nom.1.5	дядя → дяди	el tío → ___	uncle → ___
+a1.nom.1.6	брат → братья	el hermano → ___	brother → ___
+a1.nom.1.7	сестра → сёстры	la hermana → ___	sister → ___
+a1.nom.1.8	язык → языки	el idioma → ___	language → ___
+a1.nom.1.9	дочь → дочери	la hija → ___	daughter → ___
+a1.nom.10.0	большой + завод → большой завод	grande + la fábrica → ___ la fábrica	big + factory → ___ factory
+a1.nom.10.1	большой + книга → большая книга	grande + el libro → ___ el libro	big + book → ___ book
+a1.nom.10.10	дорогой + вино → дорогое вино	caro + el vino → ___ el vino	expensive + wine → ___ wine
+a1.nom.10.11	дорогой + сапоги → дорогие сапоги	caro + las botas → ___ las botas	expensive + boots → ___ boots
+a1.nom.10.12	маленький + окно → маленькое окно	pequeño + la ventana → ___ la ventana	small + window → ___ window
+a1.nom.10.13	маленький + кошка → маленькая кошка	pequeño + la gata → ___ la gata	small + cat → ___ cat
+a1.nom.10.14	маленький + дети → маленькие дети	pequeño + los hijos → ___ los hijos	small + children → ___ children
+a1.nom.10.15	плохой + парк → плохой парк	malo + el parque → ___ el parque	bad + park → ___ park
+a1.nom.10.16	плохой + машина → плохая машина	malo + el carro → ___ el carro	bad + car → ___ car
+a1.nom.10.17	плохой + дни → плохие дни	malo + los días → ___ los días	bad + days → ___ days
+a1.nom.10.18	короткий + урок → короткий урок	corto + la lección → ___ la lección	short + lesson → ___ lesson
+a1.nom.10.19	короткий + ночь → короткая ночь	corto + la noche → ___ la noche	short + night → ___ night
+a1.nom.10.2	большой + море → большое море	grande + el mar → ___ el mar	big + sea → ___ sea
+a1.nom.10.20	короткий + слова → короткие слова	corto + las palabras → ___ las palabras	short + words → ___ words
+a1.nom.10.21	бедный + страна → бедная страна	pobre + el país → ___ el país	poor + country → ___ country
+a1.nom.10.22	бедный + студенты → бедные студенты	pobre + los estudiantes → ___ los estudiantes	poor + students → ___ students
+a1.nom.10.23	бедный + сын → бедный сын	pobre + el hijo → ___ el hijo	poor + son → ___ son
+a1.nom.10.24	вкусный + салаты → вкусные салаты	rico + las ensaladas → ___ las ensaladas	tasty + salads → ___ salads
+a1.nom.10.25	вкусный + еда → вкусная еда	rico + la comida → ___ la comida	tasty + food → ___ food
+a1.nom.10.26	вкусный + печенье → вкусное печенье	rico + la galleta → ___ la galleta	tasty + cookie → ___ cookie
+a1.nom.10.27	красивый + юбка → красивая юбка	bonito + la falda → ___ la falda	pretty + skirt → ___ skirt
+a1.nom.10.28	красивый + улицы → красивые улицы	bonito + las calles → ___ las calles	pretty + streets → ___ streets
+a1.nom.10.29	красивый + лицо → красивое лицо	bonito + la cara → ___ la cara	pretty + face → ___ face
+a1.nom.10.3	новый + пальто → новое пальто	nuevo + el abrigo → ___ el abrigo	new + coat → ___ coat
+a1.nom.10.30	умный + собака → умная собака	inteligente + el perro → ___ el perro	smart + dog → ___ dog
+a1.nom.10.31	умный + мальчик → умный мальчик	inteligente + el niño → ___ el niño	smart + boy → ___ boy
+a1.nom.10.32	умный + братья → умные братья	inteligente + los hermanos → ___ los hermanos	smart + brothers → ___ brothers
+a1.nom.10.33	старый + дом → старый дом	viejo + la casa → ___ la casa	old + house → ___ house
+a1.nom.10.34	старый + магазины → старые магазины	viejo + las tiendas → ___ las tiendas	old + stores → ___ stores
+a1.nom.10.35	старый + скрипка → старая скрипка	viejo + el violín → ___ el violín	old + violin → ___ violin
+a1.nom.10.4	новый + гитара → новая гитара	nuevo + la guitarra → ___ la guitarra	new + guitar → ___ guitar
+a1.nom.10.5	новый + блюда → новые блюда	nuevo + los platos → ___ los platos	new + dishes → ___ dishes
+a1.nom.10.6	хороший + фильм → хороший фильм	bueno + la película → ___ la película	good + movie → ___ movie
+a1.nom.10.7	хороший + песня → хорошая песня	bueno + la canción → ___ la canción	good + song → ___ song
+a1.nom.10.8	хороший + люди → хорошие люди	bueno + las personas → ___ las personas	good + people → ___ people
+a1.nom.10.9	дорогой + шапка → дорогая шапка	caro + el gorro → ___ el gorro	expensive + hat → ___ hat
+a1.nom.11.0	мой + родной + деревня → моя родная деревня	mi + nativo + el pueblo → ___	my + native + village → ___
+a1.nom.11.1	твой + скучный + друг → твой скучный друг	tu + aburrido + el amigo → ___	your + boring + friend → ___
+a1.nom.11.2	наш + богатый + театр → наш богатый театр	nuestro + rico + el teatro → ___	our + rich + theater → ___
+a1.nom.11.3	ваш + большой + упражнение → ваше большое упражнение	su + grande + el ejercicio → ___	your + big + exercise → ___
+a1.nom.11.4	его + интересный + история → его интересная история	su + interesante + la historia → ___	his + interesting + story → ___
+a1.nom.11.5	её + русский + песня → её русская песня	su + ruso + la canción → ___	her + Russian + song → ___
+a1.nom.11.6	их + длинный + урок → их длинный урок	su + largo + la lección → ___	their + long + lesson → ___
+a1.nom.2.10	насекомое	el insecto	insect
+a1.nom.2.11	шкаф	el armario	closet
+a1.nom.2.12	жук	el escarabajo	beetle
+a1.nom.2.13	интернет	el internet	internet
+a1.nom.2.14	крокодил	el cocodrilo	crocodile
+a1.nom.2.15	почтальон	el cartero	mailman
+a1.nom.2.16	человек	la persona	person
+a1.nom.2.18	мышь	el ratón	mouse
+a1.nom.2.3	животное	el animal	animal
+a1.nom.2.4	муха	la mosca	fly
+a1.nom.2.5	игрушка	el juguete	toy
+a1.nom.2.6	дерево	el árbol	tree
+a1.nom.2.7	родители	los padres	parents
+a1.nom.2.8	президент	el presidente	president
+a1.nom.3.0	деревня → деревни	el pueblo → ___	village → ___
+a1.nom.3.1	время → времена	el tiempo → ___	time → ___
+a1.nom.3.10	музей → музеи	el museo → ___	museum → ___
+a1.nom.3.11	машина → машины	el carro → ___	car → ___
+a1.nom.3.12	банк → банки	el banco → ___	bank → ___
+a1.nom.3.13	фамилия → фамилии	el apellido → ___	last name → ___
+a1.nom.3.14	посольство → посольства	la embajada → ___	embassy → ___
+a1.nom.3.15	тётя → тёти	la tía → ___	aunt → ___
+a1.nom.3.16	словарь → словари	el diccionario → ___	dictionary → ___
+a1.nom.3.17	карандаш → карандаши	el lápiz → ___	pencil → ___
+a1.nom.3.18	улица → улицы	la calle → ___	street → ___
+a1.nom.3.19	ресторан → рестораны	el restaurante → ___	restaurant → ___
+a1.nom.3.2	город → города	la ciudad → ___	city → ___
+a1.nom.3.20	кафе → кафе	el café → ___	café → ___
+a1.nom.3.21	дом → дома	la casa → ___	house → ___
+a1.nom.3.3	врач → врачи	el médico → ___	doctor → ___
+a1.nom.3.4	студент → студенты	el estudiante → ___	student → ___
+a1.nom.3.5	кошка → кошки	la gata → ___	cat → ___
+a1.nom.3.6	мать → матери	la madre → ___	mother → ___
+a1.nom.3.7	друг → друзья	el amigo → ___	friend → ___
+a1.nom.3.8	диван → диваны	el sofá → ___	sofa → ___
+a1.nom.3.9	журналист → журналисты	el periodista → ___	journalist → ___
+a1.nom.4.0	Это мой друг. Он работает в ресторане.	Este es mi amigo. ___ trabaja en el restaurante.	This is my friend. ___ works in the restaurant.
+a1.nom.4.1	Это новое платье. Оно очень дорогое.	Este es un vestido nuevo. ___ es muy caro.	This is a new dress. ___ is very expensive.
+a1.nom.4.2	Я учусь в университете.	___ estudio en la universidad.	___ study at the university.
+a1.nom.4.3	Где ты работаешь?	¿Dónde ___ trabajas?	Where do ___ work?
+a1.nom.4.4	Иван Иванович, кто вы по национальности?	Iván Ivánovich, ¿cuál es ___ nacionalidad?	Ivan Ivanovich, what is ___ nationality?
+a1.nom.4.5	Это моя подруга Катя. Мы работаем вместе.	Esta es mi amiga Katia. ___ trabajamos juntos.	This is my friend Katia. ___ work together.
+a1.nom.4.6	Это наши дети. Они учатся в школе.	Estos son nuestros hijos. ___ estudian en la escuela.	These are our children. ___ study at school.
+a1.nom.4.7	Это моя тетрадь. Она лежит на столе.	Este es mi cuaderno. ___ está sobre la mesa.	This is my notebook. ___ is on the table.
+a1.nom.5.0	(я) платье → моё платье	(yo) el vestido → ___ el vestido	(I) dress → ___ dress
+a1.nom.5.1	(мы) квартира → наша квартира	(nosotros) el apartamento → ___ el apartamento	(we) apartment → ___ apartment
+a1.nom.5.10	(они) магазин → их магазин	(ellos) la tienda → ___ la tienda	(they) store → ___ store
+a1.nom.5.11	(вы) газета → ваша газета	(usted) el periódico → ___ el periódico	(you) newspaper → ___ newspaper
+a1.nom.5.12	(ты) ручка → твоя ручка	(tú) el bolígrafo → ___ el bolígrafo	(you) pen → ___ pen
+a1.nom.5.13	(он) фильм → его фильм	(él) la película → ___ la película	(he) movie → ___ movie
+a1.nom.5.14	(мы) вино → наше вино	(nosotros) el vino → ___ el vino	(we) wine → ___ wine
+a1.nom.5.15	(она) братья → её братья	(ella) los hermanos → ___ los hermanos	(she) brothers → ___ brothers
+a1.nom.5.16	(вы) работа → ваша работа	(usted) el trabajo → ___ el trabajo	(you) work → ___ work
+a1.nom.5.17	(они) урок → их урок	(ellos) la lección → ___ la lección	(they) lesson → ___ lesson
+a1.nom.5.18	(я) школа → моя школа	(yo) la escuela → ___ la escuela	(I) school → ___ school
+a1.nom.5.19	(он) компьютер → его компьютер	(él) la computadora → ___ la computadora	(he) computer → ___ computer
+a1.nom.5.2	(она) друзья → её друзья	(ella) los amigos → ___ los amigos	(she) friends → ___ friends
+a1.nom.5.20	(мы) трамвай → наш трамвай	(nosotros) el tranvía → ___ el tranvía	(we) tram → ___ tram
+a1.nom.5.21	(ты) зеркало → твоё зеркало	(tú) el espejo → ___ el espejo	(you) mirror → ___ mirror
+a1.nom.5.3	(они) почта → их почта	(ellos) el correo → ___ el correo	(they) mail → ___ mail
+a1.nom.5.4	(ты) упражнение → твоё упражнение	(tú) el ejercicio → ___ el ejercicio	(you) exercise → ___ exercise
+a1.nom.5.5	(вы) отчество → ваше отчество	(usted) el patronímico → ___ el patronímico	(you) patronymic → ___ patronymic
+a1.nom.5.6	(я) парк → мой парк	(yo) el parque → ___ el parque	(I) park → ___ park
+a1.nom.5.7	(ты) дети → твои дети	(tú) los hijos → ___ los hijos	(you) children → ___ children
+a1.nom.5.8	(мы) книга → наша книга	(nosotros) el libro → ___ el libro	(we) book → ___ book
+a1.nom.5.9	(он) лампа → его лампа	(él) la lámpara → ___ la lámpara	(he) lamp → ___ lamp
+a1.nom.6.0	Эта семья хорошая.	___ familia es buena.	___ family is good.
+a1.nom.6.1	Этот дом большой.	___ casa es grande.	___ house is big.
+a1.nom.6.2	Эти тексты очень интересные.	___ textos son muy interesantes.	___ texts are very interesting.
+a1.nom.6.3	Эти дети ваши?	¿___ hijos son suyos?	Are ___ children yours?
+a1.nom.6.4	Это блюдо русское.	___ plato es ruso.	___ dish is Russian.
+a1.nom.6.5	Этот студент хорошо говорит по-английски.	___ estudiante habla bien inglés.	___ student speaks English well.
+a1.nom.6.6	Эти джинсы новые.	___ jeans son nuevos.	___ jeans are new.
+a1.nom.6.7	Эта машина очень дорогая.	___ carro es muy caro.	___ car is very expensive.
+a1.nom.6.8	Эта женщина не работает здесь.	___ mujer no trabaja aquí.	___ woman does not work here.
+a1.nom.6.9	Это озеро большое.	___ lago es grande.	___ lake is big.
+a1.nom.7.0	Эта гитара новая.	___ guitarra es nueva.	___ guitar is new.
+a1.nom.7.1	Этот мужчина живёт здесь.	___ hombre vive aquí.	___ man lives here.
+a1.nom.7.10	Этот язык трудный.	___ idioma es difícil.	___ language is difficult.
+a1.nom.7.2	Сколько стоят эти перчатки?	¿Cuánto cuestan ___ guantes?	How much do ___ gloves cost?
+a1.nom.7.3	Это пиво очень вкусное.	___ cerveza es muy rica.	___ beer is very tasty.
+a1.nom.7.4	Эти диалоги трудные и скучные.	___ diálogos son difíciles y aburridos.	___ dialogues are difficult and boring.
+a1.nom.7.5	Где живёт этот журналист?	¿Dónde vive ___ periodista?	Where does ___ journalist live?
+a1.nom.7.6	Эта девушка очень красивая.	___ chica es muy hermosa.	___ girl is very beautiful.
+a1.nom.7.7	Это дерево старое.	___ árbol es viejo.	___ tree is old.
+a1.nom.7.8	Где работают эти переводчики?	¿Dónde trabajan ___ traductores?	Where do ___ translators work?
+a1.nom.7.9	Эта собака очень умная.	___ perro es muy inteligente.	___ dog is very smart.
+a1.nom.8.0	Кто читает журнал?	Antón lee una revista. → (persona)	Anton reads a magazine. → (person)
+a1.nom.8.0s	Антон читает журнал.	Antón lee una revista. → (persona)	Anton reads a magazine. → (person)
+a1.nom.8.1	Что там лежит?	Allí hay un libro. → (cosa)	There is a book there. → (thing)
+a1.nom.8.1s	Там лежит книга.	Allí hay un libro. → (cosa)	There is a book there. → (thing)
+a1.nom.8.2	Какой твой родной город?	Mi ciudad natal es Moscú. → (cualidad m.)	My hometown is Moscow. → (quality m.)
+a1.nom.8.2s	Мой родной город — Москва.	Mi ciudad natal es Moscú. → (cualidad m.)	My hometown is Moscow. → (quality m.)
+a1.nom.8.3	Какая это улица?	Esta es la calle Púshkin. → (cualidad f.)	This is Pushkin Street. → (quality f.)
+a1.nom.8.3s	Это улица Пушкина.	Esta es la calle Púshkin. → (cualidad f.)	This is Pushkin Street. → (quality f.)
+a1.nom.8.4	Кто играет очень хорошо?	El músico toca muy bien. → (persona)	The musician plays very well. → (person)
+a1.nom.8.4s	Музыкант играет очень хорошо.	El músico toca muy bien. → (persona)	The musician plays very well. → (person)
+a1.nom.8.5	Какое это озеро?	Este es el lago Baikal. → (cualidad n.)	This is Lake Baikal. → (quality n.)
+a1.nom.8.5s	Это озеро Байкал.	Este es el lago Baikal. → (cualidad n.)	This is Lake Baikal. → (quality n.)
+a1.nom.8.6	Какие это книги?	Estos son libros rusos. → (cualidad pl.)	These are Russian books. → (quality pl.)
+a1.nom.8.6s	Это русские книги.	Estos son libros rusos. → (cualidad pl.)	These are Russian books. → (quality pl.)
+a1.nom.8.7	Что стоит там?	El televisor está allí. → (cosa)	The TV is there. → (thing)
+a1.nom.8.7s	Телевизор стоит там.	El televisor está allí. → (cosa)	The TV is there. → (thing)
+a1.nom.9.0	мой шарф, моё время, мои сапоги, мой словарь, мой чай	mi bufanda, mi tiempo, mis botas, mi diccionario, mi té	my scarf, my time, my boots, my dictionary, my tea
+a1.nom.9.1	пианино, дома, моря, сёстры, посольства, преподаватели	el piano, las casas, los mares, las hermanas, las embajadas, los profesores	piano, houses, seas, sisters, embassies, teachers
+a1.nom.9.2	наши фильмы, наша музыка, наша кухня, наш город	nuestras películas, nuestra música, nuestra cocina, nuestra ciudad	our movies, our music, our kitchen, our city
+a1.nom.9.3	новая ручка, новая дверь, новое пальто, новые туфли	nuevo bolígrafo, nueva puerta, nuevo abrigo, nuevos zapatos	new pen, new door, new coat, new shoes
+a1.nom.9.4	студенты, заводы, квартиры, подруги, журналы, газеты	estudiantes, fábricas, apartamentos, amigas, revistas, periódicos	students, factories, apartments, friends, magazines, newspapers
+a1.nom.9.5	твоё имя, твоя семья, твоё окно, твой дом, твои друзья	tu nombre, tu familia, tu ventana, tu casa, tus amigos	your name, your family, your window, your house, your friends
+a1.nom.9.6	братья, матери, друзья, города, деревья, дочери, сыновья	hermanos, madre, amigos, ciudades, árboles, hijas, hijos	brothers, mother, friends, cities, trees, daughters, sons
+a1.nom.9.7	этот официант, эта зима, это печенье, эта ночь, эти люди	este mesero, este invierno, esta galleta, esta noche, estas personas	this waiter, this winter, this cookie, this night, these people
+a1.nom.9.8	какая машина, какое окно, какой язык, какая профессия	qué carro, qué ventana, qué idioma, qué profesión	what car, what window, what language, what profession
+a1.nom.9.9	ваш учебник, ваш дедушка, ваше упражнение, ваш стол	su libro de texto, su abuelo, su ejercicio, su mesa	your textbook, your grandfather, your exercise, your table
+a1.prep.0.0	Я живу в городе.	Yo vivo en ___ (ciudad).	I live in ___ (city).
+a1.prep.0.1	Мы гуляем в парке.	Nosotros paseamos por ___ (parque).	We walk in ___ (park).
+a1.prep.0.2	Гид работает в музее.	El guía trabaja en ___ (museo).	The guide works in ___ (museum).
+a1.prep.0.3	Ты живёшь в Лондоне?	¿Tú vives en ___ (Londres)?	Do you live in ___ (London)?
+a1.prep.0.4	Моя подруга учится в университете.	Mi amiga estudia en ___ (universidad).	My friend studies at ___ (university).
+a1.prep.0.5	Люди отдыхают на пляже.	La gente descansa en ___ (playa).	People rest at ___ (beach).
+a1.prep.0.6	Официант работает в ресторане.	El mesero trabaja en ___ (restaurante).	The waiter works in ___ (restaurant).
+a1.prep.0.7	Я смотрю слово в словаре.	Yo busco la palabra en ___ (diccionario).	I look up the word in ___ (dictionary).
+a1.prep.0.8	Кошка спит на диване.	La gata duerme en ___ (sofá).	The cat sleeps on ___ (sofa).
+a1.prep.0.9	Продавец работает в магазине.	El vendedor trabaja en ___ (tienda).	The salesperson works in ___ (store).
+a1.prep.1.0	Мы работаем в фирме.	Nosotros trabajamos en ___ (empresa).	We work in ___ (company).
+a1.prep.1.1	Вчера я был в библиотеке.	Ayer estuve en ___ (biblioteca).	Yesterday I was at ___ (library).
+a1.prep.1.2	Врач работает в больнице.	El médico trabaja en ___ (hospital).	The doctor works in ___ (hospital).
+a1.prep.1.3	Они живут в России.	Ellos viven en ___ (Rusia).	They live in ___ (Russia).
+a1.prep.1.4	В море есть рыба.	En ___ (mar) hay peces.	In ___ (sea) there are fish.
+a1.prep.1.5	Я завтракаю на кухне.	Yo desayuno en ___ (cocina).	I have breakfast in ___ (kitchen).
+a1.prep.1.6	Он отдыхает в Испании.	Él descansa en ___ (España).	He rests in ___ (Spain).
+a1.prep.1.7	Твой брат живёт в Москве?	¿Tu hermano vive en ___ (Moscú)?	Does your brother live in ___ (Moscow)?
+a1.prep.1.8	В упражнении есть новое слово.	En ___ (ejercicio) hay una palabra nueva.	In ___ (exercise) there is a new word.
+a1.prep.1.9	Моя бабушка живёт в деревне.	Mi abuela vive en ___ (pueblo).	My grandmother lives in ___ (village).
+a1.prep.10.0	в спальнях → спальня	en los dormitorios → ___	in the bedrooms → ___
+a1.prep.10.1	на спектаклях → спектакль	en los espectáculos → ___	at the shows → ___
+a1.prep.10.10	о матерях → мать	sobre las madres → ___	about the mothers → ___
+a1.prep.10.11	об актёрах → актёр	sobre los actores → ___	about the actors → ___
+a1.prep.10.12	о картинах → картина	sobre los cuadros → ___	about the paintings → ___
+a1.prep.10.13	о людях → человек	sobre las personas → ___	about the people → ___
+a1.prep.10.14	о дочерях → дочь	sobre las hijas → ___	about the daughters → ___
+a1.prep.10.15	о ночах → ночь	sobre las noches → ___	about the nights → ___
+a1.prep.10.16	о сёстрах → сестра	sobre las hermanas → ___	about the sisters → ___
+a1.prep.10.17	о блюдах → блюдо	sobre los platos → ___	about the dishes → ___
+a1.prep.10.18	о морях → море	sobre los mares → ___	about the seas → ___
+a1.prep.10.19	о зданиях → здание	sobre los edificios → ___	about the buildings → ___
+a1.prep.10.2	в шкафах → шкаф	en los armarios → ___	in the closets → ___
+a1.prep.10.3	на улицах → улица	en las calles → ___	in the streets → ___
+a1.prep.10.4	в журналах → журнал	en las revistas → ___	in the magazines → ___
+a1.prep.10.5	на кроватях → кровать	en las camas → ___	on the beds → ___
+a1.prep.10.6	в креслах → кресло	en los sillones → ___	in the armchairs → ___
+a1.prep.10.7	на скрипках → скрипка	en los violines → ___	on the violins → ___
+a1.prep.10.8	в телефонах → телефон	en los teléfonos → ___	in the phones → ___
+a1.prep.10.9	в песнях → песня	en las canciones → ___	in the songs → ___
+a1.prep.11.0	О чём ты читаешь книгу?	Leo un libro sobre economía.	I read a book about economics.
+a1.prep.11.0s	Я читаю книгу об экономике.	Leo un libro sobre economía.	I read a book about economics.
+a1.prep.11.1	На чём едет девочка?	La niña va en bicicleta.	The girl goes by bicycle.
+a1.prep.11.1s	Девочка едет на велосипеде.	La niña va en bicicleta.	The girl goes by bicycle.
+a1.prep.11.2	Где вы работаете?	Trabajamos en la embajada.	We work at the embassy.
+a1.prep.11.2s	Мы работаем в посольстве.	Trabajamos en la embajada.	We work at the embassy.
+a1.prep.11.3	На чём играет музыкант?	El músico toca el piano.	The musician plays the piano.
