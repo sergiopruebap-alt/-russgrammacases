@@ -58,6 +58,7 @@ export const store = {
   get: k => run(['GET', k]),
   set: (k, v, ex) => run(ex ? ['SET', k, v, 'EX', String(ex)] : ['SET', k, v]),
   setNX: async (k, v) => (await run(['SET', k, v, 'NX'])) === 'OK',
+  setNXex: async (k, v, ex) => (await run(['SET', k, v, 'NX', 'EX', String(ex)])) === 'OK',   // solo si no existe, y caduca
   del: k => run(['DEL', k]),
   incr: k => run(['INCR', k]),
   expire: (k, s) => run(['EXPIRE', k, String(s)]),

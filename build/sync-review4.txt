@@ -1,0 +1,31 @@
+Textos nuevos de la app de casos rusos «Падежи·Trainer» (clave | español ||| inglés ||| ruso ||| árabe).
+
+Son avisos para el usuario sobre el guardado del avance en la nube: «palabra» = una palabra que se está aprendiendo; «perfil» = la cuenta de cada usuario; «copias» = copias de seguridad del avance. La app tutea al usuario («tú»/«usted» en ruso: la app ya usa «вы»).
+
+
+
+sySrv | La nube no guarda ahora mismo: se seguirá intentando ||| The cloud is not saving right now: it will keep trying ||| Облако сейчас не сохраняет: попытки продолжатся ||| السحابة لا تحفظ الآن: ستستمر المحاولة
+
+bkT | Hay avance guardado solo en este dispositivo ||| There is progress saved only on this device ||| Есть прогресс, сохранённый только на этом устройстве ||| هناك تقدّم محفوظ على هذا الجهاز فقط
+
+bkB | Este dispositivo guardó un avance que después fue reemplazado por el de la nube. Tiene palabras más recientes ({0} en total) que las que hay ahora. ¿Las recuperamos? ||| This device saved progress that was later replaced by the cloud copy. It has more recent words ({0} in all) than the current ones. Recover them? ||| На этом устройстве был сохранён прогресс, который затем заменила облачная копия. В нём есть более новые слова ({0} всего), которых сейчас нет в прогрессе. Восстановить их? ||| حفظ هذا الجهاز تقدّمًا استُبدل بعد ذلك بنسخة السحابة. فيه كلمات أحدث ({0} في المجموع) من الموجودة الآن. هل نستعيدها؟
+
+bkYes | Recuperarlas ||| Recover them ||| Восстановить ||| استعادتها
+
+bkNo | No, dejarlo así ||| No, leave it as is ||| Нет, оставить как есть ||| لا، اتركه كما هو
+
+bkDone | Avance recuperado. Se está guardando en la nube. ||| Progress recovered. It is being saved to the cloud. ||| Прогресс восстановлен. Он сохраняется в облаке. ||| تمت استعادة التقدّم. يجري حفظه في السحابة.
+
+adBak | Copias ||| Backups ||| Копии ||| النسخ الاحتياطية
+
+adBakNone | Todavía no hay copias de este perfil. Se guarda una al día, antes del primer guardado. ||| This profile has no backups yet. One is kept per day, before the first save. ||| У этого профиля пока нет копий. Одна копия делается в день, перед первым сохранением. ||| لا توجد نسخ لهذا الملف بعد. تُحفظ نسخة واحدة في اليوم، قبل أول حفظ.
+
+adBakKeep | Cada día se guarda cómo estaba el avance antes del primer guardado, y se conserva 30 días. Al restaurar, esas palabras se suman a las que ya tiene: no se quita nada, y su avance actual también queda en copias. ||| Each day, the progress as it was before the first save is kept for 30 days. Restoring adds those words to the current ones: nothing is removed, and the current progress is backed up too. ||| Каждый день прогресс таким, каким он был до первого сохранения, копируется и хранится 30 дней. При восстановлении эти слова добавляются к текущим: ничего не удаляется, а текущий прогресс тоже попадает в копии. ||| كل يوم يُحفظ التقدّم كما كان قبل أول حفظ، ويبقى 30 يومًا. عند الاستعادة تُضاف تلك الكلمات إلى الموجودة الآن: لا يُحذف شيء، ويُحفظ التقدّم الحالي أيضًا في النسخ.
+
+adBakRestore | Restaurar ||| Restore ||| Восстановить ||| استعادة
+
+adBakQ | ¿Sumar al avance de {0} las palabras de la copia del {1}? No se quita nada: de cada palabra se queda la versión más reciente. ||| Add the words of the {1} backup to {0}’s progress? Nothing is removed: for each word, the most recent version is kept. ||| Добавить слова из копии от {1} к прогрессу {0}? Ничего не удаляется: для каждого слова остаётся самая поздняя версия. ||| هل تُضاف كلمات نسخة {1} إلى تقدّم {0}؟ لا يُحذف شيء: لكل كلمة تُحفظ النسخة الأحدث.
+
+adBakDone | Restaurada la copia del {1} de {0}. Sus dispositivos la reciben al abrir la app. ||| The {1} backup of {0} was restored. Their devices receive it when they open the app. ||| Копия {0} от {1} восстановлена. Его устройства получат её, когда откроют приложение. ||| تمت استعادة نسخة {1} للملف {0}. ستصل إلى أجهزته عند فتحه التطبيق.
+
+adBakGone | Esa copia ya caducó (se conservan 30 días). ||| That backup has expired (they are kept for 30 days). ||| Срок хранения этой копии истёк (копии хранятся 30 дней). ||| انتهت صلاحية تلك النسخة (تُحفظ النسخ 30 يومًا).

@@ -6,7 +6,7 @@ if (!v5) { console.error('uso: node tools/deploy.js <Padeji_Trainer_Completo_v5.
 const root = path.join(__dirname, '..');
 const run = a => { const r = spawnSync(process.execPath, a, { cwd: root, stdio: 'inherit' }); if (r.status) process.exit(r.status); };
 run(['tools/build.js', v5, 'deploy/index.html']);
-['api/prof.js', 'lib/core.js', 'lib/store.js'].forEach(f => run(['--check', path.join('deploy', f)]));
+['api/prof.js', 'lib/core.js', 'lib/store.js', 'lib/merge.js'].forEach(f => run(['--check', path.join('deploy', f)]));
 const html = fs.readFileSync(path.join(root, 'deploy', 'index.html'), 'utf8');
 ['id="profBtn"', 'id="profPop"'].forEach(k => { if (!html.includes(k)) { console.error('FALTA en deploy/index.html: ' + k); process.exit(1); } });
 ['package.json', 'vercel.json'].forEach(f => { JSON.parse(fs.readFileSync(path.join(root, 'deploy', f), 'utf8')); });

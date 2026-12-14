@@ -10,6 +10,7 @@ perfiles (`api/prof.js`, con su lógica en `lib/`). No tiene dependencias: no ha
 | `index.html` | La app. Se genera desde el proyecto (`node tools/deploy.js`); no se edita a mano. |
 | `api/prof.js` | La única función: perfiles (nombre + PIN de 4 números), guardado del avance y administración. |
 | `lib/core.js`, `lib/store.js` | La lógica de la función y el acceso a la base de datos (Redis de Upstash por HTTPS). |
+| `lib/merge.js` | Cómo se juntan dos copias del avance de un mismo perfil. Lo usa la función y, copiado dentro de la página, la app. |
 | `vercel.json` | Dos cabeceras de seguridad. |
 | `package.json` | Solo declara el formato de módulos de JavaScript. |
 
@@ -58,8 +59,9 @@ node tools/deploy.js "C:/Users/TU-USUARIO/Downloads/Padeji_Trainer_Completo_v5.h
 node tools/apitest.js
 ```
 
-Se regenera `deploy/index.html` y se comprueba la función (96 pruebas de la lógica y 20 de la conexión con
-Upstash). Luego sube los cambios a GitHub y Vercel publica solo. El repositorio puede ser esta carpeta sola
+Se regenera `deploy/index.html` y se comprueba la función (123 pruebas de la lógica y 20 de la conexión con
+Upstash). `node tools/mergetest.js` comprueba aparte cómo se juntan dos copias del avance (34 pruebas). Luego
+sube los cambios a GitHub y Vercel publica solo. El repositorio puede ser esta carpeta sola
 o la carpeta entera del proyecto con `deploy/` dentro (es lo que hay ahora): con git,
 
 ```
@@ -92,10 +94,39 @@ Detalles:
 - El PIN no se guarda: solo un derivado lento con sal (scrypt). 5 PIN equivocados en 15 minutos dejan el
   perfil en espera 10 minutos. También hay un límite de perfiles nuevos por conexión y día.
 - La sesión dura 180 días y va en una cookie que solo viaja por HTTPS y no se puede leer desde la página.
-- El avance se sube solo unos segundos después de cada respuesta. Al abrir la app se baja el avance de la
-  nube; si este dispositivo tenía cambios sin subir, se suben, y si la nube cambió mientras tanto la app
-  pregunta cuál conservar.
+- El avance se sube solo unos segundos después de cada respuesta, y lo de la nube y lo del dispositivo se
+  combinan en vez de elegir uno: lee «Cómo se guarda el avance», más abajo.
 - Crear un perfil sin haber entrado antes sube con él el avance que ya hubiera en ese dispositivo.
+
+## Cómo se guarda el avance (y por qué ya no se pierde)
+
+El de la nube y el de un dispositivo, si son del mismo perfil, **se combinan en vez de elegir uno**: de cada
+palabra se queda la copia que la vio más recientemente y los resultados de cada lección se juntan sin repetirse.
+Así lo hecho en un teléfono y lo hecho en un ordenador se suma, y no hay que responder a ningún aviso de «nube o
+dispositivo» (ese aviso ya no existe).
+
+- **Al abrir la app o entrar en el perfil**: se combina lo de la nube con lo de este dispositivo y se sube lo que
+  a la nube le faltara.
+- **Cada guardado**: el servidor vuelve a combinar con lo que ya tenía, así que un dispositivo que guarde con
+  una copia atrasada no borra lo que otro guardó después (y recibe lo que le faltaba).
+- **Al volver a la app** (de otro programa, de otra pestaña, con el botón atrás) y cada 2 minutos mientras está
+  a la vista y alguien la usa: mira si la nube cambió y lo incorpora sin interrumpir el ejercicio. Dejada abierta
+  sin tocarla, lo mira cada 15 minutos: cada consulta cuenta en la cuota diaria de la base de datos.
+- Si se corta la respuesta de un guardado, se reintenta solo a los 15 segundos. El menú del perfil dice siempre
+  cómo va: «Guardado en la nube», «Cambios sin guardar todavía», «Sin conexión…» o «La nube no guarda ahora
+  mismo…» (falla el servidor, no tu conexión); en los tres últimos casos hay un botón **Guardar ahora**.
+- **Reiniciar el progreso** borra también la nube y deja apuntada la fecha: un dispositivo con una copia vieja no
+  puede resucitar lo reiniciado.
+- **Copias de seguridad**: cada día se guarda cómo estaba el avance de cada perfil antes del primer guardado, y
+  se conserva 30 días. El administrador las ve con el botón **Copias** de cada tarjeta y puede restaurar una:
+  sus palabras se suman a las actuales (no se quita nada), el avance que había también queda en copia, y si
+  había un reinicio se deshace. Los dispositivos lo reciben al abrir la app.
+- **Lo que se perdió con la versión anterior**: esa versión, cuando hacía elegir entre la nube y el dispositivo,
+  dejaba una copia escondida del avance del dispositivo. Si al abrir la app esa copia tiene palabras más
+  recientes que las actuales, la app las ofrece con «Hay avance guardado solo en este dispositivo» →
+  «Recuperarlas». Si se dice que no, no se vuelve a pedir por esa copia.
+- Quien todavía tenga abierta una versión anterior de la página sigue guardando sin problemas: el servidor
+  combina igual lo que mande.
 
 ## Administrador
 
@@ -139,6 +170,9 @@ solo ve las suyas.
    estuviera en espera por intentos equivocados, y los dispositivos donde ya estaba abierto siguen abiertos.
 2. **Borrar** elimina un perfil con todo su avance y no se puede deshacer. Si borras el perfil que tienes
    abierto en ese dispositivo, la app vuelve a la pantalla de perfiles.
+3. **Copias** lista las copias de seguridad de ese perfil (una al día, se conservan 30 días) y permite
+   restaurar una: se ve «Copias (2)» cuando ya tiene. Al restaurar no se quita nada; los detalles están en
+   «Cómo se guarda el avance».
 
 ### Mostrar todos los perfiles al entrar
 
@@ -189,7 +223,8 @@ el tercero comprueba que no quede ninguna frase sin traducir.
 - `ADMIN_KEY`: la clave del administrador, de 8 caracteres como mínimo. Sirve para entrar al panel y para
   hacer administrador a tu perfil; después ese perfil entra solo con su sesión.
 
-Claves en la base de datos: `u:<nombre>` (perfil y avance), `s:<token>` (sesiones), `a:` y `l:` (intentos y
+Claves en la base de datos: `u:<nombre>` (perfil y avance), `s:<token>` (sesiones), `h:<nombre>:<copia>` (las
+copias de seguridad del avance, 30 días), `a:` y `l:` (intentos y
 bloqueos), `ip:` (límites por conexión, solo una huella irreversible), `p` (la lista de nombres) y
 `cfg:public` (si los perfiles se muestran al entrar).
 
@@ -210,3 +245,13 @@ ADMIN_KEY="clave de pruebas" node tools/devsite.js
 
 Y, con el servidor arrancado, `node tools/seed-demo.js "clave de pruebas"` (en otra terminal) lo llena con
 perfiles de ejemplo y días de práctica, para ver «Cómo van» con datos.
+
+Para probar el guardado con **dos dispositivos a la vez** (un teléfono y un ordenador), está
+`tools/devtwo.js`: la misma página en `http://localhost:8766/` y en `http://localhost:8767/`, cada una con su
+almacenamiento de navegador como un dispositivo de verdad, las dos hablando con la misma base de datos en
+memoria. Pásale como segundo argumento una copia de la página antigua y la sirve en `http://localhost:8768/`
+para probar que una versión ya publicada sigue guardando bien con el servidor nuevo:
+
+```
+ADMIN_KEY="clave de pruebas" node tools/devtwo.js 8766 build/bak-sync/old-index.html
+```

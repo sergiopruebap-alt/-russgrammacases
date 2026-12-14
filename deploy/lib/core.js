@@ -11,17 +11,21 @@
      POST  {a:'pin'}           cambiar el PIN        old, pin
      POST  {a:'logout'}        salir
      POST  {a:'admin'}         administrador         op: list · pin (name, pin) · del (name) · public (val) ·
-                                                    noadm (name). Se entra con la clave (key) o con la sesión
-                                                    de un perfil que ya es administrador; con la clave y
-                                                    claim:1 desde una sesión, ese perfil pasa a serlo para
-                                                    siempre
+                                                    noadm (name) · backups (name) · restore (name, k). Se entra
+                                                    con la clave (key) o con la sesión de un perfil que ya es
+                                                    administrador; con la clave y claim:1 desde una sesión, ese
+                                                    perfil pasa a serlo para siempre
+
    El PIN no se guarda: solo un derivado lento (scrypt con sal). La sesión va en una cookie HttpOnly.
-   El avance es un objeto JSON que el servidor no interpreta: así las versiones futuras de la app pueden
-   cambiar su forma sin tocar esto (lo único que se lee de él es cuántas palabras lleva, para el panel del
-   administrador). Para que no se pisen dos dispositivos, cada guardado lleva el número de
-   versión que vio el que guarda; si la nube ya va por otro, se rechaza (409) y la app decide. */
+   El avance es un objeto JSON que el servidor casi no interpreta (solo lo combina y cuenta sus palabras, para
+   el panel). Para que dos dispositivos no se pisen, cada guardado se COMBINA con lo que ya había
+   (lib/merge.js): de cada palabra se queda la copia que la vio más recientemente, así lo guardado en un
+   teléfono y lo guardado en un ordenador se suman y nada se pierde. Si la combinación le aportó algo al
+   dispositivo que guarda, se le devuelve en «state» para que lo incorpore.
+   Copias de seguridad: una al día por perfil, durante BAK_DAYS, que el administrador puede restaurar. */
 import crypto from 'node:crypto';
 import { store, persistent, StoreError } from './store.js';
+import { mergeStates } from './merge.js';
 
 const MAX_STATE = 300 * 1024;       // tamaño máximo del avance guardado, en caracteres
 const SESS_DAYS = 180;              // la sesión dura 180 días sin usarse
@@ -42,6 +46,7 @@ const NO_SALT = '00000000000000000000000000000000';
 const ADMIN = process.env.ADMIN_KEY || '';
 
 const norm = s => String(s || '').normalize('NFC').trim().replace(/\s+/g, ' ').toLowerCase();
+const num = x => (typeof x === 'number' && isFinite(x)) ? x : 0;
 const derive = (pin, salt) => new Promise((res, rej) => crypto.scrypt(pin, salt, 64, SCRYPT, (e, k) => (e ? rej(e) : res(k))));
 const same = (a, b) => { try { return crypto.timingSafeEqual(a, Buffer.from(String(b), 'hex')); } catch (e) { return false; } };
 const sha256 = s => crypto.createHash('sha256').update(String(s)).digest();
@@ -117,7 +122,28 @@ async function allProfiles() {
 }
 const isPublic = async () => (await store.get('cfg:public')) === '1';
 const wordsOf = s => (s && s.mem && typeof s.mem === 'object' ? Object.keys(s.mem).length : 0);
-
+/* ── copias de seguridad: una al día por perfil ──
+   Antes del primer guardado de cada día se guarda cómo estaba el avance (es decir, como quedó el día anterior)
+   y caduca a los BAK_DAYS. La lista de copias va en la ficha del perfil (rec.h: {k, at, words}) y el contenido
+   en h:<perfil>:<clave>: así cuesta una orden al día por perfil, no una por guardado. Al restaurar, el avance
+   que había también se guarda (clave «r» + fecha), así que restaurar se puede deshacer. */
+const BAK_DAYS = 30, BAK_KEY = /^\w{4,24}$/;
+const sizeOf = s => { try { return JSON.stringify(s).length; } catch (e) { return Infinity; } };
+async function putCopy(n, rec, k) {
+  if (!rec.state) return;
+  if (!(await store.setNXex('h:' + n + ':' + k, JSON.stringify({ at: rec.at || 0, state: rec.state }), (BAK_DAYS + 2) * 86400))) return;
+  rec.h = (Array.isArray(rec.h) ? rec.h : []).filter(x => x && x.k !== k).concat({ k, at: rec.at || 0, words: wordsOf(rec.state) }).slice(-(BAK_DAYS + 12));
+}
+async function backup(n, rec, now) {
+  if (!rec.state) return;   // un perfil sin avance todavía no tiene nada que copiar (ni se da el día por hecho)
+  const day = new Date(now).toISOString().slice(0, 10).replace(/-/g, '');
+  if (rec.hday === day) return;
+  await putCopy(n, rec, day);
+  rec.hday = day;
+  rec.h = (Array.isArray(rec.h) ? rec.h : []).filter(x => x && typeof x.k === 'string' && now - copyTime(x) < (BAK_DAYS + 1) * 864e5);   // fuera las caducadas
+}
+/* cuándo se hizo una copia: las diarias llevan la fecha (aaaammdd) y las de antes de restaurar, «r» y la hora */
+const copyTime = x => /^\d{8}$/.test(x.k) ? Date.UTC(+x.k.slice(0, 4), +x.k.slice(4, 6) - 1, +x.k.slice(6, 8)) : +String(x.k).slice(1) || 0;
 /* ── uso medido por la app: cuánto tiempo, cuántas respuestas y cómo va el nivel, por días ──
    Cada guardado puede traer tm (segundos de uso desde el último parte), ans y hit (respuestas y aciertos) y
    pg (lecciones superadas, estrellas y palabras del nivel). El día lo pone el dispositivo, que es el que sabe
@@ -198,16 +224,34 @@ async function me(req) {
   return json(200, { name: w.rec.name, ver: w.rec.ver, at: w.rec.at, state: w.rec.state || null, adm: !!w.rec.adm });
 }
 
+/* Guardar. Un dispositivo con una versión vieja ya no se rechaza: su avance se combina con el que había y así
+   no se pierde lo de ninguno. Si la combinación le aportó algo que ese dispositivo no tenía, se le devuelve en
+   «state» para que lo incorpore.
+   El servidor no se fía de que los dispositivos se enteren de un reinicio: la ficha recuerda la fecha del
+   último (rec.rst) y descarta siempre lo anterior; rec.rstX es el último que el administrador deshizo al
+   restaurar una copia, para que el dispositivo que reinició no lo vuelva a aplicar. */
 async function save(req, b) {
   const w = await who(req); if (!w) throw { status: 401, error: 'anon' };
   if (!Number.isInteger(b.ver) || b.ver < 0) throw { status: 400, error: 'ver' };
-  const state = stateOk(b.state), rec = w.rec;
-  if (rec.ver !== b.ver) return fail(409, 'stale', { ver: rec.ver, at: rec.at, state: rec.state || null });
-  rec.state = state; rec.ver += 1; rec.at = Date.now();
-  track(rec, b, rec.at);
-  await write(w.n, rec);
-  await store.expire('s:' + w.t, SESS_DAYS * 86400);
-  return json(200, { ver: rec.ver, at: rec.at });
+  const state = stateOk(b.state), n = w.n, now = Date.now(), incoming = num(state.rst);
+  for (let tries = 0; ; tries++) {
+    const rec = tries ? await read(n) : w.rec; if (!rec) throw { status: 401, error: 'anon' };
+    await backup(n, rec, now);
+    const rst = incoming > num(rec.rstX) ? Math.max(incoming, num(rec.rst)) : num(rec.rst);
+    const m = rec.state ? mergeStates(state, rec.state, { rst }) : { state, took: 0 };
+    /* si la combinación aportó algo, mira si entró otro guardado mientras tanto y, en ese caso, repite */
+    const cur = m.took > 0 && tries < 2 ? await read(n) : null;
+    if (cur && cur.ver !== rec.ver) continue;
+    let out = m.state;
+    if (sizeOf(out) > MAX_STATE) out = state;   // no cabe la combinación: se queda con lo que trae el dispositivo
+    out.rst = rst;
+    const merged = m.took > 0 || rst > incoming;   // a este dispositivo le faltaba algo
+    rec.state = out; rec.ver += 1; rec.at = now; rec.rst = rst;
+    track(rec, b, now);
+    await write(n, rec);
+    await store.expire('s:' + w.t, SESS_DAYS * 86400);
+    return json(200, Object.assign({ ver: rec.ver, at: rec.at }, merged && out === m.state ? { merged: 1, state: out } : {}));
+  }
 }
 
 /* el propio usuario cambia su PIN: hace falta el actual */
@@ -244,7 +288,7 @@ async function admin(req, b) {
   if (b.claim === 1 && key && w && !w.rec.adm) { w.rec.adm = 1; await write(w.n, w.rec); }
   const isAdm = !!(w && w.rec.adm);
   if (b.op === 'list') {
-    const ps = (await allProfiles()).map(r => Object.assign({ name: r.name, at: r.at, adm: !!r.adm, words: wordsOf(r.state) }, r.st ? { st: brief(r.st) } : {}));
+    const ps = (await allProfiles()).map(r => Object.assign({ name: r.name, at: r.at, adm: !!r.adm, words: wordsOf(r.state), baks: Array.isArray(r.h) ? r.h.length : 0 }, r.st ? { st: brief(r.st) } : {}));
     return json(200, { profiles: ps, public: await isPublic(), adm: isAdm });
   }
   if (b.op === 'noadm') {
@@ -261,10 +305,30 @@ async function admin(req, b) {
     await write(n, rec); await store.del('a:' + n); await store.del('l:' + n);   // renueva y quita el bloqueo
     return json(200, { ok: true });
   }
+  if (b.op === 'backups') {
+    const n = norm(b.name), rec = n ? await read(n) : null;
+    if (!rec) throw { status: 404, error: 'nofile' };
+    return json(200, { ok: true, name: rec.name, days: (Array.isArray(rec.h) ? rec.h : []).filter(x => x && typeof x.k === 'string').reverse() });
+  }
+  if (b.op === 'restore') {
+    const n = norm(b.name), rec = n ? await read(n) : null, k = String(b.k || '');
+    if (!rec) throw { status: 404, error: 'nofile' };
+    if (!BAK_KEY.test(k)) throw { status: 400, error: 'action' };
+    let snap = null; try { snap = JSON.parse(await store.get('h:' + n + ':' + k)); } catch (e) {}
+    if (!snap || typeof snap !== 'object' || !snap.state || typeof snap.state !== 'object') throw { status: 404, error: 'gone' };
+    const now = Date.now();
+    await putCopy(n, rec, 'r' + now);                       /* el avance actual también queda en copias */
+    rec.rstX = num(rec.rst) || num(rec.rstX); rec.rst = 0;  /* deshace el último reinicio: lo restaurado no se descarta */
+    rec.state = mergeStates(rec.state || {}, snap.state, { rst: 0 }).state; rec.state.rst = 0; rec.state.own = rec.name;
+    rec.ver += 1; rec.at = now;
+    await write(n, rec);
+    return json(200, { ok: true, words: wordsOf(rec.state) });
+  }
   if (b.op === 'del') {
     const n = norm(b.name), rec = n ? await read(n) : null;
     if (!rec) throw { status: 404, error: 'nofile' };
     await store.del('u:' + n); await store.srem('p', n); await store.del('a:' + n); await store.del('l:' + n);
+    for (const x of (Array.isArray(rec.h) ? rec.h : [])) if (x && typeof x.k === 'string') await store.del('h:' + n + ':' + x.k);
     return json(200, { ok: true });
   }
   if (b.op === 'public') {

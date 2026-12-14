@@ -1,9 +1,9 @@
 /* ══════════════════════════════════════════════════════════
    v6 · RUTA DE APRENDIZAJE
    Un único motor de aprendizaje (sustituye a las tres capas de las versiones
-   anteriores): ruta de lecciones que se abren en orden, cajas de memoria con
-   refuerzo de lo fallado, espiral con lo visto antes y un progreso que no
-   retrocede.
+   anteriores): ruta de lecciones, todas abiertas desde el principio y con un orden
+   sugerido, cajas de memoria con refuerzo de lo fallado, espiral con lo visto
+   antes y un progreso que no retrocede.
    ══════════════════════════════════════════════════════════ */
 
 /* ── Traducción de contenido ──
@@ -156,12 +156,10 @@ done:['hecha','done','пройдено','مكتمل'],
 toReinf:['por reforzar','to reinforce','повторить','للتقوية'],
 learned:['Aprendido','Learned','Выучено','متعلَّم'],solid:['Firme','Solid','Прочно','راسخ'],consol:['Consolidado','Consolidated','Закреплено','مثبَّت'],dueT:['Repasos hoy','Reviews due','Повторов сегодня','مراجعات اليوم'],
 how:['¿Cómo funciona?','How it works','Как это работает','كيف يعمل؟'],
-howT:['La ruta se recorre de arriba abajo: cada nodo es una lección y se abre al superar la anterior. Una lección queda superada con 80 % aprendido y 80 % de aciertos (★), firme cuando el 80 % de sus palabras están aprendidas dos veces (★★) y dominada cuando todas sus palabras están afianzadas escribiendo, en el modo Escribir, y no queda nada por reforzar (★★★). Lo que aprendes vuelve a los 7 min, al día siguiente, a los 3 días y a los 7 días: cada acierto a tiempo lo hace durar más; un fallo lo baja y lo marca para reforzar. Y todas las sesiones traen un poco de las lecciones anteriores, aunque todavía no les toque: por eso lo visto no se olvida. Esa vuelta constante es el aprendizaje espiralado. Al completar un nivel se desbloquea el siguiente: no hace falta elegirlo.','The path runs from top to bottom: each node is a lesson and opens when you pass the one before. A lesson is passed with 80 % learned and 80 % correct (★), solid when 80 % of its words have been right twice (★★) and mastered when all its words have been typed correctly, in Typing mode, and nothing is left to reinforce (★★★). What you learn comes back after 7 min, the next day, after 3 days and after 7 days: each correct answer on time makes it last longer; a miss moves it down and marks it for reinforcement. And every session brings a little from earlier lessons, even when it is not due yet: that is why nothing you have seen is forgotten. That constant return is spiral learning. Completing a level unlocks the next one; you don’t need to choose.','Путь проходится сверху вниз: каждый узел — это урок, который открывается после предыдущего. Урок пройден, когда 80 % выучено и 80 % верных ответов (★); прочно — когда 80 % его слов дважды отвечены верно (★★); освоен — когда все его слова укреплены в режиме «Ввод», и ничего не ждёт усиления (★★★). Выученное возвращается через 7 мин, на следующий день, через 3 дня и через 7 дней: каждый верный ответ вовремя продлевает память; ошибка понижает слово и отмечает его для усиления. И каждая сессия приносит немного из прошлых уроков, даже если ещё не пора: поэтому пройденное не забывается. Это постоянное возвращение и есть спиральное обучение. Пройдя уровень, вы открываете следующий: выбирать ничего не нужно.','يُقطع المسار من الأعلى إلى الأسفل: كل عقدة درس يُفتح باجتياز الذي قبله. يُجتاز الدرس بـ80 % متعلَّمًا و80 % إجابات صحيحة (★)، ويصبح راسخًا عندما تُجاب 80 % من كلماته صحيحًا مرتين (★★)، ومتقَنًا عندما تُكتب كل كلماته كتابة صحيحة، في وضع الكتابة، ولا يبقى ما ينتظر التعزيز (★★★). يعود ما تتعلمه بعد 7 دقائق، ثم في اليوم التالي، ثم بعد 3 أيام، ثم بعد 7 أيام: كل إجابة صحيحة في وقتها تجعله يبقى أطول؛ والخطأ ينزله ويعلّم عليه للتعزيز. وكل جلسة تجلب قليلًا من الدروس السابقة حتى لو لم يحن موعده: لذلك لا يُنسى ما رأيته. هذا العود الدائم هو التعلّم اللولبي. بإكمال المستوى يُفتح الذي يليه؛ لا حاجة لاختياره.'],
-requires:['Requiere: {0}','Requires: {0}','Требуется: {0}','يتطلب: {0}'],
-lockedT:['Todavía bloqueada','Still locked','Пока закрыт','ما زال مقفلًا'],
+howT:['La ruta se recorre de arriba abajo y todas sus lecciones están abiertas desde el principio: puedes entrar por la que quieras, y «¡Continuar!» señala la que sigue en ese orden. Una lección queda superada con 80 % aprendido y 80 % de aciertos (★), firme cuando el 80 % de sus palabras están aprendidas dos veces (★★) y dominada cuando todas sus palabras están afianzadas escribiendo, en el modo Escribir, y no queda nada por reforzar (★★★). Lo que aprendes vuelve a los 7 min, al día siguiente, a los 3 días y a los 7 días: cada acierto a tiempo lo hace durar más; un fallo lo baja y lo marca para reforzar. Y todas las sesiones traen un poco de las lecciones anteriores, aunque todavía no les toque: por eso lo visto no se olvida. Esa vuelta constante es el aprendizaje espiralado. Al completar un nivel se desbloquea el siguiente: no hace falta elegirlo.','The path runs from top to bottom and all its lessons are open from the start: you can begin with any of them, and “Continue!” marks the next one in that order. A lesson is passed with 80 % learned and 80 % correct (★), solid when 80 % of its words have been right twice (★★) and mastered when all its words have been typed correctly, in Typing mode, and nothing is left to reinforce (★★★). What you learn comes back after 7 min, the next day, after 3 days and after 7 days: each correct answer on time makes it last longer; a miss moves it down and marks it for reinforcement. And every session brings a little from earlier lessons, even when it is not due yet: that is why nothing you have seen is forgotten. That constant return is spiral learning. Completing a level unlocks the next one; you don’t need to choose.','Путь проходится сверху вниз, и все его уроки открыты с самого начала: вы можете начать с любого, а «Продолжаем!» отмечает следующий по порядку. Урок пройден, когда 80 % выучено и 80 % верных ответов (★); прочно — когда 80 % его слов дважды отвечены верно (★★); освоен — когда все его слова укреплены в режиме «Ввод», и ничего не ждёт усиления (★★★). Выученное возвращается через 7 мин, на следующий день, через 3 дня и через 7 дней: каждый верный ответ вовремя продлевает память; ошибка понижает слово и отмечает его для усиления. И каждая сессия приносит немного из прошлых уроков, даже если ещё не пора: поэтому пройденное не забывается. Это постоянное возвращение и есть спиральное обучение. Пройдя уровень, вы открываете следующий: выбирать ничего не нужно.','يُقطع المسار من الأعلى إلى الأسفل، وكل دروسه مفتوحة من البداية: يمكنك البدء بأي درس، و«تابع!» يشير إلى الدرس التالي في هذا الترتيب. يُجتاز الدرس بـ80 % متعلَّمًا و80 % إجابات صحيحة (★)، ويصبح راسخًا عندما تُجاب 80 % من كلماته صحيحًا مرتين (★★)، ومتقَنًا عندما تُكتب كل كلماته كتابة صحيحة، في وضع الكتابة، ولا يبقى ما ينتظر التعزيز (★★★). يعود ما تتعلمه بعد 7 دقائق، ثم في اليوم التالي، ثم بعد 3 أيام، ثم بعد 7 أيام: كل إجابة صحيحة في وقتها تجعله يبقى أطول؛ والخطأ ينزله ويعلّم عليه للتعزيز. وكل جلسة تجلب قليلًا من الدروس السابقة حتى لو لم يحن موعده: لذلك لا يُنسى ما رأيته. هذا العود الدائم هو التعلّم اللولبي. بإكمال المستوى يُفتح الذي يليه؛ لا حاجة لاختياره.'],
+buildsOn:['Se apoya en: {0}','Builds on: {0}','Опирается на: {0}','يعتمد على: {0}'],
 trunkDone:['tronco completo','the whole trunk','весь ствол','الجذع كاملًا'],
 branchesDone:['las {0} ramas completas','all {0} branches','все {0} ветви','الفروع الـ{0} كاملة'],
-unlockN:['🔓 Lecciones abiertas: {0}','🔓 Lessons opened: {0}','🔓 Открыты уроки: {0}','🔓 دروس فُتحت: {0}'],
 lessonPass:['✓ Lección superada: {0}','✓ Lesson passed: {0}','✓ Урок пройден: {0}','✓ اجتزت الدرس: {0}'],
 star1:['Superada','Passed','Пройден','مجتاز'],star2:['Firme','Solid','Прочно','راسخ'],star3:['Dominada','Mastered','Освоен','متقَن'],
 lesson:['Lección','Lesson','Урок','الدرس'],
@@ -179,7 +177,6 @@ docTitle:['Падежи · Trainer de Casos Rusos','Падежи · Russian Case
 
 
 
-nextIs:['Se abre después: ','Opens next: ','Дальше откроется: ','يُفتح بعده: '],nextsIs:['Se abren después: ','Open next: ','Дальше откроются: ','يُفتح بعده: '],
 
 free:['Ejercicios de esta lección (práctica libre)','Exercises in this lesson (free practice)','Упражнения урока (свободная практика)','تمارين هذا الدرس (تدريب حر)'],
 noneDue:['Nada pendiente ahora. Próximo repaso en {0}.','Nothing due now. Next review in {0}.','Сейчас повторять нечего. Следующее через {0}.','لا شيء مستحق الآن. المراجعة التالية بعد {0}.'],
@@ -229,16 +226,10 @@ syAgo:['hace {0}','{0} ago','{0} назад','قبل {0}'],
 syBusy:['Guardando…','Saving…','Сохранение…','يُحفظ…'],
 syPend:['Cambios sin guardar todavía','Changes not saved yet','Изменения ещё не сохранены','تغييرات لم تُحفظ بعد'],
 syErr:['Sin conexión: se guardará en cuanto haya internet','Offline: it will save as soon as you’re back online','Нет связи: сохранится, как только она появится','لا اتصال: يُحفظ فور عودته'],
-syConf:['Hay un avance más nuevo en la nube','There is newer progress in the cloud','В облаке есть более новый прогресс','في السحابة تقدّم أحدث'],
 syNow:['Guardar ahora','Save now','Сохранить сейчас','احفظ الآن'],
-syFix:['Elegir qué avance conservo','Choose which progress to keep','Выбрать, какой прогресс оставить','اختر التقدّم الذي تحتفظ به'],
 profOut:['Cambiar de perfil','Switch profile','Сменить профиль','تغيير الملف'],
 outLose:['Los últimos cambios aún no se han guardado en la nube. ¿Cambiar de perfil de todos modos? Se perderán.','The latest changes are not saved in the cloud yet. Switch profile anyway? They will be lost.','Последние изменения ещё не сохранены в облаке. Всё равно сменить профиль? Они пропадут.','آخر التغييرات لم تُحفظ في السحابة بعد. هل تريد تغيير الملف على أي حال؟ ستضيع.'],
 syLost:['Tu sesión se cerró. Vuelve a entrar con tu perfil para seguir guardando en la nube.','Your session ended. Sign in to your profile to keep saving in the cloud.','Сеанс закрыт. Войдите в профиль, чтобы продолжить сохранение в облаке.','أُغلقت جلستك. ادخل إلى ملفك لتتابع الحفظ في السحابة.'],
-cfT:['Tu avance cambió en otro dispositivo','Your progress changed on another device','Ваш прогресс изменился на другом устройстве','تغيّر تقدّمك على جهاز آخر'],
-cfB:['Desde otro dispositivo se guardó un avance más reciente que el de este. ¿Cuál conservo? El otro se pierde.','Another device saved more recent progress than this one. Which one do you keep? The other is lost.','На другом устройстве сохранён более новый прогресс, чем на этом. Какой оставить? Другой пропадёт.','حُفظ من جهاز آخر تقدّم أحدث من تقدّم هذا الجهاز. أيّهما تحتفظ به؟ يضيع الآخر.'],
-cfCloud:['El de la nube','The one in the cloud','Облачный','المحفوظ في السحابة'],
-cfLocal:['El de este dispositivo','The one on this device','Этот, с устройства','تقدّم هذا الجهاز'],
 resetQ2:['Se borrarán las cajas de memoria, el progreso de la ruta y los desbloqueos de los dos niveles, aquí y en tu perfil. ¿Continuar?','This deletes the memory boxes, path progress and unlocks in both levels, here and in your profile. Continue?','Будут удалены ящики памяти, прогресс по пути и открытые уроки обоих уровней — здесь и в вашем профиле. Продолжить?','ستُحذف الصناديق وتقدم المسار والدروس المفتوحة في المستويين، هنا وفي ملفك. هل تريد المتابعة؟'],
 pfPinOf:['PIN de {0}','{0}’s PIN','PIN-код: {0}','الرقم السري لـ {0}'],
 pfBack:['Volver','Back','Назад','رجوع'],
@@ -291,6 +282,19 @@ adAccUp:['▲ {0} % (antes {1} %)','▲ {0} % (was {1} %)','▲ {0} % (ране�
 adAccDn:['▼ {0} % (antes {1} %)','▼ {0} % (was {1} %)','▼ {0} % (ранее {1} %)','▼ {0} % (سابقًا {1} %)'],
 adAccEq:['{0} % (antes {1} %)','{0} % (was {1} %)','{0} % (ранее {1} %)','{0} % (سابقًا {1} %)'],
 adBarsT:['Minutos de práctica de cada uno de los últimos 14 días','Practice minutes on each of the last 14 days','Минуты занятий в каждый из последних 14 дней','دقائق التدريب في كل من آخر 14 يومًا'],
+sySrv:['La nube no guarda ahora mismo: se seguirá intentando','The cloud is not saving right now: it will keep trying','Облако сейчас не сохраняет: попытки продолжатся','السحابة لا تحفظ الآن: ستستمر المحاولة'],
+bkT:['Hay avance guardado solo en este dispositivo','There is progress saved only on this device','Есть прогресс, сохранённый только на этом устройстве','هناك تقدّم محفوظ على هذا الجهاز فقط'],
+bkB:['Este dispositivo guardó un avance que después fue reemplazado por el de la nube. Tiene palabras más recientes ({0} en total) que las que hay ahora. ¿Las recuperamos?','This device saved progress that was later replaced by the cloud copy. It has more recent words ({0} in all) than the current ones. Recover them?','На этом устройстве был сохранён прогресс, который затем заменила облачная копия. В нём есть более новые слова (всего {0}), чем те, что есть сейчас. Восстановить их?','حفظ هذا الجهاز تقدّمًا استُبدل بعد ذلك بنسخة السحابة. فيه كلمات أحدث ({0} في المجموع) من الموجودة الآن. هل نستعيدها؟'],
+bkYes:['Recuperarlas','Recover them','Восстановить','استعادتها'],
+bkNo:['No, dejarlo así','No, leave it as is','Нет, оставить как есть','لا، اتركه كما هو'],
+bkDone:['Avance recuperado. Se está guardando en la nube.','Progress recovered. It is being saved to the cloud.','Прогресс восстановлен. Он сохраняется в облаке.','تمت استعادة التقدّم. يجري حفظه في السحابة.'],
+adBak:['Copias','Backups','Копии','النسخ الاحتياطية'],
+adBakNone:['Todavía no hay copias de este perfil. Se guarda una al día, antes del primer guardado.','This profile has no backups yet. One is kept per day, before the first save.','У этого профиля пока нет копий. Одна копия делается в день, перед первым сохранением.','لا توجد نسخ لهذا الملف بعد. تُحفظ نسخة واحدة في اليوم، قبل أول حفظ.'],
+adBakKeep:['Cada día se guarda cómo estaba el avance antes del primer guardado, y se conserva 30 días. Al restaurar, esas palabras se suman a las que ya tiene: no se quita nada, y su avance actual también queda en copias.','Each day, the progress as it was before the first save is kept for 30 days. Restoring adds those words to the current ones: nothing is removed, and the current progress is backed up too.','Каждый день копируется прогресс в том виде, в каком он был до первого сохранения, и хранится 30 дней. При восстановлении эти слова добавляются к текущим: ничего не удаляется, а текущий прогресс тоже попадает в копии.','كل يوم يُحفظ التقدّم كما كان قبل أول حفظ، ويبقى 30 يومًا. عند الاستعادة تُضاف تلك الكلمات إلى الموجودة الآن: لا يُحذف شيء، ويُحفظ التقدّم الحالي أيضًا في النسخ.'],
+adBakRestore:['Restaurar','Restore','Восстановить','استعادة'],
+adBakQ:['¿Sumar al avance de {0} las palabras de la copia del {1}? No se quita nada: de cada palabra se queda la versión más reciente.','Add the words of the {1} backup to {0}’s progress? Nothing is removed: for each word, the most recent version is kept.','Добавить к прогрессу {0} слова из копии от {1}? Ничего не удаляется: для каждого слова остаётся самая поздняя версия.','هل تُضاف كلمات نسخة {1} إلى تقدّم {0}؟ لا يُحذف شيء: لكل كلمة تُحفظ النسخة الأحدث.'],
+adBakDone:['Restaurada la copia del {1} de {0}. Sus dispositivos la reciben al abrir la app.','The {1} backup of {0} was restored. Their devices receive it when they open the app.','Восстановлена копия от {1} для {0}. Устройства этого профиля получат её при открытии приложения.','تمت استعادة نسخة {1} للملف {0}. ستصل إلى أجهزة الملف عند فتح التطبيق.'],
+adBakGone:['Esa copia ya caducó (se conservan 30 días).','That backup has expired (they are kept for 30 days).','Срок хранения этой копии истёк (копии хранятся 30 дней).','انتهت صلاحية تلك النسخة (تُحفظ النسخ 30 يومًا).'],
 
 };
 /* Idea clave y ejemplo de cada caso */
@@ -470,17 +474,19 @@ const LES={},OF={};
 
 /* ── Forma del árbol ──
    A1: tronco (nominativo) → 5 ramas (un caso cada una) → copa (repaso).
-   B1: no hay tronco; las 5 ramas nacen abiertas.
-   Cada lección pide la anterior de su columna. Además:
-   · las ramas nacen de «Género»;
-   · pronombres / posesivos / plurales / animado de una rama piden su base del tronco;
-   · la copa pide el tronco y todas las ramas completos. */
+   B1: no hay tronco; empieza por las 5 ramas.
+   Ninguna lección está cerrada: reqs dice en qué lecciones se apoya cada una (es el orden
+   recomendado, el que marca «¡Continuar!»), no lo que hay que tener superado.
+   Cada lección se apoya en la anterior de su columna. Además:
+   · las ramas parten de «Género»;
+   · pronombres / posesivos / plurales / animado de una rama se apoyan en su base del tronco;
+   · la copa se apoya en el tronco y en la última lección de cada rama. */
 const TREE={a1:{trunk:0,branches:[1,2,3,4,5],crown:6},b1:{trunk:-1,branches:[0,1,2,3,4],crown:5}};
 /* Niveles: no se eligen, se abren en orden. El siguiente se desbloquea al completar el actual
    (o si la versión 5 ya lo tenía abierto). */
 const LVS=[{k:'a1',n:'A1\u2013A2',u:'basic'},{k:'b1',n:'B1\u2013B2',u:'inter'}];
 const lvName=k=>{ const o=LVS.find(x=>x.k===k); return o.n+' \u00b7 '+U(o.u); };
-const levelDone=v=>nextLesson(v,allInfo(v),LES[v].map((_,i)=>isOpen(v,i)))<0;
+const levelDone=v=>nextLesson(v,allInfo(v))<0;
 const lvUnlocked=k=>{ const p=LVS.findIndex(o=>o.k===k); return p<=0||S.legacy[k]>=0||levelDone(LVS[p-1].k); };
 const FIRST='Género: masculino, femenino y neutro';
 const BASES=[[/^Pronombres/,'Pronombres personales'],[/^Posesiv/,'Posesivos (mi, tu, nuestro…)'],[/^Plural/,'Plural de los sustantivos'],
@@ -507,21 +513,26 @@ function reqs(v,i){
    ══════════════════════════════════════════════════════════ */
 const STORE6='padezi6',STORE5='padezi',MIN=6e4,DAY=864e5;
 let S={view:'home',lvl:'a1',mode:'easy',lang:'es',theme:'dark',cid:null,ei:0,lesI:0,q:[],qi:0,ok:0,answered:false,
-  mem:{},rec:{},log:[],streak:0,best:0,cur:null,mix:false,free:null,exam:false,thTab:'nom',last:{a1:-1,b1:-1},legacy:{a1:-1,b1:-1},fails:[],res:null,brk:null,b1:0,b1at:0};
+  mem:{},rec:{},log:[],streak:0,best:0,cur:null,mix:false,free:null,exam:false,thTab:'nom',last:{a1:-1,b1:-1},legacy:{a1:-1,b1:-1},fails:[],res:null,brk:null,rst:0,b1:0,b1at:0};
+let syNdx=0;   /* cuántas veces se ha guardado en esta pantalla: dice si se respondió algo mientras un envío viajaba */
+/* el momento de cada resultado: siempre un milisegundo más tarde que el anterior, para que dos respuestas casi
+   simultáneas no compartan fecha. Al combinar copias la fecha distingue un resultado de otro (merge.js) */
+let lastT=0;
+const stamp=()=>lastT=Math.max(Date.now(),lastT+1);
 
 /* lo que se guarda, en el navegador y en la nube, es siempre este mismo objeto */
 function snap(){ return {lvl:S.lvl,mode:S.mode,lang:S.lang,theme:S.theme,mem:S.mem,rec:S.rec,
-  log:S.log.slice(-100),best:S.best,last:S.last,legacy:S.legacy,fails:S.fails||[],res:S.res||null,brk:S.brk||null,own:S.own||null}; }
-function save(){ try{ localStorage.setItem(STORE6,JSON.stringify(snap())); }catch(e){} syDirty(); }
+  log:S.log.slice(-100),best:S.best,last:S.last,legacy:S.legacy,fails:S.fails||[],res:S.res||null,brk:S.brk||null,own:S.own||null,rst:S.rst||0}; }
+function save(){ syNdx++; try{ localStorage.setItem(STORE6,JSON.stringify(snap())); }catch(e){} syDirty(); }
 function load(){
   let raw=null,mig=false;
   try{ raw=localStorage.getItem(STORE6); }catch(e){}
   if(!raw){ mig=true; try{ raw=localStorage.getItem(STORE5); }catch(e){} }
   if(raw){ try{ const d=JSON.parse(raw);
     ['lvl','mode','lang','theme','best'].forEach(k=>{ if(d[k]!==undefined) S[k]=d[k]; });
-    S.mem=d.mem||{}; S.log=(d.log||[]).map(x=>({c:x.c?1:0,f:x.f?1:0})); S.rec=d.rec||{};
+    S.mem=d.mem||{}; S.log=(d.log||[]).map(x=>{ const e={c:x.c?1:0,f:x.f?1:0}; if(+x.t>0) e.t=+x.t; return e; }); S.rec=d.rec||{};
     S.last=Object.assign({a1:-1,b1:-1},d.last||{}); S.legacy=Object.assign({a1:-1,b1:-1},d.legacy||{});
-    S.fails=Array.isArray(d.fails)?d.fails:[]; S.res=d.res&&d.res.tot?d.res:null; S.brk=d.brk&&isFinite(d.brk.until)?d.brk:null; S.own=typeof d.own==='string'?d.own:null;
+    S.fails=Array.isArray(d.fails)?d.fails:[]; S.res=d.res&&d.res.tot?d.res:null; S.brk=d.brk&&isFinite(d.brk.until)?d.brk:null; S.own=typeof d.own==='string'?d.own:null; S.rst=+d.rst||0;
     if(mig){ /* primera vez en v6: se hereda el progreso de la versión anterior */
       const up=d.up||{};
       if(up.a1!==undefined) S.legacy.a1=Math.max(0,+up.a1||0);
@@ -529,16 +540,19 @@ function load(){
       (d.log||[]).forEach(x=>{ if(x.v===undefined||x.s===undefined) return; const k=x.v+'.'+x.s,a=S.rec[k]||(S.rec[k]=[]); a.push({c:x.c?1:0,f:x.f?1:0}); if(a.length>30) a.shift(); });
     }
   }catch(e){} }
-  /* Cajas heredadas con fecha inválida (la v5 calculaba NaN al superar la caja 4) */
-  const now=Date.now();
-  Object.keys(S.mem).forEach(id=>{ const m=S.mem[id];
-    if(m.d===null||m.d===undefined||!isFinite(m.d)){ m.d=now+7*DAY; if(m.b>4) m.b=4; }
-    m.b=+m.b||0; m.x=+m.x||0; m.r=+m.r||0; m.s=+m.s||0; m.t=+m.t||0; });
-  Object.keys(S.rec).forEach(k=>{ if(S.rec[k].length>30) S.rec[k]=S.rec[k].slice(-30); });
+  tidyMem();
   if(!DB[S.lvl]||!lvUnlocked(S.lvl)) S.lvl='a1';
   if(LANGS.indexOf(S.lang)<0) S.lang='es';
   if(S.mode!=='hard') S.mode='easy';
   if(S.theme!=='light') S.theme='dark';
+}
+/* Las cajas se arreglan al cargar y cada vez que llega avance combinado de la nube */
+function tidyMem(){
+  const now=Date.now();
+  Object.keys(S.mem).forEach(id=>{ const m=S.mem[id]; if(!m||typeof m!=='object'){ delete S.mem[id]; return; }
+    if(m.d===null||m.d===undefined||!isFinite(m.d)){ m.d=now+7*DAY; if(m.b>4) m.b=4; }
+    m.b=+m.b||0; m.x=+m.x||0; m.r=+m.r||0; m.s=+m.s||0; m.t=+m.t||0; });
+  Object.keys(S.rec).forEach(k=>{ if(!Array.isArray(S.rec[k])) delete S.rec[k]; else if(S.rec[k].length>30) S.rec[k]=S.rec[k].slice(-30); });
 }
 
 /* ══════════════════════════════════════════════════════════
@@ -564,21 +578,18 @@ function info(v,i){
     weak:fx>0};
 }
 const allInfo=v=>LES[v].map((_,i)=>info(v,i));
-/* Una lección está abierta si sus requisitos están superados (o ya lo estaba en la v5) */
-const isOpenSI=(v,i,SI)=>i<=S.legacy[v]||reqs(v,i).every(k=>SI[k].pass);
-const isOpen=(v,i)=>isOpenSI(v,i,allInfo(v));
-const openSet=v=>{ const SI=allInfo(v); return LES[v].map((_,i)=>i).filter(i=>isOpenSI(v,i,SI)); };
-const passedSet=v=>allInfo(v).map((x,i)=>x.pass?i:-1).filter(i=>i>=0);
-function nextLesson(v,SI,open){
+/* La que sigue: ninguna lección está cerrada, así que se puede entrar por cualquiera y «¡Continuar!»
+   marca la primera no superada en el orden del camino (primero la rama donde está, luego el tronco,
+   luego el resto). Así saltar a otra lección no rompe la continuidad */
+function nextLesson(v,SI){
   const A=LES[v],L=S.last[v],st=L>=0&&A[L]?A[L].s:0,tr=TREE[v].trunk,order=[];
   A.forEach((x,i)=>{ if(x.s===st&&i>L) order.push(i); });   // sigue por la rama actual
   A.forEach((x,i)=>{ if(x.s===tr) order.push(i); });        // luego el tronco
   A.forEach((x,i)=>{ if(x.s!==st&&x.s!==tr) order.push(i); });
-  for(const i of order) if(open[i]&&!SI[i].pass) return i;
+  for(const i of order) if(!SI[i].pass) return i;
   return -1;
 }
-/* Lecciones que se abren gracias a esta */
-function nextAfter(v,i,SI,open){ const k=LES[v].map((_,j)=>j).filter(j=>j!==i&&reqs(v,j).indexOf(i)>=0&&open[j]&&!SI[j].pass); return k.length?k[0]:-1; }
+const passedSet=v=>allInfo(v).map((x,i)=>x.pass?i:-1).filter(i=>i>=0);
 
 /* ══════════════════════════════════════════════════════════
    CAJAS DE MEMORIA (repaso espaciado)
@@ -595,8 +606,8 @@ function grade(q,good,dt){
   const id=q.id; if(id.indexOf('exam.')===0) return null;
   const m=S.mem[id]||(S.mem[id]={b:0,d:0,n:0,x:0,r:0,s:0,t:0}),now=Date.now(),o=ofId(id),lim=THR[q.k]||1e4,
     fast=good&&dt<=lim,slow=good&&dt>lim*2&&dt<=lim*20;      // el doble de lenta = con dudas; irse de la pantalla no cuenta
-  if(o){ const k=o.v+'.'+o.i,a=S.rec[k]||(S.rec[k]=[]); a.push({c:good?1:0,f:fast?1:0}); if(a.length>30) a.shift();
-    S.log.push({c:good?1:0,f:fast?1:0}); if(S.log.length>100) S.log.shift(); }
+  if(o){ const k=o.v+'.'+o.i,a=S.rec[k]||(S.rec[k]=[]),e={c:good?1:0,f:fast?1:0,t:stamp()}; a.push(e); if(a.length>30) a.shift();
+    S.log.push({c:e.c,f:e.f,t:e.t}); if(S.log.length>100) S.log.shift(); }
   m.n++; m.t=now;
   const g={fast,slow,from:m.b,to:m.b,promoted:false,demoted:false,capped:false,top:false,next:m.d};
   if(good){ m.x=0; m.s=slow?1:0;
@@ -614,7 +625,7 @@ function grade(q,good,dt){
    SESIONES
    Toda sesión lleva tres grupos, que se ven en pantalla:
    · Refuerzo (fx): palabras que dejaron un fallo o una respuesta con dudas sin resolver,
-     de esta lección o de cualquier otra abierta. Van primero.
+     de esta lección o de cualquier otra. Van primero.
    · Repaso (rv): lo ya aprendido que vuelve: porque le toca por su caja (rev = de la
      lección, pr = de otras lecciones) o porque la espiral lo trae aunque aún no le toque
      (sp = de otras lecciones, own = de la propia, para rematar una lección no superada).
@@ -633,14 +644,14 @@ const lName=(v,i)=>tn(LES[v][i].cid)+' · '+lt(v,i);
 const lNameH=(v,i)=>T(tn(LES[v][i].cid))+' · '+ltH(v,i);
 function dueOf(v,j){ return LES[v][j].items.filter(o=>S.mem[o.id]&&isDue(o.id))
   .sort((a,b)=>(S.mem[b.id].x-S.mem[a.id].x)||(S.mem[a.id].b-S.mem[b.id].b)); }
-/* Las lecciones que alimentan una sesión: todas las de los niveles anteriores y las abiertas del
+/* Las lecciones que alimentan una sesión: todas las de los niveles anteriores y todas las del
    nivel actual (la propia solo si withCur), de la más cercana a la más lejana. Así la espiral sigue
    al cambiar de nivel y no deja fuera lo visto en otra rama. */
 function pool(v,i,withCur){ const out=[];
   LVS.slice(0,LVS.findIndex(o=>o.k===v)).forEach(o=>LES[o.k].forEach((_,j)=>out.push([o.k,j])));
-  const SI=allInfo(v),idx=LES[v].map((_,j)=>j).filter(j=>(withCur||j!==i)&&isOpenSI(v,j,SI));
+  const idx=LES[v].map((_,j)=>j).filter(j=>withCur||j!==i);
   idx.sort((a,b)=>Math.abs(a-i)-Math.abs(b-i)); idx.forEach(j=>out.push([v,j])); return out; }
-/* Repasos pendientes y próximo vencimiento en todo lo abierto */
+/* Repasos pendientes y próximo vencimiento en todo el nivel */
 function dueIn(v,last){ let due=0,nx=Infinity; pool(v,last,last>=0).forEach(p=>{ const x=info(p[0],p[1]); due+=x.du; nx=Math.min(nx,x.nx); }); return {due,nx}; }
 const inA=(a,o)=>a.some(x=>x.id===o.id);
 /* De varias listas, una por vuelta: reparte las preguntas entre todas las lecciones */
@@ -648,7 +659,7 @@ const roundRobin=(by,max)=>{ const out=[]; for(let k=0;out.length<max&&by.some(a
 /* Repasos pendientes de otras lecciones, los fallos antes */
 function prior(v,i,max){ const by=pool(v,i,false).map(p=>dueOf(p[0],p[1])).filter(a=>a.length);
   by.sort((a,b)=>(S.mem[b[0].id].x-S.mem[a[0].id].x)||(S.mem[a[0].id].b-S.mem[b[0].id].b)); return roundRobin(by,max); }
-/* Refuerzo pendiente: palabras con un fallo (x) o con dudas (s) sin resolver, de cualquier lección abierta.
+/* Refuerzo pendiente: palabras con un fallo (x) o con dudas (s) sin resolver, de cualquier lección.
    La lección propia y las más cercanas van antes; dentro de cada una, los fallos antes que las dudas. */
 function flagged(v,i,max){ const by=pool(v,i,true).map(p=>LES[p[0]][p[1]].items.filter(o=>{ const m=S.mem[o.id]; return m&&(m.x||m.s); })
     .sort((a,b)=>S.mem[b.id].x-S.mem[a.id].x||S.mem[a.id].b-S.mem[b.id].b)).filter(a=>a.length); return roundRobin(by,max); }
@@ -704,12 +715,11 @@ function begin(arr,v,cur,mix){
   S.rt=[]; S.rtN={}; S.fixed=[]; S.wrong={}; S.comp={fx:0,rv:0,nw:0,wr:0};
   S.q.forEach(q=>{ if(q.sg) S.comp[q.sg==='nw'?'nw':q.sg==='fx'?'fx':q.sg==='wr'?'wr':'rv']++; });
   S.fill=cur>=0?spiral(v,cur,10,arr):[];
-  S.cur=cur>=0?{v,i:cur}:null; S.pass0=passedSet(v); S.open0=openSet(v);
+  S.cur=cur>=0?{v,i:cur}:null; S.pass0=passedSet(v);
   if(cur>=0){ S.last[v]=cur; S.lesI=cur; } go('practice'); }
 /* Nada pendiente: si lo próximo vence enseguida (como mucho, un descanso) se abre el descanso con cuenta atrás */
 const none=(x,kind,i)=>x<=BRK&&isFinite(x)?startBreak(Date.now()+Math.max(0,x),kind,i):toast(U('noneDue',fmt(x)));
 function startLes(i){ const v=S.lvl,A=LES[v]; if(!A||!A[i]) return;
-  if(i>S.legacy[v]&&!isOpen(v,i)) return lockInfo(i);
   /* primero lo que hay que reforzar (como mucho 4 seguidas); el resto, mezclado */
   const p=planLes(v,i),lead=p.fx.slice(0,4),rest=p.fx.slice(4).concat(p.rev,p.pr,p.sp,p.own,p.nw);
   if(!lead.length&&!rest.length&&!p.wr.length) return none(dueIn(v,i).nx,'les',i);
@@ -724,7 +734,7 @@ function startEx(ei){ const v=S.lvl,cid=S.cid,e=DB[v].cases[cid]&&DB[v].cases[ci
   const items=e.items.map((it,k)=>({it,id:v+'.'+cid+'.'+ei+'.'+k}));
   S.q=mkQ(items,v,-1); S.q.forEach(q=>{ q.ft=e.t; }); S.qi=0; S.ok=0; S.answered=false; S.ans=null; S.pk=''; S.qLog=[]; S.fails=[]; S.b1=0; S.b1at=0; S.sessUp=0; S.sessDn=0; S.mix=true; S.exam=false;
   S.rt=[]; S.rtN={}; S.fixed=[]; S.wrong={}; S.comp=null; S.fill=[];
-  S.cur=null; S.free={v,cid,ei}; S.pass0=passedSet(v); S.open0=openSet(v); go('practice'); }
+  S.cur=null; S.free={v,cid,ei}; S.pass0=passedSet(v); go('practice'); }
 function startExam(){ S.q=shuffle(mkQ(EXAM.items.map((it,k)=>({it,id:'exam.'+k})),S.lvl,-1)).slice(0,25);
   S.qi=0; S.ok=0; S.answered=false; S.ans=null; S.pk=''; S.qLog=[]; S.fails=[]; S.b1=0; S.b1at=0; S.sessUp=0; S.sessDn=0; S.rt=[]; S.rtN={}; S.fixed=[]; S.wrong={}; S.comp=null; S.fill=[]; S.mix=true; S.exam=true; S.cur=null; S.free=null; go('practice'); }
 
@@ -738,17 +748,10 @@ function setLevel(l){ if(!lvUnlocked(l)){ const p=LVS[LVS.findIndex(o=>o.k===l)-
 function setMode(m){ S.mode=m; save(); render(); }
 function setTheme(th){ S.theme=th; save(); render(); }
 function toggleTheme(){ setTheme(S.theme==='dark'?'light':'dark'); }
-function openLes(i){ const v=S.lvl; if(i<0||!LES[v][i]) return;
-  if(i>S.legacy[v]&&!isOpen(v,i)) return lockInfo(i); S.lesI=i; S.last[v]=i; go('lesson'); }
-let hlT;
+/* cualquier lección se puede abrir, superada o no, empezada o no: el orden es una sugerencia */
+function openLes(i){ const v=S.lvl; if(i<0||!LES[v][i]) return; S.lesI=i; S.last[v]=i; go('lesson'); }
+/* al pasar por encima de una lección se iluminan aquellas en las que se apoya */
 function hl(i,on){ reqs(S.lvl,i).forEach(k=>{ const n=document.querySelector('.nd[data-n="'+k+'"]'); if(n) n.classList.toggle('src',!!on); }); }
-function nodeClick(i){ const v=S.lvl; if(i>S.legacy[v]&&!isOpen(v,i)) lockInfo(i); else openLes(i); }
-function lockInfo(i){ const v=S.lvl,A=LES[v],SI=allInfo(v),l=A[i]; if(!l) return;
-  const t=TREE[v],need=reqs(v,i).filter(k=>!SI[k].pass);
-  const msg=(l.s===t.crown&&l.j===0)
-    ?U('requires',(t.trunk>=0?U('trunkDone')+' · ':'')+U('branchesDone',t.branches.length))
-    :U('requires',need.slice(0,3).map(k=>lName(v,k)).join(' · ')+(need.length>3?' +'+(need.length-3):''));
-  toast(U('lockedT')+' · '+msg,4200); hl(i,true); clearTimeout(hlT); hlT=setTimeout(()=>hl(i,false),3200); }
 function syncTop(){
   document.body.dataset.theme=S.theme;
   document.documentElement.dir=S.lang==='ar'?'rtl':'ltr'; document.documentElement.lang=S.lang; document.title=U('docTitle');
@@ -782,34 +785,43 @@ function render(){
 /* ══════════════════════════════════════════════════════════
    MAPA DEL NIVEL (SVG)
    Un solo camino que va de un lado a otro, capítulo a capítulo (tronco → ramas →
-   copa), con un nodo grande por lección y su título al lado: el actual lleva
-   «¡Continuar!», los superados la ✓ y sus estrellas, los cerrados el candado.
+   copa), con un nodo grande por lección y su título al lado: todas se pueden abrir;
+   la que sigue lleva «¡Continuar!», las superadas la ✓ y sus estrellas, las empezadas
+   van señaladas y las que faltan quedan neutras.
    Se lee de arriba abajo, sin leyenda.
    ══════════════════════════════════════════════════════════ */
 const LICO={form:'\ud83d\udcdd',use:'\ud83e\udde9',adj:'\ud83c\udfa8',pro:'\ud83d\udc65',prod:'\u2753',rev:'\ud83d\udd04'};
-function mapSVG(v,SI,open,up){
+function mapSVG(v,SI,up){
   const A=LES[v],t=TREE[v],C=window.innerWidth<700?{W:380,N:64,P:112,X:[50,330],L:196,PAD:48}:{W:760,N:88,P:118,X:[96,664],L:300,PAD:52},f=n=>Math.round(n*10)/10;
-  const stOf=i=>!open[i]?'lock':SI[i].pass?'done':i===up?'now':'open';
+  /* superada (done) · la que sigue (now) · empezada (open) · sin empezar, disponible (avail) */
+  const stOf=i=>SI[i].pass?'done':i===up?'now':SI[i].seen?'open':'avail';
+  /* «¡Empieza aquí!» solo con el nivel sin empezar; después, aunque la lección sea nueva, es «¡Continuar!» */
+  const fresh=SI.every(y=>!y.seen);
   let y=0,road='',cas='',fo='',prev=null,k=0;
   A.forEach((l,i)=>{
-    /* capítulo: una tarjeta ancha al empezar cada caso; el camino pasa por debajo */
+    /* capítulo: una tarjeta ancha al empezar cada caso; el camino pasa por debajo.
+       Completado (done), empezado (open) o sin empezar (sin realce) */
     if(l.j===0){ if(k) y+=52;
-      const ids=A.map((x,q)=>x.s===l.s?q:-1).filter(q=>q>=0),dn=ids.filter(q=>SI[q].pass).length,st=!open[i]?'lock':dn>=ids.length?'done':'open';
-      fo+='<foreignObject x="14" y="'+f(y)+'" width="'+(C.W-28)+'" height="92"><div class="chb st-'+st+'"><span class="em">'+THEORY[l.cid].em+'</span><div class="t"><b>'+T(tn(l.cid))+'</b><span>'+T(U(l.s===t.trunk?'trunk':l.s===t.crown?'crown':'branch'))+' \u00b7 '+dn+'/'+ids.length+'</span><div class="bar"><i style="width:'+pct(dn,ids.length)+'%"></i></div></div></div></foreignObject>';
+      const ids=A.map((x,q)=>x.s===l.s?q:-1).filter(q=>q>=0),dn=ids.filter(q=>SI[q].pass).length,st=dn>=ids.length?'done':ids.some(q=>SI[q].seen)?'open':'';
+      fo+='<foreignObject x="14" y="'+f(y)+'" width="'+(C.W-28)+'" height="92"><div class="chb'+(st?' st-'+st:'')+'"><span class="em">'+THEORY[l.cid].em+'</span><div class="t"><b>'+T(tn(l.cid))+'</b><span>'+T(U(l.s===t.trunk?'trunk':l.s===t.crown?'crown':'branch'))+' \u00b7 '+dn+'/'+ids.length+'</span><div class="bar"><i style="width:'+pct(dn,ids.length)+'%"></i></div></div></div></foreignObject>';
       y+=108; }
     /* en los idiomas de derecha a izquierda el camino empieza por la derecha */
     const r=(k%2===1)!==(document.documentElement.dir==='rtl'),cx=C.X[r?1:0],cy=y+C.PAD+C.N/2,st=stOf(i),x=SI[i],lay=l.s===t.crown?'rev':l.layer; k++;
     if(prev){ const my=f((prev[1]+cy)/2),d='M'+prev[0]+' '+prev[1]+' C'+prev[0]+' '+my+' '+cx+' '+my+' '+cx+' '+cy;
-      cas+='<path d="'+d+'" class="rd cas"/>'; road+='<path d="'+d+'" class="rd '+(st==='lock'?'off':st==='open'?'mid':'on')+'"/>'; }
+      cas+='<path d="'+d+'" class="rd cas"/>'; road+='<path d="'+d+'" class="rd '+(st==='done'||st==='now'?'on':'mid')+'"/>'; }
     prev=[cx,cy];
-    const sub=x.pass?'<span class="stars">'+'\u2605'.repeat(x.stars)+'\u2606'.repeat(3-x.stars)+'</span>':st==='lock'?'':'<span class="lp">'+x.lp+' %</span>',
-      chk=st==='done'?(x.weak?'!':x.stars>=3?'\u2605':'\u2713'):st==='lock'?'\ud83d\udd12':'',
-      tip='title="'+T(lName(v,i)+' \u00b7 '+U('learned')+' '+x.lp+'% \u00b7 '+U('solid')+' '+x.fp+'%')+'" onclick="nodeClick('+i+')"';
+    const sub=x.pass?'<span class="stars">'+'\u2605'.repeat(x.stars)+'\u2606'.repeat(3-x.stars)+'</span>':x.seen?'<span class="lp">'+x.lp+' %</span>':'',
+      chk=st==='done'?(x.weak?'!':x.stars>=3?'\u2605':'\u2713'):'',
+      /* el aviso de cada nodo dice cómo va y en qué lecciones se apoya (la continuidad del camino);
+         la primera lección de la copa se apoya en todo, así que se resume */
+      base=reqs(v,i),
+      on=l.s===t.crown&&l.j===0&&t.trunk>=0?U('trunkDone')+' + '+U('branchesDone',t.branches.length):base.slice(0,3).map(q=>lName(v,q)).join(' \u00b7 ')+(base.length>3?' +'+(base.length-3):''),
+      tip='title="'+T(lName(v,i)+(x.seen?' \u00b7 '+U('learned')+' '+x.lp+'% \u00b7 '+U('solid')+' '+x.fp+'%':'')+(base.length?' \u00b7 '+U('buildsOn',on):''))+'" onclick="openLes('+i+')"';
     /* una fila: el nodo en su columna y el título entre las dos columnas */
-    fo+='<foreignObject x="0" y="'+f(y)+'" width="'+C.W+'" height="'+(C.PAD*2+C.N)+'"><div class="ndw st-'+st+'" style="--n:'+C.N+'px">'
+    fo+='<foreignObject x="0" y="'+f(y)+'" width="'+C.W+'" height="'+(C.PAD*2+C.N)+'"><div class="ndw" style="--n:'+C.N+'px">'
       +'<div class="nbx" style="left:'+(cx-C.N/2)+'px;top:'+C.PAD+'px">'
-      +(st==='now'?'<div class="bub">'+U(x.seen?'goOn':'startGo')+'</div>':'')
-      +'<button type="button" class="nd '+st+(x.weak&&st!=='lock'?' wk':'')+(st==='done'&&x.stars>=3?' gold':'')+'" data-n="'+i+'" '+tip+' onmouseenter="hl('+i+',1)" onmouseleave="hl('+i+',0)"><span class="ic">'+LICO[lay]+'</span><span class="chk">'+chk+'</span></button></div>'
+      +(st==='now'?'<div class="bub">'+U(fresh?'startGo':'goOn')+'</div>':'')
+      +'<button type="button" class="nd '+st+(x.weak?' wk':'')+(st==='done'&&x.stars>=3?' gold':'')+'" data-n="'+i+'" '+tip+' onmouseenter="hl('+i+',1)" onmouseleave="hl('+i+',0)"><span class="ic">'+LICO[lay]+'</span><span class="chk">'+chk+'</span></button></div>'
       +'<div class="nl '+(r?'sr':'sl')+'" style="left:'+(r?cx-C.N/2-14-C.L:cx+C.N/2+14)+'px;top:'+C.PAD+'px;width:'+C.L+'px;height:'+C.N+'px" '+tip+'><b>'+ltH(v,i)+'</b>'+sub+'</div></div></foreignObject>';
     y+=C.P;
   });
@@ -826,10 +838,10 @@ function where(v,l){ const t=TREE[v];
    ══════════════════════════════════════════════════════════ */
 function renderHome(){
   const v=S.lvl,A=LES[v]; if(!A) return;
-  const SI=allInfo(v),open=A.map((_,i)=>isOpenSI(v,i,SI)),up=nextLesson(v,SI,open);
+  const SI=allInfo(v),up=nextLesson(v,SI);
   const doneN=SI.filter(x=>x.pass).length,fresh=SI.every(x=>!x.seen),k=LVS.findIndex(o=>o.k===v),nxt=LVS[k+1],pc=pct(doneN,A.length),
     tot=SI.reduce((a,x)=>a+x.tot,0)||1,lrn=Math.round(SI.reduce((a,x)=>a+x.lp*x.tot,0)/tot),fir=Math.round(SI.reduce((a,x)=>a+x.fp*x.tot,0)/tot),
-    stars=SI.reduce((a,x)=>a+x.stars,0),d=dueIn(v,-1),fails=SI.reduce((a,x,i)=>a+(open[i]?x.fx:0),0);
+    stars=SI.reduce((a,x)=>a+x.stars,0),d=dueIn(v,-1),fails=SI.reduce((a,x)=>a+x.fx,0);
 
   /* qué sigue: la próxima lección con lo que lleva su sesión o, con el nivel completo, el nivel siguiente */
   let nx,ses='';
@@ -856,7 +868,7 @@ function renderHome(){
     +'<h3 class="lvh">'+U('levels')+'</h3><div class="lvls">'+lvSteps+'</div></div>';
   const step=(a,b)=>'<div class="step"><b>'+a+'</b><span>'+b+'</span></div>';
 
-  app.innerHTML='<div class="hmap">'+head+mini+'<aside class="haside">'+side+'</aside><div class="map" id="map">'+mapSVG(v,SI,open,up)+'</div></div>'
+  app.innerHTML='<div class="hmap">'+head+mini+'<aside class="haside">'+side+'</aside><div class="map" id="map">'+mapSVG(v,SI,up)+'</div></div>'
     +'<div class="modal" id="guide" onclick="if(event.target===this)guide(0)"><div class="gcard"><button class="btn gx" onclick="guide(0)">\u2715</button><h3>'+U('how')+'</h3>'
     +'<div class="steps">'+step(U('s1'),U('s1d'))+step(U('s2'),U('s2d'))+step(U('s3'),U('s3d'))+step(U('s4'),U('s4d'))+'</div><p>'+U('howT')+'</p></div></div>';
 
@@ -881,10 +893,9 @@ function thHTML(cid,spec){ const d=document.createElement('div'); d.innerHTML=th
 const KINDS={fill:()=>t('type_fill'),pick:()=>t('type_pick'),sort:()=>t('type_sort'),ask:()=>t('type_ask'),fix:()=>t('type_fix')};
 function renderLesson(){
   const v=S.lvl,i=S.lesI,A=LES[v],l=A&&A[i]; if(!l) return go('home');
-  const SI=allInfo(v),x=SI[i],open=A.map((_,k)=>isOpenSI(v,k,SI)),p=planLes(v,i),now=hasNow(p),nxx=dueIn(v,i).nx,
-    nx=nextAfter(v,i,SI,open),dep=A.map((_,k)=>k).filter(k=>k!==i&&reqs(v,k).indexOf(i)>=0&&!open[k]);
-  /* el único botón principal: seguir con esta lección o, ya superada, pasar a la que se abre.
-     Si el próximo repaso cae enseguida, se ofrece al lado el descanso que lo espera */
+  const SI=allInfo(v),x=SI[i],p=planLes(v,i),now=hasNow(p),nxx=dueIn(v,i).nx,nx=x.pass?nextLesson(v,SI):-1;
+  /* el único botón principal: seguir con esta lección o, ya superada y sin nada pendiente, pasar a la
+     que sigue en el camino. Si el próximo repaso cae enseguida, se ofrece al lado el descanso que lo espera */
   const tom=nxx<=BRK&&isFinite(nxx)?'<button class="btn big" onclick="startBreak(Date.now()+'+nxx+',\'les\','+i+')">\ud83c\udf45 '+U('brkT')+' \u00b7 '+mmss(nxx)+'</button>':'';
   /* lección superada sin la ★★★: si quedan palabras que se pueden afianzar escribiendo, se ofrece el paso final */
   write=x.pass&&x.stars<3&&x.wr>0&&S.mode!=='hard'?'<button class="btn big" onclick="startWriting('+i+')">\u270d\ufe0f '+U('wrBtn')+'</button>':'';
@@ -898,7 +909,7 @@ function renderLesson(){
     return '<div class="exrow '+(a===n?'done':'')+'" onclick="S.cid=\''+l.cid+'\';startEx('+e+')"><div class="exnum">'+(a===n?'\u2713':e+1)+'</div><div class="t"><b>'+T(tr(ex.t))+'</b><span>'+U('learned')+' '+a+'/'+n+' \u00b7 '+U('solid')+' '+f+(w?' \u00b7 <span style="color:var(--no)">'+w+' '+U('toReinf')+'</span>':'')+'</span></div><div class="pill">'+pct(a,n)+'%</div></div>'; }).join('');
   const stars='<div class="lc-stars">'+[1,2,3].map(n=>'<span class="'+(x.stars>=n?'on':'')+'">\u2605</span>').join('')+'</div>',
     rules='<div class="rules">'+[1,2,3].map(n=>'<div class="rule '+(x.stars===n-1?'next':x.stars>=n?'on':'')+'"><b><span class="s">\u2605</span>'+U('star'+n)+'</b><span>'+U('rule'+n)+'</span></div>').join('')+'</div>',
-    nb=(k,j)=>'<button class="btn" '+(j<0||j>=A.length||!open[j]?'disabled':'onclick="openLes('+j+')"')+'>'+U(k)+'</button>';
+    nb=(k,j)=>'<button class="btn" '+(j<0||j>=A.length?'disabled':'onclick="openLes('+j+')"')+'>'+U(k)+'</button>';
   app.innerHTML='<button class="back" onclick="go(\'home\')">'+U('back')+'</button>'
     +'<div class="lh lc"><div class="lh-top"><div><div class="lh-kick">'+U(x.pass?'star'+x.stars:x.seen?'stProg':'stNew')+'</div><h1>'+ltH(v,i)+'</h1><p>'+T(tn(l.cid)+' \u00b7 '+where(v,l))+'</p></div>'+stars+'</div>'
     +'<div class="lh-bar"><i style="width:'+Math.min(100,Math.round(x.lp/80*100))+'%"></i></div>'
@@ -911,7 +922,6 @@ function renderLesson(){
     +'<details class="th lth"'+(x.seen?'':' open')+'><summary>'+U('thT')+'</summary>'
     +'<div class="note" style="margin-top:14px"><b>'+U('keyI')+'</b><br>'+KEY[l.cid][li()]+(EX[l.cid]?'<br><span class="ru">'+EX[l.cid]+'</span>':'')+'</div>'+thHTML(l.cid,l.th)
     +'<div style="margin-top:4px">'+(GRAM.indexOf(l.cid)>=0?'<button class="btn" onclick="S.thTab=\''+l.cid+'\';go(\'theory\')">\ud83d\udcd6 '+U('teoLink')+'</button>':'')+'</div></details>'
-    +(dep.length?'<p class="opens">'+U(dep.length>1?'nextsIs':'nextIs')+'<b>'+dep.slice(0,3).map(k=>ltH(v,k)).join('</b>, <b>')+'</b>'+(dep.length>3?' +'+(dep.length-3):'')+'</p>':'')
     +'<h3 style="margin:18px 0 8px">'+U('free')+'</h3><div class="exlist">'+rows+'</div>'
     +'<div class="lnav">'+nb('prev',i-1)+nb('next',i+1)+'</div>';
 }
@@ -1130,9 +1140,9 @@ function renderResult(){
   const v=S.lvl,A=LES[v],SI=allInfo(v),cnt=S.q.length,okN=S.qLog.filter(x=>x.c).length,p=pct(okN,cnt),em=p===100?'\ud83c\udfc6':p>=80?'\ud83c\udf89':p>=50?'\ud83d\udcaa':'\ud83d\udcda';
   const okA=(S.qLog||[]).filter(x=>x.c),avgT=okA.length?Math.round(okA.reduce((s,x)=>s+x.t,0)/okA.length/100)/10:0;
   const msg=p===100?t('res_perfect'):p>=80?t('res_great'):p>=50?t('res_ok'):t('res_bad');
-  const live=!S.exam&&!S.free,openNow=openSet(v),op=A.map((_,i)=>openNow.indexOf(i)>=0);
-  const opened=S.open0?openNow.filter(i=>S.open0.indexOf(i)<0):[],passedNow=S.pass0?passedSet(v).filter(i=>S.pass0.indexOf(i)<0):[];
-  const cur=S.cur,cx=cur?SI[cur.i]:null,na=cur&&cx.pass?nextAfter(v,cur.i,SI,op):-1,nl=cur&&cx.pass?nextLesson(v,SI,op):-1,nx=na>=0?na:nl;
+  const live=!S.exam&&!S.free,passedNow=S.pass0?passedSet(v).filter(i=>S.pass0.indexOf(i)<0):[];
+  /* la que sigue en el camino (ninguna lección está cerrada) */
+  const cur=S.cur,cx=cur?SI[cur.i]:null,nx=cur&&cx.pass?nextLesson(v,SI):-1;
   const dueN=dueIn(v,-1).due,nxt=LVS[LVS.findIndex(o=>o.k===v)+1],just=!!nxt&&levelDone(v)&&!!S.pass0&&A.some((_,i)=>S.pass0.indexOf(i)<0);
   /* cómo fue la sesión: palabras nuevas aprendidas, repasos, refuerzo corregido y pendiente */
   const ids=r=>[...new Set(r.map(x=>x.id))],last=S.qLog.reduce((a,x)=>(a[x.id]=x,a),{}),nwAll=ids(S.qLog.filter(x=>x.sg==='nw')),nwOk=nwAll.filter(id=>last[id].c),
@@ -1141,7 +1151,6 @@ function renderResult(){
   const row=(a,b)=>'<div class="rrow"><span>'+a+'</span><b>'+b+'</b></div>';
   let notes='';
   passedNow.forEach(i=>{ notes+='<div class="note" style="text-align:center"><b>'+U('lessonPass',lNameH(v,i))+'</b></div>'; });
-  if(opened.length) notes+='<div class="note" style="text-align:center"><b>'+U('unlockN',opened.slice(0,4).map(i=>lNameH(v,i)).join(' \u00b7 ')+(opened.length>4?' +'+(opened.length-4):''))+'</b></div>';
   if(just) notes+='<div class="note" style="text-align:center"><b>'+U('lvNote',lvName(nxt.k))+'</b></div>';
   /* qué se hace ahora: un solo botón principal */
   let btns='';
@@ -1267,16 +1276,20 @@ document.addEventListener('keydown',e=>{ const g=document.getElementById('guide'
     e.preventDefault(); const q=S.q[S.qi]; S.answered?next():(q&&!q.opts&&answerInput()); return; }
   if(S.answered) return;
   const q=S.q[S.qi]; if(q&&q.opts&&/^[1-9]$/.test(e.key)){ const i=+e.key-1; if(i<q.opts.length){ e.preventDefault(); answer(i); } } });
-function resetProgress(){ if(!confirm(U(SY.name?'resetQ2':'resetQ'))) return; try{ localStorage.removeItem(STORE6); }catch(e){} if(SY.name) syMeta({name:SY.name,ver:SY.ver,dirty:true}); location.reload(); }
+function resetProgress(){ if(!confirm(U(SY.name?'resetQ2':'resetQ'))) return; const rst=Date.now();
+  try{ localStorage.removeItem(STORE6); }catch(e){} if(SY.name) syMeta({name:SY.name,ver:SY.ver,dirty:true,rst}); location.reload(); }
 /* ══════════════════════════════════════════════════════════
    PERFILES Y GUARDADO EN LA NUBE  (como en Netflix: cada quien elige su perfil)
    Solo existe en la versión publicada: si api/prof responde, al abrir la app aparece «¿Quién quiere
    practicar?». Cada perfil tiene su nombre, su PIN de 4 números y su avance en la nube; el avance de un
    perfil nunca se mezcla con el de otro. Sin perfil, o abriendo el archivo en local, la app funciona
    como siempre.
-   Reglas: al elegir un perfil manda su avance de la nube; si este dispositivo tenía cambios sin subir
-   de ese mismo perfil, se suben y, si la nube cambió mientras tanto, la app pregunta cuál conservar.
-   Cambiar de perfil deja el dispositivo como nuevo. Reiniciar el progreso borra también la nube.
+   Reglas: el avance de la nube y el de este dispositivo, si es del mismo perfil, se COMBINAN (mergeStates):
+   de cada palabra se queda la copia más reciente, así lo hecho en dos dispositivos se suma y nunca hay que
+   elegir entre la nube y el dispositivo. El servidor combina también cada guardado, guarda una copia al día
+   por perfil y recuerda los reinicios.
+   Cambiar de perfil deja el dispositivo como nuevo. Reiniciar el progreso borra también la nube (la fecha
+   del reinicio va en el avance, rst, para que lo anterior no vuelva al combinar).
    S.own dice de qué perfil es el avance que hay en este dispositivo. Quien tiene la clave de
    administrador (variable ADMIN_KEY del servidor) ve todos los perfiles y renueva los PIN olvidados, y
    decide si al entrar se ofrecen todos o solo los usados en ese dispositivo. Si entra con la clave desde
@@ -1285,9 +1298,9 @@ function resetProgress(){ if(!confirm(U(SY.name?'resetQ2':'resetQ'))) return; tr
    lo sube con el avance: en el panel, «Cómo van» enseña por perfil cómo va, cuánto ha practicado (14 días)
    y si mejora (sus últimos 7 días frente a los 7 anteriores).
    ══════════════════════════════════════════════════════════ */
-const SY={on:false,name:null,ver:0,dirty:false,st:'off',at:0,busy:false,cloud:null,admin:false,meAdm:false,all:[],chg:false,use:0,ans:0,ok:0,sent:0},SYK='padezi6.sy',PFK='padezi6.profiles',PF_NAME=/^[\p{L}\p{M}\p{N}][\p{L}\p{M}\p{N} ._-]{1,23}$/u;
+const SY={on:false,name:null,ver:0,dirty:false,st:'off',at:0,busy:false,admin:false,meAdm:false,all:[],use:0,ans:0,ok:0,sent:0},SYK='padezi6.sy',PFK='padezi6.profiles',PF_NAME=/^[\p{L}\p{M}\p{N}][\p{L}\p{M}\p{N} ._-]{1,23}$/u;
 const ADM={pub:false,list:[]};
-let syT=0,syN=0,pfMode='pick',pfPick='',pfBusy=false,pfLang=null,ADMK='',ADMS=false,syAct=0;
+let syT=0,syN=0,pfMode='pick',pfPick='',pfBusy=false,pfLang=null,ADMK='',ADMS=false,syAct=0,syRfT=0,syRfB=false,syRfSlow=0;
 /* los dígitos árabes (٤٥٦٧) valen lo mismo que 0-9 */
 const digits=s=>String(s||'').replace(/[\u0660-\u0669\u06f0-\u06f9]/g,d=>String(d.charCodeAt(0)-(d<='\u0669'?0x660:0x6f0))).replace(/\D/g,'');
 /* lo que se recuerda entre sesiones: de qué perfil es el avance que quedó en el navegador y si faltaba por subir */
@@ -1295,7 +1308,7 @@ function syMeta(o){ let m={}; try{ m=JSON.parse(localStorage.getItem(SYK)||'{}')
 function api(a,x){ const c=new AbortController(),t=setTimeout(()=>c.abort(),12000);
   return fetch('api/prof',{method:'POST',credentials:'same-origin',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign({a},x||{})),signal:c.signal})
     .then(r=>r.json().then(j=>({s:r.status,j}),()=>({s:r.status,j:{}}))).finally(()=>clearTimeout(t)); }
-const syU=()=>SY.name?U(SY.st==='busy'?'syBusy':SY.st==='ok'?'syOk':SY.st==='conflict'?'syConf':SY.st==='err'?'syErr':'syPend'):U('syAnon');
+const syU=()=>SY.name?U(SY.st==='busy'?'syBusy':SY.st==='ok'?'syOk':SY.st==='srv'?'sySrv':SY.st==='err'?'syErr':'syPend'):U('syAnon');
 
 /* perfiles que se ofrecen al entrar: los usados en este dispositivo y, si el administrador activó la lista
    pública (SY.all), todos; en ese caso los borrados dejan de conocerse aquí */
@@ -1313,7 +1326,7 @@ function syTop(){
   const b=document.getElementById('profBtn'); if(!b) return;
   b.hidden=!SY.on; if(!SY.on) return;
   b.innerHTML=SY.name?'<span class="ini">'+ini(SY.name)+'</span>':'<span class="ic">\ud83d\udc64</span>';
-  b.classList.toggle('soft',!SY.name||SY.st==='pend'); b.classList.toggle('alert',SY.st==='err'||SY.st==='conflict');
+  b.classList.toggle('soft',!SY.name||SY.st==='pend'); b.classList.toggle('alert',SY.st==='err'||SY.st==='srv');
   b.title=(SY.name?SY.name+' \u00b7 ':'')+syU();
   const p=document.getElementById('profPop'); if(p.classList.contains('open')) p.innerHTML=syPop();
   if(pfLang!==S.lang) pfBuild();
@@ -1322,8 +1335,7 @@ function syPop(){
   const ago=SY.st==='ok'&&SY.at&&Date.now()-SY.at>9e4?' \u00b7 '+U('syAgo',fmt(Date.now()-SY.at)):'';
   let h='<div class="pfhead">'+(SY.name?'<b>'+T(SY.name)+'</b><span class="pfst '+SY.st+'">'+syU()+ago+'</span>':'<b>'+U('syNoProf')+'</b><span class="pfst">'+U('syAnonPop')+'</span>')+'</div>';
   if(SY.name){
-    if(SY.st==='pend'||SY.st==='err') h+='<button class="lrow" onclick="syFlush(true)"><span class="nm">\u23f3 '+U('syNow')+'</span></button>';
-    if(SY.st==='conflict') h+='<button class="lrow" onclick="syConflict()"><span class="nm">\u26a0\ufe0f '+U('syFix')+'</span></button>';
+    if(SY.st==='pend'||SY.st==='err'||SY.st==='srv') h+='<button class="lrow" onclick="syFlush(true)"><span class="nm">\u23f3 '+U('syNow')+'</span></button>';
     h+='<button class="lrow" onclick="cpOpen()"><span class="nm">\ud83d\udd11 '+U('cpT')+'</span></button>';
     h+='<button class="lrow" onclick="profOut()"><span class="nm">\u21c4 '+U('profOut')+'</span></button>';
     if(syAdm()) h+='<button class="lrow" onclick="admOpen()"><span class="nm">\ud83d\udee1 '+U('pfAdmin')+'</span></button>';
@@ -1338,23 +1350,28 @@ function popAlign(p){ const t=document.querySelector('.top-in'),k=$(p==='#langPo
 
 /* subir: cada cambio espera 4 s por si viene otro; sin conexión se reintenta solo */
 function syBadge(st){ SY.st=st; syTop(); }
-function syDirty(){ if(!SY.on||!SY.name) return; SY.dirty=true; SY.chg=true; syBadge(SY.st==='conflict'?'conflict':'pend'); syMeta({name:SY.name,ver:SY.ver,dirty:true}); clearTimeout(syT); syT=setTimeout(syFlush,4000); }
-/* lo medido (tiempo y respuestas) también se sube solo, sin esperar a un cambio en el avance; como el avance
-   de este dispositivo no cambió, si la nube cambió manda la nube sin preguntar */
-function syStat(){ if(!SY.on||!SY.name||SY.dirty) return; SY.dirty=true; syBadge(SY.st==='conflict'?'conflict':'pend'); clearTimeout(syT); syT=setTimeout(syFlush,4000); }
+function syDirty(){ if(!SY.on||!SY.name) return; SY.dirty=true; syBadge('pend'); syMeta({name:SY.name,ver:SY.ver,dirty:true}); clearTimeout(syT); syT=setTimeout(syFlush,4000); }
+/* lo medido (tiempo y respuestas) también se sube solo, sin esperar a un cambio en el avance */
+function syStat(){ if(!SY.on||!SY.name||SY.dirty) return; SY.dirty=true; syBadge('pend'); clearTimeout(syT); syT=setTimeout(syFlush,4000); }
 async function syFlush(force){
   if(!SY.on||!SY.name) return true;
   if(!SY.dirty) return true;
   if(SY.busy) return false;
   if(!force&&navigator.onLine===false){ syBadge('err'); return false; }
   let rep=null; try{ rep=syRep(); }catch(e){}   /* las estadísticas nunca pueden estorbar el guardado del avance */
+  const was=syNdx;   /* si se responde algo mientras viaja este guardado, quedará otro por subir */
   SY.busy=true; syBadge('busy');
   let r=null; try{ r=await api('save',Object.assign({ver:SY.ver,state:snap()},rep)); }catch(e){}
   SY.busy=false;
-  if(r&&r.s===200){ SY.dirty=false; SY.chg=false; SY.ver=r.j.ver||SY.ver+1; SY.at=r.j.at||Date.now(); syN=0; SY.sent=Date.now(); syGot(rep); syMeta({name:SY.name,ver:SY.ver,dirty:false,at:SY.at}); syBadge('ok'); return true; }
-  if(r&&r.s===409){ SY.cloud={ver:r.j.ver,state:r.j.state}; if(SY.chg){ syBadge('conflict'); syConflict(); } else { syPick(1); SY.sent=0; } return false; }
+  if(r&&r.s===200){
+    /* la nube combina lo de todos los dispositivos y, si a este le faltaba algo, se lo devuelve: se incorpora
+       sin pisar lo respondido desde entonces */
+    if(r.j.state) syTake(r.j.state);
+    SY.dirty=syNdx!==was; SY.ver=r.j.ver||SY.ver+1; SY.at=r.j.at||Date.now(); syN=0; SY.sent=Date.now(); syGot(rep); syMeta({name:SY.name,ver:SY.ver,dirty:SY.dirty,at:SY.at}); syBadge(SY.dirty?'pend':'ok');
+    if(SY.dirty){ clearTimeout(syT); syT=setTimeout(syFlush,1500); } return !SY.dirty; }
+  if(r&&r.s===409){ SY.ver=r.j.ver||SY.ver; }   /* ya no debería pasar (el servidor combina): por si acaso, se toma la versión de la nube */
   if(r&&r.s===401){ SY.name=null; syMeta({dirty:true}); syBadge('anon'); toast(U('syLost'),6000); profOpen(); return false; }   /* el nombre se guarda: al volver a entrar se rescatan los cambios sin subir */
-  syBadge('err'); clearTimeout(syT); syT=setTimeout(syFlush,Math.min(6e4,15000*++syN)); return false;
+  syBadge(r&&r.s>=500?'srv':'err'); clearTimeout(syT); syT=setTimeout(syFlush,Math.min(6e4,15000*++syN)); return false;   /* «srv»: falla la nube, no la conexión de este dispositivo */
 }
 /* el panel de administrador existe si el servidor tiene clave (SY.admin) o si este perfil ya es administrador (SY.meAdm) */
 const syAdm=()=>SY.admin||SY.meAdm;
@@ -1381,35 +1398,130 @@ function syTick(){
   if(syAct&&document.visibilityState==='visible'&&Date.now()-syAct<18e4){ SY.use=Math.min(86400,SY.use+15); syPersist(); }
   if(!SY.dirty&&!SY.busy&&(SY.use||SY.ans)&&Date.now()-SY.sent>=3e5) syStat();   /* sin cambios en el avance: cada 5 min sube lo medido */
 }
-/* dos dispositivos guardaron a la vez: se decide a mano y el otro avance se pierde */
-function syConflict(){
-  const old=document.getElementById('cfm'); if(old) old.remove();
-  if(!SY.cloud) return;
-  const d=document.createElement('div'); d.className='modal open'; d.id='cfm';
-  d.innerHTML='<div class="gcard narrow"><h3>'+U('cfT')+'</h3><p>'+U('cfB')+'</p><div class="cfbtns"><button class="btn pri" id="cfCloud">'+U('cfCloud')+'</button><button class="btn" id="cfLocal">'+U('cfLocal')+'</button></div></div>';
-  document.body.appendChild(d);
-  document.getElementById('cfCloud').onclick=()=>syPick(1); document.getElementById('cfLocal').onclick=()=>syPick(0); document.getElementById('cfCloud').focus();
-}
-function syPick(cloud){
-  const m=document.getElementById('cfm'); if(m) m.remove();
-  if(!SY.cloud) return;
-  const c=SY.cloud; SY.cloud=null; SY.ver=c.ver||0;
-  if(cloud){ syApply(c.state,SY.name); SY.dirty=false; SY.chg=false; syBadge('ok'); } else { SY.dirty=true; syBadge('pend'); }
-  syMeta({name:SY.name,ver:SY.ver,dirty:SY.dirty,at:SY.at});
-  if(!cloud) syFlush(true);
+/* Antes de que el avance de este dispositivo lo sustituya otro (el de la nube, el de otro perfil) se guarda aparte
+   el que había (padezi6.bak). Pero si ya hay una copia de este mismo perfil con palabras más recientes que las de
+   ahora —lo que se perdió cuando la app hacía elegir entre la nube y el dispositivo—, esa se conserva: es la que
+   syBak ofrece recuperar */
+function bakKeep(){
+  try{
+    const raw=localStorage.getItem(STORE6); if(!raw) return;
+    const cur=JSON.parse(raw), old=localStorage.getItem(STORE6+'.bak');
+    if(old){ const b=JSON.parse(old);
+      if(b&&typeof b==='object'&&b.own&&!b.rt&&!b.no&&b.own===cur.own&&mergeStates(cur,b).ahead>0) return; }   /* no: el usuario ya dijo que no */
+    cur.rt=1;   /* copia de rutina de esta versión: nunca guarda nada que recuperar (aquí la nube no pisa nada) */
+    localStorage.setItem(STORE6+'.bak',JSON.stringify(cur));
+  }catch(e){}
 }
 /* el avance de la nube pasa a este dispositivo (el que había se guarda aparte, por si acaso) */
 function syApply(d,name){
-  try{ const raw=localStorage.getItem(STORE6); if(raw) localStorage.setItem(STORE6+'.bak',raw); }catch(e){}
+  bakKeep();
   d.own=name; try{ localStorage.setItem(STORE6,JSON.stringify(d)); }catch(e){}
   load(); go('home');
 }
 /* el avance de este dispositivo era de otro perfil: el nuevo empieza de cero */
 function syFresh(){
-  try{ const raw=localStorage.getItem(STORE6); if(raw) localStorage.setItem(STORE6+'.bak',raw); localStorage.removeItem(STORE6); }catch(e){}
+  bakKeep(); try{ localStorage.removeItem(STORE6); }catch(e){}
   syMeta({name:SY.name,ver:SY.ver,dirty:false,at:SY.at}); location.reload();
 }
 
+/* ── Combinar el avance con la nube ──
+   mergeStates (el mismo archivo que usa el servidor) junta dos copias palabra por palabra y se queda, de cada
+   palabra, con la que la vio más recientemente. Así lo hecho en dos dispositivos se suma y ninguna copia vieja
+   borra lo guardado después; la nube no sustituye a ciegas lo de este dispositivo ni al revés. */
+/* tras «Reiniciar progreso» el avance guardado se borró y la fecha del reinicio quedó apuntada aparte: pasa al
+   estado para que, al combinar con la nube, lo anterior no vuelva */
+function syRstTake(){ const m=syMeta(), r=+m.rst||0; if(r<=S.rst) return; S.rst=r; if(typeof m.name==='string'&&m.name) S.own=m.name;   /* el avance vacío sigue siendo de ese perfil: al combinarlo con la nube, la fecha manda */
+  try{ localStorage.setItem(STORE6,JSON.stringify(snap())); syMeta({rst:0}); }catch(e){} }
+/* pone en el estado en vivo el avance de un estado ya combinado: no toca los ajustes de este dispositivo ni la
+   sesión en curso. Lo guarda en el navegador y, si no hay un ejercicio en pantalla, repinta. Devuelve si cambió. */
+function syPut(m){
+  if(!m||typeof m!=='object') return false;
+  const before=JSON.stringify(snap());
+  S.mem=m.mem&&typeof m.mem==='object'&&!Array.isArray(m.mem)?m.mem:{}; S.rec=m.rec&&typeof m.rec==='object'&&!Array.isArray(m.rec)?m.rec:{};
+  S.log=Array.isArray(m.log)?m.log:[]; S.best=Math.max(S.best,+m.best||0);
+  S.last=Object.assign({a1:-1,b1:-1},m.last||{}); S.legacy=Object.assign({a1:-1,b1:-1},m.legacy||{});
+  S.fails=Array.isArray(m.fails)?m.fails.filter(f=>f&&typeof f.id==='string'):[]; S.res=m.res||null; S.brk=m.brk||null; S.rst=+m.rst||0;
+  tidyMem();
+  if(S.view!=='practice'&&!lvUnlocked(S.lvl)) S.lvl='a1';
+  const changed=JSON.stringify(snap())!==before;
+  if(changed){ try{ localStorage.setItem(STORE6,JSON.stringify(snap())); }catch(e){} if(S.view!=='practice') render(); }
+  return changed;
+}
+/* un avance que viene de la nube (allí ya combinado) pasa al estado en vivo sin interrumpir la sesión. La fecha
+   de reinicio manda la nube (el administrador puede haber deshecho un reinicio); lo demás se combina con lo de
+   aquí, que manda en lo respondido mientras viajaba el guardado */
+function syTake(st){
+  if(!st||typeof st!=='object') return false;
+  rstOf(st,false,true);   /* es la respuesta a nuestro propio guardado: la nube ya conoce nuestra fecha */
+  return syPut(mergeStates(snap(),st).state);
+}
+/* la fecha de reinicio que manda es la de la nube cuando a esta ya le hemos subido todo lo de aquí (ni SY.dirty
+   ni lo pendiente de la sesión anterior): el administrador puede haber deshecho un reinicio al restaurar una
+   copia, y entonces la nube trae rst 0 y las palabras de antes del reinicio vuelven. Si aquí queda algo por
+   subir, la fecha de aquí se respeta: puede ser un reinicio hecho sin conexión que la nube aún no conoce */
+function rstOf(st,pending,force){
+  if(!st||typeof st!=='object'||(+st.rst||0)===S.rst) return false;
+  if(!force&&(SY.dirty||pending)) return false;
+  S.rst=+st.rst||0; try{ localStorage.setItem(STORE6,JSON.stringify(snap())); }catch(e){}
+  return true;
+}
+/* al abrir la app o entrar en el perfil: la nube manda su avance y este dispositivo tiene el suyo. Si el de aquí
+   es de este mismo perfil, se combinan; si no, la nube lo sustituye (como siempre). Devuelve si lo de aquí
+   aportaba algo que subir */
+function syMergeIn(cloud,name){
+  if(!cloud||typeof cloud!=='object') return false;
+  const meta=syMeta();
+  if(S.own===name) rstOf(cloud,!!meta.dirty&&meta.name===name);
+  const mine=S.own===name?snap():null, add=!!mine&&mergeStates(cloud,mine).took>0;
+  syApply(add?mergeStates(mine,cloud).state:cloud,name);
+  return add;
+}
+/* al volver a la app (de otro programa, de otra pestaña o con el botón atrás) y cada 2 min mientras está a la
+   vista: mirar si la nube cambió —guardó otro dispositivo, o el último envío de este entró al cerrar— e
+   incorporarlo sin interrumpir. Así una pestaña dejada abierta días no trabaja con una copia vieja */
+async function syRefresh(force){
+  if(!SY.on||!SY.name||syRfB||SY.busy) return;
+  const now=Date.now(); if(!force&&now-syRfT<15e3) return; syRfT=now; syRfB=true;
+  let r=null; try{ r=await api('me'); }catch(e){}
+  syRfB=false;
+  if(!r||r.s!==200||r.j.anon||r.j.name!==SY.name||!r.j.state||r.j.ver===SY.ver) return;
+  SY.ver=r.j.ver||SY.ver; SY.at=r.j.at||SY.at;
+  rstOf(r.j.state);
+  syPut(mergeStates(snap(),r.j.state).state);
+  /* lo de este dispositivo que falte por subir ya está marcado (SY.dirty): la nube combina cada guardado, así que
+     nunca le falta nada que aquí se hubiera guardado ya. No se vuelve a marcar «pendiente» por combines */
+  syMeta({name:SY.name,ver:SY.ver,at:SY.at});
+}
+/* una pregunta de sí o no, en una ventanita como las demás */
+function syAsk(title,body,yes,no){
+  return new Promise(res=>{
+    const old=document.getElementById('askm'); if(old) old.remove();
+    const d=document.createElement('div'); d.className='modal open'; d.id='askm';
+    d.innerHTML='<div class="gcard narrow"><h3>'+T(title)+'</h3><p>'+T(body)+'</p><div class="cfbtns"><button class="btn pri" id="askYes">'+T(yes)+'</button><button class="btn" id="askNo">'+T(no)+'</button></div></div>';
+    document.body.appendChild(d);
+    const done=v=>{ d.remove(); res(v); };
+    document.getElementById('askYes').onclick=()=>done(true); document.getElementById('askNo').onclick=()=>done(false);
+    d.onclick=e=>{ if(e.target===d) done(false); };
+    document.getElementById('askYes').focus(); });
+}
+/* Antes de sustituir un avance por el de la nube, la app siempre guardó una copia del que había
+   (padezi6.bak). Si esa copia tiene palabras más recientes que las de ahora —lo que se perdió cuando la app
+   hacía elegir entre la nube y el dispositivo—, se ofrece recuperarla. Si se dice que no, no se vuelve a pedir
+   por esa misma copia */
+async function syBak(){
+  try{
+    if(!SY.on||!SY.name) return;
+    const b=JSON.parse(localStorage.getItem(STORE6+'.bak')||'null');
+    if(!b||typeof b!=='object'||b.own!==SY.name||b.rt) return;
+    const m=mergeStates(snap(),b); if(!(m.ahead>0)) return;
+    const fp=m.ahead+':'+Object.keys(b.mem||{}).length+':'+JSON.stringify(b.last||null);
+    if(syMeta().bakNo===fp) return;
+    if(!await syAsk(U('bkT'),U('bkB',m.ahead),U('bkYes'),U('bkNo'))){
+      try{ b.no=1; localStorage.setItem(STORE6+'.bak',JSON.stringify(b)); }catch(e){}   /* marcada: ya no se conserva encima de las copias nuevas */
+      return syMeta({bakNo:fp}); }
+    syPut(m.state); save(); await syFlush(true); toast(U('bkDone'),5000);
+  }catch(e){}
+}
 /* ── la ventana: quién practica ──
    pfMode: pick (solo los perfiles) · pin (el PIN de un perfil elegido) · new (perfil nuevo) · has (nombre y
    PIN de un perfil que no aparece) · adm (administrador) · chpin (cambiar el PIN) */
@@ -1508,22 +1620,23 @@ async function profSend(){
   if(r.s===401){ profErr(U('pfEBad',r.j.left||0)); return pinBad(document.getElementById('pfPin')); }
   if(r.s!==200) return profErr(U('pfENet'));
   if(syMeta().name!==r.j.name){ SY.use=0; SY.ans=0; SY.ok=0; }   /* lo medido que quedara era de otro perfil */
-  SY.name=r.j.name; SY.meAdm=!!r.j.adm; SY.ver=r.j.ver||0; SY.at=r.j.at||0; SY.cloud=null; syN=0; pfRemember(SY.name);
+  SY.name=r.j.name; SY.meAdm=!!r.j.adm; SY.ver=r.j.ver||0; SY.at=r.j.at||0; syN=0; pfRemember(SY.name);
   if(r.j.state){
-    /* este dispositivo tenía cambios sin subir de este mismo perfil: que decida */
-    const un=syMeta();
-    if(un.name===r.j.name&&un.dirty&&JSON.stringify(snap())!==JSON.stringify(r.j.state)){ SY.cloud={ver:SY.ver,state:r.j.state}; SY.dirty=true; syMeta({name:SY.name,ver:SY.ver,dirty:true}); profClose(); syBadge('conflict'); return syConflict(); }
-    syApply(r.j.state,r.j.name); SY.dirty=false; SY.chg=false;
+    /* lo de este dispositivo (si era de este perfil) se combina con la nube; lo que a la nube le faltara se sube */
+    const add=syMergeIn(r.j.state,r.j.name); SY.dirty=false;
+    if(add) save();
   } else if(S.own&&S.own!==r.j.name) return syFresh();   /* la nube está vacía y este avance era de otro perfil */
   else { S.own=r.j.name; SY.dirty=false; save(); }       /* la nube está vacía: sube el avance de este dispositivo */
   syMeta({name:SY.name,ver:SY.ver,dirty:SY.dirty,at:SY.at,seen:true}); profClose(); syBadge(SY.dirty?'pend':'ok');
+  if(SY.dirty) syFlush(true);
+  syBak();
 }
 /* cambiar de perfil: sube lo que falte y deja este dispositivo como nuevo (el avance sigue en el perfil) */
 async function profOut(){
   closePop();
-  if(!await syFlush(true)&&SY.dirty&&SY.chg&&!confirm(U('outLose'))) return;
+  if(!await syFlush(true)&&SY.dirty&&!confirm(U('outLose'))) return;
   try{ await api('logout'); }catch(e){}
-  try{ const raw=localStorage.getItem(STORE6); if(raw) localStorage.setItem(STORE6+'.bak',raw); localStorage.removeItem(STORE6); }catch(e){}
+  bakKeep(); try{ localStorage.removeItem(STORE6); }catch(e){}
   SY.use=0; SY.ans=0; SY.ok=0; syMeta({name:null,ver:0,dirty:false,use:0,ans:0,ok:0}); location.reload();
 }
 
@@ -1572,7 +1685,7 @@ function admBack(){ if(SY.name) profClose(); else pfModeSet('pick'); }
    queda como después de salir de un perfil (el avance local se retira a .bak, como al cambiar de perfil) */
 async function syGone(){
   try{ await api('logout'); }catch(e){}
-  try{ const raw=localStorage.getItem(STORE6); if(raw) localStorage.setItem(STORE6+'.bak',raw); localStorage.removeItem(STORE6); }catch(e){}
+  bakKeep(); try{ localStorage.removeItem(STORE6); }catch(e){}
   SY.use=0; SY.ans=0; SY.ok=0; syMeta({name:null,ver:0,dirty:false,use:0,ans:0,ok:0}); location.reload();
 }
 function admOpen(){
@@ -1612,7 +1725,7 @@ function admMsg(x){
   if(typeof x==='string'){ m.textContent=x; m.className='admsg'; return; }
   if(x&&x.s===403){ ADMK=''; ADMS=false; SY.meAdm=false; pfBuild(); const e=document.getElementById('adErr'); if(e) e.textContent=U('adEKey'); return; }   /* la sesión o la clave ya no valen: se pide la clave */
   m.className='admsg bad';
-  m.textContent=!x?U('pfENet'):x.s===404?U('adNoFile'):x.s===429?U('pfELock',x.j.wait||15):x.s===400?U('pfEPin'):U('pfESrv');
+  m.textContent=!x?U('pfENet'):x.s===404?(x.j.error==='gone'?U('adBakGone'):U('adNoFile')):x.s===429?U('pfELock',x.j.wait||15):x.s===400?U('pfEPin'):U('pfESrv');
 }
 async function admLoad(){
   let r=null; try{ r=await adm('list'); }catch(e){}
@@ -1634,7 +1747,7 @@ function admShow(ps,pub){
 /* la tarjeta de un perfil: arriba quién, cuándo y su nivel; luego tres cifras (lecciones, palabras, tiempo),
    los últimos 14 días en barras y la mejora de sus últimos 7 días; al final, las acciones */
 function admCardOf(p,i,ago){
-  const b='<div class="adbtns"><button class="btn sm" data-a="pin" data-i="'+i+'">'+U('adRenew')+'</button><button class="btn sm danger" data-a="del" data-i="'+i+'">'+U('adDel')+'</button></div>';
+  const b='<div class="adbtns"><button class="btn sm" data-a="pin" data-i="'+i+'">'+U('adRenew')+'</button><button class="btn sm" data-a="bak" data-i="'+i+'">'+U('adBak')+(p.baks?' ('+p.baks+')':'')+'</button><button class="btn sm danger" data-a="del" data-i="'+i+'">'+U('adDel')+'</button></div>';
   const g=p.st&&p.st.pg?p.st.pg:{},lv=LVS.find(o=>o.k===g.lv)||LVS[0];
   let h='<div class="adcard"><div class="adtop"><span class="ti '+avOf(p.name)+'">'+ini(p.name)+'</span><span class="adn"><b>'+T(p.name)+'</b>'
     +(p.adm?'<span class="adtag">'+U('pfAdmin')+'<button class="adx" data-a="un" data-i="'+i+'">'+U('adUnAdm')+'</button></span>':'')
@@ -1679,6 +1792,24 @@ async function admRow(b){
     if(r&&r.s===200){ admMsg(U('adDeleted',p.name)); pfForget(p.name); if(p.name===SY.name){ await syGone(); return; } await admLoad(); } else { admMsg(r); await admLoad(); }
     return;
   }
+  /* las copias de seguridad: se listan en la misma fila y cada una se puede restaurar */
+  if(b.dataset.a==='bak'){
+    row.innerHTML='<span class="pfnote">'+U('pfBusy')+'</span>';
+    let r=null; try{ r=await adm('backups',null,{name:p.name}); }catch(e){}
+    if(!(r&&r.s===200)){ admMsg(r); await admLoad(); return; }
+    const when=t=>t?new Date(t).toLocaleString(S.lang+(S.lang==='ar'?'-u-nu-latn':''),{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'—';
+    row.innerHTML=(r.j.days.length?r.j.days.map(d=>'<button class="btn sm" data-k="'+T(d.k)+'" data-at="'+(+d.at||0)+'">'+U('adBakRestore')+' · '+T(when(+d.at||0))+'</button>').join(''):'<span class="pfnote">'+U('adBakNone')+'</span>')
+      +'<button class="btn sm" id="adBCancel">'+U('adCancel')+'</button><p class="pfnote adbk">'+U('adBakKeep')+'</p>';
+    row.querySelector('#adBCancel').onclick=()=>admLoad();
+    row.querySelectorAll('button[data-k]').forEach(x=>x.onclick=async()=>{
+      const at=+x.dataset.at||0;
+      if(!confirm(U('adBakQ',p.name,when(at)))) return;
+      row.innerHTML='<span class="pfnote">'+U('pfBusy')+'</span>';
+      let q=null; try{ q=await adm('restore',null,{name:p.name,k:x.dataset.k}); }catch(e){}
+      if(!(q&&q.s===200)){ admMsg(q); await admLoad(); return; }
+      admMsg(U('adBakDone',p.name,when(at))); await admLoad(); });
+    return;
+  }
   /* renovar el PIN: se escribe en la misma fila */
   row.innerHTML=pinBox('adPin','aria-label="'+T(U('adNewPin',p.name))+'" enterkeyhint="done"','sm')+'<button class="btn sm pri" id="adSave">'+U('adSave')+'</button><button class="btn sm" id="adCancel">'+U('adCancel')+'</button>';
   const inp=row.querySelector('#adPin'); pinWire(inp); inp.focus();
@@ -1703,10 +1834,16 @@ async function syInit(){
   let m=null; try{ m=await api('me'); }catch(e){}
   if(m&&m.s===200&&!m.j.anon&&m.j.name){
     SY.name=m.j.name; SY.ver=m.j.ver||0; SY.at=m.j.at||0; SY.meAdm=!!m.j.adm; pfRemember(SY.name);
-    const meta=syMeta(), same=!!m.j.state&&JSON.stringify(snap())===JSON.stringify(m.j.state), other=meta.name!==m.j.name;   /* other: lo que quedara pendiente era de otro perfil */
+    const meta=syMeta(), other=meta.name!==m.j.name;   /* other: lo que quedara pendiente era de otro perfil */
     SY.use=other?0:Math.min(86400,meta.use|0); SY.ans=other?0:Math.min(5000,meta.ans|0); SY.ok=Math.min(SY.ans,meta.ok|0);
-    if(meta.name===m.j.name&&meta.dirty&&!same){ SY.dirty=true; SY.chg=true; syBadge('pend'); syMeta({name:SY.name,ver:SY.ver,dirty:true}); profClose(); syFlush(true); }
-    else { if(m.j.state&&!same) syApply(m.j.state,m.j.name); S.own=m.j.name; SY.chg=false; syMeta({name:SY.name,ver:SY.ver,dirty:false,at:SY.at}); profClose(); syBadge('ok'); }
+    /* lo de este dispositivo se combina con la nube (si es de este perfil) y lo que a la nube le faltara se sube */
+    let add=false;
+    if(m.j.state) add=syMergeIn(m.j.state,m.j.name);
+    else if(S.own===m.j.name){ add=true; save(); }   /* la nube está vacía y aquí hay avance de este perfil: se sube */
+    SY.dirty=false; if(add){ S.own=m.j.name; save(); }
+    syMeta({name:SY.name,ver:SY.ver,dirty:SY.dirty,at:SY.at,seen:true}); profClose(); syBadge(add?'pend':'ok');
+    if(add) syFlush(true);
+    syBak();
     return;
   }
   /* sin sesión: los perfiles que se ofrecen y la pantalla de quién practica */
@@ -1725,7 +1862,16 @@ addEventListener('pagehide',()=>{ if(!SY.on||!SY.name||!SY.dirty||!navigator.sen
 ['pointerdown','keydown','touchstart','wheel','scroll','input'].forEach(ev=>addEventListener(ev,()=>{ syAct=Date.now(); },{passive:true,capture:true}));
 setInterval(syTick,15e3);
 addEventListener('online',()=>{ if(SY.dirty||SY.use||SY.ans) syFlush(true); });
+/* al volver a la app (de otro programa, de otra pestaña o con el botón atrás) y cada 2 min mientras está a la vista
+   y alguien la usa: mirar si la nube cambió. Dejada abierta sin tocarla, cada 15 min: cada consulta cuenta en la
+   cuota diaria de la base de datos */
+document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible') syRefresh(true); });
+addEventListener('pageshow',e=>{ if(e.persisted) syRefresh(true); });
+setInterval(()=>{ if(document.visibilityState!=='visible') return;
+  if(Date.now()-syAct<6e5) syRefresh();
+  else if(Date.now()-syRfSlow>=9e5){ syRfSlow=Date.now(); syRefresh(); } },12e4);
 load();
+syRstTake();
 /* cabecera: logo · navegación · idioma · tema · ajustes (modo de práctica, tema, reiniciar).
    El idioma lleva su menú junto al botón; el tema se cambia de un toque y también desde Ajustes. */
 $('#nav').innerHTML=['home','lib','theory','exam'].map(k=>'<button data-n="'+k+'" onclick="go(\''+k+'\')"></button>').join('');
