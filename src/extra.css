@@ -24,7 +24,6 @@
 .lvst:hover{border-color:var(--line)}
 .lvst.on{border-color:var(--ac);color:var(--tx);background:color-mix(in srgb,var(--ac) 14%,var(--bg3))}.lvst.on b{background:var(--ac);color:#fff}
 .lvst.done b{background:var(--ok);color:#04150d}
-.lvst.lock{opacity:.55}.lvst.lock:hover{opacity:.85;border-color:transparent}
 
 /* ── v6: cabecera del nivel + mapa ── */
 .hmap{display:grid;grid-template-columns:minmax(0,1fr) 290px;grid-template-areas:"head side" "map side";gap:18px;align-items:start}

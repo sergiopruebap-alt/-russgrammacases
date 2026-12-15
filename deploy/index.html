@@ -191,7 +191,6 @@ td:first-child{font-family:inherit;font-size:12px;color:var(--tx3);text-transfor
 .lvst:hover{border-color:var(--line)}
 .lvst.on{border-color:var(--ac);color:var(--tx);background:color-mix(in srgb,var(--ac) 14%,var(--bg3))}.lvst.on b{background:var(--ac);color:#fff}
 .lvst.done b{background:var(--ok);color:#04150d}
-.lvst.lock{opacity:.55}.lvst.lock:hover{opacity:.85;border-color:transparent}
 
 /* ── v6: cabecera del nivel + mapa ── */
 .hmap{display:grid;grid-template-columns:minmax(0,1fr) 290px;grid-template-areas:"head side" "map side";gap:18px;align-items:start}
@@ -3919,12 +3918,10 @@ starsL:['Estrellas','Stars','Звёзды','نجوم'],
 streakL:['Racha','Streak','Серия','سلسلة'],
 
 
-/* niveles: se abren en orden, no se eligen */
+/* niveles: los dos abiertos desde el principio; el orden es una recomendación */
+lvNote:['🎉 Nivel completado. Cuando quieras, sigue con {0}.','🎉 Level completed. Whenever you like, continue with {0}.','🎉 Уровень пройден. Когда захотите, переходите к уровню {0}.','🎉 اكتمل المستوى. متى شئت، تابع إلى المستوى {0}.'],
 lvDone:['Nivel completado 🎉','Level completed 🎉','Уровень пройден 🎉','اكتمل المستوى 🎉'],
 
-lvLocked:['Se abre al completar {0}: te quedan {1} lecciones.','It opens when you complete {0}: {1} lessons to go.','Откроется, когда вы пройдёте {0}: осталось уроков — {1}.','يُفتح عند إكمال {0}: الدروس المتبقية: {1}.'],
-lvNote:['🎉 Nivel completado: se ha desbloqueado {0}.','🎉 Level completed: {0} is unlocked.','🎉 Уровень пройден: открыт {0}.','🎉 اكتمل المستوى: فُتح {0}.'],
-lvNext:['Se abre al completar {0}.','Opens when you complete {0}.','Откроется после прохождения {0}.','يُفتح عند إكمال {0}.'],
 /* descanso de tomate */
 brkT:['Descanso de tomate','Tomato break','Перерыв Помодоро','استراحة بومودورو'],
 brkSub:['Lo que acabas de acertar vuelve dentro de {0} para afianzarlo.','What you just got right comes back in {0} to make it stick.','То, что вы только что ответили верно, вернётся через {0}, для закрепления.','ما أجبت عنه صحيحًا للتو يعود خلال {0} ليترسّخ.'],
@@ -3978,7 +3975,7 @@ done:['hecha','done','пройдено','مكتمل'],
 toReinf:['por reforzar','to reinforce','повторить','للتقوية'],
 learned:['Aprendido','Learned','Выучено','متعلَّم'],solid:['Firme','Solid','Прочно','راسخ'],consol:['Consolidado','Consolidated','Закреплено','مثبَّت'],dueT:['Repasos hoy','Reviews due','Повторов сегодня','مراجعات اليوم'],
 how:['¿Cómo funciona?','How it works','Как это работает','كيف يعمل؟'],
-howT:['La ruta se recorre de arriba abajo y todas sus lecciones están abiertas desde el principio: puedes entrar por la que quieras, y «¡Continuar!» señala la que sigue en ese orden. Una lección queda superada con 80 % aprendido y 80 % de aciertos (★), firme cuando el 80 % de sus palabras están aprendidas dos veces (★★) y dominada cuando todas sus palabras están afianzadas escribiendo, en el modo Escribir, y no queda nada por reforzar (★★★). Lo que aprendes vuelve a los 7 min, al día siguiente, a los 3 días y a los 7 días: cada acierto a tiempo lo hace durar más; un fallo lo baja y lo marca para reforzar. Y todas las sesiones traen un poco de las lecciones anteriores, aunque todavía no les toque: por eso lo visto no se olvida. Esa vuelta constante es el aprendizaje espiralado. Al completar un nivel se desbloquea el siguiente: no hace falta elegirlo.','The path runs from top to bottom and all its lessons are open from the start: you can begin with any of them, and “Continue!” marks the next one in that order. A lesson is passed with 80 % learned and 80 % correct (★), solid when 80 % of its words have been right twice (★★) and mastered when all its words have been typed correctly, in Typing mode, and nothing is left to reinforce (★★★). What you learn comes back after 7 min, the next day, after 3 days and after 7 days: each correct answer on time makes it last longer; a miss moves it down and marks it for reinforcement. And every session brings a little from earlier lessons, even when it is not due yet: that is why nothing you have seen is forgotten. That constant return is spiral learning. Completing a level unlocks the next one; you don’t need to choose.','Путь проходится сверху вниз, и все его уроки открыты с самого начала: вы можете начать с любого, а «Продолжаем!» отмечает следующий по порядку. Урок пройден, когда 80 % выучено и 80 % верных ответов (★); прочно — когда 80 % его слов дважды отвечены верно (★★); освоен — когда все его слова укреплены в режиме «Ввод», и ничего не ждёт усиления (★★★). Выученное возвращается через 7 мин, на следующий день, через 3 дня и через 7 дней: каждый верный ответ вовремя продлевает память; ошибка понижает слово и отмечает его для усиления. И каждая сессия приносит немного из прошлых уроков, даже если ещё не пора: поэтому пройденное не забывается. Это постоянное возвращение и есть спиральное обучение. Пройдя уровень, вы открываете следующий: выбирать ничего не нужно.','يُقطع المسار من الأعلى إلى الأسفل، وكل دروسه مفتوحة من البداية: يمكنك البدء بأي درس، و«تابع!» يشير إلى الدرس التالي في هذا الترتيب. يُجتاز الدرس بـ80 % متعلَّمًا و80 % إجابات صحيحة (★)، ويصبح راسخًا عندما تُجاب 80 % من كلماته صحيحًا مرتين (★★)، ومتقَنًا عندما تُكتب كل كلماته كتابة صحيحة، في وضع الكتابة، ولا يبقى ما ينتظر التعزيز (★★★). يعود ما تتعلمه بعد 7 دقائق، ثم في اليوم التالي، ثم بعد 3 أيام، ثم بعد 7 أيام: كل إجابة صحيحة في وقتها تجعله يبقى أطول؛ والخطأ ينزله ويعلّم عليه للتعزيز. وكل جلسة تجلب قليلًا من الدروس السابقة حتى لو لم يحن موعده: لذلك لا يُنسى ما رأيته. هذا العود الدائم هو التعلّم اللولبي. بإكمال المستوى يُفتح الذي يليه؛ لا حاجة لاختياره.'],
+howT:['La ruta se recorre de arriba abajo y todas sus lecciones están abiertas desde el principio: puedes entrar por la que quieras, y «¡Continuar!» señala la que sigue en ese orden. Una lección queda superada con 80 % aprendido y 80 % de aciertos (★), firme cuando el 80 % de sus palabras están aprendidas dos veces (★★) y dominada cuando todas sus palabras están afianzadas escribiendo, en el modo Escribir, y no queda nada por reforzar (★★★). Lo que aprendes vuelve a los 7 min, al día siguiente, a los 3 días y a los 7 días: cada acierto a tiempo lo hace durar más; un fallo lo baja y lo marca para reforzar. Y todas las sesiones traen un poco de las lecciones anteriores, aunque todavía no les toque: por eso lo visto no se olvida. Esa vuelta constante es el aprendizaje espiralado. Los dos niveles están abiertos desde el principio: el orden recomendado es completar uno antes de pasar al siguiente.','The path runs from top to bottom and all its lessons are open from the start: you can begin with any of them, and “Continue!” marks the next one in that order. A lesson is passed with 80 % learned and 80 % correct (★), solid when 80 % of its words have been right twice (★★) and mastered when all its words have been typed correctly, in Typing mode, and nothing is left to reinforce (★★★). What you learn comes back after 7 min, the next day, after 3 days and after 7 days: each correct answer on time makes it last longer; a miss moves it down and marks it for reinforcement. And every session brings a little from earlier lessons, even when it is not due yet: that is why nothing you have seen is forgotten. That constant return is spiral learning. Both levels are open from the start; the recommended order is to complete one before moving on to the next.','Путь проходится сверху вниз, и все его уроки открыты с самого начала: вы можете начать с любого, а «Продолжаем!» отмечает следующий по порядку. Урок пройден, когда 80 % выучено и 80 % верных ответов (★); прочно — когда 80 % его слов дважды отвечены верно (★★); освоен — когда все его слова укреплены в режиме «Ввод», и ничего не ждёт усиления (★★★). Выученное возвращается через 7 мин, на следующий день, через 3 дня и через 7 дней: каждый верный ответ вовремя продлевает память; ошибка понижает слово и отмечает его для усиления. И каждая сессия приносит немного из прошлых уроков, даже если ещё не пора: поэтому пройденное не забывается. Это постоянное возвращение и есть спиральное обучение. Оба уровня открыты с самого начала; рекомендуемый порядок — пройти один, прежде чем переходить к другому.','يُقطع المسار من الأعلى إلى الأسفل، وكل دروسه مفتوحة من البداية: يمكنك البدء بأي درس، و«تابع!» يشير إلى الدرس التالي في هذا الترتيب. يُجتاز الدرس بـ80 % متعلَّمًا و80 % إجابات صحيحة (★)، ويصبح راسخًا عندما تُجاب 80 % من كلماته صحيحًا مرتين (★★)، ومتقَنًا عندما تُكتب كل كلماته كتابة صحيحة، في وضع الكتابة، ولا يبقى ما ينتظر التعزيز (★★★). يعود ما تتعلمه بعد 7 دقائق، ثم في اليوم التالي، ثم بعد 3 أيام، ثم بعد 7 أيام: كل إجابة صحيحة في وقتها تجعله يبقى أطول؛ والخطأ ينزله ويعلّم عليه للتعزيز. وكل جلسة تجلب قليلًا من الدروس السابقة حتى لو لم يحن موعده: لذلك لا يُنسى ما رأيته. هذا العود الدائم هو التعلّم اللولبي. المستويان مفتوحان من البداية؛ والترتيب الموصى به هو إكمال أحدهما قبل الانتقال إلى الآخر.'],
 buildsOn:['Se apoya en: {0}','Builds on: {0}','Опирается на: {0}','يعتمد على: {0}'],
 trunkDone:['tronco completo','the whole trunk','весь ствол','الجذع كاملًا'],
 branchesDone:['las {0} ramas completas','all {0} branches','все {0} ветви','الفروع الـ{0} كاملة'],
@@ -4304,12 +4301,12 @@ const LES={},OF={};
    · pronombres / posesivos / plurales / animado de una rama se apoyan en su base del tronco;
    · la copa se apoya en el tronco y en la última lección de cada rama. */
 const TREE={a1:{trunk:0,branches:[1,2,3,4,5],crown:6},b1:{trunk:-1,branches:[0,1,2,3,4],crown:5}};
-/* Niveles: no se eligen, se abren en orden. El siguiente se desbloquea al completar el actual
-   (o si la versión 5 ya lo tenía abierto). */
+/* Niveles: los dos están abiertos desde el principio; el orden recomendado es completar uno antes de
+   pasar al siguiente, y por eso la cabecera invita al que sigue. `legacy` (lo que la versión 5 tenía
+   abierto) ya no abre nada: solo se conserva para que el avance guardado siga siendo compatible. */
 const LVS=[{k:'a1',n:'A1\u2013A2',u:'basic'},{k:'b1',n:'B1\u2013B2',u:'inter'}];
 const lvName=k=>{ const o=LVS.find(x=>x.k===k); return o.n+' \u00b7 '+U(o.u); };
 const levelDone=v=>nextLesson(v,allInfo(v))<0;
-const lvUnlocked=k=>{ const p=LVS.findIndex(o=>o.k===k); return p<=0||S.legacy[k]>=0||levelDone(LVS[p-1].k); };
 const FIRST='Género: masculino, femenino y neutro';
 const BASES=[[/^Pronombres/,'Pronombres personales'],[/^Posesiv/,'Posesivos (mi, tu, nuestro…)'],[/^Plural/,'Plural de los sustantivos'],
   [/^Animado/,'Animado e inanimado'],[/^Adjetiv/,'Adjetivos y concordancia']];
@@ -4363,7 +4360,7 @@ function load(){
     }
   }catch(e){} }
   tidyMem();
-  if(!DB[S.lvl]||!lvUnlocked(S.lvl)) S.lvl='a1';
+  if(!DB[S.lvl]) S.lvl='a1';
   if(LANGS.indexOf(S.lang)<0) S.lang='es';
   if(S.mode!=='hard') S.mode='easy';
   if(S.theme!=='light') S.theme='dark';
@@ -4564,9 +4561,8 @@ function startExam(){ S.q=shuffle(mkQ(EXAM.items.map((it,k)=>({it,id:'exam.'+k})
    NAVEGACIÓN Y CABECERA
    ══════════════════════════════════════════════════════════ */
 function go(w,arg){ clearInterval(brkT); S.view=w; S.jump=w==='home'; document.body.classList.remove('hstuck'); if(arg!==undefined) S.cid=arg; render(); window.scrollTo(0,0); }
-function setLevel(l){ if(!lvUnlocked(l)){ const p=LVS[LVS.findIndex(o=>o.k===l)-1];
-    return toast(U('lvLocked',lvName(p.k),LES[p.k].filter((_,i)=>!info(p.k,i).pass).length),4200); }
-  S.lvl=l; save(); go('home'); }
+/* cualquier nivel se puede elegir en cualquier momento */
+function setLevel(l){ if(!DB[l]) return; S.lvl=l; save(); go('home'); }
 function setMode(m){ S.mode=m; save(); render(); }
 function setTheme(th){ S.theme=th; save(); render(); }
 function toggleTheme(){ setTheme(S.theme==='dark'?'light':'dark'); }
@@ -4676,9 +4672,9 @@ function renderHome(){
       +(d.due?'<button class="btn big'+(nxt?'':' pri')+'" onclick="startMix()">\ud83d\udd01 '+U('revDay',d.due)+'</button>':'<button class="btn big" disabled>'+U('allUp')+'</button>')+'</div>'
       +(d.due?'':'<div class="sess">'+U('noneDue',fmt(d.nx))+'</div>');
 
-  /* los niveles no se eligen: se abren en orden al completar el anterior; la lista va en «Cómo vas» */
-  const lvSteps=LVS.map((o,q)=>{ const un=lvUnlocked(o.k),done=levelDone(o.k),here=o.k===v;
-    return '<button class="lvst '+(here?'on':done?'done':un?'open':'lock')+'" onclick="setLevel(\''+o.k+'\')"><b>'+(q+1)+'</b><span>'+o.n+'</span><i>'+(done?'\u2713':here?'\u25cf':un?'\u25cb':'\ud83d\udd12')+'</i></button>'; }).join('');
+  /* los niveles van en «Cómo vas»: todos se pueden elegir; el hecho lleva ✓ y el actual, el punto */
+  const lvSteps=LVS.map((o,q)=>{ const done=levelDone(o.k),here=o.k===v;
+    return '<button class="lvst '+(here?'on':done?'done':'open')+'" onclick="setLevel(\''+o.k+'\')"><b>'+(q+1)+'</b><span>'+o.n+'</span><i>'+(done?'\u2713':here?'\u25cf':'\u25cb')+'</i></button>'; }).join('');
   const head='<div class="lh"><div class="lh-top"><div><div class="lh-kick">'+U('lvlN',k+1)+'</div><h1>'+LVS[k].n+' \u00b7 '+U(LVS[k].u)+'</h1></div><button class="lhb" onclick="guide(1)">\ud83d\udcda '+U('guide')+'</button></div>'
     +'<div class="lh-bar"><i style="width:'+pc+'%"></i></div><div class="lh-meta"><span>'+U('brkLessons',doneN,A.length)+'</span><b>'+pc+' %</b></div><div class="lh-next">'+nx+'</div></div>';
   /* barra fina que se queda fija al bajar por el camino: nivel, progreso y seguir */
@@ -5033,10 +5029,10 @@ function brkErrors(){ const of=f=>{ const p=f.id.split('.'),e=DB[p[0]].cases[p[1
   const all=(S.fails||[]).filter(f=>of(f));
   const rows=errRows(all.slice(0,8),true);
   return {rows,more:Math.max(0,all.length-8)}; }
-/* El avance, nivel a nivel; el que sigue bloqueado dice qué lo abre */
-function brkLevels(){ return LVS.map((o,k)=>{ const un=lvUnlocked(o.k),SI=allInfo(o.k),n=SI.filter(x=>x.pass).length,tot=SI.reduce((a,x)=>a+x.tot,0)||1;
-    return '<div class="bl"><div class="bl-t"><b>'+(k+1)+' \u00b7 '+o.n+' \u00b7 '+U(o.u)+'</b><span>'+(n>=SI.length?'\u2713 '+U('done'):un?U('brkLessons',n,SI.length):'\ud83d\udd12 '+U('lvNext',lvName(LVS[k-1].k)))+'</span></div>'
-      +'<div class="bar"><i style="width:'+pct(n,SI.length)+'%"></i></div>'+(un?'<div class="bl-s">'+U('learned')+' '+Math.round(SI.reduce((a,x)=>a+x.lp*x.tot,0)/tot)+' % \u00b7 '+U('solid')+' '+Math.round(SI.reduce((a,x)=>a+x.fp*x.tot,0)/tot)+' %</div>':'')+'</div>'; }).join(''); }
+/* El avance, nivel a nivel */
+function brkLevels(){ return LVS.map((o,k)=>{ const SI=allInfo(o.k),n=SI.filter(x=>x.pass).length,tot=SI.reduce((a,x)=>a+x.tot,0)||1;
+    return '<div class="bl"><div class="bl-t"><b>'+(k+1)+' \u00b7 '+o.n+' \u00b7 '+U(o.u)+'</b><span>'+(n>=SI.length?'\u2713 '+U('done'):U('brkLessons',n,SI.length))+'</span></div>'
+      +'<div class="bar"><i style="width:'+pct(n,SI.length)+'%"></i></div><div class="bl-s">'+U('learned')+' '+Math.round(SI.reduce((a,x)=>a+x.lp*x.tot,0)/tot)+' % \u00b7 '+U('solid')+' '+Math.round(SI.reduce((a,x)=>a+x.fp*x.tot,0)/tot)+' %</div></div>'; }).join(''); }
 function renderBreak(){ clearInterval(brkT);
   const left=(S.brk?S.brk.until:Date.now())-Date.now(),ready=left<=0,r=sessInfo(),e=r?brkErrors():{rows:'',more:0};
   /* el mensaje según cómo fue la sesión: ≥90 % con soltura · ≥80 % · ≥50 % · menos */
@@ -5264,7 +5260,7 @@ function syPut(m){
   S.last=Object.assign({a1:-1,b1:-1},m.last||{}); S.legacy=Object.assign({a1:-1,b1:-1},m.legacy||{});
   S.fails=Array.isArray(m.fails)?m.fails.filter(f=>f&&typeof f.id==='string'):[]; S.res=m.res||null; S.brk=m.brk||null; S.rst=+m.rst||0;
   tidyMem();
-  if(S.view!=='practice'&&!lvUnlocked(S.lvl)) S.lvl='a1';
+  if(S.view!=='practice'&&!DB[S.lvl]) S.lvl='a1';
   const changed=JSON.stringify(snap())!==before;
   if(changed){ try{ localStorage.setItem(STORE6,JSON.stringify(snap())); }catch(e){} if(S.view!=='practice') render(); }
   return changed;
